@@ -29,12 +29,14 @@ caches model answers, so re-runs are cheap.
 | Figures | `pipeline/figures_academia.py` | `data/clean/figures.json`, `data/clean/figures/` |
 | Tables | `pipeline/table_vote.py <id> <pages> --cols N [--check ...]` | `data/clean/tables/` |
 | Clean | `pipeline/clean_academia.py` | `data/clean/academia/<id>.{json,md}` |
+| Word text | `pipeline/office_text.py` (pandoc) | `data/clean/office/<id>.{html,txt}` |
 | Word media | `pipeline/office_media.py` | `data/clean/office_media/` |
 | Enrich | `pipeline/enrich_academia.py` | `data/clean/works.json` |
 | Lectures | `pipeline/lectures.py` | `data/clean/lectures.json` |
 | Films | `pipeline/films.py [--candidates]` | `data/clean/films.json`, `data/films/stills/` |
 | Review | `pipeline/review_queue.py` | `data/clean/academia/_review.md` |
 | Lost letters | `pipeline/lost_letters.py` (then read the list) | `data/clean/lost_letters.json` |
+| Withhold emails (last) | `pipeline/withhold_emails.py` | rewrites `data/clean/` in place |
 | Fonts (once) | `pipeline/fonts.py` | `site/static/fonts/` (three self-hosted Newsreader cuts, with an added `lnum`) |
 | Site | `site/build.py [--serve]`, then `pipeline/check_site.py` | `dist/` |
 | Deploy | `site/deploy.sh` (runs `verify.sh`, builds for the domain, then `wrangler deploy`) | https://sashisivramkrishna.com |
@@ -243,9 +245,13 @@ Pages:
 
 - Python via `.venv`, built by `uv sync` from `pyproject.toml` / `uv.lock` (exact versions; the site
   build and its checks; the extraction pipeline's own packages are not listed). `pandoc` 3.8 comes from
-  `mise.toml`. Never print keys; model keys load from an env file.
-- Git since 2026-11-29 (`.gitignore` keeps third-party sources, large intermediates, the browser
-  profile, `dist/` and screenshots out). No GitHub remote yet.
+  `mise.toml` and is used by the pipeline only (`office_text.py`); the build reads its output. Never
+  print keys; model keys load from an env file.
+- Public repository (github.com/bebhuvan/sashi-sivramkrishna). What goes in: code, docs, design, and
+  the cleaned data with email addresses withheld. What stays out (`.gitignore`): the raw PDFs and Word
+  files, YouTube metadata, the browser profile, model caches, `dist/`, screenshots. Commits use the
+  GitHub noreply address.
+- Git since 2026-11-29.
 - `./verify.sh` before calling anything done.
 - `data/.browser/` holds the logged-in Chrome profile; never commit it.
 - Never invent content about Sashi. Prototype placeholders are labelled on the page.

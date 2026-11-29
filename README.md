@@ -9,18 +9,19 @@ Live at https://sashisivramkrishna.com.
 
 ## Run it
 
-Needs [uv](https://docs.astral.sh/uv/), [mise](https://mise.jdx.dev/) (for pandoc), and Chromium or
-Google Chrome for the checks.
+Needs [uv](https://docs.astral.sh/uv/), [gitleaks](https://github.com/gitleaks/gitleaks), and Chromium or
+Google Chrome for the checks. The extraction pipeline also needs pandoc (`mise install`, pinned in
+`mise.toml`); the site build does not.
 
 ```bash
 uv sync                               # Python packages, exact versions from uv.lock
-mise install                          # pandoc, pinned in mise.toml
 .venv/bin/python site/build.py --serve   # build dist/ and serve it on http://127.0.0.1:8770
 ./verify.sh                           # format, lint, tests, audit, build, every page at phone width, secrets
 ```
 
-The site is built from the cleaned data in `data/clean/`. Rebuilding that data from the original
-PDFs and videos is a separate pipeline (`pipeline/`), described step by step in `CLAUDE.md`.
+The site is built from the cleaned data in `data/clean/` (email addresses printed in the papers are
+withheld there). The original PDFs, Word files and video metadata stay on the maintainer's machine;
+rebuilding the cleaned data from them is a separate pipeline (`pipeline/`), described in `CLAUDE.md`.
 
 ## Deploy
 

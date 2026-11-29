@@ -752,11 +752,12 @@ def table_markdown(table_html):
     return "\n".join(lines)
 
 
-def office_html(docx, out_dir):
-    """Word file -> HTML. Images come from data/clean/office_media (photos as they are; EMF/WMF
-    diagrams, which browsers cannot show, converted to trimmed SVG by pipeline/office_media.py)."""
-    body = subprocess.run(["pandoc", str(docx), "-t", "html5"], capture_output=True, text=True, check=True).stdout
-    src = DATA / "office_media" / docx.stem  # prepared by pipeline/office_media.py (EMF/WMF -> trimmed SVG)
+def office_html(work_id, out_dir):
+    """A Word note's HTML and plain text, converted once by pipeline/office_text.py (so the build needs
+    neither pandoc nor the raw .docx). Images come from data/clean/office_media (photos as they are;
+    EMF/WMF diagrams, which browsers cannot show, converted to trimmed SVG by pipeline/office_media.py)."""
+    body = (DATA / "office" / f"{work_id}.html").read_text()
+    src = DATA / "office_media" / str(work_id)
     if src.exists():
         shutil.copytree(src, out_dir / "media", dirs_exist_ok=True)
     body = re.sub(r'(media/[^"]+?)\.(?:emf|wmf)"', r'\1.svg"', body)
@@ -765,7 +766,7 @@ def office_html(docx, out_dir):
     body = re.sub(r'<img src="(media/[^"]+)"', r'<img loading="lazy" decoding="async" src="\1"', body)
     # Word files carry no image descriptions; say what the image is rather than leave it unnamed
     body = re.sub(r"<img(?![^>]*\balt=)", '<img alt="Chart or diagram from the original document"', body)
-    plain = subprocess.run(["pandoc", str(docx), "-t", "plain", "--wrap=none"], capture_output=True, text=True, check=True).stdout
+    plain = (DATA / "office" / f"{work_id}.txt").read_text()
     return tidy(body), tidy(plain)
 
 
@@ -1053,7 +1054,7 @@ def build():
     for w in works:
         out = DIST / w["url"].strip("/")
         if w.get("format") == "docx":
-            body, plain = office_html(ROOT / "data" / "academia" / "pdf" / f"{w['work_id']}.docx", out)
+            body, plain = office_html(w["work_id"], out)
             toc, notes = [], ""
         else:
             doc = json.loads((DATA / "academia" / f"{w['work_id']}.json").read_text())

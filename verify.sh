@@ -4,7 +4,7 @@
 #
 #     ./verify.sh
 #
-# Needs: uv sync (Python packages), mise (pandoc), gitleaks, Chromium or Google Chrome, and a network
+# Needs: uv sync (Python packages), gitleaks, Chromium or Google Chrome, and a network
 # connection for the dependency audit (it asks the PyPI/OSV vulnerability database).
 set -euo pipefail
 cd "$(dirname "$0")"

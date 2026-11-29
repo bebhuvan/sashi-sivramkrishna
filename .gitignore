@@ -15,9 +15,8 @@ data/archival/
 data/extract/
 data/experiments/
 data/test_pdfs/
-data/youtube/raw/
-data/youtube/frames/
-data/youtube/thumbs/
+# Raw YouTube metadata and captions (they carry contact details); the build reads data/clean/lectures.json
+data/youtube/
 data/academia_profile_rendered.html
 data/.cache/
 data/clean/_model_cache/
