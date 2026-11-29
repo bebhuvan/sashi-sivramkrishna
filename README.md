@@ -5,7 +5,7 @@ published: newspaper columns, journal papers, a 125-lecture course on Modern Mon
 documentary films. Every piece is a readable web page with its full text, a plain-text twin for
 machines, and a credit and link to where it first appeared. Reproduced with his permission.
 
-Preview: https://sashi-sivramkrishna.r-bhuvanesh2007.workers.dev (not indexed by search engines).
+Live at https://sashisivramkrishna.com.
 
 ## Run it
 
@@ -16,7 +16,7 @@ Google Chrome for the checks.
 uv sync                               # Python packages, exact versions from uv.lock
 mise install                          # pandoc, pinned in mise.toml
 .venv/bin/python site/build.py --serve   # build dist/ and serve it on http://127.0.0.1:8770
-./verify.sh                           # tests, full build, every page checked at phone width, secret scan
+./verify.sh                           # format, lint, tests, audit, build, every page at phone width, secrets
 ```
 
 The site is built from the cleaned data in `data/clean/`. Rebuilding that data from the original
@@ -24,16 +24,13 @@ PDFs and videos is a separate pipeline (`pipeline/`), described step by step in 
 
 ## Deploy
 
-The site is static files served by a Cloudflare Worker (`wrangler.jsonc`). `site/deploy.sh` builds
-with the site's address and runs `wrangler deploy`. With no settings it publishes the preview address,
-kept out of search engines:
+The site is static files served by a Cloudflare Worker (`wrangler.jsonc`) at sashisivramkrishna.com
+(www redirects to it). `site/deploy.sh` runs `./verify.sh`, builds for the domain and runs
+`wrangler deploy`; a failing check stops the deploy:
 
 ```bash
 site/deploy.sh
 ```
-
-For a real domain, attach it to the Worker first, then run
-`SITE_URL=https://<domain> SITE_NOINDEX=0 site/deploy.sh`.
 
 ## Where things are
 
@@ -46,7 +43,7 @@ For a real domain, attach it to the Worker first, then run
 
 ## Licences
 
-The writing, lectures and films are Sashi Sivramkrishna's and are reproduced here with his
+The code is under the MIT License (`LICENSE`). The writing, lectures and films are Sashi Sivramkrishna's and are reproduced here with his
 permission; they are not covered by any open licence. The engravings are public domain (Francis
 Buchanan, *A Journey from Madras*, 1807). Newsreader is under the SIL Open Font License
 (`data/fonts/Newsreader-OFL.txt`).

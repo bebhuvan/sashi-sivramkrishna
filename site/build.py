@@ -225,13 +225,26 @@ def repair_lost_letters(text):
     return re.sub(r"(?<![A-Za-z])(" + "|".join(sorted(TH_START, key=len, reverse=True)) + r")\b", lowered, text)
 
 
+# Papers print their authors' email addresses; the site does not republish them (owner standard: as
+# little personal data as possible; co-authors and students never agreed to have them harvested here).
+EMAIL = re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}\b")
+
+
+def withhold_emails(text):
+    return EMAIL.sub("[email address withheld]", text)
+
+
+MAILTO = re.compile(r"<a\s+href=\"mailto:[^\"]*\"[^>]*>(.*?)</a>", re.S)
+
+
 def smart_quotes(text):
-    """curl() applied to the text between tags only, so HTML attributes keep their straight quotes."""
-    parts = re.split(r"(<[^>]*>)", text)
+    """curl() applied to the text between tags only, so HTML attributes keep their straight quotes.
+    mailto: links are unwrapped first: the address they carry is withheld like any other."""
+    parts = re.split(r"(<[^>]*>)", MAILTO.sub(r"\1", text))
     for i in range(0, len(parts), 2):
         if i and parts[i - 1].startswith("</") and parts[i][:1] in ("'", '"'):  # "<em>Mint</em>'s": not an opening quote
             parts[i] = {"'": "’", '"': "”"}[parts[i][0]] + parts[i][1:]
-        parts[i] = curl(repair_lost_letters(parts[i]))
+        parts[i] = curl(repair_lost_letters(withhold_emails(parts[i])))
     return "".join(parts)
 
 

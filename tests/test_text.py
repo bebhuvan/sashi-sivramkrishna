@@ -123,3 +123,13 @@ def test_real_words_and_abbreviations_are_left_alone():
     assert build.repair_lost_letters("grew by 3.5 per cent and he said so") == "grew by 3.5 per cent and he said so"
     assert build.repair_lost_letters("some officials, i.e. he and his staff") == "some officials, i.e. he and his staff"
     assert build.repair_lost_letters("Thus he argued that his view held") == "Thus he argued that his view held"
+
+
+def test_email_addresses_are_withheld():
+    assert build.tidy("Email: someone.else@gmail.com; author@example.edu") == (
+        "Email: [email address withheld]; [email address withheld]"
+    )
+    assert (
+        build.smart_quotes('<p><a\nhref="mailto:x@y.org"><strong>x@y.org</strong></a></p>')
+        == "<p><strong>[email address withheld]</strong></p>"
+    )

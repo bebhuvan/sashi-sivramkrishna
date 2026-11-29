@@ -37,7 +37,7 @@ caches model answers, so re-runs are cheap.
 | Lost letters | `pipeline/lost_letters.py` (then read the list) | `data/clean/lost_letters.json` |
 | Fonts (once) | `pipeline/fonts.py` | `site/static/fonts/` (three self-hosted Newsreader cuts, with an added `lnum`) |
 | Site | `site/build.py [--serve]`, then `pipeline/check_site.py` | `dist/` |
-| Deploy | `site/deploy.sh` (builds with `SITE_URL`, then `wrangler deploy`) | https://sashi-sivramkrishna.r-bhuvanesh2007.workers.dev |
+| Deploy | `site/deploy.sh` (runs `verify.sh`, builds for the domain, then `wrangler deploy`) | https://sashisivramkrishna.com |
 
 Key decisions and why:
 - Extraction: Indica (`../Indica doc parse`, editable install; `.env` symlinks to Indica's) with
@@ -87,11 +87,15 @@ previews (cached in `data/.cache/site/cards/`); `404.html`, `llms.txt`, `llms-fu
 `robots.txt`, `_headers`. `BASE_URL` comes from `SITE_URL` at build time (placeholder default).
 
 Hosting: Cloudflare Worker `sashi-sivramkrishna` serving `dist/` as static assets (`wrangler.jsonc`,
-no server code; Workers reads `_headers`, and unknown paths get `404.html`). Live since 2026-10-21 at
-https://sashi-sivramkrishna.r-bhuvanesh2007.workers.dev as a preview for Sashi, built with
-`SITE_NOINDEX=1`: robots.txt disallows everything and every response carries `X-Robots-Tag: noindex`,
-so the workers.dev address never competes with the real domain in search. When a domain is chosen:
-attach it to the Worker, then `SITE_URL=https://<domain> SITE_NOINDEX=0 site/deploy.sh`.
+no server code; Workers reads `_headers`, and unknown paths get `404.html`). Live at
+https://sashisivramkrishna.com since 2026-11-29 (a workers.dev preview ran from 2026-10-21 and is retired:
+`workers_dev: false`). Both the bare domain and www are Worker custom domains; a zone redirect rule
+(phase `http_request_dynamic_redirect`) sends www to the bare domain with a 301, and the zone's Always
+Use HTTPS is on. `SITE_NOINDEX=1` still builds a copy kept out of search engines (robots.txt disallows
+everything, every response carries `X-Robots-Tag: noindex`), for a test Worker.
+Cloudflare Web Analytics injects a beacon script for browsers on this zone (account-level automatic
+setup; the zone RUM setting is already off). The site's CSP blocks it, so no data is sent; switch it off
+in the dashboard (Web Analytics, this site) to clear the console message it causes.
 `pipeline/check_site.py` (needs a server on the built site; `--port N`, default 8770) opens every page at
 phone width and reports console errors, Content-Security-Policy violations, 404s, broken images,
 horizontal overflow, any element running into the page margin (overflow the page clips never shows as
@@ -159,7 +163,8 @@ there is no GitHub remote.
   restored where the text proves it ("h e impact", or "he gross revenue" opening a sentence). Page
   titles over about 48 characters drop the " | Sashi Sivramkrishna" suffix; lecture titles that repeat
   get "(part 2, lecture 14)" in the page title. Word-note images carry a plain alt text. Tests in
-  `tests/test_text.py`.
+  `tests/test_text.py`. Email addresses printed in papers (authors' and co-authors') are withheld
+  from every page, twin and `llms-full.txt`, and `mailto:` links are unwrapped.
 - Held back (`HELD` in build.py): work 5471579, *From merchant to merchant-ruler* (Business History,
   2013): after every page break its extraction lost eight letters, so it is unreadable; re-extract it
   before publishing.
