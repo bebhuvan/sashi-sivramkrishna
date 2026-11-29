@@ -34,7 +34,7 @@ caches model answers, so re-runs are cheap.
 | Lectures | `pipeline/lectures.py` | `data/clean/lectures.json` |
 | Films | `pipeline/films.py [--candidates]` | `data/clean/films.json`, `data/films/stills/` |
 | Review | `pipeline/review_queue.py` | `data/clean/academia/_review.md` |
-| Fonts (once) | `pipeline/fonts.py` | `site/static/fonts/` (self-hosted Source Serif 4 subsets) |
+| Fonts (once) | `pipeline/fonts.py` | `site/static/fonts/` (self-hosted Newsreader subsets, with an added `lnum`) |
 | Site | `site/build.py [--serve]`, then `pipeline/check_site.py` | `dist/` |
 | Deploy | `site/deploy.sh` (builds with `SITE_URL`, then `wrangler deploy`) | https://sashi-sivramkrishna.r-bhuvanesh2007.workers.dev |
 
@@ -92,18 +92,20 @@ https://sashi-sivramkrishna.r-bhuvanesh2007.workers.dev as a preview for Sashi, 
 so the workers.dev address never competes with the real domain in search. When a domain is chosen:
 attach it to the Worker, then `SITE_URL=https://<domain> SITE_NOINDEX=0 site/deploy.sh`.
 `pipeline/check_site.py` (needs `site/build.py --serve` running) opens every page at phone width and
-reports console errors, 404s, broken images and horizontal overflow (must be zero before publishing).
+reports console errors, 404s, broken images, horizontal overflow, and any element running into the
+page margin (overflow the page clips never shows as scrolling). `./verify.sh` runs the tests, a full
+build, that check on all ~300 pages, and gitleaks; it must pass before anything is called done.
 
-- Speed: CSS is inlined into every page (about 6 KB compressed); fonts, plates and the portrait are
-  fingerprinted under `/static/` and `_headers` caches them for a year (Cloudflare Pages / Netlify
-  format; other hosts need the same rules). Fonts are self-hosted, two preloaded core subsets of
-  80 to 86 KB; an extended subset (Greek, Latin Extended, maths) loads only on pages that use it. Fallback
-  `@font-face` rules are metric-matched, so the swap causes no layout shift. Plates ship as 16-level
-  alpha PNGs at 400 and 800 px (10 to 80 KB, from 0.2 to 0.9 MB); the portrait as AVIF/WebP at three
-  widths; figures wider than 1600 px are downsized. Off-screen home sections and year groups use
-  `content-visibility: auto`, so full-page screenshots must scroll first. Lighthouse
-  (2026-10-21, local, mobile throttled): home 97, column 99, paper 98, lecture 98; 100 for
-  accessibility, best practices and SEO; CLS 0 everywhere.
+- Speed: CSS is inlined into every page (26 KB, 6 KB compressed; a page is 12 to 13 KB compressed);
+  fonts, plates and the portrait are fingerprinted under `/static/` and `_headers` caches them for a
+  year (Cloudflare Pages / Netlify format; other hosts need the same rules). Fonts are self-hosted:
+  two preloaded core subsets, 125 KB roman and 140 KB italic, larger than Source Serif's 80 to 86 KB
+  because the optical-size axis is kept (it gives the display headings their own cut); an extended
+  subset (Greek, Latin Extended, maths) loads only on pages that use it. Fallback `@font-face` rules
+  are scaled to Newsreader (Georgia 91.2%, Times 100.6%), so the swap barely moves text. Plates ship
+  as 16-level alpha PNGs at 400 and 800 px; the portrait as AVIF/WebP at three widths; figures wider
+  than 1600 px are downsized. Lighthouse was last run on the previous design (2026-10-21: home 97,
+  column 99, paper 98, lecture 98, CLS 0); not yet re-run after the 2026-11-29 redesign.
 - Search and machines: JSON-LD `@graph` on every page (Person with a stable `@id`, WebSite,
   BreadcrumbList; OpinionNewsArticle for columns, ScholarlyArticle for papers, Article otherwise;
   VideoObject with duration and transcript; Course for the lecture series; ProfilePage on home);
@@ -130,73 +132,87 @@ reports console errors, 404s, broken images and horizontal overflow (must be zer
   •). Venue names lose Academia's trailing dates and ".com", and all-caps duplicates take the
   mixed-case spelling. Headings over 120 characters render as bold paragraphs; the contents list
   skips headings over 80 characters, lead-ins ending in a colon, formulae and repeats. Lists whose items
-  all start "1.", "2." render as numbered lists.
+  all start "1.", "2." render as numbered lists. Straight quotes become typographic ones (`curl()`:
+  "world's" -> "world’s", 'excessive' -> ‘excessive’), on text only, never inside HTML tags; lecture
+  titles, summaries and transcripts and film text get the same. Tests in `tests/test_text.py`.
 
 Open questions for Sashi: photo rights and credit (portrait, field photos), dates for the 10 Word
 notes, model-written lecture titles.
 
 ## Design
 
-Prototype in `design/prototype/` (open `index.html`, `paper.html`); screenshots via
-`pipeline/shoot.py` into `design/shots/`.
+Redesigned 2026-11-29 ("Quiet + Index"). Three directions were prototyped from the real data in
+`design/directions/` (A Quiet, B Editorial, C Index; `python3 design/directions/build.py`, serve that
+folder): Bhuvanesh chose A's typography and calm on C's organisation, then reviewed it in two rounds
+(notes and how each was handled: `design/directions/feedback.md`). Direction D there is the reference
+for the live templates. The October design (Source Serif 4, broadsheet-like frontispiece, indigo-tint
+lecture band) is in git history; it read as a generic academic template.
 
-- Indigo as the only accent (Sashi researched the history of indigo): ink on clean white; dark
-  mode is a deep indigo night, not black.
-- One family, Source Serif 4 (chosen by side-by-side test in `design/type/specimen.html`; Literata
-  read too heavy on screen), self-hosted because Google's cut drops `onum`, so old-style figures
-  never rendered. Italics, not a sans, for metadata. Old-style figures in text, lining tabular in
-  tables and timings. Greys meet WCAG AA (lightest text grey 5.3:1).
-- One 12-column grid; section heads hang in columns 1-3, content starts at column 4. Spacing in
-  multiples of 8px. The home page opens as a frontispiece spread: on the left an italic indigo
-  role line, his name in two lines (Regular, display opsz, about 6rem), a short indigo rule, the lead,
-  and the latest column as a quiet link at the foot; the portrait faces it in columns 8-12. A
-  broadsheet nameplate with double rules was tried and rejected (2026-10-21) as reading like a
-  newspaper. Below, Contents runs across the page as numbered parts (I Writing, II Research,
-  III Lectures, IV Index). Then Writing (three recent pieces with standfirsts, then a short list by
-  year), Lectures as a syllabus on an edge-to-edge indigo-tint band, Research as three numbered
-  chapters each opening with its engraving, Talks as an interlude (large bull plate beside the
-  Buchanan quotation), an Index of subjects, and a Colophon.
-- List pages (Writing, Research, subjects, Lectures, Index) open with a large title, an italic line of
-  description and count, and one ink rule (no double rules), with a sticky left column (subjects, or the course's parts) and a
-  catalogue: date in the margin, title, venue, then the publisher's standfirst (the model-written
-  summary only where there is none). The whole entry is the link.
-- Masthead is a running head: semibold wordmark, nav, a half-filled circle icon for the theme
-  toggle, full-width ink rule beneath. Home title is his name on one line (Regular weight).
-- Reading page opens as a spread: metadata hangs in columns 1-3, title (Regular, display opsz)
-  and standfirst in 4-8, the article's engraving in 9-12, closed by a rule. Then a sticky
-  "In this piece" contents in the left margin, ~68ch column at 20px,
-  spaced paragraphs (Bhuvanesh rejected book-style indents), end matter with first-publication
-  details and a citation. v1 is kept in `design/v1/` for comparison.
-- `design/build_prototype.py` generates the home page from the real catalogues.
-- Imagery: Sashi's portrait (YouTube avatar for now, `data/portrait/`; ask him for originals and
-  a photo credit), and public-domain engravings from Buchanan's *Journey* (1807, Wellcome scan on
-  Internet Archive `b30455091_0001/0002`). `pipeline/plates.py` turns plates into ink-alpha
-  masks; CSS paints them with `var(--indigo)` so one file serves both themes. Masks need HTTP,
-  not `file://` (serve with `python3 -m http.server` from `design/prototype`).
-- Footnotes from papers go in the right margin as sidenotes (inline on phones); not built yet,
-  they sit under Notes at the end.
-- Refinement pass (2026-10-21): reading-page titles step down in size by length (over 64 and over 110
-  characters); quotations are a hairline indigo rule, not a tinted box with a large quote mark; list
-  pages are a catalogue (date in the margin, title, venue, summary) with subjects in the left column;
-  the home Writing rows show day and month instead of a repeated venue; the contents list highlights
-  the section being read; a print stylesheet keeps only the article and its credits.
-- Polish pass (2026-10-21): home portrait matches the height of the title column; reading-page
-  plates are sized by their own proportions (no empty band under wide plates); lecture timestamps
-  hang in the left margin on wide screens; lecture meta says "Watch: On YouTube" instead of repeating
-  the course name; home recent-writing standfirsts are cut at a word, not clamped mid-word; list
-  pages name co-authors without Sashi (any spelling of his name); home Talks lists only talks of
-  5 min or more; `build.py --serve` serves 404.html like Cloudflare does.
-- Text joins at build (display only): a paragraph split where the PDF changed page or column is
-  rejoined when the next one starts in lowercase, or the first ends on a connective ("and", "of",
-  "the") and the next starts with a capitalised word (628 joins; captions, numbered items and short
-  lines are never joined). A word hyphenated across the break loses its hyphen only if the joined
-  word is in the vocabulary. Journal running heads ("Sivramkrishna: George Gunton on …") are kept
-  out of the contents list; they still appear in the body until the cleaner drops them.
+Rules every element follows:
+- Everything is typography. No pills, boxes, cards, uppercase labels or chart widgets: filters,
+  counts and durations are set as words. Bhuvanesh rejected Index's pills, search box, boxed cards
+  and colour-block course strip as clashing with the quiet style.
+- One voice per job: section titles in Newsreader's display cut (light, opsz 60-72); metadata in
+  grey italic (`.meta`); links to more in indigo italic with an arrow (`.go`); indigo only for links,
+  numerals and accents. Old-style figures in text, lining tabular figures in tables, timings and years.
+- Hairline rules, spacing in steps of 8px, one 12-column grid; section heads hang in columns 1-3,
+  content in 4-12, on the home page and every list page alike.
+- Indigo (`#2c3c96`, a little bluer than before; Bhuvanesh found the violet haze annoying) as the
+  only accent: ink on clean white; dark mode is a near-black night (`#0f1016`), photos dimmed in it.
+- One family, Newsreader (Production Type, OFL), self-hosted from Google's variable files. It has no
+  `lnum`, so `pipeline/fonts.py` adds one (its lining digits exist as `zero.lf` …).
+
+Pages:
+- Masthead: sticky, gains a hairline once scrolled; wordmark, nav (Writing, Lectures, Films, Research,
+  Index; the current one underlined in indigo), and a matching pair of icon buttons, search and a
+  moon that turns into a sun in dark mode (Bhuvanesh: the old search word and half-circle "suck").
+- Home is a title page: italic role, his name in two lines (Newsreader 300, about 6.6rem), a one-line
+  lede, and a numbered contents set into the same column (I Writing, II Lectures, III Films,
+  IV Research, V Index), with the portrait facing it. Each section repeats its numeral; its head stays
+  in view (sticky) while the section scrolls. A slow fade-in on load is the only motion (an indigo
+  glow was tried and dropped). Writing: the latest piece with a standfirst leads, two follow, then
+  the archive by year (the year set large and grey in the margin, four pieces each, "n more from
+  2025", earlier years as a line of links). Lectures: a course map in two columns with large light
+  numerals. Films: the newest leads with its synopsis cut at a whole sentence, four follow. Research:
+  the three themes, each beside its engraving, two papers each. Index: two columns with dot leaders,
+  sorted as an index reads ("The Great Divergence" under G). A separate filterable "Everything"
+  archive and a running-text subject list were tried and rejected as clumsy and noisy.
+- List pages (Writing, Research, each subject, Lectures, Films, Index, Search) share one head: the
+  section's numeral and an italic count in columns 1-3, a large light title and lede in 4-12, then a
+  hairline. Below, a sticky side list (subjects, the course's parts, or search scopes; the current
+  one in indigo) and the entries, grouped by year with the year in the margin (anchors `#y2025`).
+- Reading pages are one centred column (38rem at 20px, line height 1.62; Bhuvanesh found the earlier
+  left-of-centre column lopsided): engraving (Buchanan subjects only), italic kicker ("Column in
+  Moneycontrol"), title stepping down in size over 64 and 110 characters, italic standfirst, one
+  byline row, a drop cap on writing (set with `initial-letter`, so it sits on the second line;
+  browsers without it show none), spaced paragraphs (book-style indents were rejected), end matter
+  with first publication, subjects, citation and Read next. A hairline at the top shows progress.
+  Long papers get "In this piece" in the left margin from 1180px wide; lecture timestamps hang in
+  the same margin. The right margin is kept free for footnotes as sidenotes (not built yet; they sit
+  under Notes at the end).
 - Paragraphs wrap normally: no `text-wrap: pretty`, which in Chrome breaks long paragraphs early
-  and leaves a stepped, wedge-shaped right edge. Headings keep `text-wrap: balance`.
+  and leaves a stepped right edge. Headings keep `text-wrap: balance`.
+- Text joins at build (display only): a paragraph split where the PDF changed page or column is
+  rejoined when the next one starts in lowercase (the first may end in a letter, digit or comma:
+  "85-90" / "percent." was missed until 2026-11-29), or the first ends on a connective ("and", "of",
+  "the") and the next starts with a capitalised word; captions, numbered items and short lines are
+  never joined. A word hyphenated across the break loses its hyphen only if the joined word is in
+  the vocabulary. Journal running heads are kept out of the contents list.
+- Imagery: Sashi's portrait (YouTube avatar for now, `data/portrait/`; ask him for originals and a
+  photo credit), and public-domain engravings from Buchanan's *Journey* (1807, Wellcome scan on
+  Internet Archive `b30455091_0001/0002`). `pipeline/plates.py` turns plates into ink-alpha masks;
+  CSS paints them with the accent so one file serves both themes. Masks need HTTP, not `file://`.
+- Link-preview cards (`card.png`) are drawn in Newsreader too (`CARD_VERSION` 3).
+- Earlier design records: `design/prototype/`, `design/v1/` and `design/build_prototype.py` belong to
+  the October design and are kept for reference only.
 
 ## Conventions
 
-- Python via `.venv` (uv). Never print keys; model keys load from an env file.
+- Python via `.venv`, built by `uv sync` from `pyproject.toml` / `uv.lock` (exact versions; the site
+  build and its checks; the extraction pipeline's own packages are not listed). `pandoc` 3.8 comes from
+  `mise.toml`. Never print keys; model keys load from an env file.
+- Git since 2026-11-29 (`.gitignore` keeps third-party sources, large intermediates, the browser
+  profile, `dist/` and screenshots out). No GitHub remote yet.
+- `./verify.sh` before calling anything done.
 - `data/.browser/` holds the logged-in Chrome profile; never commit it.
 - Never invent content about Sashi. Prototype placeholders are labelled on the page.
