@@ -1,0 +1,626 @@
+{
+ "afairs": {
+  "to": "affairs",
+  "count": 3
+ },
+ "afect": {
+  "to": "affect",
+  "count": 2
+ },
+ "afected": {
+  "to": "affected",
+  "count": 1
+ },
+ "afecting": {
+  "to": "affecting",
+  "count": 3
+ },
+ "aforestation": {
+  "to": "afforestation",
+  "count": 1
+ },
+ "artiicial": {
+  "to": "artificial",
+  "count": 1
+ },
+ "artiicially": {
+  "to": "artificially",
+  "count": 1
+ },
+ "beneicial": {
+  "to": "beneficial",
+  "count": 1
+ },
+ "beneit": {
+  "to": "benefit",
+  "count": 7
+ },
+ "beneited": {
+  "to": "benefited",
+  "count": 2
+ },
+ "beneits": {
+  "to": "benefits",
+  "count": 4
+ },
+ "briely": {
+  "to": "briefly",
+  "count": 2
+ },
+ "chiely": {
+  "to": "chiefly",
+  "count": 2
+ },
+ "classiication": {
+  "to": "classification",
+  "count": 3
+ },
+ "classiications": {
+  "to": "classifications",
+  "count": 1
+ },
+ "cofee": {
+  "to": "coffee",
+  "count": 2
+ },
+ "conident": {
+  "to": "confident",
+  "count": 2
+ },
+ "conined": {
+  "to": "confined",
+  "count": 1
+ },
+ "conirmed": {
+  "to": "confirmed",
+  "count": 1
+ },
+ "conirms": {
+  "to": "confirms",
+  "count": 2
+ },
+ "conlict": {
+  "to": "conflict",
+  "count": 7
+ },
+ "conlicting": {
+  "to": "conflicting",
+  "count": 4
+ },
+ "conlicts": {
+  "to": "conflicts",
+  "count": 1
+ },
+ "deicient": {
+  "to": "deficient",
+  "count": 1
+ },
+ "deicit": {
+  "to": "deficit",
+  "count": 1
+ },
+ "deicits": {
+  "to": "deficits",
+  "count": 2
+ },
+ "deined": {
+  "to": "defined",
+  "count": 8
+ },
+ "deining": {
+  "to": "defining",
+  "count": 4
+ },
+ "deinitely": {
+  "to": "definitely",
+  "count": 2
+ },
+ "deinition": {
+  "to": "definition",
+  "count": 3
+ },
+ "deinitional": {
+  "to": "definitional",
+  "count": 2
+ },
+ "deinitions": {
+  "to": "definitions",
+  "count": 2
+ },
+ "deinitive": {
+  "to": "definitive",
+  "count": 3
+ },
+ "diferences": {
+  "to": "differences",
+  "count": 4
+ },
+ "diferent": {
+  "to": "different",
+  "count": 8
+ },
+ "diferently": {
+  "to": "differently",
+  "count": 2
+ },
+ "dificulty": {
+  "to": "difficulty",
+  "count": 3
+ },
+ "diicult": {
+  "to": "difficult",
+  "count": 10
+ },
+ "diiculties": {
+  "to": "difficulties",
+  "count": 5
+ },
+ "diiculty": {
+  "to": "difficulty",
+  "count": 3
+ },
+ "ediice": {
+  "to": "edifice",
+  "count": 1
+ },
+ "efect": {
+  "to": "effect",
+  "count": 12
+ },
+ "efective": {
+  "to": "effective",
+  "count": 1
+ },
+ "efects": {
+  "to": "effects",
+  "count": 5
+ },
+ "eficiency": {
+  "to": "efficiency",
+  "count": 1
+ },
+ "efort": {
+  "to": "effort",
+  "count": 1
+ },
+ "eiciency": {
+  "to": "efficiency",
+  "count": 2
+ },
+ "eicient": {
+  "to": "efficient",
+  "count": 4
+ },
+ "elds": {
+  "to": "fields",
+  "count": 6
+ },
+ "eldwork": {
+  "to": "fieldwork",
+  "count": 1
+ },
+ "eudal": {
+  "to": "feudal",
+  "count": 1
+ },
+ "exempliied": {
+  "to": "exemplified",
+  "count": 1
+ },
+ "exempliies": {
+  "to": "exemplifies",
+  "count": 1
+ },
+ "exibility": {
+  "to": "flexibility",
+  "count": 1
+ },
+ "exible": {
+  "to": "flexible",
+  "count": 2
+ },
+ "fortiications": {
+  "to": "fortifications",
+  "count": 1
+ },
+ "fulilled": {
+  "to": "fulfilled",
+  "count": 1
+ },
+ "gure": {
+  "to": "figure",
+  "count": 8
+ },
+ "gures": {
+  "to": "figures",
+  "count": 11
+ },
+ "identiied": {
+  "to": "identified",
+  "count": 6
+ },
+ "identiies": {
+  "to": "identifies",
+  "count": 1
+ },
+ "ield": {
+  "to": "field",
+  "count": 8
+ },
+ "ields": {
+  "to": "fields",
+  "count": 5
+ },
+ "ieldwork": {
+  "to": "fieldwork",
+  "count": 1
+ },
+ "ifteen": {
+  "to": "fifteen",
+  "count": 3
+ },
+ "ifth": {
+  "to": "fifth",
+  "count": 1
+ },
+ "ifty": {
+  "to": "fifty",
+  "count": 3
+ },
+ "igure": {
+  "to": "figure",
+  "count": 3
+ },
+ "igures": {
+  "to": "figures",
+  "count": 5
+ },
+ "illed": {
+  "to": "filled",
+  "count": 1
+ },
+ "inal": {
+  "to": "final",
+  "count": 12
+ },
+ "inally": {
+  "to": "finally",
+  "count": 6
+ },
+ "inance": {
+  "to": "finance",
+  "count": 1
+ },
+ "inances": {
+  "to": "finances",
+  "count": 1
+ },
+ "inancial": {
+  "to": "financial",
+  "count": 12
+ },
+ "inancially": {
+  "to": "financially",
+  "count": 1
+ },
+ "indeinitely": {
+  "to": "indefinitely",
+  "count": 2
+ },
+ "indiference": {
+  "to": "indifference",
+  "count": 1
+ },
+ "inding": {
+  "to": "finding",
+  "count": 2
+ },
+ "indings": {
+  "to": "findings",
+  "count": 5
+ },
+ "inds": {
+  "to": "finds",
+  "count": 1
+ },
+ "inefective": {
+  "to": "ineffective",
+  "count": 1
+ },
+ "ineficient": {
+  "to": "inefficient",
+  "count": 1
+ },
+ "inished": {
+  "to": "finished",
+  "count": 2
+ },
+ "inlation": {
+  "to": "inflation",
+  "count": 1
+ },
+ "inlicted": {
+  "to": "inflicted",
+  "count": 1
+ },
+ "inlow": {
+  "to": "inflow",
+  "count": 5
+ },
+ "inluence": {
+  "to": "influence",
+  "count": 3
+ },
+ "inluenced": {
+  "to": "influenced",
+  "count": 1
+ },
+ "inlux": {
+  "to": "influx",
+  "count": 1
+ },
+ "insuficient": {
+  "to": "insufficient",
+  "count": 2
+ },
+ "insuicient": {
+  "to": "insufficient",
+  "count": 1
+ },
+ "intensiication": {
+  "to": "intensification",
+  "count": 1
+ },
+ "intensiied": {
+  "to": "intensified",
+  "count": 1
+ },
+ "irewood": {
+  "to": "firewood",
+  "count": 6
+ },
+ "irst": {
+  "to": "first",
+  "count": 22
+ },
+ "iscal": {
+  "to": "fiscal",
+  "count": 3
+ },
+ "ishing": {
+  "to": "fishing",
+  "count": 1
+ },
+ "ixed": {
+  "to": "fixed",
+  "count": 7
+ },
+ "justiied": {
+  "to": "justified",
+  "count": 1
+ },
+ "justiies": {
+  "to": "justifies",
+  "count": 2
+ },
+ "lexibility": {
+  "to": "flexibility",
+  "count": 1
+ },
+ "lled": {
+  "to": "filled",
+  "count": 1
+ },
+ "lora": {
+  "to": "flora",
+  "count": 1
+ },
+ "lourished": {
+  "to": "flourished",
+  "count": 2
+ },
+ "luctuating": {
+  "to": "fluctuating",
+  "count": 1
+ },
+ "luctuation": {
+  "to": "fluctuation",
+  "count": 1
+ },
+ "luctuations": {
+  "to": "fluctuations",
+  "count": 5
+ },
+ "modiication": {
+  "to": "modification",
+  "count": 1
+ },
+ "nally": {
+  "to": "finally",
+  "count": 1
+ },
+ "nance": {
+  "to": "finance",
+  "count": 5
+ },
+ "nances": {
+  "to": "finances",
+  "count": 2
+ },
+ "nancial": {
+  "to": "financial",
+  "count": 23
+ },
+ "nding": {
+  "to": "finding",
+  "count": 2
+ },
+ "ndings": {
+  "to": "findings",
+  "count": 12
+ },
+ "neness": {
+  "to": "fineness",
+  "count": 1
+ },
+ "nulliied": {
+  "to": "nullified",
+  "count": 1
+ },
+ "ofer": {
+  "to": "offer",
+  "count": 1
+ },
+ "ofered": {
+  "to": "offered",
+  "count": 1
+ },
+ "ofers": {
+  "to": "offers",
+  "count": 1
+ },
+ "oficials": {
+  "to": "officials",
+  "count": 3
+ },
+ "ofset": {
+  "to": "offset",
+  "count": 1
+ },
+ "oicer": {
+  "to": "officer",
+  "count": 1
+ },
+ "oicers": {
+  "to": "officers",
+  "count": 1
+ },
+ "oicial": {
+  "to": "official",
+  "count": 9
+ },
+ "oicially": {
+  "to": "officially",
+  "count": 2
+ },
+ "oicials": {
+  "to": "officials",
+  "count": 2
+ },
+ "orests": {
+  "to": "forests",
+  "count": 1
+ },
+ "ourishing": {
+  "to": "flourishing",
+  "count": 1
+ },
+ "proit": {
+  "to": "profit",
+  "count": 6
+ },
+ "proitable": {
+  "to": "profitable",
+  "count": 2
+ },
+ "proits": {
+  "to": "profits",
+  "count": 6
+ },
+ "qualiies": {
+  "to": "qualifies",
+  "count": 1
+ },
+ "reining": {
+  "to": "refining",
+  "count": 3
+ },
+ "relect": {
+  "to": "reflect",
+  "count": 5
+ },
+ "relects": {
+  "to": "reflects",
+  "count": 2
+ },
+ "rewood": {
+  "to": "firewood",
+  "count": 2
+ },
+ "scal": {
+  "to": "fiscal",
+  "count": 39
+ },
+ "scientiic": {
+  "to": "scientific",
+  "count": 3
+ },
+ "signiicance": {
+  "to": "significance",
+  "count": 4
+ },
+ "signiicant": {
+  "to": "significant",
+  "count": 12
+ },
+ "signiicantly": {
+  "to": "significantly",
+  "count": 1
+ },
+ "simpliied": {
+  "to": "simplified",
+  "count": 1
+ },
+ "speciic": {
+  "to": "specific",
+  "count": 17
+ },
+ "speciically": {
+  "to": "specifically",
+  "count": 10
+ },
+ "speciied": {
+  "to": "specified",
+  "count": 1
+ },
+ "sufer": {
+  "to": "suffer",
+  "count": 1
+ },
+ "sufering": {
+  "to": "suffering",
+  "count": 1
+ },
+ "suficient": {
+  "to": "sufficient",
+  "count": 6
+ },
+ "suicient": {
+  "to": "sufficient",
+  "count": 4
+ },
+ "tari": {
+  "to": "tariff",
+  "count": 2
+ },
+ "uctuating": {
+  "to": "fluctuating",
+  "count": 2
+ },
+ "uctuations": {
+  "to": "fluctuations",
+  "count": 3
+ },
+ "unproitable": {
+  "to": "unprofitable",
+  "count": 1
+ },
+ "xation": {
+  "to": "fixation",
+  "count": 1
+ },
+ "xing": {
+  "to": "fixing",
+  "count": 1
+ }
+}
