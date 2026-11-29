@@ -104,8 +104,9 @@ horizontal overflow, any element running into the page margin (overflow the page
 scrolling), and any page that does not show all five section links (and, on search, its scopes).
 `./verify.sh` runs `ruff format --check`, `ruff check` (bug-finding rules only: E9, F, B, PLW1510), the
 tests, `pip-audit` over the locked dependencies (needs the network), a full build, that check on all
-~300 pages served on a free port, and gitleaks; it must pass before anything is called done. No CI yet:
-there is no GitHub remote.
+~300 pages served on a free port, and gitleaks; it must pass before anything is called done. CI runs it
+on every push (github.com/bebhuvan/sashi-sivramkrishna, Actions), and `site/deploy.sh` runs it before
+every deploy.
 
 - Speed (2026-11-29, after review 0001): Lighthouse 13.6, mobile, simulated slow 4G, served with
   brotli and the `_headers` cache rules as Cloudflare does: home, column, paper, lecture, Writing and

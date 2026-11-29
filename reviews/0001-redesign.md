@@ -136,7 +136,7 @@ missing "fi" and "Th" letters.
   remote").
 - Fix: add `ruff format --check`, `ruff check` and `pip-audit` (or `uv` audit) to verify.sh. Create the
   GitHub remote and a workflow that runs verify.sh with a frozen `uv sync`.
-- Resolution (2026-11-29): Partly fixed. verify.sh now runs `ruff format --check`, `ruff check` (E9, F, B, PLW1510; the 20 findings were fixed, including pandoc and tesseract calls that ignored failure) and `pip-audit` (no known vulnerabilities). CI waits for a GitHub remote, which needs the owner's decision.
+- Resolution (2026-11-29): Partly fixed. verify.sh now runs `ruff format --check`, `ruff check` (E9, F, B, PLW1510; the 20 findings were fixed, including pandoc and tesseract calls that ignored failure) and `pip-audit` (no known vulnerabilities). CI: public repo github.com/bebhuvan/sashi-sivramkrishna with a workflow running verify.sh on every push (first run passed on a clean runner), secret scanning, push protection and Dependabot alerts on, and a gitleaks pre-commit hook.
 
 ### 10. [medium, existing before this change] No Content-Security-Policy, and the redesign added more inline script
 - Where: `site/build.py:907-922` (`HEADERS`)
