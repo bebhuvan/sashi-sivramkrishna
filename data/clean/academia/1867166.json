@@ -1,0 +1,1109 @@
+{
+ "meta": {
+  "work_id": 1867166,
+  "title": "Estimating value added by brands from market data: An application to the Indian toilet soap market",
+  "title_printed": "Estimating Value Added by Brands from Market Data: An Application to the Indian Toilet Soap Market",
+  "authors": [
+   "S. Sivramkrishna"
+  ],
+  "date": null,
+  "venue": null,
+  "kind": "journal_article",
+  "standfirst": "Tracking the value added by brands over time and across market segments can be an important input to corporate strategic planning. Unfortunately, measures of value added by brands have relied on elaborate consumer experiments or surveys. We propose a measure or index of value added by brands (IVAB) that can be computed from market price-sales data. As a practical and low-cost tool, the IVAB can be used to monitor on a regular basis a company's brand management activity and its relative position in markets where competitors influence each other's performance. The computation of IVAB is illustrated with secondary price-sales data on the Indian toilet soap market.",
+  "source_url": "https://www.academia.edu/1867166/Estimating_Value_Added_by_Brands_from_Market_Data_An_Application_to_the_Indian_Toilet_Soap_Market",
+  "academia": {
+   "work_id": 1867166,
+   "title": "Estimating Value Added by Brands from Market Data: An Application to the Indian Toilet Soap Market",
+   "url": "https://www.academia.edu/1867166/Estimating_Value_Added_by_Brands_from_Market_Data_An_Application_to_the_Indian_Toilet_Soap_Market",
+   "venue": null,
+   "year": null,
+   "abstract": null,
+   "attachment_id": 26266998,
+   "download_url": "https://www.academia.edu/attachments/26266998/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/26266998/thumbnails/1.jpg"
+  },
+  "flags": [
+   "model marked footnotes or references as clutter; kept them"
+  ],
+  "dropped": [
+   {
+    "page": 4,
+    "region": "p3-r6",
+    "kind": "caption",
+    "text": "Figure 2 : IVAB with an Upward Sloping IVAB0 Curve.",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 4,
+    "region": "p3-r10",
+    "kind": "caption",
+    "text": "Figure 1: The IVAB0 Curve Construction of IVAB",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 5,
+    "region": "p4-r4",
+    "kind": "caption",
+    "text": "Figure 3 : The Shape and Location of the IVAB0 Curve and its Effect on IVAB.",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 5,
+    "region": "p4-r12",
+    "kind": "caption",
+    "text": "Figure 4 : Brand Z with IVAB>0.",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 5,
+    "region": "p4-r15",
+    "kind": "caption",
+    "text": "Figure 5[a] : Brand X with IVAB Approaching Plus Infinity",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 5,
+    "region": "p4-r17",
+    "kind": "caption",
+    "text": "Figure 5[b] : Brand Y with IVAB Approaching Minus Infinity.",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 6,
+    "region": "p5-r7",
+    "kind": "caption",
+    "text": "Figure 6 : The IVAB and Price-Premium Measure of VAB.",
+    "why": "caption_inside_figure"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [
+    {
+     "id": 14,
+     "kind": "footnote",
+     "text": "*Foundation to Aid Industrial Recovery (FAIR), Bangalore"
+    }
+   ],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-r4",
+   "kind": "section_header",
+   "text": "Objective",
+   "id": 4
+  },
+  {
+   "page": 1,
+   "region": "p0-r5#0",
+   "kind": "text",
+   "text": "Building on Crimmins' (1992) concept and measure of value added by a brand, this paper proposes a price-based index that can be computed from market price-sales data instead of relying on consumer experiments or surveys. The index is expressed as a percentage mark-up or discount on its retail price. It provides a basis for ranking and allows for intra-product class comparisons of value added by brands over time and across market segments like geographical region or demographic variables. An application to the Indian toilet soap market enables a practical evaluation of the merits and limitations of this index of value added by brands.",
+   "id": 5
+  },
+  {
+   "page": 1,
+   "region": "p0-r6",
+   "kind": "section_header",
+   "text": "Value Added by Brands and Brand Value",
+   "id": 6
+  },
+  {
+   "page": 1,
+   "region": "p0-r7#0",
+   "kind": "text",
+   "text": "The value of brands may be measured either from a manufacturer's or a consumer's point of view. In case of the former, measurement is either based on costs or on a financial-basis. A brand is seen as a capital asset to a company and its importance has been widely discussed in marketing literature (Aaker, 1991; Baldinger, 1992; Kapferer, 1996; Doyle, 2001).",
+   "id": 7
+  },
+  {
+   "page": 1,
+   "region": "p0-r8#0",
+   "kind": "text",
+   "text": "When we look at value from a consumer's point of view (Crimmins, 1992; Keller, 1993), as we do in this paper, the question is how much value a brand adds",
+   "id": 8
+  },
+  {
+   "page": 1,
+   "region": "p0-r9#0",
+   "kind": "text",
+   "text": "beyond a product's functional purpose (Farquhar, 1989; Crimmins, 1992). Strictly speaking, we must distinguish between the total value addition of a brand (VAB) and brand value (BV) per se. The latter is the utility intrinsic to a brand (Kamakura and Russell, 1993) whereas the former includes, in addition to BV, aspects like \"current distribution, out-of-stocks, promotions, retail support, etc.\" (Crimmins, 1992) and the effect of \"short-term advertising exposure\" (Kamakura and Russell, 1993).",
+   "id": 9
+  },
+  {
+   "page": 1,
+   "region": "p0-r10#0",
+   "kind": "text",
+   "text": "Our proposed index is a measure of VAB rather than BV. In case of products like fast moving consumer goods or FMCG (soaps, detergents and so on), VAB would be closer to BV since the effect of distribution and after-sales service is negligible. However, exposure to recent media campaigns, promotions and discount offers may cause divergence between VAB and BV.",
+   "id": 10
+  },
+  {
+   "page": 1,
+   "region": "p0-r11",
+   "kind": "section_header",
+   "text": "Price-Based Measures of VAB and BV",
+   "id": 11
+  },
+  {
+   "page": 1,
+   "region": "p0-r12#0",
+   "kind": "text",
+   "text": "Marketing theory views value as not just price but as a function of perceived benefits and price of a product or brand (Zeithaml, 1988) and which may be conceptualized as (Kerin & Peterson, 2001):",
+   "id": 12
+  },
+  {
+   "page": 1,
+   "region": "p0-r13",
+   "kind": "formula",
+   "text": "Value = Perceived Benefits / Price",
+   "id": 13
+  },
+  {
+   "page": 1,
+   "region": "p0-r14",
+   "kind": "footnote",
+   "text": "*Foundation to Aid Industrial Recovery (FAIR), Bangalore",
+   "id": 14
+  },
+  {
+   "page": 2,
+   "region": "p1-r0#0",
+   "kind": "text",
+   "text": "Lezsinski and Marn (1997), on the other hand, define value as the difference between perceived benefits and price:",
+   "id": 15
+  },
+  {
+   "page": 2,
+   "region": "p1-r1",
+   "kind": "formula",
+   "text": "Value = Perceived Benefits - Price C_x = P_x/P_y - 1 (2)",
+   "id": 16
+  },
+  {
+   "page": 2,
+   "region": "p1-r2#0",
+   "kind": "text",
+   "text": "measures, Crimmins (1992) proposed a measure of the value added by a brand (C) as:",
+   "id": 17
+  },
+  {
+   "page": 2,
+   "region": "p1-r3#0",
+   "kind": "text",
+   "text": "Either way, the VAB and BV aim to influence the perceived benefits that consumers receive and thereby value of the product. The problem, however, is to measure \"perceived benefits\" which is a subjective term, neither conducive to measurement nor to aggregation across different individuals, the latter entailing interpersonal comparisons of benefits. Moreover, as we have seen, BV may only be one component in the \"perceived benefits\" that consumers' receive. To extract BV from VAB requires decomposing \"perceived benefits\" into its constituent elements.",
+   "id": 18
+  },
+  {
+   "page": 2,
+   "region": "p1-r4#0",
+   "kind": "text",
+   "text": "where P and P are prices of brand X and Y when \"both products are equally desirable to consumers\", or, in more practical terms, \"when a brand and its competitor are equally likely to be chosen\". To an economist this means looking for P and P where consumers will be indifferent between X and Y. We will return to Crimmins' measure in the next section. For now we must mention that his measure relies on individual consumer experiments for data before being generalized statistically for the market segment under consideration.",
+   "id": 19
+  },
+  {
+   "page": 2,
+   "region": "p1-r5#0",
+   "kind": "text",
+   "text": "It is also important to understand VAB and BV as relative concepts. Brands add value over and above other existing brands in the market. The crucial question then is: VAB relative to which brands in the market or, in other words, what should be the reference point in comparing brand value additions? We will return to this aspect in the next section.",
+   "id": 20
+  },
+  {
+   "page": 2,
+   "region": "p1-r6#0",
+   "kind": "text",
+   "text": "Though this paper builds on Crimmins' measure of VAB, we briefly look at some other studies that have proposed price-based measurements of brand value. The first is a study by Swait et al (1993) which proposes the Equalization Price (EP) as a measure of brand value. Barwise (1993) provides a lucid summary of this measure:",
+   "id": 21
+  },
+  {
+   "page": 2,
+   "region": "p1-r7",
+   "kind": "list",
+   "items": [
+    "The EP is the hypothetical price ... at which each",
+    "brand would have the same market share in that",
+    "consumer's purchases. It can then be averaged",
+    "across consumers within segments or for the",
+    "whole market. A brand with high consumer-based",
+    "brand equity will thus have a high EP."
+   ],
+   "id": 22
+  },
+  {
+   "page": 2,
+   "region": "p1-r8#0",
+   "kind": "text",
+   "text": "Many researchers have attempted to measure VAB and BV, at least as an approximation, though no single measure has gained universal acceptance. The simplest price-based measure of VAB is the price-premium method in which value addition of brand X (V) is defined as:",
+   "id": 23
+  },
+  {
+   "page": 2,
+   "region": "p1-r9",
+   "kind": "formula",
+   "text": "V = P - P (1)",
+   "id": 24
+  },
+  {
+   "page": 2,
+   "region": "p1-r10#0",
+   "kind": "text",
+   "text": "Based on the economics of information and market signaling theory, the complexity of the EP concept and measurement in the original paper by Swait et al (1993) makes its interpretation and application by practicing managers formidable. Also, like Crimmins' method, the Swait et al method also relies on individual consumer experiments for data on which estimates of brand value are based.",
+   "id": 25
+  },
+  {
+   "page": 2,
+   "region": "p1-r11#0",
+   "kind": "text",
+   "text": "Where P = price of brand X and P = price of a competing brand (or unbranded product) in the same product class. The drawback of this method is that it completely ignores \"success\" of the brand in terms of sales. If brand X does not sell, does it really command VAB just because it is priced higher than brand Y?",
+   "id": 26
+  },
+  {
+   "page": 2,
+   "region": "p1-r12#0",
+   "kind": "text",
+   "text": "Unlike these measures where data is based on consumers' self-reported attitudes and preferences obtained through questionnaire surveys or laboratory experiments, the Brand Value measure proposed by Kamakura and Russell (1993) sources data from real-world scanner transactions. Brand Value is estimated by running a regression on a random utility function, the latter consisting of a component of utility intrinsic to the brand, a price component and another to capture the effect of recent advertising.",
+   "id": 27
+  },
+  {
+   "page": 2,
+   "region": "p1-r13#0",
+   "kind": "text",
+   "text": "An alternative to the price-premium method is to look at market share of a brand relative to its competitor. However, it is obvious that higher market shares may be secured through low prices rather than through VAB. Furthermore, simple market share differentials do not quantify VAB from a consumer's point of view. As a significant improvement over these simplistic",
+   "id": 28
+  },
+  {
+   "page": 3,
+   "region": "p2-r0#0",
+   "kind": "text",
+   "text": "The method further decomposes Brand Value into Brand Intangible Value (BIV) and Brand Tangible Value (BTV). Though the computation of these measures is based on data from retail scanner transactions and then generalized to an entire market segment, the data collection procedure is elaborate:",
+   "id": 29
+  },
+  {
+   "page": 3,
+   "region": "p2-r1",
+   "kind": "list",
+   "items": [
+    "The data analyzed consist of 51 weeks of retail scanner transactions ... collected by A.C. Nielsen."
+   ],
+   "id": 30
+  },
+  {
+   "page": 3,
+   "region": "p2-r2",
+   "kind": "list",
+   "items": [
+    "The data cover 3,766 purchases made by 302 households in one market. A household was selected from the panel if it made at least five purchases of laundry detergents during the 51-week period, and if at least 90% of those purchases were in the powder detergent (as opposed to liquid detergent) category .... (Kamakura and Russell, 1993)."
+   ],
+   "id": 31
+  },
+  {
+   "page": 3,
+   "region": "p2-r3#0",
+   "kind": "text",
+   "text": "It is not surprising then that the authors declare they were \"constrained by specific data available\". This problem will render regular brand value tracking difficult given the nature of data required for statistical estimation, all the more so in countries like India where scanner transactions are limited to a very small market segment.",
+   "id": 32
+  },
+  {
+   "page": 3,
+   "region": "p2-r4#0",
+   "kind": "text",
+   "text": "When we look for brand value from the consumer's point of view, it is also pertinent to mention that some researchers attempt to rank brands by using a customer's knowledge of the brand as the basis (Park and Srinivasan, 1992; Moorthi, 1999) rather than price. However, such methods rely entirely on consumer surveys and interviews.",
+   "id": 33
+  },
+  {
+   "page": 3,
+   "region": "p2-r5",
+   "kind": "section_header",
+   "text": "Constructing the Proposed Market Data-Based Measure of VAB",
+   "id": 34
+  },
+  {
+   "page": 3,
+   "region": "p2-r6#0",
+   "kind": "text",
+   "text": "Returning to Crimmins (1992), let us see how he makes equation (2) operational:",
+   "id": 35
+  },
+  {
+   "page": 3,
+   "region": "p2-r7",
+   "kind": "list",
+   "items": [
+    "If my brand and a competitor's are equally desirable when mine costs $1.10 and my competitor's costs $1.00, then the amount of value added by my brand name relative to his is: $1.10 - 1 = 10% $1.00"
+   ],
+   "id": 36
+  },
+  {
+   "page": 3,
+   "region": "p2-r8",
+   "kind": "list",
+   "items": [
+    "In other words, my brand is worth 10% more. The competitor's price in this formula should be its current market price."
+   ],
+   "id": 37
+  },
+  {
+   "page": 3,
+   "region": "p2-r9#0",
+   "kind": "text",
+   "text": "We make two critical observations on the above method:",
+   "id": 38
+  },
+  {
+   "page": 3,
+   "region": "p2-r10",
+   "kind": "list",
+   "items": [
+    "The method must rely on experiments to determine the point at which consumers find two brands equally desirable."
+   ],
+   "id": 39
+  },
+  {
+   "page": 3,
+   "region": "p2-r11",
+   "kind": "list",
+   "items": [
+    "The VAB measure is relative to a \"competitor's\" brand: this competitor is not well defined and could mean a \"store brand\" or a \"primary competitor\". Crimmins therefore takes the chosen competitor's price as the \"market price\"."
+   ],
+   "id": 40
+  },
+  {
+   "page": 3,
+   "region": "p2-r12#0",
+   "kind": "text",
+   "text": "Our proposed index of VAB, hereafter IVAB, instead defines an \"average competitor\" as a brand's reference point. We then compare the price at which brand X sells the quantity it does (Q) and the price at which the average competitor must sell Q, i.e. the price at which competing brands sell the quantity that X does. In other words, we look for a price where the average competitor sells the same quantity as X does. The IVAB is computed from actual market sales data, without having to conduct individual consumer-based experiments to source data for statistical estimates.",
+   "id": 41
+  },
+  {
+   "page": 3,
+   "region": "p2-r13#0",
+   "kind": "text",
+   "text": "To understand the construction of IVAB, consider the following contrived price-sales (quantity) data across brands within a given product class, say, toilet soaps. In Figure 1', at price P', brands X and Y sell quantities Q and Q, respectively. The average quantity of soap sold in the market at price P' is Q', (other brands sold at this price are not shown in Figure 1). Given a complete data set of all brands sold in the market, the IVAB curve is the population regression line that tells us (Gujarati, 1999) how the average or mean value of the dependent variable (sales) is related to each value of the independent variable (price). The IVAB curve is our reference curve, the price-sales estimate of the \"average competitor\".",
+   "id": 42
+  },
+  {
+   "page": 3,
+   "region": "p2-r14#0",
+   "kind": "text",
+   "text": "What is the VAB of X?",
+   "id": 43
+  },
+  {
+   "page": 3,
+   "region": "p2-r15",
+   "kind": "list",
+   "items": [
+    "i. To compute the VAB of X we first ask the question: at what price do competitors sell (on average) a quantity Q? From Figure 1 we can see that the average competitor to X does so at price P'."
+   ],
+   "id": 44
+  },
+  {
+   "page": 3,
+   "region": "p2-r16",
+   "kind": "list",
+   "items": [
+    "ii. Following Crimmins' method, we now define IVAB for X as: IVAB = 1 - (P'/P*) .................... (3) For instance if P' = 3 and P* = 2, then MAB = 0.33 (VAB of X is 33% of its retail selling price)."
+   ],
+   "id": 45
+  },
+  {
+   "page": 4,
+   "region": "p3-r0#0",
+   "kind": "text",
+   "text": "iii. The VAB of Y can be similarly computed: IVAB = 1 - (P\"/P*) ............. (4)",
+   "id": 46
+  },
+  {
+   "page": 4,
+   "region": "p3-r1#0",
+   "kind": "text",
+   "text": "If, P\" = 3 and P* = 4, then IVAB = -0.33",
+   "id": 47
+  },
+  {
+   "page": 4,
+   "region": "p3-r2#0",
+   "kind": "text",
+   "text": "(VAB of Y is -33% of its retail selling price).",
+   "id": 48
+  },
+  {
+   "page": 4,
+   "region": "p3-r3",
+   "kind": "section_header",
+   "text": "IVAB = 0 Along the IVAB0 Curve",
+   "id": 49
+  },
+  {
+   "page": 4,
+   "region": "p3-r4#0",
+   "kind": "text",
+   "text": "Consider price-sales data of brand Z in Figure 1. Unlike brand X or Y, the IVAB of brand Z is equal to zero. In other words, it commands no brand premium or discount in the market. Why is this so? Because the average sales of all competing brands (only X and Y are shown in Figure 1) that sell at price P* is equal to what Z sells, i.e. Qz = Q*. We can say that Z itself is an average competitor at selling price P*. For each price then, brands that have sales along the IVAB0 curve have an IVAB = 0.",
+   "id": 50
+  },
+  {
+   "page": 4,
+   "region": "p3-r5",
+   "kind": "figure",
+   "src": "data/clean/figures/1867166/p3-r5.webp",
+   "alt": "A line chart showing an upward-sloping curve labeled IVAB0, with quantity on the vertical axis and price on the horizontal axis, illustrating points X and Y.",
+   "caption": "Figure 2 : IVAB with an Upward Sloping IVAB0 Curve.",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Quantity Qx Qy IVAB0 X Y Price P\"=1.5 P*=3 P'=4",
+   "id": 51
+  },
+  {
+   "page": 4,
+   "region": "p3-r7#0",
+   "kind": "text",
+   "text": "The IVAB0 curve bears a vague similarity to Leszinski and Marn's (1997), \"value equivalence line (VEL)\" since IVAB = constant = 0 for all points on the IVAB0 curve. However, what we consider in the case of the IVAB0 curve is not perceived price and benefits, but price and sales. Moreover, unlike the abstract or imaginary VEL, the IVAB0 is actually estimated statistically from market price and sales data.",
+   "id": 52
+  },
+  {
+   "page": 4,
+   "region": "p3-r8#0",
+   "kind": "text",
+   "text": "It should now be clear why the IVAB0 curve is a vital reference value to establish the IVAB for all brands in a product class. For any given price, brands that sell the average quantity, not more not less, have a VAB of zero. All other brands have a brand premium or discount.",
+   "id": 53
+  },
+  {
+   "page": 4,
+   "region": "p3-r9",
+   "kind": "figure",
+   "src": "data/clean/figures/1867166/p3-r9.webp",
+   "alt": "A line chart showing the construction of an IVAB curve with quantity on the vertical axis and price on the horizontal axis.",
+   "caption": "Figure 1: The IVAB0 Curve Construction of IVAB",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Quantity IVAB0 A Qx X Z Q*x,y Qy Y Price P' P* P\"",
+   "id": 54
+  },
+  {
+   "page": 4,
+   "region": "p3-r11",
+   "kind": "section_header",
+   "text": "Is the IVAB0 Curve a Market Demand Curve?",
+   "id": 55
+  },
+  {
+   "page": 4,
+   "region": "p3-r12#0",
+   "kind": "text",
+   "text": "Consider brand C in Figure 1 which is also an average competitor at price P'. In this product market, the downward sloping IVAB0 curve indicates that at lower prices, the average competitor sells a higher quantity.",
+   "id": 56
+  },
+  {
+   "page": 4,
+   "region": "p3-r13#0",
+   "kind": "text",
+   "text": "Mapping the price-sales data brings to mind the economists' (market or industry) demand curve.",
+   "id": 57
+  },
+  {
+   "page": 4,
+   "region": "p3-r13#1",
+   "kind": "text",
+   "text": "However, we know that the economist will not accept such price-sales data for various brands as the demand curve for the product - this being a classic example of the identification problem (Salvatore, 1996; Gujarati, 1999). Each data point like X or Y in Figure 1 and Figure 2 is actually an equilibrium point where the demand and supply curve of brand X and Y respectively intersect. Recognizing the identification problem also makes it clear why we can have an upward sloping IVAB0 curve as in Figure 2 without contradicting the law of demand.",
+   "id": 58
+  },
+  {
+   "page": 4,
+   "region": "p3-r14#0",
+   "kind": "text",
+   "text": "Figure 2 illustrates a market where the IVAB0 curve is found to be upward sloping. Given the data in Figure 2, equation (3) and (4) can be used to determine VAB:",
+   "id": 59
+  },
+  {
+   "page": 4,
+   "region": "p3-r15#0",
+   "kind": "text",
+   "text": "IVABx = -0.33 IVABy = 2",
+   "id": 60
+  },
+  {
+   "page": 4,
+   "region": "p3-r16#0",
+   "kind": "text",
+   "text": "X ends up with a brand discount because it sells the quantity Qx at a price lower than what competing brands charge for an average sales quantity of Qx. On the other hand, Y has a brand premium because it sells Qy at a much higher price than what its competitors price their brands to attain an average sales level of Qy.",
+   "id": 61
+  },
+  {
+   "page": 4,
+   "region": "p3-r17#0",
+   "kind": "text",
+   "text": "Speaking about demand curves it is pertinent to mention that the slope of the IVAB0 is not related to elasticity of demand. This is simply because the IVAB0 is not the demand curve for the product.",
+   "id": 62
+  },
+  {
+   "page": 5,
+   "region": "p4-r0",
+   "kind": "title",
+   "text": "The Shape and Location of the IVAB0 Curve and its Effect on IVAB",
+   "id": 63
+  },
+  {
+   "page": 5,
+   "region": "p4-r1#0",
+   "kind": "text",
+   "text": "When competing brands in a market are able to influence their sales either through prices and/or non-price instruments like advertising, the scatter of data points will change. This in turn will affect the shape and location of the IVAB0 curve and consequently the values of all brands in this market.",
+   "id": 64
+  },
+  {
+   "page": 5,
+   "region": "p4-r2#0",
+   "kind": "text",
+   "text": "Consider, for instance, a movement of the IVAB0 curve from IVAB0 to IVAB0\" as illustrated in Figure 3. The IVAB of a brand, say X, changes as follows: With IVAB0, IVABx = 0.66 With IVAB0\", IVABx\" = 0.17",
+   "id": 65
+  },
+  {
+   "page": 5,
+   "region": "p4-r3",
+   "kind": "figure",
+   "src": "data/clean/figures/1867166/p4-r3.webp",
+   "alt": "A line chart showing two downward-sloping curves labeled IVAB0 and IVAB1 plotted against quantity and price axes.",
+   "caption": "Figure 3 : The Shape and Location of the IVAB0 Curve and its Effect on IVAB.",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Quantity IVAB0 IVAB0\" Qx Price P=1 P=2.5 P\"=3",
+   "id": 66
+  },
+  {
+   "page": 5,
+   "region": "p4-r5#0",
+   "kind": "text",
+   "text": "What does this mean intuitively? When the market is characterized by IVAB0, brand X commands a high premium since its sales volume is achieved by other brands at a much lower price (P'). Or in other words, at a price P' = 1 other competing brands sell on average the quantity that X does (at a higher price P* = 4). Now with the marketing efforts of competing brands let us assume that the price-sales data changes and the market characterization shifts to IVAB0\". Brand X then commands a lower premium because competitor brands are able on average to sell the quantity Qx at a much higher price, P\" = 3. This reduces X's VAB to just 0.17.",
+   "id": 67
+  },
+  {
+   "page": 5,
+   "region": "p4-r6",
+   "kind": "section_header",
+   "text": "What is the Possible Range of IVAB?",
+   "id": 68
+  },
+  {
+   "page": 5,
+   "region": "p4-r7#0",
+   "kind": "text",
+   "text": "Before we come to the extreme limits of IVAB, let us look",
+   "id": 69
+  },
+  {
+   "page": 5,
+   "region": "p4-r7#1",
+   "kind": "text",
+   "text": "at a situation where IVAB > 1.",
+   "id": 70
+  },
+  {
+   "page": 5,
+   "region": "p4-r8#0",
+   "kind": "text",
+   "text": "Figure 4 compares IVAB for three brands, X, Y and Z with",
+   "id": 71
+  },
+  {
+   "page": 5,
+   "region": "p4-r9#0",
+   "kind": "text",
+   "text": "brand Z having an IVAB > 1.",
+   "id": 72
+  },
+  {
+   "page": 5,
+   "region": "p4-r10#0",
+   "kind": "text",
+   "text": "Using equation (3) we obtain: IVABx = 0.66 IVABy = 1 IVABz = 1.33",
+   "id": 73
+  },
+  {
+   "page": 5,
+   "region": "p4-r11",
+   "kind": "figure",
+   "src": "data/clean/figures/1867166/p4-r11.webp",
+   "alt": "A line chart showing a downward-sloping curve labeled IVAB on a graph with Quantity on the vertical axis and Price on the horizontal axis, with dotted lines marking points X, Y, and Z.",
+   "caption": "Figure 4 : Brand Z with IVAB>0.",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Quantity IVAB0 Z Y X Price -1 0 1 P=3",
+   "id": 74
+  },
+  {
+   "page": 5,
+   "region": "p4-r13#0",
+   "kind": "text",
+   "text": "Figure 5[a] and 5[b] illustrate the possible limits of IVAB. In Figure 5[a], IVABx approaches plus infinity whereas in Figure 5[b], IVABy approaches minus infinity. Such limits are important, more for the sake of theoretical completeness rather than practical usefulness.",
+   "id": 75
+  },
+  {
+   "page": 5,
+   "region": "p4-r14",
+   "kind": "figure",
+   "src": "data/clean/figures/1867166/p4-r14.webp",
+   "alt": "A line chart showing a downward-sloping curve labeled IVABs plotted against price, with a vertical line at P* intersecting the curve at point X.",
+   "caption": "Figure 5[a] : Brand X with IVAB Approaching Plus Infinity",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Quantity X IVAB0 Price 0 P*",
+   "id": 76
+  },
+  {
+   "page": 5,
+   "region": "p4-r16",
+   "kind": "figure",
+   "src": "data/clean/figures/1867166/p4-r16.webp",
+   "alt": "A line chart showing a downward-sloping curve labeled IVAB that approaches a horizontal axis labeled Y.",
+   "caption": "Figure 5[b] : Brand Y with IVAB Approaching Minus Infinity.",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Quantity IVAB0 Y Price P*",
+   "id": 77
+  },
+  {
+   "page": 6,
+   "region": "p5-r0",
+   "kind": "section_header",
+   "text": "Price-Premium and IVAB",
+   "id": 78
+  },
+  {
+   "page": 6,
+   "region": "p5-r1",
+   "kind": "section_header",
+   "text": "Computing IVAB for the Indian Toilet Soap Market from Retail Price and Sales Data",
+   "id": 79
+  },
+  {
+   "page": 6,
+   "region": "p5-r2#0",
+   "kind": "text",
+   "text": "The difference between IVAB and the simple computation of VAB as a price-premium (equation 1) can be seen clearly in Figure 6. Here P' < P and therefore the price-premium method would estimate the VAB as:",
+   "id": 80
+  },
+  {
+   "page": 6,
+   "region": "p5-r3#0",
+   "kind": "text",
+   "text": "Given a population of more than a billion, the Indian toilet soap market is large. Annual sales of branded toilet soaps are estimated at about 400,000 tons. Large companies, both Indian and multinational compete fiercely in this market. The role of brands in this market has been discussed by Sengupta (1990) and Moorthi (1999). Here we make an attempt to measure the VAB of some of the leading toilet soap brands using the IVAB outlined above.",
+   "id": 81
+  },
+  {
+   "page": 6,
+   "region": "p5-r4",
+   "kind": "formula",
+   "text": "V = P - P > 0 and V = P - P < 0 V > V",
+   "id": 82
+  },
+  {
+   "page": 6,
+   "region": "p5-r5#0",
+   "kind": "text",
+   "text": "So,",
+   "id": 83
+  },
+  {
+   "page": 6,
+   "region": "p5-r6",
+   "kind": "figure",
+   "src": "data/clean/figures/1867166/p5-r6.webp",
+   "alt": "A downward-sloping demand curve labeled IVAB, showing the relationship between price and quantity with specific points marked as X and Y.",
+   "caption": "Figure 6 : The IVAB and Price-Premium Measure of VAB.",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "[Image of a graph showing Quantity vs Price with curves for IVAB and VAB]",
+   "id": 84
+  },
+  {
+   "page": 6,
+   "region": "p5-r8#0",
+   "kind": "text",
+   "text": "Columns 1, 2 and 3 of Table 1 contain data obtained from a leading business magazine (Business India, 2002). Column 4 is an estimate of north Indian sales as a difference between columns 2 and 3. In Column 5, the price of each brand per 100 grams has been calculated from actual retail prices in stores. Where the brand sells in different weights we have averaged the price for that brand².",
+   "id": 85
+  },
+  {
+   "page": 6,
+   "region": "p5-r9#0",
+   "kind": "text",
+   "text": "However, it is clear that with IVAB, IVAB > IVAB. This is because IVAB takes into account not only price information but also actual sales of the brand in relation to other competing brands including those that sell different quantities at the same price and those that sell the same (average) quantity at a different price.",
+   "id": 86
+  },
+  {
+   "page": 6,
+   "region": "p5-r10#0",
+   "kind": "text",
+   "text": "Using the logarithmic function as the best fit³ for the data sets yields population regression functions similar to that shown in Figure 1⁴. We are now ready to compute IVAB⁵ from equations (3) and (4) above; the results are listed in Column 6, 7 and 8 of Table 1 for the all-India, south and north Indian⁶ markets respectively.",
+   "id": 87
+  },
+  {
+   "page": 6,
+   "region": "p5-r11",
+   "kind": "section_header",
+   "text": "Market Shares and IVAB",
+   "id": 88
+  },
+  {
+   "page": 6,
+   "region": "p5-r12#0",
+   "kind": "text",
+   "text": "What does the IVAB tell us about the Indian toilet soap market? Few brands have high VAB across segments, north and south, of the Indian market; these include Lifebuoy for Health, Lux and Pears. Some brands perform well in one segment but have little VAB in the other. Brands in this class are Rexona and Hamam, which do well in the south but fail to do so in the north, and Breeze and Nirma that do just the opposite. From Table 1, it is also clear that many brands perform poorly in terms of VAB in both market segments.",
+   "id": 89
+  },
+  {
+   "page": 6,
+   "region": "p5-r13#0",
+   "kind": "text",
+   "text": "IVAB is not merely a ranking of brands according to their market shares. Instead it compares what market share other competing brands would achieve (on average) were they to price their products at a given level.",
+   "id": 90
+  },
+  {
+   "page": 6,
+   "region": "p5-r14#0",
+   "kind": "text",
+   "text": "It is clear that neither lower price means a higher VAB nor does selling larger quantities. It is a combination of both relative to the competition in the market that determines VAB, For instance, in the south Indian market, Mysore Sandal at a price of Rupees 21.33/ 100 gram commands a VAB premium of 0.30 whereas Medimix at a price of Rupees 7.60/100 gram has VAB premium of just 0.02. This is in spite of the latter selling twice the quantity as the former.",
+   "id": 91
+  },
+  {
+   "page": 6,
+   "region": "p5-r15#0",
+   "kind": "text",
+   "text": "The argument made by Kamakura and Russell (1993) that Brand Value \"reveals the extent to which the observed market share is determined by a product's perceived quality\" is also true for IVAB. This is because with IVAB, value added by a brand is always relative to the actual conditions in the market and is not determined in absolute terms of price or market share differentials.",
+   "id": 92
+  },
+  {
+   "page": 7,
+   "region": "p6-r0",
+   "kind": "caption",
+   "text": "Table 1: The Indian Toilet Soap Market & IVAB For Each Segment",
+   "id": 93
+  },
+  {
+   "page": 7,
+   "region": "p6-r1",
+   "kind": "table",
+   "text": "C1 C2 C3 C4 C5 C6 C7 C8 Brand of Toilet Soap All-India Toilet Soap Market in Tons (July-Sept.2001) South India Toilet Soap Market in Tons (July-Sept.2001) North India Toilet Soap Market in Tons (July-Sept.2001) Price per 100 gm IVAB All-India Market IVAB South-Indian Market IVAB North-Indian Market Lifebuoy (For health) 20444.3 5742.7 14701.6 5.33 0.87 0.91 0.84 Breeze 13473.5 1482.9 11990.6 8 0.72 -0.24 0.80 Lux - Rich & Nourishing 8234.6 2351.1 5883.5 11.5 0.51 0.54 0.48 Nima 7817.8 1085 6732.8 9.33 0.36 -0.42 0.47 Nirma Beauty 7117 298.7 6818.3 10.5 0.35 -1.22 0.53 Rexona 5469.2 3616.1 1853.1 10.5 0.14 0.80 -0.39 Lux 5300.7 889.6 4411.1 20 0.54 0.23 0.58 Hamam 4710.4 3387 1323.4 10 -0.02 0.75 -0.64 Santoor 3847.3 2711.5 1135.8 12 0.01 0.66 -0.42 Lifebuoy Active 3555 972.8 2582.2 7 -0.79 -1.05 -0.78 Medimix 2625.3 1873.7 751.6 7.6 -0.93 0.02 -1.45 Dettol Soap 1952.1 236.8 1715.3 16 -0.03 -0.52 0.06 Lifebuoy plus 1758.8 1034.4 724.4 10.67 -0.60 -0.28 -0.75 Liril 1702.3 588 1114.3 19 0.10 0.00 0.10 Lifebuoy Gold 1641.6 610.9 1030.7 11 -0.58 -0.69 -0.59 Breeze new Perfume 1582 1482.9 99.1 20 0.12 0.50 -0.07 Nirma 1523.5 1523.5 13.5 -0.31 -0.16 Margo 1502.4 543.6 958.8 8 -1.22 -1.44 -1.22 Jai 1378.4 225.9 1152.5 9.33 -0.95 -1.63 -0.83 Cinthol fresh 1292 517.4 774.6 14 -0.32 -0.42 -0.32 Nirma Healthy Bath 1127 1127 9.33 -1.03 -0.84 Godrej No 1 1113.1 413.3 699.8 9.33 -1.04 -1.30 -1.02 Mysore Sandal 1034 920.2 113.8 21.33 0.10 0.30 0.00 Pears 964.6 458.8 505.8 26 0.25 0.20 0.24 Lux International Skincare 925.3 925.3 19.2 -0.02 0.07 Palmolive Naturals 257.6 257.6 0 10 -1.20 -1.40",
+   "id": 94
+  },
+  {
+   "page": 8,
+   "region": "p7-r0#0",
+   "kind": "text",
+   "text": "Some of these measures of BV were discussed earlier in the paper. Further research on IVAB may yield some possible means to isolate and measure its constituent elements.",
+   "id": 95
+  },
+  {
+   "page": 8,
+   "region": "p7-r1",
+   "kind": "section_header",
+   "text": "References",
+   "id": 96
+  },
+  {
+   "page": 8,
+   "region": "p7-r2",
+   "kind": "list",
+   "items": [
+    "1. Aaker, D. A. (1991), Managing Brand Equity, The Free Press, New York."
+   ],
+   "id": 97
+  },
+  {
+   "page": 8,
+   "region": "p7-r3",
+   "kind": "list",
+   "items": [
+    "2. Baldinger, A. L. (1992), What CEOs Are Saying About Brand Equity: A Call to Action for Researchers, Journal of Advertising Research, July/August: RC6-RC12."
+   ],
+   "id": 98
+  },
+  {
+   "page": 8,
+   "region": "p7-r4",
+   "kind": "list",
+   "items": [
+    "3. Barwise, P. (1993), Introduction to the Special Issue on Brand Equity, International Journal of Research in Marketing, 10: 3-8."
+   ],
+   "id": 99
+  },
+  {
+   "page": 8,
+   "region": "p7-r5",
+   "kind": "list",
+   "items": [
+    "4. Business World (2002), The Right Mix, January 21-February 3, pp.82-83."
+   ],
+   "id": 100
+  },
+  {
+   "page": 8,
+   "region": "p7-r6",
+   "kind": "list",
+   "items": [
+    "5. Crimmins, J.C. (1992), Better Measurement and Management of Brand Value, Journal of Advertising Research, July/August: 11-19."
+   ],
+   "id": 101
+  },
+  {
+   "page": 8,
+   "region": "p7-r7",
+   "kind": "list",
+   "items": [
+    "6. Doyle, P. (2001), Value-Based Marketing: Marketing Strategies for Corporate Growth and Shareholder Value, John Wiley & Sons, Ltd., Chichester."
+   ],
+   "id": 102
+  },
+  {
+   "page": 8,
+   "region": "p7-r8",
+   "kind": "list",
+   "items": [
+    "7. Farquhar, P.H. (1989), \"Managing Brand Equity\", Marketing Research: A Magazine of Management and Applications, 1: 24-33."
+   ],
+   "id": 103
+  },
+  {
+   "page": 8,
+   "region": "p7-r9",
+   "kind": "list",
+   "items": [
+    "8. Gujarati, D. (1999), Essentials of Econometrics, Second Edition, Irwin McGraw-Hill, Boston."
+   ],
+   "id": 104
+  },
+  {
+   "page": 8,
+   "region": "p7-r10",
+   "kind": "list",
+   "items": [
+    "9. Kamakura, W. A. and G. J. Russell (1993), \"Measuring Brand Value with Scanner Data\", International Journal of Research in Marketing, 10 (March): 9-22."
+   ],
+   "id": 105
+  },
+  {
+   "page": 8,
+   "region": "p7-r11",
+   "kind": "list",
+   "items": [
+    "10. Kapferer, J.N.A. (1996), Strategic Brand Management: New Approaches to Creating and Evaluating Brand Equity, The Free Press, New York."
+   ],
+   "id": 106
+  },
+  {
+   "page": 8,
+   "region": "p7-r12",
+   "kind": "list",
+   "items": [
+    "11. Keller, K. L. (1993), Conceptualising, Measuring and Managing Customer Based Brand Equity, Journal of Marketing, January: 1-22."
+   ],
+   "id": 107
+  },
+  {
+   "page": 8,
+   "region": "p7-r13",
+   "kind": "list",
+   "items": [
+    "12. Kerin, R. A. and Peterson R. A. (2001), Strategic Marketing Problems: Cases and Comments, Prentice-Hall International, Inc., N.J."
+   ],
+   "id": 108
+  },
+  {
+   "page": 8,
+   "region": "p7-r14",
+   "kind": "list",
+   "items": [
+    "13. Leszinski, R. and Marn M. V. (1997), Setting Value, Not Price, The McKinsey Quarterly, 1: 98-115."
+   ],
+   "id": 109
+  },
+  {
+   "page": 8,
+   "region": "p7-r15",
+   "kind": "list",
+   "items": [
+    "14. Moorthi, Y. L. R. (1999), Brand Management: The Indian Context, Vikas Publishing House Private Limited, New Delhi."
+   ],
+   "id": 110
+  },
+  {
+   "page": 8,
+   "region": "p7-r16",
+   "kind": "list",
+   "items": [
+    "15. Park, C. S. and Srinivasan V. (1994), A Survey Based Method for Measuring and Understanding Brand Equity and its Extendability, Journal of Marketing Research, May: 271-286."
+   ],
+   "id": 111
+  },
+  {
+   "page": 8,
+   "region": "p7-r17#0",
+   "kind": "text",
+   "text": "The IVAB could be of interest to marketers for several reasons: evaluating brand performance, advertising efficacy and pricing strategy. Moreover, the IVAB is a practical tool that allows a simple, low cost and quick appraisal of brand status. This also makes it suitable for continuous or repeated monitoring of brands across time, geographical territory or demographic variables.",
+   "id": 112
+  },
+  {
+   "page": 8,
+   "region": "p7-r18",
+   "kind": "section_header",
+   "text": "Conclusion",
+   "id": 113
+  },
+  {
+   "page": 8,
+   "region": "p7-r19#0",
+   "kind": "text",
+   "text": "Tracking the value added by a brand over time or across market segments can be an important input to corporate strategic planning. Furthermore, this evaluation of brand value additions needs to be performed on a continuous basis to be meaningful to corporate planners. As Crimmins (1992) puts it:",
+   "id": 114
+  },
+  {
+   "page": 8,
+   "region": "p7-r20#0",
+   "kind": "text",
+   "text": "Changes in the value added by the brand name should be as routine a part of annual brand reviews and brand plans as changes in brand volume.",
+   "id": 115
+  },
+  {
+   "page": 8,
+   "region": "p7-r21#0",
+   "kind": "text",
+   "text": "Elaborate experiments and surveys as data sources for brand value addition estimates make such monitoring and evaluation a one-off research exercise rather than a routine one.",
+   "id": 116
+  },
+  {
+   "page": 8,
+   "region": "p7-r22#0",
+   "kind": "text",
+   "text": "As an alternative, the proposed IVAB is a simple and easily applicable measure of VAB, based entirely on market data without the need for consumer-based experiments or scanner transaction data. This measure can be used to track a company's brand management activity across time and/or across specific market segments. The application to the Indian toilet soap market brought out interesting results of VAB across geographical market segments. Moreover, as we have seen, IVAB takes into account the marketing strategies of competitors as it gets reflected in price-sales data. A brand may lose value over time not necessarily due to inappropriate marketing strategies of its manufacturer but because of how competitors influence the market.",
+   "id": 117
+  },
+  {
+   "page": 8,
+   "region": "p7-r23#0",
+   "kind": "text",
+   "text": "Perhaps the most important limitation of IVAB is its inability to decompose the value added by a brand over its price into its constituents, in particular, brand value per se or intrinsic brand value. Therefore, in a sense, we really have done away with the need for experiments to determine intrinsic brand value.",
+   "id": 118
+  },
+  {
+   "page": 9,
+   "region": "p8-r0",
+   "kind": "list",
+   "items": [
+    "16. Salvatore, D. (1996), Managerial Economics in a Global Economy, Irwin McGraw-Hill, Boston."
+   ],
+   "id": 119
+  },
+  {
+   "page": 9,
+   "region": "p8-r1",
+   "kind": "list",
+   "items": [
+    "17. Sengupta, S. (1990), Brand Positioning: Strategies for Competitive Advantage, Tata McGraw-Hill Publishing Company Limited, New Delhi."
+   ],
+   "id": 120
+  },
+  {
+   "page": 9,
+   "region": "p8-r2",
+   "kind": "list",
+   "items": [
+    "18. Swait, J., Erdem T., Louviere J. and Dubelaar C. (1993),"
+   ],
+   "id": 121
+  },
+  {
+   "page": 9,
+   "region": "p8-r3",
+   "kind": "list",
+   "items": [
+    "The Equalization Price: A Measure of Consumer-Perceived Brand Equity. International Journal of Research in Marketing, 10: 23-45."
+   ],
+   "id": 122
+  },
+  {
+   "page": 9,
+   "region": "p8-r4",
+   "kind": "list",
+   "items": [
+    "19. Zeithaml, V. A. (1988), Consumer Perceptions of Price, Quality, and Value: A Means-End Model and Synthesis of Evidence. Journal of Marketing, 52 (July): 2-22."
+   ],
+   "id": 123
+  },
+  {
+   "page": 9,
+   "region": "p8-r5",
+   "kind": "list",
+   "items": [
+    "1 Figures not drawn to scale."
+   ],
+   "id": 124
+  },
+  {
+   "page": 9,
+   "region": "p8-r6",
+   "kind": "list",
+   "items": [
+    "2 Though care has been taken to put the data together accurately, there were problems like matching the brand name on the packaging and the brand name stated in Business India (2002), variation in prices depending on the date of manufacture of the soap and some brands no longer being available. However, we must reiterate that our purpose is to illustrate the concept of IVAB rather than actually understand the toilet soap market. Therefore, we do not delve on the issue of accuracy of volume or price data."
+   ],
+   "id": 125
+  },
+  {
+   "page": 9,
+   "region": "p8-r7",
+   "kind": "list",
+   "items": [
+    "3 The logarithmic function was considered the best fit since the R² was greater than with a linear or quadratic function."
+   ],
+   "id": 126
+  },
+  {
+   "page": 9,
+   "region": "p8-r8",
+   "kind": "list",
+   "items": [
+    "4 The curves are not illustrated here but are easily obtained using any standard statistical software package."
+   ],
+   "id": 127
+  },
+  {
+   "page": 9,
+   "region": "p8-r9",
+   "kind": "list",
+   "items": [
+    "5 As an illustration we compute IVAB as follows: the population regression function for the all-India market is given by:",
+    "Q = 18236.8 - 5812.8ln(P)"
+   ],
+   "id": 128
+  },
+  {
+   "page": 9,
+   "region": "p8-r10#0",
+   "kind": "text",
+   "text": "Now for the brand, \"Lifebuoy for Health\", Q = 20444.3, therefore, with reference to equation (3), P' = 0.68 and P* = 5.33, we obtain IVAB = 0.87.",
+   "id": 129
+  },
+  {
+   "page": 9,
+   "region": "p8-r11",
+   "kind": "list",
+   "items": [
+    "6 The population regression function for the south-Indian market is:",
+    "Q = 4764.90 - 1386.7ln(P)"
+   ],
+   "id": 130
+  },
+  {
+   "page": 9,
+   "region": "p8-r12#0",
+   "kind": "text",
+   "text": "For the north-Indian market it is:",
+   "id": 131
+  },
+  {
+   "page": 9,
+   "region": "p8-r13#0",
+   "kind": "text",
+   "text": "Q = 14028.2 - 4541.9ln(P)",
+   "id": 132
+  }
+ ]
+}

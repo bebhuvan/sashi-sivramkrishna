@@ -1,0 +1,1683 @@
+{
+ "meta": {
+  "work_id": 1867107,
+  "title": "The urban solid waste management problem in India— an economic approach and framework for policy",
+  "title_printed": "THE URBAN SOLID WASTE MANAGEMENT PROBLEM IN INDIA— AN ECONOMIC APPROACH AND FRAMEWORK FOR POLICY",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": null,
+  "venue": null,
+  "kind": "working_paper",
+  "standfirst": null,
+  "source_url": "https://www.academia.edu/1867107/The_Urban_Solid_Waste_Problem_in_India_An_Economic_Approach_and_Framework_for_Policy",
+  "academia": {
+   "work_id": 1867107,
+   "title": "The Urban Solid Waste Problem in India:An Economic Approach and Framework for Policy",
+   "url": "https://www.academia.edu/1867107/The_Urban_Solid_Waste_Problem_in_India_An_Economic_Approach_and_Framework_for_Policy",
+   "venue": null,
+   "year": null,
+   "abstract": null,
+   "attachment_id": 26266049,
+   "download_url": "https://www.academia.edu/attachments/26266049/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/26266049/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-r12",
+    "kind": "page_number",
+    "text": "8",
+    "why": "page_number"
+   },
+   {
+    "page": 4,
+    "region": "p3-r12",
+    "kind": "page_number",
+    "text": "11",
+    "why": "page_number"
+   },
+   {
+    "page": 5,
+    "region": "p4-r1",
+    "kind": "caption",
+    "text": "FIGURE 1 Flow Diagram of Options for the Disposal of Organic Waste",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 6,
+    "region": "p5-r1",
+    "kind": "caption",
+    "text": "FIGURE 2A Quantum of organic waste disposed under each option given prices of compost and budget constraints of V and M",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 6,
+    "region": "p5-r3",
+    "kind": "caption",
+    "text": "FIGURE 2B Marginal profits (MP) for each option waste disposal",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 8,
+    "region": "p7-r1",
+    "kind": "caption",
+    "text": "FIGURE 3 Quantum of organic waste composted when F2 and M maximize joint profit",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 9,
+    "region": "p8-r1",
+    "kind": "caption",
+    "text": "FIGURE 4 The effect of subsidies and sanitary landfilling on quantum of organic waste composted, landfilled and uncollected",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 10,
+    "region": "p9-r1",
+    "kind": "caption",
+    "text": "FIGURE 5 Marginal social benefits for different options of organic waste disposal",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 11,
+    "region": "p10-r1",
+    "kind": "caption",
+    "text": "FIGURE 6 The effect of segregating organic waste at-source on recycling of dry waste",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 11,
+    "region": "p10-r5",
+    "kind": "caption",
+    "text": "FIGURE 7 Using price incentives to induce households to segregate organic waste at-source",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 12,
+    "region": "p11-r10",
+    "kind": "caption",
+    "text": "FIGURE 8 Increase in composting by F1 when source-segregated organic waste is made available at MC1",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 14,
+    "region": "p13-r1",
+    "kind": "caption",
+    "text": "FIGURE 9 Flow diagram of tax, incentive and organic waste between stakeholders in an incentive-based organic waste management system",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 1,
+    "region": "p0-r2#0",
+    "kind": "text",
+    "text": "Foundation to Aid Industrial Recovery No.11, Prime Street, Richmond Town Bangalore 560 025, INDIA",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r3#0",
+    "kind": "text",
+    "text": "email: [email address withheld]",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-r4",
+   "kind": "section_header",
+   "text": "ABSTRACT",
+   "id": 4
+  },
+  {
+   "page": 1,
+   "region": "p0-r5#0",
+   "kind": "text",
+   "text": "Urban solid waste presents a growing problem to policy-makers in many developing countries. In India, composting of organic waste and recovery/recycling of dry waste has been strongly recommended as the solution to the problem. However, social welfare is maximized only when composting is undertaken with organic waste segregated at-source. Many efforts have been made through awareness-building programs to induce households to segregate organic waste at-source. These have achieved limited success. Through a microeconomic analysis of organic waste management, we are able to understand why an incentive-based approach for source-segregation, which has been functioning efficiently for dry waste like paper, has not evolved sufficiently for organic waste. Market failure calls for government intervention through a tax and incentive approach, which imposes no net cost on stakeholders in the urban solid waste management system. However, many practical issues in its implementation remain unanswered and must be well thought-out.",
+   "id": 5
+  },
+  {
+   "page": 1,
+   "region": "p0-r6#0",
+   "kind": "text",
+   "text": "Keywords: Urban solid waste, municipal solid waste, organic waste, composting, source sepa-",
+   "id": 6
+  },
+  {
+   "page": 1,
+   "region": "p0-r6#1",
+   "kind": "text",
+   "text": "ration.",
+   "id": 7
+  },
+  {
+   "page": 1,
+   "region": "p0-r7",
+   "kind": "section_header",
+   "text": "INTRODUCTION",
+   "id": 8
+  },
+  {
+   "page": 1,
+   "region": "p0-r8#0",
+   "kind": "text",
+   "text": "India, with a total population of over a billion, has an urban population of almost 275 million, growing at about 3.5% and generating approximately 30 million tons of urban solid waste (USW) annually. There is general agreement amongst stakeholders including researchers, government and non-governmental institutions as well as the general public that the present USW disposal system in India is far from satisfactory and cause for serious concern when we take into account the growing quantum of wastes, the resource constraints faced by municipal authorities and environmental effects of the waste disposal methods adopted. \"Managing the Monster,\" the title of a book on the USW problem in African",
+   "id": 9
+  },
+  {
+   "page": 1,
+   "region": "p0-r9#0",
+   "kind": "text",
+   "text": "cities (Onibokun 1999), would be equally apt for the Indian",
+   "id": 10
+  },
+  {
+   "page": 1,
+   "region": "p0-r9#1",
+   "kind": "text",
+   "text": "situation.",
+   "id": 11
+  },
+  {
+   "page": 1,
+   "region": "p0-r10#0",
+   "kind": "text",
+   "text": "Several policy recommendations have been made to improve USW management in India. These include (Beukering et al 1999):",
+   "id": 12
+  },
+  {
+   "page": 1,
+   "region": "p0-r11",
+   "kind": "list",
+   "items": [
+    "Administrative restructuring of municipalities",
+    "More efficient and effective resource mobilization by",
+    "government agencies",
+    "Application of technological innovations by municipal",
+    "authorities for waste disposal",
+    "Encouraging involvement of non-governmental organi-",
+    "zations (NGOs) in public awareness-building activities",
+    "Ensuring people's participation in the collection, segre-",
+    "gation and disposal of garbage by forming eco-clubs or",
+    "community organizations."
+   ],
+   "id": 13
+  },
+  {
+   "page": 2,
+   "region": "p1-r0#0",
+   "kind": "text",
+   "text": "We see two problems in such recommendations. First, implemented all together, they amount to nothing less than a complete overhaul of the present waste management system. We must then beg to question by whom, why, how and when will such a restructuring be brought about? Furthermore, municipal authorities face a credibility problem in claiming better management of new facilities and systems given their track record in governance and management of public services (Beede and Bloom 1995). Second, it is unclear whether each of these policies, if independently implemented, can alleviate the USW problem. Take, for instance, a public awareness campaign for segregation of organic waste. Of what benefit is this when wastes are in any case mixed during transportation and then dumped together at a dumpsite? At the same time, use of an improved composting technique may fail to meet its objective if segregation of organic waste by households cannot be consistently ensured. Organizational restructuring of municipalities does not address the problem of identifying and establishing landfills at optimal distances from cities.",
+   "id": 14
+  },
+  {
+   "page": 2,
+   "region": "p1-r1",
+   "kind": "section_header",
+   "text": "USW DISPOSAL OPTIONS FOR INDIA",
+   "id": 15
+  },
+  {
+   "page": 2,
+   "region": "p1-r2#0",
+   "kind": "text",
+   "text": "USW can be \"disposed\" in several ways, including:",
+   "id": 16
+  },
+  {
+   "page": 2,
+   "region": "p1-r3",
+   "kind": "list",
+   "items": [
+    "Dumping",
+    "Sanitary landfills",
+    "Incineration",
+    "Recycling, including composting of organic waste and recovery/recycling of dry wastes"
+   ],
+   "id": 17
+  },
+  {
+   "page": 2,
+   "region": "p1-r4#0",
+   "kind": "text",
+   "text": "In many developing countries, including India, wastes are most commonly dumped in open lands located on the city periphery (GOI 1995, Beukering 1999, Onibokun 1999, Einsiedel 2001, Executive Summary). The dangers of such a practice are many: health hazards to rag-pickers at the dumpsite, pollution of ground water, highly toxic smoke from continuously smoldering fires, spread of infectious diseases like plague, dengue and malaria, infections to and poisoning of scavenging animals, and foul odors from decomposing garbage (Einsiedel 2001, Prakasam 2001, Executive Summary). Open dumping of USW then cannot be considered as a long-term environmentally safe method of disposal.",
+   "id": 18
+  },
+  {
+   "page": 2,
+   "region": "p1-r5#0",
+   "kind": "text",
+   "text": "Faced with difficulties in the simultaneous implementation of these recommendations, municipalities and community organizations have resorted to measures like door-to-door collection of garbage and the use of private contractors for garbage clearing and transport. Though these measures may achieve greater efficiency in clearing of wastes from streets, they remain, what Einsiedel (2001) calls, an \"out of sight, out of mind\" attitude to the USW problem.",
+   "id": 19
+  },
+  {
+   "page": 2,
+   "region": "p1-r6#0",
+   "kind": "text",
+   "text": "Controlled and regulated landfilling of urban solid waste, a method adopted widely in advanced countries, is still uncommon, if not non-existent, in India. Landfilling is also not without limitations: the required capital investment and operating costs are substantial (Waite 1995, Interim Report 1998), often requiring the imposition of a tipping fee. This could induce private and municipal operators to illegally dump collected wastes in open sites so as to avoid high tipping charges (Beede and Bloom 1995). In India, suitable sites are difficult to find (Sreedharan 2001) and there could be strong resistance from local residents. Furthermore, though superior to open dumpsites, landfills too have adverse environmental consequences. It is pertinent to point out that even in the U.S., one study found 90% of landfill sites with groundwater contamination (Miranda et al 1994) and another reports and estimated 40000 landfill sites contaminating groundwater (Powell and Craighill 2000). Moreover, landfill gas containing mainly carbon dioxide and methane, is a major greenhouse gas (Powell and Craighill 2000). For these reasons, sanitary landfilling in India is recommended only for rejects in composting (Interim Report 1998) and residues from incineration of biomedical waste.",
+   "id": 20
+  },
+  {
+   "page": 2,
+   "region": "p1-r7#0",
+   "kind": "text",
+   "text": "At the same time, since the early 1990s, the efforts of stakeholders has led to a better understanding of and a better articulation of the long-term policies needed to alleviate the USW problem. But successful and sustained implementation of policies continues to pose a challenge to authorities and concerned non-governmental organizations.",
+   "id": 21
+  },
+  {
+   "page": 2,
+   "region": "p1-r8#0",
+   "kind": "text",
+   "text": "Our objective is to develop a microeconomic characterization and analytical framework of the USW problem in India. The economic model brings out clearly why a sub-optimal situation exists in Indian cities and helps us analyze the economic and environmental implications of various USW management policies. The model also helps us to explore possibilities on the wider use of monetary incentives in waste management. Though theoretically justifiable, the practical difficulties in implementation of recommended policies need to be well thought-out.",
+   "id": 22
+  },
+  {
+   "page": 2,
+   "region": "p1-r9",
+   "kind": "section_header",
+   "text": "A NOTE ON METHOD AND INFORMATION USED FOR ANALYSIS",
+   "id": 23
+  },
+  {
+   "page": 2,
+   "region": "p1-r10#0",
+   "kind": "text",
+   "text": "The aim of our study is to develop an analytical framework to characterize the USW problem in India. It is not an empirical study; rather it is hoped that the analysis will become a basis for more directed empirical research. Personal discussions with stakeholders, published and unpublished literature both academic and popular as well as the experience from living in Indian cities have contributed to this analysis.",
+   "id": 24
+  },
+  {
+   "page": 2,
+   "region": "p1-r11#0",
+   "kind": "text",
+   "text": "Incineration has not been considered a suitable option for disposal of urban solid waste in India. Incineration requires strict control of toxic fumes and disposal of toxic residue (ash) in sanitary landfills (Waite 1995, CEE South 1995, Henderson 2000). Moreover, the low calorific value and the low combustible component of garbage in India make incineration uneconomical (IHS 1997) and even led to the failure of an incinerator plant in New Delhi (Einsiedel 2001). The Interim Report (1998) states that incineration is not recommended as a method of disposal of USWiv and, therefore, is ignored as a policy option in this paper.",
+   "id": 25
+  },
+  {
+   "page": 2,
+   "region": "p1-r11#1",
+   "kind": "text",
+   "text": "In comparison to dumping, landfilling or incineration of mixed-waste, recycling (recovery/recycling of dry waste",
+   "id": 26
+  },
+  {
+   "page": 3,
+   "region": "p2-r0#0",
+   "kind": "text",
+   "text": "components and composting of organic waste) may be considered the best optionv.",
+   "id": 27
+  },
+  {
+   "page": 3,
+   "region": "p2-r1#0",
+   "kind": "text",
+   "text": "Recovery/recycling of dry wastes (paper, plastics, metals, etc.) must be based not only on economic viability but also on environmental considerations. There may be dangerous environmental consequences of recycling plastics, lead acid batteries and other toxic waste in poor countries (Lardinos and Klundert 1996a, Lardinos and Klundert 1996b, Eerd 1997, Sunil Kumar 2001vi). Strict regulation of recycling technologies is a necessary precondition for any dry waste recycling policy. We will return to recovery/recycling of dry wastes later in the paper.",
+   "id": 28
+  },
+  {
+   "page": 3,
+   "region": "p2-r2#0",
+   "kind": "text",
+   "text": "The environmental benefits from composting of organic (or wet) wastes are many, including the return of nutrients back to the soil, improving soil texture and reducing ground water pollution arising from seepage of toxic mixed waste leachates at dumpsites. The economic benefits of composting include a reduction in area required for dumping or investments in sanitized landfills and creating value from waste. For these reasons, the Interim Report (1998) categorically states, \"composting is the process of waste disposal which our predominantly agricultural country must follow.\" The Gazette of India (2000) has also endorsed the recommendation that biodegradable waste must be composted.",
+   "id": 29
+  },
+  {
+   "page": 3,
+   "region": "p2-r3#0",
+   "kind": "text",
+   "text": "We can summarize the formally recommended USW disposal options in India to be:",
+   "id": 30
+  },
+  {
+   "page": 3,
+   "region": "p2-r4",
+   "kind": "list",
+   "items": [
+    "Composting of biodegradable waste",
+    "Recycling of dry waste where economically viable and",
+    "environmentally safe",
+    "Regulated landfilling of the remaining elements."
+   ],
+   "id": 31
+  },
+  {
+   "page": 3,
+   "region": "p2-r5#0",
+   "kind": "text",
+   "text": "Given the above preferred options for safe disposal of USW, its management becomes problematic not so much due to the quantity of waste but due to its nature, in particular, it being unsegregated. As we will see, it is the non-segregation of wastes at-source that makes it difficult, if not impossible, to dispose waste optimally. It is then necessary that any USW management system gives due importance to segregation of waste.",
+   "id": 32
+  },
+  {
+   "page": 3,
+   "region": "p2-r6",
+   "kind": "section_header",
+   "text": "THE ORGANIC WASTE COMPONENT IN USW AND NEED FOR ITS SEGREGATION AT-SOURCE",
+   "id": 33
+  },
+  {
+   "page": 3,
+   "region": "p2-r7#0",
+   "kind": "text",
+   "text": "As mentioned above, urban India generates approximately 30 million tons of USW annually, 50-75% of which is organic waste, 15-35% ash (all of which is not necessarily suitable for composting) and dust. Less than 10% in weight of total USW consists of paper, glass, metals and plastic (GOI 1995, CEE South 1995).",
+   "id": 34
+  },
+  {
+   "page": 3,
+   "region": "p2-r8#0",
+   "kind": "text",
+   "text": "The quantum of organic waste in the total solid waste stream in Indian cities makes it imperative that we give special emphasis to tackling organic waste. Very little of organic waste is recovered by private agents for recycling or composting, and therefore remains to be collected and disposed by municipal authorities. In Mumbai, for instance, Beukering",
+   "id": 35
+  },
+  {
+   "page": 3,
+   "region": "p2-r9#0",
+   "kind": "text",
+   "text": "et al (1996) report on the basis of data complied from various sources that, even though almost 70% of garbage in bins is organic matter, only about 2% of it is recovered for recyclingvii. Waste pickers have very little interest in organic waste both in terms of quantities collected and its share in their earnings. Post-recovery, approximately 85% of waste collected by the Mumbai municipality is organic waste and dust and only 15% consists of paper, plastic and other dry wastes (Beukering 1996).",
+   "id": 36
+  },
+  {
+   "page": 3,
+   "region": "p2-r10#0",
+   "kind": "text",
+   "text": "Although USW collected by municipal authorities may contain a high percentage of organic waste, it, being mixed with non-organic materials, needs segregation. There are two possibilities for the segregation of waste: -",
+   "id": 37
+  },
+  {
+   "page": 3,
+   "region": "p2-r11",
+   "kind": "list",
+   "items": [
+    "At the composting plant, by screening during and after",
+    "the maturation process (Waite 1995)viii, also referred to",
+    "as mixed-waste composting, or",
+    "At-source, by waste generators"
+   ],
+   "id": 38
+  },
+  {
+   "page": 3,
+   "region": "p2-r12#0",
+   "kind": "text",
+   "text": "Ideally, from an environmental point of view, segregation should be done at-source before collection, transport, storage and processing. This is important since delayed segregation during or at the end of the composting process will allow toxic elements from post-consumption wastes like broken fluorescent tubes, batteries, printing inks, etc. to leach into the compost (Lardinos and Klundert 1996a). There is also the problem in many smaller Indian cities where sanitation facilities are poor of human excreta being mixed with USW (GOI 1995). Furthermore, \"potentially hazardous wastes especially from small industrial units are dumped along with municipal wastes. These contaminate the municipal waste ....\" (GOI 1995).",
+   "id": 39
+  },
+  {
+   "page": 3,
+   "region": "p2-r13#0",
+   "kind": "text",
+   "text": "In Table 1, we present the findings of a non-governmental organization from a chemical analysis of compost from a plant near Bangalore working with waste unsegregated at-source and compost using segregated waste (CEE South 1995). The standards for metals in compost as per Schedule IV (Gazette of India 2000) are also presented.",
+   "id": 40
+  },
+  {
+   "page": 3,
+   "region": "p2-r14#0",
+   "kind": "text",
+   "text": "The high level of toxic elements in unsegregated waste is a cause for concern as they could eventually enter the food chain through the compost used in agriculture, with costly health implications not only for the current, but also for future generations (Beede and Bloom 1995). Recognizing the danger of contaminated compost, the Gazette of India (2000) has notified, \"Compost (final product) exceeding the above stated concentration limits shall not be used for food crops. However, it may be utilized for purposes other than growing food crops.\"",
+   "id": 41
+  },
+  {
+   "page": 3,
+   "region": "p2-r15#0",
+   "kind": "text",
+   "text": "Monitoring and enforcing such a directive, however, remains problematic. Prakash (2001) therefore opines that, \"It is very essential that the quality of urban compost has to be standardized so as to prevent the hazards due to heavy metals and poisonous substances.\"",
+   "id": 42
+  },
+  {
+   "page": 3,
+   "region": "p2-r16#0",
+   "kind": "text",
+   "text": "Unsegregated waste composting can also be physically unsafe when contaminated with glass, needles, shreds of plastic and other materials, making it unsuitable for agriculture (Einsiedel 2001) or for use in public places like parks.",
+   "id": 43
+  },
+  {
+   "page": 4,
+   "region": "p3-r0",
+   "kind": "title",
+   "text": "TABLE 1 Chemical Standard for Compost and Chemical Analysis of Aerobic and Vermi Compost from Segregated and Unsegregated Waste",
+   "id": 44
+  },
+  {
+   "page": 4,
+   "region": "p3-r1",
+   "kind": "table",
+   "text": "Parameters C1 C2 C3 C4 C5 Nitrogen - 1120.80 1081.57 280.2 700.5 Arsenic 10.0 Nil Nil Traces Traces Zinc 1000.0 8.6 4.8 25.12 20.99 Cadmium 5.0 0.39 0.46 1.52 1.87 Hex.Chromium - 2.58 1.02 3.68 39.59 Chromium 50.0 11.33 4.89 10.11 72.07 Copper 300.0 203.10 152.32 9.21 65.96 Lead 100.0 1.08 1.01 2.84 3.68 Nickel 50.0 Nil Nil 1.84 3.96 Cyanide - Nil Nil Nil Nil Mercury 0.15 - - - -",
+   "id": 45
+  },
+  {
+   "page": 4,
+   "region": "p3-r2",
+   "kind": "footnote",
+   "text": "Notes: C1 Standards for Composting, Schedule IV, Source: Gazette (2000). Concentrations are < mg/kg dry basis. C2 Aerobic compost, segregated waste (mg/100 gms). Source: CEE South (1995). C3 Vermi compost, segregated waste (mg/100 gms). Source: CEE South (1995). C4 Vermi compost, unsegregated waste (mg/100 gms). Source: CEE South (1995). C5 Aerobic compost, unsegregated waste (mg/100 gms). Source: CEE South (1995). (-) Indicates concentrations not given.",
+   "id": 46
+  },
+  {
+   "page": 4,
+   "region": "p3-r3#0",
+   "kind": "text",
+   "text": "The official viewpoint on segregation of organic waste at-source reinforces arguments in favor of source-segregation of waste prior to composting:",
+   "id": 47
+  },
+  {
+   "page": 4,
+   "region": "p3-r4#0",
+   "kind": "text",
+   "text": "“A major problem is that there is no system of segregation of recyclable, organic and inorganic waste at the household level and storing them separately until collection” (GOI 1995).",
+   "id": 48
+  },
+  {
+   "page": 4,
+   "region": "p3-r5#0",
+   "kind": "text",
+   "text": "“Priority must be given for the source segregation of recyclable wastes by shops and establishments ... In case of households such an arrangement may be made within one year ... After making arrangements ... it must be made compulsory to do source-segregation from the date that may be notified by the local body” (Interim Report 1998).",
+   "id": 49
+  },
+  {
+   "page": 4,
+   "region": "p3-r6#0",
+   "kind": "text",
+   "text": "Unfortunately, the quantum of organic waste segregated at-source remains limited. To understand why this is so and to look at possible solutions, we must understand the economics of organic waste disposal. This is the objective of the next section.",
+   "id": 50
+  },
+  {
+   "page": 4,
+   "region": "p3-r7",
+   "kind": "section_header",
+   "text": "AN ECONOMIC ANALYSIS OF ORGANIC WASTE DISPOSAL",
+   "id": 51
+  },
+  {
+   "page": 4,
+   "region": "p3-r8#0",
+   "kind": "text",
+   "text": "Figure 1 is a flow diagram of the various options available for the disposal of organic waste. Total waste [W] generated by households [H] and other institutions [U], collectively called waste generators [G], is usually segregated for some high-quality recyclables [RHQ] like paper and glass with the remaining mixed waste [Wx] disposed off by composting firms [F1, F2] or by the municipality [M].",
+   "id": 52
+  },
+  {
+   "page": 4,
+   "region": "p3-r9#0",
+   "kind": "text",
+   "text": "In the first stream, waste is collected [E] and transported [T] to a sanitary landfill [L]. Since L is a protected area, rag-pickers would not be allowed to scavenge for recyclable dry waste [WDi]. This system of disposal is “conspicuous by its absence” (GOI 1995) in India.",
+   "id": 53
+  },
+  {
+   "page": 4,
+   "region": "p3-r10#0",
+   "kind": "text",
+   "text": "In the second stream, mixed-waste is dumped in unregulated open lands or dumpsites [D]. Some segregation [S] may take place for WDi, both prior to collection from bins as well as at the dumpsite. This disposal method remains the most prevalent in Indian cities.",
+   "id": 54
+  },
+  {
+   "page": 4,
+   "region": "p3-r11#0",
+   "kind": "text",
+   "text": "Composting with segregation at-source is illustrated in the third stream. Waste is segregated by [G] into compostable",
+   "id": 55
+  },
+  {
+   "page": 5,
+   "region": "p4-r0",
+   "kind": "figure",
+   "src": "data/clean/figures/1867107/p4-r0.webp",
+   "alt": "A flow diagram illustrating various options for the disposal of organic waste, represented by a hierarchical tree structure of boxes and connecting lines.",
+   "caption": "FIGURE 1 Flow Diagram of Options for the Disposal of Organic Waste",
+   "figure_kind": "diagram",
+   "text": "",
+   "image_text": "W R HQ W X E S W Di S E T E W C W Di L T D R D W Di R F 1 C F 2 C S W Di D R",
+   "id": 56
+  },
+  {
+   "page": 5,
+   "region": "p4-r2#0",
+   "kind": "text",
+   "text": "waste [WC] and dry waste [WD which includes RHQ]. WC is then collected and transported for composting at plant F1. WD may be further segregated for recycling of individual elements [WDi] or for disposal [D].",
+   "id": 57
+  },
+  {
+   "page": 5,
+   "region": "p4-r3#0",
+   "kind": "text",
+   "text": "The fourth stream illustrates composting [C] of mixed-waste with segregation of WDi carried out during and at the end of the composting process. This activity is carried out by plant F2.",
+   "id": 58
+  },
+  {
+   "page": 5,
+   "region": "p4-r4#0",
+   "kind": "text",
+   "text": "Given that the third stream is environmentally the preferred and officially recommended option for the disposal of organic waste, it is important for G to undertake segregation of WC. The key problem then is can and how do we induce G to segregate WC? We see three possibilities: first, as advocated by civic groups and community organizations, is to make G aware of the environmental benefits of segregation of organic waste at-source. However, the short-term efficacy and long-term sustainability of programs that rely on altruistic motives is doubtful.",
+   "id": 59
+  },
+  {
+   "page": 5,
+   "region": "p4-r5#0",
+   "kind": "text",
+   "text": "A second option is to impose a mandatory requirement on households to segregate WC through amendment in municipal",
+   "id": 60
+  },
+  {
+   "page": 5,
+   "region": "p4-r6#0",
+   "kind": "text",
+   "text": "by-laws (Singh 2001). The easy possibility for illegal dumping and cost of enforcement of such legislation makes this an impractical policy option in Indian cities.",
+   "id": 61
+  },
+  {
+   "page": 5,
+   "region": "p4-r7#0",
+   "kind": "text",
+   "text": "A third possibility is through the use of monetary incentives. Firms in fact commonly use this option when they buy organic waste from institutions as raw material for compost-ing or animal feed. Shah and Sambaraju (1997) report a private composting firm in Bangalore bidding for organic waste from vegetable markets. This is shown in Figure 2Aix where F1 can buy up to OU of segregated WC from U. Note that quantity of composting is represented on the x-axis in the O- O’ direction. At O’, 100% of WC is composted so that 0% must be dumped. On the other hand, at point O, 100% of WC is dumped or uncollected since 0% is composted.",
+   "id": 62
+  },
+  {
+   "page": 5,
+   "region": "p4-r8#0",
+   "kind": "text",
+   "text": "Even if we assume that F1 pays a constant price for segregated WC, marginal cost (MCF1) will increase with the difficulty in collection, transport and storage of the segregated waste as well as deterioration in ‘quality’ of WC in terms of its suitability for composting. For instance, F1 may initially procure WC from vegetable markets and then turn to other insti-",
+   "id": 63
+  },
+  {
+   "page": 6,
+   "region": "p5-r0",
+   "kind": "figure",
+   "src": "data/clean/figures/1867107/p5-r0.webp",
+   "alt": "A line chart showing marginal cost curves labeled MC1, MC2, and MCD, with various price points and quantity markers on the axes.",
+   "caption": "FIGURE 2A Quantum of organic waste disposed under each option given prices of compost and budget constraints of V and M",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Rs MCF1 MCF2 MCF Z O c1 Ou c2 cv cD O' Rs P1 P2",
+   "id": 64
+  },
+  {
+   "page": 6,
+   "region": "p5-r2",
+   "kind": "figure",
+   "src": "data/clean/figures/1867107/p5-r2.webp",
+   "alt": "A diagram showing marginal profit curves for different waste disposal options with labeled axes and a shaded area representing a specific economic outcome.",
+   "caption": "FIGURE 2B Marginal profits (MP) for each option waste disposal",
+   "figure_kind": "diagram",
+   "text": "",
+   "image_text": "Rs MPF1 MPF2 MPD MPV O c1 c2 cN D O' Rs",
+   "id": 65
+  },
+  {
+   "page": 6,
+   "region": "p5-r4#0",
+   "kind": "text",
+   "text": "tutions like food processing industries, hotels, restaurants and canteens. In the latter cases, not only are the sources more dispersed but also the quality of waste declines due to, say, an increase in the content of cooked food in Wc. Marginal cost would then increase with higher transportation costs and additional additives required to maintain the quality of compost.",
+   "id": 66
+  },
+  {
+   "page": 6,
+   "region": "p5-r5#0",
+   "kind": "text",
+   "text": "Beyond Ou, F1 does not consider procurement of source-segregated Wc from H. The reasons for this will become clear later.",
+   "id": 67
+  },
+  {
+   "page": 6,
+   "region": "p5-r6#0",
+   "kind": "text",
+   "text": "When segregation of waste takes place by F2 during or after completion of the composting process, the marginal cost curve is shown by line MCF2 in Figure 2A. Note that the origin for MCF2 is shifted to point c1 since, as we will see below, O-c1 of Wc is collected by F1. Though F2 may not pay a price",
+   "id": 68
+  },
+  {
+   "page": 7,
+   "region": "p6-r0#0",
+   "kind": "text",
+   "text": "for Wx, marginal cost increases due to land requirements, difficulty in collection and higher transport costs. Further, large scale composting of mixed-waste requires mechanized systems that are prone to breakdowns (Shah and Sambaraju 1997, Einsiedel 2001). This may entail increasing cost of equipment repairs and maintenance. Working with large amounts of unsegregated wastes could also lead to a backlog of waste dumped in F2's yard that would require storage area, fire prevention and maintenance of moisture levels in Wx. For example, the biggest composting plant in Bangalore had a two-year backlog of Wx (Shah and Sambaraju 1997).",
+   "id": 69
+  },
+  {
+   "page": 7,
+   "region": "p6-r1#0",
+   "kind": "text",
+   "text": "To overcome the limited access of firms like F1 to segregated Wc from households, non-governmental organizations and civic groups [V] have been making efforts to undertake composting of source-segregated Wc collected from H. Such organizations induce H to segregate Wc through awareness-building programs. However, as reported by Shah & Sambaraju (1997):",
+   "id": 70
+  },
+  {
+   "page": 7,
+   "region": "p6-r2#0",
+   "kind": "text",
+   "text": "\"After two years plastic bins were distributed but by that time the idea of separation had fallen through. In the beginning due to widespread mobilization and awareness raising through various means the level of separation was high, but never more than 30%.\"",
+   "id": 71
+  },
+  {
+   "page": 7,
+   "region": "p6-r3#0",
+   "kind": "text",
+   "text": "The data from three community projects (Table 2) on the willingness to segregate waste clearly presents the problem faced when objectives are based on altruistic motives.",
+   "id": 72
+  },
+  {
+   "page": 7,
+   "region": "p6-r4#0",
+   "kind": "text",
+   "text": "Increasing the rate of compliance for segregation of waste through awareness programs entails increasing marginal costs given by curve a-a' in Figure 2A. Community organizations must use various means at their disposal including door-to-door interaction with households, public meetings, cable television, posters, pamphlets, etc., (CEE South 1995) all involving significant costs.",
+   "id": 73
+  },
+  {
+   "page": 7,
+   "region": "p6-r5#0",
+   "kind": "text",
+   "text": "Another option used by community organizations for source-segregation of organic waste is to collect Wc from H, which is then \"... further separated into organic, dry, soiled and toxic waste\" (Shah and Sambaraju 1997). The difficulty in sorting wastes after collection and before composting imposes an enormous cost in terms of labor requirement and the marginal costs are shown by curve b-b' in Figure 2B. For instance, the cost of raw material can be up to 15 times the price of the output (compost)! (Shah and Sambaraju 1997).",
+   "id": 74
+  },
+  {
+   "page": 7,
+   "region": "p6-r5#1",
+   "kind": "text",
+   "text": "The envelope curve MCv in Figure 2A (a-z-b') illustrates",
+   "id": 75
+  },
+  {
+   "page": 7,
+   "region": "p6-r6#0",
+   "kind": "text",
+   "text": "marginal cost of a community organization for composting of Wc. Till point 'z', awareness programs have a lower marginal cost (curve a-a') than post-collection/pre-composting segregation of Wc (curve b-b'). This is reversed beyond 'z' when awareness-building programs become relatively costly. Once again, the origin for MCv is c2 since O-c2 of Wc is collected by F1 and F2.",
+   "id": 76
+  },
+  {
+   "page": 7,
+   "region": "p6-r7#0",
+   "kind": "text",
+   "text": "It is sometimes pointed out that for small scale and localized composting units, like those of V, \"cost of production per kilogram of compost is much higher compared to centralized production\" (Shah and Sambaraju 1997). Such a comparison does not take into account the important fact that F1 and V obtain organic waste from different sources, U and H respectively. Furthermore, since V typically operates at a low scale, covering about 500 households only, it cannot afford more capital-intensive mixed-waste composting techniques.",
+   "id": 77
+  },
+  {
+   "page": 7,
+   "region": "p6-r8#0",
+   "kind": "text",
+   "text": "For purpose of illustration, we have shown only a single V operating. In reality, Indian cities have seen a number of such initiatives over the last decade. However, the quantum of waste disposal undertaken by such organizations relative to total USW generated remains negligible.",
+   "id": 78
+  },
+  {
+   "page": 7,
+   "region": "p6-r9#0",
+   "kind": "text",
+   "text": "The quantity of dumped (unsegregated and uncomposted) waste is measured on the x-axis in the O'-O direction. The marginal cost curve for dumping is given by line MCD, which includes cost of land, collection and transport.",
+   "id": 79
+  },
+  {
+   "page": 7,
+   "region": "p6-r9#1",
+   "kind": "text",
+   "text": "Costs associated with sanitary landfilling (L) will be introduced later. Given the above cost structure and competitive market behavior, the choice of method and quantum of organic waste disposed by each method will depend on: -",
+   "id": 80
+  },
+  {
+   "page": 7,
+   "region": "p6-r10",
+   "kind": "list",
+   "items": [
+    "The price of compost (P) where compost produced from source-segregated waste usually fetches a much higher price (P1) than compost produced from mixed waste (P2) x. The study by Shah and Sambaraju (1997) reports a price differential of almost 300%x1. The argument by Powell and Craighill (2000) that, \"purely organic waste streams can produce a high-quality product, but mixed waste need treatment to remove non-organic waste ... and the result may still be a low-grade product\" supports the view of quality and price differentials with respect to segregation.",
+    "Whether some or all disposal activities are operated by the same institution or by independent units."
+   ],
+   "id": 81
+  },
+  {
+   "page": 7,
+   "region": "p6-r11",
+   "kind": "table",
+   "text": "TABLE 2 Percentage of Households Willing to Segregate Wastes in Community-Based Projects [V] Over Time Project Site At the Start After 2 Months After 1 Year Site 1 83% 43% 7.7% Site 2 90.6% 60.7% - Site 3 94% 73.17% -",
+   "id": 82
+  },
+  {
+   "page": 7,
+   "region": "p6-r12",
+   "kind": "caption",
+   "text": "Source: CEE South (1998)",
+   "id": 83
+  },
+  {
+   "page": 8,
+   "region": "p7-r0",
+   "kind": "figure",
+   "src": "data/clean/figures/1867107/p7-r0.webp",
+   "alt": "A diagram showing the intersection of two curves, MPF1 and MPF2, representing the marginal productivity of organic waste composting.",
+   "caption": "FIGURE 3 Quantum of organic waste composted when F2 and M maximize joint profit",
+   "figure_kind": "diagram",
+   "text": "",
+   "image_text": "Rs Rs O MPF1 MPD MPF2 O' c'D cK c'v",
+   "id": 84
+  },
+  {
+   "page": 8,
+   "region": "p7-r2#0",
+   "kind": "text",
+   "text": "Figure 2A illustrates the situation where all disposal activities are conducted as independent units maximizing their profit or minimizing loss. F1 utilizes O-c1 of WC, F2 utilizes c1-c2, V collects c2-cv, and the remaining quantity O'-cv is to be dumped by M. The actual quantity of waste collected by V and dumped by M depends on available grants or fees collected and budget constraint respectively.",
+   "id": 85
+  },
+  {
+   "page": 8,
+   "region": "p7-r3#0",
+   "kind": "text",
+   "text": "Figure 2B illustrates the marginal profit or loss (MP) for each method of disposal and the quantity of WC composted or dumped. Given P1, F1 will undertake to procure Oc1 of source-segregated organic waste from U (like vegetable markets). With P2, a mixed-waste quantity of c1-c2 is composted by F2. Assuming that V gets a price P1 on its compost, the dotted area is the loss to V that must be supported by revenues from garbage collection charges and external grants. The remaining quantity cv-O' must be dumped. If the budget available to M is given by the shaded area in Figure 2B, the uncollected waste will be cv-cD.",
+   "id": 86
+  },
+  {
+   "page": 8,
+   "region": "p7-r4#0",
+   "kind": "text",
+   "text": "Figure 3 illustrates the competitive outcome when a single institution, say, a municipality [M], undertakes mixed-waste composting and dumping. In other words, M's objective will be to maximize joint profits from F2 and D. For simplicity, we ignore V. Since dumping always implies a \"loss,\" M will seek to keep dumping of WC to a minimum. If M does not face a budget constraint, the quantum of mixed-waste composting and dumping will be c1-cK and O'-cK respectively. Where a budgetary constraint exists, mixed-waste composting and dumping will be undertaken till, say, point c2' and cD' respectively, where marginal loss from mixed-waste composting is equal to that from dumping.",
+   "id": 87
+  },
+  {
+   "page": 8,
+   "region": "p7-r5#0",
+   "kind": "text",
+   "text": "Other ownership combinations are possible, but for our analysis, we will assume hereafter that each unit acts independently as in Figures 2A and 2B.",
+   "id": 88
+  },
+  {
+   "page": 8,
+   "region": "p7-r6#0",
+   "kind": "text",
+   "text": "This economic model articulates the complex situation prevailing in Indian cities relating to organic waste disposal. In Bangalore, for example, we find a combination of composting from source-segregated (vegetable market) waste, mixed-waste composting, composting undertaken by community organizations and civic groups (with grants from international donor agencies), dumping and uncollected waste. Figures 2A and 2B capture this outcome.",
+   "id": 89
+  },
+  {
+   "page": 8,
+   "region": "p7-r7#0",
+   "kind": "text",
+   "text": "It is important to reiterate that our analysis refers specifically to the case of WC. On the other hand, the analysis of Beukering et al (1996) is applicable to recycling of WD and unable to satisfactorily explain the problem of organic waste disposal.",
+   "id": 90
+  },
+  {
+   "page": 8,
+   "region": "p7-r8",
+   "kind": "section_header",
+   "text": "STUDYING THE EFFECTIVENESS OF VARIOUS POLICY INITIATIVES",
+   "id": 91
+  },
+  {
+   "page": 8,
+   "region": "p7-r9#0",
+   "kind": "text",
+   "text": "The model presented above is also useful to study the effectiveness of various policy initiatives in alleviating the USW problem. A subsidy on price of source-segregated compost (from P1 to P1' in Figure 4) will increase composting of source-segregated WC from c1 to c1'. However, thus far, our analysis indicates that F1 will undertake composting of source-segregated WC up to a maximum of OU only. Subsidies could also motivate F1 to 'cheat' by using non-urban segregated organic waste. The cost of monitoring abuse of the subsidy then needs to be taken into account.",
+   "id": 92
+  },
+  {
+   "page": 9,
+   "region": "p8-r0",
+   "kind": "figure",
+   "src": "data/clean/figures/1867107/p8-r0.webp",
+   "alt": "A line chart illustrating the economic effects of subsidies and sanitary landfilling on organic waste management, showing various marginal cost curves labeled MC_F1, MC_D, MC_F2, and MC_L plotted against price and quantity axes.",
+   "caption": "FIGURE 4 The effect of subsidies and sanitary landfilling on quantum of organic waste composted, landfilled and uncollected",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Rs MCF1 MCF2 MCD MCL Rs P1 P2 P2' P3 0 c1 c2 c2' cD cL 0'",
+   "id": 93
+  },
+  {
+   "page": 9,
+   "region": "p8-r2#0",
+   "kind": "text",
+   "text": "On the other hand, a similar subsidy on price of mixed-waste compost can lead to more significant increases in com-posting of organic waste and a decrease in quantum of uncol-lected waste. The incentive to ‘cheat’ is also absent in this case. In Figure 4, with P1, increase in P2 to P2’, reduces the quantum of uncollected waste by c2-c2’.",
+   "id": 94
+  },
+  {
+   "page": 9,
+   "region": "p8-r3#0",
+   "kind": "text",
+   "text": "It is also pertinent to mention here that removal of subsi-dies on chemical fertilizer could have a positive effect on price of compost and consequently on composting of Wc(Beede and Bloom 1995). Empirically, it would be interesting to ascertain the possible rise in compost prices if chemical fertilizer subsidies were to reduced or eliminated. However, our model indicates that the effect of a rise in price of com-post (that is, if both P1 and P2 rise) would be more favorable for mixed-waste composting, not on source-segregated urban organic wastexii.",
+   "id": 95
+  },
+  {
+   "page": 9,
+   "region": "p8-r4#0",
+   "kind": "text",
+   "text": "The effect of introducing sanitary landfills [L] instead of dumpsites (an upward shift in MCD to MCL in Figure 4) could be an increase in uncollected waste by cD-cL if M’s budget remains unchanged.",
+   "id": 96
+  },
+  {
+   "page": 9,
+   "region": "p8-r5#0",
+   "kind": "text",
+   "text": "Mandatory recycling policies are being increasingly im-posed on municipalities in economically advanced countries. In the U.S., “several states have enacted or are contemplating laws that would require municipalities to set up recycling policies” (Rechovsky and Stone 1994). In India, though it is accepted that “keeping the city clean is the responsibility of the civic administration” (Beukering et al 1999), there is no imposition of mandatory recycling on municipalities. It is clear from Figure 2A, that in case of a mandatory requirement on M to compost organic waste, it will have to resort mainly to mixed-waste composting.",
+   "id": 97
+  },
+  {
+   "page": 9,
+   "region": "p8-r6#0",
+   "kind": "text",
+   "text": "We have also seen that initiatives like environmental awareness programs aimed at households to segregate Wc",
+   "id": 98
+  },
+  {
+   "page": 9,
+   "region": "p8-r7#0",
+   "kind": "text",
+   "text": "cannot provide a long-term economically sustainable and vi-able solution to the USW problem since they are mostly grant or fee-dependent (Furedy 1992). In fact, in Bangalore city, a number of community initiatives have been abandoned for lack of funds and other managerial reasons.",
+   "id": 99
+  },
+  {
+   "page": 9,
+   "region": "p8-r8#0",
+   "kind": "text",
+   "text": "The above policy options then seem more or less ineffec-tive in inducing source-segregated composting of Wc. Is there a way out of this impasse? We will return to this question below.",
+   "id": 100
+  },
+  {
+   "page": 9,
+   "region": "p8-r9",
+   "kind": "section_header",
+   "text": "THE SOCIAL BENEFITS OF SOURCE-SEGREGATED ORGANIC WASTE COMPOSTING AND OTHER DISPOSAL OPTIONS",
+   "id": 101
+  },
+  {
+   "page": 9,
+   "region": "p8-r10#0",
+   "kind": "text",
+   "text": "Any policy to increase composting of organic waste must ultimately be justified on the basis of the marginal benefit that accrues to society as a whole. We have already seen that composting of organic waste brings many environmental benefits in comparison to other options like incineration, sanitary landfilling or dumping. These positive externalities are maximum when organic waste is segregated at-source and composted. In the case of delayed segregation after compost-ing, the positive externalities above must be discounted given the possibility of toxic elements entering the food chain.",
+   "id": 102
+  },
+  {
+   "page": 9,
+   "region": "p8-r11#0",
+   "kind": "text",
+   "text": "In Figure 5, the marginal social benefit (MSB) curves MSBF1, MSBF2, MSBD and MSBL correspond to source-segregated composting, mixed-waste composting, dumping and sanitary landfilling respectively. Composting based on segregation at-source yields increasing marginal social bene-fits, initially at an increasing rate and then perhaps at a de-",
+   "id": 103
+  },
+  {
+   "page": 10,
+   "region": "p9-r0",
+   "kind": "figure",
+   "src": "data/clean/figures/1867107/p9-r0.webp",
+   "alt": "A line chart showing multiple marginal social benefit curves labeled MSB1, MSB2, and MSBD plotted against a vertical axis representing currency in Rupees.",
+   "caption": "FIGURE 5 Marginal social benefits for different options of organic waste disposal",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Rs Rs MSB F3 MSB F2 MSB i MSB D 0 O'",
+   "id": 104
+  },
+  {
+   "page": 10,
+   "region": "p9-r2#0",
+   "kind": "text",
+   "text": "creasing rate. Where F2 undertakes segregation at the end of the composting process, the marginal social benefits (MSBF2) will be offsetxiii with the possibility of toxic elements leaching into the compost and entering the food chain. The danger of this may actually warrant some to argue that landfilling and even dumping as a better option than composting mixed- waste.",
+   "id": 105
+  },
+  {
+   "page": 10,
+   "region": "p9-r3#0",
+   "kind": "text",
+   "text": "Based on these marginal social benefit curves, we can unambiguously say that the market outcome in Figure 2A and 2B is sub-optimal. Social welfare can be increased if more source-segregated composting of Wc takes place.",
+   "id": 106
+  },
+  {
+   "page": 10,
+   "region": "p9-r4",
+   "kind": "section_header",
+   "text": "RECOVERY/RECYCLING OF DRY WASTES",
+   "id": 107
+  },
+  {
+   "page": 10,
+   "region": "p9-r5#0",
+   "kind": "text",
+   "text": "We had mentioned one additional benefit of segregating Wc at source, namely, easier segregation of different elements in WD. Segregation of organic matter at-source can also sig- nificantly reduce the wet element in waste, making recovery of dry waste for recycling easier. In Mumbai, Beukering et al (1996) report that roughly 70% of plastic waste and 60% of paper is recovered from garbage bins. The segregation of organic (or wet) waste could further increase the recovery rate of these elements of dry waste from bins. When segregation takes place at the end of the composting process, recyclable dry waste fetches a comparatively low price.",
+   "id": 108
+  },
+  {
+   "page": 10,
+   "region": "p9-r6#0",
+   "kind": "text",
+   "text": "In Figure 6, we show how the segregation of Wc could have a positive effect on the recovery of different elements (WDi) in WD for recycling (measured on the x-axis in the O- O' direction). MCri gives the marginal cost of recovering WDi with segregation at garbage bin or dumpsite and MCri' gives",
+   "id": 109
+  },
+  {
+   "page": 10,
+   "region": "p9-r7#0",
+   "kind": "text",
+   "text": "the cost of recovering WDi with 100% segregation of Wc at- source. Given the marginal private benefit of recovering WDi (MPBRi), it is evident that segregation of Wc at-source will increase the recovery of WDi. A reduced quantity O'-i1' (instead of O' - i1) remains to be disposed by M. For exam- ple, in Mumbai, waste collectors recover about 60% of paper from bins. If Wc were not present in the bins, it is likely that a lot more paper could be recovered and recycled.",
+   "id": 110
+  },
+  {
+   "page": 10,
+   "region": "p9-r8#0",
+   "kind": "text",
+   "text": "Based on available data from varied sources, we make a simple calculation on the possible monetary benefits from higher recovery of dry waste when segregation of organic waste is carried out at-source. A composting plant working with approximately 17500 tons per year of mixed-waste col- lects Rs.8000 from dry waste recovery sales (Shah and Sam- baraju 1997). If the content of waste paper in the mixed waste was even 1%xiv or approximately 175 tons, it could fetch rag- pickers a total of approximately Rs.300,000 at a price of Rs.1610 per ton (Beukering 1996) if it had been recovered prior to composting.",
+   "id": 111
+  },
+  {
+   "page": 10,
+   "region": "p9-r9",
+   "kind": "section_header",
+   "text": "THE USE OF PRICE INCENTIVES FOR SEGREGATION AT-SOURCE OF ORGANIC WASTE",
+   "id": 112
+  },
+  {
+   "page": 10,
+   "region": "p9-r10#0",
+   "kind": "text",
+   "text": "It is clear that from a social standpoint, the market out- come of source-segregated composting of O-c1 (Figure 2A and Figure 5) is inadequate or sub-optimal. Unfortunately, the market mechanism does not ensure 100% source-segregated composting and maximum social welfare. Why is this so? If we look back at Figure 2A, we realize that, unlike U, H re-",
+   "id": 113
+  },
+  {
+   "page": 11,
+   "region": "p10-r0",
+   "kind": "figure",
+   "src": "data/clean/figures/1867107/p10-r0.webp",
+   "alt": "A line chart showing the relationship between marginal private benefit (MPB) and marginal cost (MC) curves, illustrating the effect of segregating organic waste at-source on the recycling of dry waste.",
+   "caption": "FIGURE 6 The effect of segregating organic waste at-source on recycling of dry waste",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Rs MPB MC MC O i i O'",
+   "id": 114
+  },
+  {
+   "page": 11,
+   "region": "p10-r2#0",
+   "kind": "text",
+   "text": "mains out of the market for source-segregated Wc. Is it not possible to induce H to segregate Wc at a price?",
+   "id": 115
+  },
+  {
+   "page": 11,
+   "region": "p10-r2#1",
+   "kind": "text",
+   "text": "One is well aware that market incentives have been playing an important and effective role in the segregation and recycling of wastes like paper, plastic and glass (Beede and Bloom 1995, Beukering et al 1996, Shah and Bhuvaneshwari 1997). Given the high marginal utility from small increases in disposable incomes, such incentives could be useful in formulating a policy for organic waste disposal in countries like",
+   "id": 116
+  },
+  {
+   "page": 11,
+   "region": "p10-r3#0",
+   "kind": "text",
+   "text": "India.",
+   "id": 117
+  },
+  {
+   "page": 11,
+   "region": "p10-r3#1",
+   "kind": "text",
+   "text": "How does a price incentive work in the segregation of waste? Assuming that there is a positive and increasing marginal private cost (MPCs), however small, in separating Wc or WDi xv, segregation will not take place when the marginal private benefit (MPB) of this action to G is zero. This is illustrated in Figure 7 with the quantum of Wc segregated at-source by H measured in the O-O' direction.",
+   "id": 118
+  },
+  {
+   "page": 11,
+   "region": "p10-r3#2",
+   "kind": "text",
+   "text": "In the case of RHQ like newspapers, a marginal private",
+   "id": 119
+  },
+  {
+   "page": 11,
+   "region": "p10-r4",
+   "kind": "figure",
+   "src": "data/clean/figures/1867107/p10-r4.webp",
+   "alt": "A diagram illustrating economic incentives for waste segregation, featuring a horizontal axis and two vertical axes labeled Rs, with lines representing marginal private benefit (MPB) and marginal private cost (MPC).",
+   "caption": "FIGURE 7 Using price incentives to induce households to segregate organic waste at-source",
+   "figure_kind": "diagram",
+   "text": "",
+   "image_text": "Rs Rs MPB' MPC MPB=0 O O'",
+   "id": 120
+  },
+  {
+   "page": 12,
+   "region": "p11-r0#0",
+   "kind": "text",
+   "text": "benefit of just about Rs.4xvi per kg, ensures that newspapers are almost never seen in garbage bins in India. In a study by Shah and Bhuvaneshwari (1997), it is interesting to note that each and every household they interviewed segregated and sold old newspapers. Beukering et al (1996) also report that 80% of 159 surveyed households in Bangalore separated recyclables like newspapers and bottles.",
+   "id": 121
+  },
+  {
+   "page": 12,
+   "region": "p11-r1#0",
+   "kind": "text",
+   "text": "For households and other small-dispersed institutions [H], let us suppose that a positive marginal benefit of y > x would then ensure 100% segregation of Wc (Figure 7). It is important to mention here that in our simple model, G undertakes to segregate Wc. In reality, it is likely that all G may not do so. However, domestic workers and/or informal sector waste collectors would take advantage of the positive marginal benefit (MPB' = y) to segregate Wc at-source or a point close to source. The total net private benefit from 100% segregation of Wc, which accrues to either G or a waste collector, is equal to the area (Oyy').",
+   "id": 122
+  },
+  {
+   "page": 12,
+   "region": "p11-r2#0",
+   "kind": "text",
+   "text": "The incentive paid to H is only one component of cost to F1 when it works with Wc segregated at-source. We must add to this the cost of collection, storage, transport and processing of segregated Wc, shown as MC1 in Figure 8. MCF1' (= MC1 + y) then gives the marginal cost of utilizing source-segregated Wc from H. We have already seen in Figure 2A, that F1 can procure O-Ou of Wc from U. The complete marginal cost curve for the composting plant F1 using Wc segregated at source is given by MCF1-MCF1'.",
+   "id": 123
+  },
+  {
+   "page": 12,
+   "region": "p11-r3#0",
+   "kind": "text",
+   "text": "With price of compost at P1, the option for F1 to procure source-segregated Wc from H is simply unviable and hence ignored in Figure 2A. Market failure to maximize social welfare, then calls for government intervention, wherein it undertakes to pay H the incentive y. With marginal cost to F1",
+   "id": 124
+  },
+  {
+   "page": 12,
+   "region": "p11-r4#0",
+   "kind": "text",
+   "text": "now equal to MC1, it will undertake to compost (O-c1) plus (Ou-c1') of Wc (Figure 8). The total transfer to H is (Ou-c1') times y. The government could charge a tax on H equal to the transfer. Apart from the transactions cost of organizing this scheme, there is no net cost to H or the government.",
+   "id": 125
+  },
+  {
+   "page": 12,
+   "region": "p11-r5#0",
+   "kind": "text",
+   "text": "For a private composting unit (like F1), Shah and Sambaraju (1997) have calculated the average cost price (collection, storage, transport and processing costs) as approximately Rs.5 per kilogram of compost and the average price of compost as Rs.6.40 per kilogram. Assuming a 5:1 conversion rate of Wc to compost, an incentive of Rs.4xvii per kilogram of Wc, works out to Rs.20 per kilogram of compostxviii, which makes it unviable for F1 to procure Wc from H. Subsidies on P1 to cover such an incentive are unlikely to be granted.",
+   "id": 126
+  },
+  {
+   "page": 12,
+   "region": "p11-r6#0",
+   "kind": "text",
+   "text": "A typical Indian household of 5 persons generates approximately 1 kilogram of compostable waste per day or 365 kilogram per year. If the incentive y is Rs.4 per kilogram of Wc, then an additional tax of Rs.1460 per year per household must be imposed. This is then \"returned\" to H as an incentive (y) for segregation of Wc.",
+   "id": 127
+  },
+  {
+   "page": 12,
+   "region": "p11-r7#0",
+   "kind": "text",
+   "text": "Even though social welfare is not maximized (with reference to Figure 5), the incentive-based approach for segregation-at-source of organic waste could significantly reduce the quantum of Wc for mixed-waste composting and dumping, which in Figure 8 is c1-Ou plus c2'-O'. This could also mean substantial financial savings to M. For example, Beukering et al (1999) report that the cost of land used as dumpsites by Mumbai municipality is priced at more than Rs.1.5 billion.",
+   "id": 128
+  },
+  {
+   "page": 12,
+   "region": "p11-r8#0",
+   "kind": "text",
+   "text": "What remains crucial then in increasing the quantum of source-segregated composting is to make Wc available to F1 at MC1. Apart from the incentive component, this will also",
+   "id": 129
+  },
+  {
+   "page": 12,
+   "region": "p11-r9",
+   "kind": "figure",
+   "src": "data/clean/figures/1867107/p11-r9.webp",
+   "alt": "A diagram showing two marginal cost curves, MC1 and MC*F1, with axes labeled Rs and O, illustrating the increase in composting by F1 when source-segregated organic waste is available.",
+   "caption": "FIGURE 8 Increase in composting by F1 when source-segregated organic waste is made available at MC1",
+   "figure_kind": "diagram",
+   "text": "",
+   "image_text": "Rs Rs MC F1 MC1 P1 O c1 Ou c1' O'",
+   "id": 130
+  },
+  {
+   "page": 13,
+   "region": "p12-r0#0",
+   "kind": "text",
+   "text": "governmental organizations and civic groups (with rag-pickers as field workers) is already becoming standard practice in many cities, collection of segregated organic waste from households could be entrusted to such organizations. Rag-pickers must be organized as cooperatives under the guidance of non-governmental organizations in the task of collection of waste (Interim Report 1998).",
+   "id": 131
+  },
+  {
+   "page": 13,
+   "region": "p12-r1",
+   "kind": "list",
+   "items": [
+    "Consolidation into larger loads at transfer stations and transport by trucks to the processing facility could minimize costs. Such facilities presently do not exist for organic waste as in the case of waste paper or plastic. The problem of storage of organic waste, which is more complex than dry waste, must also be addressed."
+   ],
+   "id": 132
+  },
+  {
+   "page": 13,
+   "region": "p12-r2",
+   "kind": "list",
+   "items": [
+    "Given the need for standardized compost, large-scale scientific and mechanized composting is recommended (Interim Report 1998). It may also be more cost-effective for disposal and treatment facilities to be consolidated at a regional or metropolitan level (like F1). When we take into account factors such the high opportunity cost of urban land, overheads for marketing and distribution of compost and benefits of professional managerial and technical services, small-scale decentralized units are at a clear disadvantage. Moreover, small-scale, neighborhood composting is being discouraged by local health officials after complaints of rodents (Einsiedel 2001), odors from garbage and other inconveniences to local residents."
+   ],
+   "id": 133
+  },
+  {
+   "page": 13,
+   "region": "p12-r3#0",
+   "kind": "text",
+   "text": "require collection, storage, transport and processing of organic waste to be carried out in the most efficient possible way so that finally the average cost to F1 is either less than or equal to present levelsxix. In the case of the old newspapers, where an efficient market for waste exists, “the margin between buying and selling price is generally low” (Beukering et al 1999). If a similar market could be developed for Wc, composting of source-segregated organic waste could increase significantly.",
+   "id": 134
+  },
+  {
+   "page": 13,
+   "region": "p12-r4",
+   "kind": "section_header",
+   "text": "PRACTICAL ISSUES AND ARGUMENTS AGAINST A TAX-INCENTIVE INSTRUMENT FOR SOURCE-SEGREGATION OF WASTE",
+   "id": 135
+  },
+  {
+   "page": 13,
+   "region": "p12-r5#0",
+   "kind": "text",
+   "text": "The theoretical analysis leaves many practical issues in implementation unanswered. However, it does show that an incentive could induce segregation of waste at-source. In situations where budget constraints facing authorities are severe, a tax, which is cost neutral for the stakeholders involved, could alleviate the problem. Moreover, the tax-incentive approach to segregation may help stakeholders achieve the widely accepted objective of source-segregated composting of organic waste more effectively than subsidies on price of compost (which would have a greater effect on mixed waste composting) or large spending on awareness programs.",
+   "id": 136
+  },
+  {
+   "page": 13,
+   "region": "p12-r6#0",
+   "kind": "text",
+   "text": "Imposing a tax on households will obviously pose a major challenge especially considering that many urban households live below the poverty line in Indian cities. However, a progressive property tax collected by the state may be used as incentives for segregation so that poor households may actually be net beneficiaries.",
+   "id": 137
+  },
+  {
+   "page": 13,
+   "region": "p12-r7#0",
+   "kind": "text",
+   "text": "The demand for source-segregated compost may also be an important limitation. Subsidized fertilizers act as a disincentive to compost use. There is a need to understand the attitude of farmers to compost and a more systematic marketing strategy to increase organic inputs in farming.",
+   "id": 138
+  },
+  {
+   "page": 13,
+   "region": "p12-r8#0",
+   "kind": "text",
+   "text": "Finally, our theoretical analysis does not examine the difficulties that could be encountered in the actual working of such a scheme like, for example, the setting of transfer stations in residential areas, ‘cheating’ by H through inclusion of non-organic waste, measuring and monitoring segregation by households, and so on, which could impose significant transactions costs. Here, until such a scheme becomes functional, data on costs and benefits remain unknown.",
+   "id": 139
+  },
+  {
+   "page": 13,
+   "region": "p12-r9#0",
+   "kind": "text",
+   "text": "Fitting in the tax-incentive approach for segregation of waste in such a system would then entail the close cooperation of both, private and public institutions. This is illustrated in Figure 9, which shows the monetary and physical (Wc) flows between the government [N], F1, H and V.",
+   "id": 140
+  },
+  {
+   "page": 13,
+   "region": "p12-r10#0",
+   "kind": "text",
+   "text": "If source-segregation of organic waste still remains impossible to initiate, it is advisable to look at the second best solution to source-segregated composting, i.e. mixed-waste composting, dumping or landfilling. This will depend on the shape and position of MSBF2, MSBD and MSBL, which is not only an economic but also a scientific-environmental issue.",
+   "id": 141
+  },
+  {
+   "page": 13,
+   "region": "p12-r11",
+   "kind": "section_header",
+   "text": "CONCLUSIONS",
+   "id": 142
+  },
+  {
+   "page": 13,
+   "region": "p12-r12#0",
+   "kind": "text",
+   "text": "USW management in less developed countries cannot ignore the importance of dealing with organic waste. Even though composting of source-segregated waste is considered the best possible option for organic waste ‘disposal’, inducing waste generators to segregate organic waste remains a difficult hurdle to overcome.",
+   "id": 143
+  },
+  {
+   "page": 13,
+   "region": "p12-r13#0",
+   "kind": "text",
+   "text": "One initiative in USW management, which is finding widespread acceptance in some developed countries, is mandatory recycling programs along with the use of market incentives, rather disincentives, through direct charges on waste generators proportionate to weight or volume of wastes generated (Reschovsky and Stone 1994, Miranda et al 1994, Beede and Bloom 1995, Devlin and Grafton 1998). By putting a price per unit of waste generated, these disincentives",
+   "id": 144
+  },
+  {
+   "page": 13,
+   "region": "p12-r14",
+   "kind": "section_header",
+   "text": "A FRAMEWORK FOR THE EFFICIENT DISPOSAL OF USW",
+   "id": 145
+  },
+  {
+   "page": 13,
+   "region": "p12-r15#0",
+   "kind": "text",
+   "text": "Studies (Beede and Bloom 1995) and experience (Mirzapur Report) seem to be leading towards a consensus on what an efficient waste management system may involve in a country like India.",
+   "id": 146
+  },
+  {
+   "page": 13,
+   "region": "p12-r16",
+   "kind": "list",
+   "items": [
+    "Collection services provided on a decentralized basis. Given that door-to-door collection of garbage by non-"
+   ],
+   "id": 147
+  },
+  {
+   "page": 14,
+   "region": "p13-r0",
+   "kind": "figure",
+   "src": "data/clean/figures/1867107/p13-r0.webp",
+   "alt": "A flow diagram illustrating the relationships and exchanges of tax, incentives, and organic waste between different stakeholders labeled H, V, F1, and N.",
+   "caption": "FIGURE 9 Flow diagram of tax, incentive and organic waste between stakeholders in an incentive-based organic waste management system",
+   "figure_kind": "diagram",
+   "text": "",
+   "image_text": "H V F1 N 1 2 3 Wc 4 Wc 1 = Tax 2 = Incentive returned to H through V 3 = Wc collected from H by V. 4 = Wc collected by V sold to F at a price (excluding incentive y).",
+   "id": 148
+  },
+  {
+   "page": 14,
+   "region": "p13-r2#0",
+   "kind": "text",
+   "text": "aim at reducing the quantum of waste. However, the cost of monitoring illegal dumping of garbage and the enforcement of penalties makes this policy useless in the Indian context (Beukering et al 1999). We instead propose considering using of a market incentive to induce households to segregate organic waste. Such incentives have been practiced extensively and successfully in the segregation of dry waste in less developed countries.",
+   "id": 149
+  },
+  {
+   "page": 14,
+   "region": "p13-r2#1",
+   "kind": "text",
+   "text": "However, when incentives are paid to households, given the current price levels of compost, market forces are not likely to lead to increase source-segregated organic waste composting. Government intervention with the assistance of non-governmental and civic groups is required so as to make such waste available to composting firms at a ‘reasonable’ cost. A tax collected by the government from households to compensate it for payment of incentives will impose no net cost, except transactions cost, on the stakeholders in the USW management system.",
+   "id": 150
+  },
+  {
+   "page": 14,
+   "region": "p13-r3#0",
+   "kind": "text",
+   "text": "As we have seen, alternative initiatives to increase source-segregated composting are short-term, ad-hoc and entirely dependent on external grants or fees collected from waste generators. If an incentive-based system for collection of organic waste cannot be implemented, it may be better to look at a second best solution to source-segregated composting.",
+   "id": 151
+  },
+  {
+   "page": 14,
+   "region": "p13-r4",
+   "kind": "section_header",
+   "text": "REFERENCES",
+   "id": 152
+  },
+  {
+   "page": 14,
+   "region": "p13-r5#0",
+   "kind": "text",
+   "text": "Beede, D.N. and D.E. Bloom (1995), “The Economics of Municipal Solid Waste,” The World Bank Research Observer, Volume 10, No. 2, pp. 113-150.",
+   "id": 153
+  },
+  {
+   "page": 14,
+   "region": "p13-r6#0",
+   "kind": "text",
+   "text": "Beukering, P. van, E. Schoon and A. Mani, (1996), The Informal Sector and Waste Paper Recovery in Bombay, CREED Working Paper Series, No.5, IIED, London and Institute for Environment Studies, Amsterdam.",
+   "id": 154
+  },
+  {
+   "page": 14,
+   "region": "p13-r7#0",
+   "kind": "text",
+   "text": "Beukering, P. van, M. Sarkar, R. Gerlagh and V. Kumar (1999), Analysing Urban Solid Waste in Developing Countries: a Perspective on Bangalore, India, CREED Working Paper Series, No. 24, IIED, London and Institute for Environment Studies, Amsterdam.",
+   "id": 155
+  },
+  {
+   "page": 14,
+   "region": "p13-r8#0",
+   "kind": "text",
+   "text": "CEE South (1995), Study on City-Wide Best Practices in Solid Waste Management in Collection, Transportation and Disposal, Centre for Environment Education, Bangalore.",
+   "id": 156
+  },
+  {
+   "page": 14,
+   "region": "p13-r9#0",
+   "kind": "text",
+   "text": "CEE South (1998), A Workshop on Safe Composting of Urban Waste and Organic Farming: Back to Nature – Background Material, Centre for Environment Education, Bangalore.",
+   "id": 157
+  },
+  {
+   "page": 14,
+   "region": "p13-r10#0",
+   "kind": "text",
+   "text": "Devlin, R.A. and R.Q. Grafton (1998), Economic Rights and Environmental Wrongs: Property Rights for the Common Good, Edward Elgar, UK.",
+   "id": 158
+  },
+  {
+   "page": 14,
+   "region": "p13-r11#0",
+   "kind": "text",
+   "text": "Eerd, M. van (1997), The Occupational Health Aspects of Waste Collection and Recycling, UWEP Working Document, No.4 – Part II, WASTE Consultants, Netherlands.",
+   "id": 159
+  },
+  {
+   "page": 14,
+   "region": "p13-r12#0",
+   "kind": "text",
+   "text": "Einsiedel, N. von (2001), Critical Considerations of Solid Waste Disposal in Asian Cities, http://www.aeetc.or/ project/watersoil/landfilldocADB.htm",
+   "id": 160
+  },
+  {
+   "page": 14,
+   "region": "p13-r13#0",
+   "kind": "text",
+   "text": "Executive Summary, http://www.greencityindia.com/ municipal_solid_waste_management.htm",
+   "id": 161
+  },
+  {
+   "page": 14,
+   "region": "p13-r14#0",
+   "kind": "text",
+   "text": "Furedy, C. (1992), “Garbage: Exploring Non-Conventional Options in Asian Cities,” Environment and Urbanization, Volume 4, No. 2.",
+   "id": 162
+  },
+  {
+   "page": 15,
+   "region": "p14-r0#0",
+   "kind": "text",
+   "text": "Gazette of India (2000), The Gazette of India, Extraordinary, 3.10.2000, New Delhi",
+   "id": 163
+  },
+  {
+   "page": 15,
+   "region": "p14-r1#0",
+   "kind": "text",
+   "text": "Gerlagh, R., P. van Beukering, M. Verma, P.P. Yadav and P. Pandey (1999), Integrated Modelling of Solid Waste in India, CREED Working Paper Series, No. 26, IIED, London and Institute for Environment Studies, Amsterdam.",
+   "id": 164
+  },
+  {
+   "page": 15,
+   "region": "p14-r2#0",
+   "kind": "text",
+   "text": "GOI (1995), Urban Solid Waste Management in India: Report of High Power Committee, Planning Commission, Government of India, Delhi.",
+   "id": 165
+  },
+  {
+   "page": 15,
+   "region": "p14-r3#0",
+   "kind": "text",
+   "text": "Henderson, C. (2000), \"Burning Desire,\" The Ecologist, Volume 30, No. 7, p. 51.",
+   "id": 166
+  },
+  {
+   "page": 15,
+   "region": "p14-r4#0",
+   "kind": "text",
+   "text": "IHS (1997), Capacity Building for Improved Infrastructure Development in Selected Municipalities in Karnataka State: Draft Report, Institute for Housing and Urban Development Studies.",
+   "id": 167
+  },
+  {
+   "page": 15,
+   "region": "p14-r5#0",
+   "kind": "text",
+   "text": "Interim Report (1998), Interim Report of the Committee Constituted by the Hon. Supreme Court of India on Solid Waste Management in Class I Cities in India, June 1998.",
+   "id": 168
+  },
+  {
+   "page": 15,
+   "region": "p14-r6#0",
+   "kind": "text",
+   "text": "Lardinos, I. and A.v.d. Klundert (1996a), Recovery of Organic Waste in Cities, in Capability Statement: Capabilities for the Support of Projects in the South on Urban Environment and Development, WASTE Consultants, Gouda, The Netherlands.",
+   "id": 169
+  },
+  {
+   "page": 15,
+   "region": "p14-r7#0",
+   "kind": "text",
+   "text": "Lardinos, I. and A.v.d. Klundert (1996b), Plastics Recycling in Developing Countries: A Booming Business?, in Capability Statement: Capabilities for the Support of Projects in the South on Urban Environment and Development, WASTE Consultants, Gouda, The Netherlands.",
+   "id": 170
+  },
+  {
+   "page": 15,
+   "region": "p14-r8#0",
+   "kind": "text",
+   "text": "Miranda, M.L., J.W. Everett, D. Blume and B.A. Roy Jr. (1994), \"Market-Based Incentives and Residential Municipal Solid Waste,\" Journal of Policy Analysis and Management, Volume 13, No. 4, pp. 681-698.",
+   "id": 171
+  },
+  {
+   "page": 15,
+   "region": "p14-r9#0",
+   "kind": "text",
+   "text": "Mirzapur Report, http://www.mirzapur.net/model%20city/solid%20waste%20management/solidwaste_management.htm",
+   "id": 172
+  },
+  {
+   "page": 15,
+   "region": "p14-r10#0",
+   "kind": "text",
+   "text": "Onibokun, A.G. (1999), Managing the Monster: Urban Waste and Governance in Africa, International Development Research Centre, Ottawa.",
+   "id": 173
+  },
+  {
+   "page": 15,
+   "region": "p14-r11#0",
+   "kind": "text",
+   "text": "Powell, J.C. and A. Craighill (2000), Waste Management, in: T. O'Riordan (Ed.) Environmental Science for Environmental Management, Prentice Hall-Pearson Education, Essex.",
+   "id": 174
+  },
+  {
+   "page": 15,
+   "region": "p14-r12#0",
+   "kind": "text",
+   "text": "Prakash, H.R. (2001), Solid Waste Management in Urban Areas and Need for Classification, Evaluation and Quality Standardization of Solid Urban Waste, in Integrated Urban Environment Improvement Project: Seminar Proceedings, organized by Development Authority, Centre for Environment Education and University of Agricultural Sciences, Bangalore.",
+   "id": 175
+  },
+  {
+   "page": 15,
+   "region": "p14-r13#0",
+   "kind": "text",
+   "text": "Prakasam, K. (2001), Waste Watch, Deccan Herald, March 9, Bangalore.",
+   "id": 176
+  },
+  {
+   "page": 15,
+   "region": "p14-r14#0",
+   "kind": "text",
+   "text": "Reschovsky, J.D. and S.E. Stone (1994), \"Market Incentives to Encourage Household Waste Recycling: Paying for What You Throw Away,\" Journal of Policy Analysis and Management, Volume 13, No. 1, pp. 120-139.",
+   "id": 177
+  },
+  {
+   "page": 15,
+   "region": "p14-r15#0",
+   "kind": "text",
+   "text": "Shah, E. and R. Bhuvaneshwari (1997), Approach, Method and Economics of Separation of Waste at Source in Bangalore, Draft Copy for WASTE Consultants, Netherlands.",
+   "id": 178
+  },
+  {
+   "page": 15,
+   "region": "p14-r16#0",
+   "kind": "text",
+   "text": "Singh, N.P. (2001), Waste-Wise Measures, Deccan Herald, February 9, Bangalore.",
+   "id": 179
+  },
+  {
+   "page": 15,
+   "region": "p14-r17#0",
+   "kind": "text",
+   "text": "Sreedharan, D. (2001), Suitable Dumpsites Hard to Find, Deccan Herald, February 2, Bangalore.",
+   "id": 180
+  },
+  {
+   "page": 15,
+   "region": "p14-r18#0",
+   "kind": "text",
+   "text": "Sunil Kumar, M. (2001), Recycling of Lead Batteries to be Regulated, Deccan Herald, September 2.",
+   "id": 181
+  },
+  {
+   "page": 15,
+   "region": "p14-r19#0",
+   "kind": "text",
+   "text": "Waite, R. (1995), Household Waste Recycling, Earthscan, London.",
+   "id": 182
+  },
+  {
+   "page": 15,
+   "region": "p14-r20#0",
+   "kind": "text",
+   "text": "i Urban or municipal solid waste is defined as including commercial and residential waste generated in a municipal or notified area in either solid or semi-solid form excluding industrial hazardous wastes but including treated biomedical wastes (Gazette of India 2000).",
+   "id": 183
+  },
+  {
+   "page": 15,
+   "region": "p14-r21#0",
+   "kind": "text",
+   "text": "ii Civic watch columns in newspapers regularly report problems of uncollected garbage.",
+   "id": 184
+  },
+  {
+   "page": 15,
+   "region": "p14-r22#0",
+   "kind": "text",
+   "text": "iii Beukering et al (1999) report that on average approximately 30% of USW remains uncollected. The GOI (1995) reports, \"in most cities nearly half of solid waste generated remains unattended.\" Moreover, USW management entails not just collection but also the issue of safe disposal.",
+   "id": 185
+  },
+  {
+   "page": 15,
+   "region": "p14-r23#0",
+   "kind": "text",
+   "text": "iv An exception is certain biomedical wastes like body parts, etc.",
+   "id": 186
+  },
+  {
+   "page": 15,
+   "region": "p14-r24#0",
+   "kind": "text",
+   "text": "v Other options for disposal of USW like power generation, pelletization and biomethanation have also been recommended in the Interim Report (1998) because no such plants have been installed or working successfully in India. We ignore these as relevant options in our paper.",
+   "id": 187
+  },
+  {
+   "page": 15,
+   "region": "p14-r25#0",
+   "kind": "text",
+   "text": "vi The article reports that an estimated 60000 MT of lead is recycled illegally ... this is done in small sheds with scanty provisions for environmental concerns.",
+   "id": 188
+  },
+  {
+   "page": 15,
+   "region": "p14-r26#0",
+   "kind": "text",
+   "text": "vii This is likely to include organic waste suitable for use as fuel (coconut shells, wood, etc.)",
+   "id": 189
+  },
+  {
+   "page": 15,
+   "region": "p14-r27#0",
+   "kind": "text",
+   "text": "viii Composting passes through three main stages: preparation, decomposition and maturation. Some large contraries may be removed at the preparation stage, \"but generally screening to remove smaller contraries such as plastic or glass is not carried out until after maturation\" (Waite 1995).",
+   "id": 190
+  },
+  {
+   "page": 15,
+   "region": "p14-r28#0",
+   "kind": "text",
+   "text": "ix Graphs are not drawn to scale.",
+   "id": 191
+  },
+  {
+   "page": 15,
+   "region": "p14-r29#0",
+   "kind": "text",
+   "text": "x A cautionary note: one unit of Wc results in much lower quantity of compost, usually about 5 times lower. When we measure the quantity on the x-axis in terms of Wc, the price of compost must also be in terms of Wc. If compost fetches a price of Rs.1 in the market, then in our graphs, P is Rs.0.2.",
+   "id": 192
+  },
+  {
+   "page": 15,
+   "region": "p14-r30#0",
+   "kind": "text",
+   "text": "xi Source-segregated price is Rs.5.50 and mixed-waste compost price Rs.1.85 per kilogram.",
+   "id": 193
+  },
+  {
+   "page": 15,
+   "region": "p14-r31#0",
+   "kind": "text",
+   "text": "xii There is a more technical question that needs to be answered here, namely, whether composted USW can be considered a substitute for chemical fertilizer. Unless the compost has a low C/N ratio it will have little nutrient value although it could serve as a soil conditioner. I thank the anonymous referee for this comment.",
+   "id": 194
+  },
+  {
+   "page": 15,
+   "region": "p14-r32#0",
+   "kind": "text",
+   "text": "xiii The MSBF2 curve with delayed segregation after composting may actually be negative for large quantities of composted waste. India could produce approximately 3 million tons of compost per annum from USW and it would be dangerous for this to be polluted with toxic elements.",
+   "id": 195
+  },
+  {
+   "page": 16,
+   "region": "p15-r0#0",
+   "kind": "text",
+   "text": "xiv The content of paper in public dustbins is about 3%",
+   "id": 196
+  },
+  {
+   "page": 16,
+   "region": "p15-r1#0",
+   "kind": "text",
+   "text": "(Beukering 1996). We assume that 66% is already recovered",
+   "id": 197
+  },
+  {
+   "page": 16,
+   "region": "p15-r2#0",
+   "kind": "text",
+   "text": "by rag-pickers leaving 1% in the dustbin and taken to the",
+   "id": 198
+  },
+  {
+   "page": 16,
+   "region": "p15-r3#0",
+   "kind": "text",
+   "text": "composting plant.",
+   "id": 199
+  },
+  {
+   "page": 16,
+   "region": "p15-r4#0",
+   "kind": "text",
+   "text": "xv This cost will include \".... the household's valuation of",
+   "id": 200
+  },
+  {
+   "page": 16,
+   "region": "p15-r5#0",
+   "kind": "text",
+   "text": "time and inconvenience of preparing the item for collection",
+   "id": 201
+  },
+  {
+   "page": 16,
+   "region": "p15-r6#0",
+   "kind": "text",
+   "text": "...\" (Reschovsky and Stone 1994).",
+   "id": 202
+  },
+  {
+   "page": 16,
+   "region": "p15-r7#0",
+   "kind": "text",
+   "text": "xvi $1 = Rs. (Indian Rupees) 45 approximately.",
+   "id": 203
+  },
+  {
+   "page": 16,
+   "region": "p15-r8#0",
+   "kind": "text",
+   "text": "xvii This is the rate at which H sells old newspapers in the",
+   "id": 204
+  },
+  {
+   "page": 16,
+   "region": "p15-r9#0",
+   "kind": "text",
+   "text": "market. It may be necessary to increase this incentive price",
+   "id": 205
+  },
+  {
+   "page": 16,
+   "region": "p15-r10#0",
+   "kind": "text",
+   "text": "for organic waste given that handling of such waste is not as",
+   "id": 206
+  },
+  {
+   "page": 16,
+   "region": "p15-r11#0",
+   "kind": "text",
+   "text": "easy as segregating dry waste.",
+   "id": 207
+  },
+  {
+   "page": 16,
+   "region": "p15-r12#0",
+   "kind": "text",
+   "text": "xviii Since y is horizontal, marginal cost is equal to average",
+   "id": 208
+  },
+  {
+   "page": 16,
+   "region": "p15-r13#0",
+   "kind": "text",
+   "text": "cost.",
+   "id": 209
+  },
+  {
+   "page": 16,
+   "region": "p15-r14#0",
+   "kind": "text",
+   "text": "xix Shah and Sambaraju (1997) report at average cost of Rs.5",
+   "id": 210
+  },
+  {
+   "page": 16,
+   "region": "p15-r15#0",
+   "kind": "text",
+   "text": "per kg. At this average cost, private firms currently undertake",
+   "id": 211
+  },
+  {
+   "page": 16,
+   "region": "p15-r16#0",
+   "kind": "text",
+   "text": "composting of source-segregated organic waste.",
+   "id": 212
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "meta": {
+  "work_id": 89786546,
+  "title": "Is the Japanese miracle coming to an end?",
+  "title_printed": "Is the Japanese miracle coming to an end?",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2022-11-02",
+  "venue": "Moneycontrol",
+  "kind": "column",
+  "standfirst": "More than concerns over the fiscal deficit numbers per se, the challenges for Japan lie in the short-term international economic environment and more importantly, the chronic, long-term structural issues that Japan confronts",
+  "source_url": "https://www.academia.edu/89786546/Is_the_Japanese_miracle_coming_to_an_end",
+  "academia": {
+   "work_id": 89786546,
+   "title": "Is the Japanese miracle coming to an end",
+   "url": "https://www.academia.edu/89786546/Is_the_Japanese_miracle_coming_to_an_end",
+   "venue": "Moneycontrol",
+   "year": 2022,
+   "abstract": "More than concerns over the fiscal deficit numbers per se, the challenges for Japan lie in the short-term international economic environment and more importantly, the chronic, long-term structural issues that Japan confronts.",
+   "attachment_id": 93531320,
+   "download_url": "https://www.academia.edu/attachments/93531320/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/93531320/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-r4",
+    "kind": "figure",
+    "text": "(Representative image: Reuters)",
+    "why": "figure_check_rights:photo"
+   },
+   {
+    "page": 1,
+    "region": "p0-r14",
+    "kind": "page_number",
+    "text": "1",
+    "why": "page_number"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#0",
+    "kind": "text",
+    "text": "2 ",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#0",
+    "kind": "text",
+    "text": "3 ",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#4",
+    "kind": "section_header",
+    "text": "Sashi Sivramkrishna studies",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#5",
+    "kind": "section_header",
+    "text": "macroeconomics",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#6",
+    "kind": "section_header",
+    "text": "from",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#7",
+    "kind": "section_header",
+    "text": "a",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#8",
+    "kind": "section_header",
+    "text": "Modern",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#9",
+    "kind": "section_header",
+    "text": "Money",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#10",
+    "kind": "section_header",
+    "text": "Theory",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#11",
+    "kind": "section_header",
+    "text": "(MMT)",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#12",
+    "kind": "text",
+    "text": "*perspective. Views are personal and do not represent the stand of this publication.*",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#13",
+    "kind": "text",
+    "text": "*SASHI SIVRAMKRISHNA is an economist, economic and environmental historian, and documentary filmmaker. Twitter: @Sashi31363.*",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-r5",
+   "kind": "section_header",
+   "text": "Highlights",
+   "id": 4
+  },
+  {
+   "page": 1,
+   "region": "p0-r6",
+   "kind": "list",
+   "items": [
+    "The yen has depreciated sharply this year against the dollar"
+   ],
+   "id": 5
+  },
+  {
+   "page": 1,
+   "region": "p0-r7",
+   "kind": "list",
+   "items": [
+    "As a result, imported inflation has gone up"
+   ],
+   "id": 6
+  },
+  {
+   "page": 1,
+   "region": "p0-r8",
+   "kind": "list",
+   "items": [
+    "The Japanese government has gone in for fiscal stimulus to protect people against the rise in the cost of living"
+   ],
+   "id": 7
+  },
+  {
+   "page": 1,
+   "region": "p0-r9",
+   "kind": "list",
+   "items": [
+    "Inflation would be kept in check through subsidies on household electricity bills and gasoline prices, enabling the BoJ to maintain its low interest rate policy"
+   ],
+   "id": 8
+  },
+  {
+   "page": 1,
+   "region": "p0-r10",
+   "kind": "list",
+   "items": [
+    "The short-term problems could be the last straw for Japan’s sclerotic economy"
+   ],
+   "id": 9
+  },
+  {
+   "page": 1,
+   "region": "p0-r11#0",
+   "kind": "text",
+   "text": "With the yen depreciating by some 30 percent this year, from 116 ¥/$ in January to 150 ¥/$ on October 21, 2022, in spite of the Bank of Japan’s (BoJ) reluctant interventions of some ¥6.35 trillion ($43 billion) in October alone, Japan faces challenging macroeconomic policy choices but, at the same time, not so dissimilar from the situation prevailing in many advanced and developing countries.",
+   "id": 10
+  },
+  {
+   "page": 1,
+   "region": "p0-r12#0",
+   "kind": "text",
+   "text": "The reasons for such a large depreciation in the yen are not surprising: the sharp increases in interest rates by the US Federal Reserve (Fed), full convertibility of the yen which makes capital flight easy and most importantly, the low interest rate policy that the BoJ continues to maintain. While the Fed’s benchmark rate is now 3.25%, the Bank of Japan’s (BoJ) key short-term rate is at negative 0.1%. The yield on a 10-year Japanese government bond is at just 0.244% (less than a quarter of a percent) while that on a US government bond of the same duration is presently at more than 4%.",
+   "id": 11
+  },
+  {
+   "page": 1,
+   "region": "p0-r13#0",
+   "kind": "text",
+   "text": "The immediate consequence of the falling yen is imported inflation. Total (headline) inflation hit a 40-year high of 3.4% while narrow (core) inflation rose to 2.4%, above the BoJ’s target of 2%. While this rise in the inflation rate might seem that Japan has finally got what it has desperately sought for a long",
+   "id": 12
+  },
+  {
+   "page": 2,
+   "region": "p1-text#1",
+   "kind": "text",
+   "text": "time – having struggled with low inflation and deflation for decades – it isn’t.  The present bout of inflation does not come from a pick-up in aggregate demand but rather from depreciation of the yen, which has pushed up the domestic price of imported fuel and commodities.",
+   "id": 14
+  },
+  {
+   "page": 2,
+   "region": "p1-text#2",
+   "kind": "text",
+   "text": "The BoJ has expressed concern that ‘moves to increase wages will not strengthen’ given the ‘the behaviour and mindset … that prices and wages will not increase easily are deeply entrenched.’  With imported inflation and no change in nominal wages, real wages are actually declining, driving down aggregate demand so that ‘prices will deviate downward from the baseline scenario.’  It is for this reason that the BoJ is steadfast on its low interest policy that may dampen demand even further and has instead chosen to let the yen slide with the hope that demand for higher wages will come from gradual tightening in labour markets.",
+   "id": 15
+  },
+  {
+   "page": 2,
+   "region": "p1-text#3",
+   "kind": "text",
+   "text": "This, however, seems unlikely.  Earlier this year, The Economist reported that unemployment in Japan is at 5%, way above official records as many people have voluntarily stayed out of the labour market.  Large-scale layoffs have also been reported across sectors ranging from electronics to construction and automobiles.  Factory output fell 1.6% in September 2022 with a 12.4% decline in auto-related production.",
+   "id": 16
+  },
+  {
+   "page": 2,
+   "region": "p1-text#4",
+   "kind": "text",
+   "text": "Rising imported inflation and falling real wages resulted in widespread dissatisfaction with Prime Minister Fumio Kishida, reflected by a sharp drop in his approval ratings.  In this context, how could Japan (and the BoJ) hope for a sustained revival in aggregate demand through real wage increases?  The only remaining option was for the Japanese government to once again resort to aggressive expansionary fiscal policy.  A fiscal package of about ¥29 trillion (approximately $200 billion or ₹17 lakh crore) was unveiled on October 28.  Prime Minister Kishida categorically stated the objective of the package: ‘overcoming rising prices and reviving the economy… to protect people’s livelihoods and businesses.’",
+   "id": 17
+  },
+  {
+   "page": 2,
+   "region": "p1-text#5",
+   "kind": "text",
+   "text": "Inflation would be kept in check through subsidies on household electricity bills and gasoline prices, enabling the BoJ to maintain its low interest rate policy.  At the same time, the fiscal package hoped to stimulate aggregate demand and induce wage increases.  While the package was seen as a positive step, some commentators argued that the stimulus was insufficient and should have included cuts in the 10% consumption tax.",
+   "id": 18
+  },
+  {
+   "page": 2,
+   "region": "p1-text#6",
+   "kind": "text",
+   "text": "As usual, alarmists have raised concerns over Japan’s public debt levels which are now in excess of 250% of GDP.  However, as witnessed in this instance too, there has been no volatile disruption in Japan’s financial markets on account of the stimulus package, contrary to the mayhem that was seen in the UK last month.  This is because unlike the Bank of England, the BoJ accommodated the announcement of the government to keep yields stable through bond purchases.  More than concerns over the fiscal deficit numbers *per se*, the challenges for Japan lie in the short-term international economic environment and more importantly, the chronic, long-term structural issues that Japan confronts.",
+   "id": 19
+  },
+  {
+   "page": 2,
+   "region": "p1-text#7",
+   "kind": "text",
+   "text": "Like many other countries, Japan must grapple with the Fed’s decisions to hike US interest rates, and the rising energy and commodity prices on account of the Ukraine-Russia war.  This will continue to exert pressure on the yen to depreciate and imported inflation too will continue in spite of the large fiscal subsidy package.  Although GDP growth has improved, it still remains below 2019 pre-pandemic levels.  The positive indicators in the short-term for Japan are growth in its exports which touched a record high of ¥8.8 trillion as well as an increase in service sector growth.  Lifting of Covid restriction for tourists and the depreciated yen may result in a further uptick in this sector.",
+   "id": 20
+  },
+  {
+   "page": 3,
+   "region": "p2-text#1",
+   "kind": "text",
+   "text": "While Japan must endure short-term pressures and uncertainties until US inflation eases and the war in Ukraine ends, it is the long list of long-term factors, each adversely reinforcing the other, that are more worrisome: stagnation in GDP growth since the 1990s, deflationary pressures from the lack of aggregate demand, low levels of consumption spending, a secular decline in Japan’s consumer confidence index, slow wage growth, declining levels of private sector investment spending, technological inertia, the rising levels of non-performing assets held by commercial banks and to top it all, Japan’s demographic changes of a declining and ageing population.",
+   "id": 22
+  },
+  {
+   "page": 3,
+   "region": "p2-text#2",
+   "kind": "text",
+   "text": "A prolonged short-term recovery will only add to Japan’s long-term woes.",
+   "id": 23
+  },
+  {
+   "page": 3,
+   "region": "p2-text#3",
+   "kind": "text",
+   "text": "Although Japan’s problems must not be conflated with those of poverty, there is an ominous feeling that the Japanese miracle maybe reaching its end.  If it weren’t for its exports, the riposte would have been more definitive.",
+   "id": 24
+  }
+ ]
+}

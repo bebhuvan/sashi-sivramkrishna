@@ -1,0 +1,780 @@
+{
+ "meta": {
+  "work_id": 1831706,
+  "title": "Consumer brand-choice and the equi-marginal principle of utility maximization: A re-conceptualization",
+  "title_printed": "CONSUMER BRAND-CHOICE AND THE EQUI-MARGINAL PRINCIPLE OF UTILITY MAXIMIZATION: A RE-CONCEPTUALIZATION",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2006",
+  "venue": "Vision: The Journal of Business Perspective",
+  "kind": "journal_article",
+  "standfirst": null,
+  "source_url": "https://www.academia.edu/1831706/Consumer_Brand_Choice_and_the_Equimarginal_Principle_of_Utility_Maximization_A_Re_Conceptualization",
+  "academia": {
+   "work_id": 1831706,
+   "title": "Consumer Brand-Choice and the Equimarginal Principle of Utility Maximization: A Re-Conceptualization",
+   "url": "https://www.academia.edu/1831706/Consumer_Brand_Choice_and_the_Equimarginal_Principle_of_Utility_Maximization_A_Re_Conceptualization",
+   "venue": "Vision: The Journal of Business Perspective, Jan 1, 2006",
+   "year": null,
+   "abstract": "Vision: The Journal of Business Perspective,  Jan 1, 2006",
+   "attachment_id": 26266666,
+   "download_url": "https://www.academia.edu/attachments/26266666/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/26266666/thumbnails/1.jpg"
+  },
+  "flags": [
+   "model marked footnotes or references as clutter; kept them"
+  ],
+  "dropped": [
+   {
+    "page": 4,
+    "region": "p3-r8",
+    "kind": "caption",
+    "text": "Figure 1: Product Choice under Equi-marginal Principle of Utility Maximization",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 4,
+    "region": "p3-r10",
+    "kind": "caption",
+    "text": "Figure 2: Intra-product Brand Choice under Alternative Rule",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 5,
+    "region": "p4-r1",
+    "kind": "caption",
+    "text": "Figure 3: Switch-loyalty for Brands",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 5,
+    "region": "p4-r3",
+    "kind": "caption",
+    "text": "Figure 4: Divide-loyalty between Brands",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 6,
+    "region": "p5-r1",
+    "kind": "caption",
+    "text": "Figure 5: Effect of an Increase in P_A on Consumer's Product Choice",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 1,
+    "region": "p0-r3#0",
+    "kind": "text",
+    "text": "Key Words : Equi-marginal principle, utility maximization, brand choice, consumer choice, demand curve",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [
+    {
+     "id": 83,
+     "kind": "section_header",
+     "text": "REFERENCES"
+    },
+    {
+     "id": 84,
+     "kind": "text",
+     "text": "Assael, H. (1998), Consumer Behaviour and Marketing Action, 6th edition, Cincinnati, International Thomson Press."
+    },
+    {
+     "id": 85,
+     "kind": "text",
+     "text": "Browning, E.K. and Zupan, M.A. (1999), Microeconomic Theory and Applications, Reading, Addison-Wesley."
+    },
+    {
+     "id": 86,
+     "kind": "text",
+     "text": "Engel, J.F., Blackwell, R.D. and Miniard, P.W. (1995), Consumer Behaviour, 8th edition, Fort Worth, The Dryden Press."
+    },
+    {
+     "id": 87,
+     "kind": "text",
+     "text": "Hawkins, D.H, Best, R.J. and Coney, K.A. (1986), Consumer Behaviour: Implications for Marketing Strategy, Plano, Business Publications, Inc."
+    },
+    {
+     "id": 88,
+     "kind": "text",
+     "text": "Keat, P.G. and Young, P.K.Y. (2000), Managerial Economics: Tools for Today's Decision Makers, New Jersey, Prentice- Hall International, Inc."
+    },
+    {
+     "id": 89,
+     "kind": "text",
+     "text": "Kotler, P. (1993), Marketing Management: Analysis, Planning,"
+    }
+   ],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-r2#0",
+   "kind": "text",
+   "text": "This article¹ questions the appropriateness of the equi-marginal principle of utility maximization in the context of brand choice. Two simple examples illustrate why this fundamental economic principle of consumer decision may be inadequate. We propose an alternative decision rule for utility maximization in the context of brand choice. This proposed decision rule helps understand a consumer's brand loyalty over repeated purchases at a given set of prices and also stickiness of brand choice to both, budget and price changes. This could have a significant bearing on demand estimation, which a priori specifies a downward sloping demand curve.",
+   "id": 2
+  },
+  {
+   "page": 1,
+   "region": "p0-r4#0",
+   "kind": "text",
+   "text": "DEMAND theory in economics postulates that a consumer maximizes utility when she allocates her budget amongst various goods (A, B, ...) so that:",
+   "id": 4
+  },
+  {
+   "page": 1,
+   "region": "p0-r5",
+   "kind": "formula",
+   "text": "MU/P_A = MU/P_B = ... (1)",
+   "id": 5
+  },
+  {
+   "page": 1,
+   "region": "p0-r6#0",
+   "kind": "text",
+   "text": "where MU, and P, are the marginal utility and price of good i respectively, i = A, B, ...",
+   "id": 6
+  },
+  {
+   "page": 1,
+   "region": "p0-r7#0",
+   "kind": "text",
+   "text": "Equation 1 is referred to as the equi-marginal principle of utility maximization and is one of the fundamental tenets of neo-classical economics. In this article we question the appropriateness of this decision-rule in the context of brand-choice. We find the equi-marginal principle inappropriate and suggest an alternative decision rule that consumers are likely to follow.",
+   "id": 7
+  },
+  {
+   "page": 1,
+   "region": "p0-r8#0",
+   "kind": "text",
+   "text": "The proposed decision-making rule for utility maximization is especially useful to understand consumer brand choice and is able to better explain:",
+   "id": 8
+  },
+  {
+   "page": 1,
+   "region": "p0-r9",
+   "kind": "list",
+   "items": [
+    "the phenomenon of consumer brand loyalty over repeated purchases at given prices."
+   ],
+   "id": 9
+  },
+  {
+   "page": 1,
+   "region": "p0-r10",
+   "kind": "list",
+   "items": [
+    "the possibility for brand choice to be sticky with"
+   ],
+   "id": 10
+  },
+  {
+   "page": 1,
+   "region": "p0-r11#0",
+   "kind": "text",
+   "text": "respect to changes in a consumer's budget or in brand prices.",
+   "id": 11
+  },
+  {
+   "page": 1,
+   "region": "p0-r12#0",
+   "kind": "text",
+   "text": "In today's world where brands have almost everywhere replaced generic commodities, understanding consumer choice for brands will not only provide a more sound basis for demand theory but is also of greater relevance to firms, marketing organizations and advertisement agencies for whom brands are of primary importance.",
+   "id": 12
+  },
+  {
+   "page": 1,
+   "region": "p0-r13",
+   "kind": "section_header",
+   "text": "ARTICULATING DEMAND",
+   "id": 13
+  },
+  {
+   "page": 1,
+   "region": "p0-r14#0",
+   "kind": "text",
+   "text": "For our analysis, we articulate demand at three levels, namely:",
+   "id": 14
+  },
+  {
+   "page": 1,
+   "region": "p0-r15",
+   "kind": "list",
+   "items": [
+    "Needs"
+   ],
+   "id": 15
+  },
+  {
+   "page": 1,
+   "region": "p0-r16",
+   "kind": "list",
+   "items": [
+    "Goods, products or product-categories²"
+   ],
+   "id": 16
+  },
+  {
+   "page": 1,
+   "region": "p0-r17",
+   "kind": "list",
+   "items": [
+    "Brands"
+   ],
+   "id": 17
+  },
+  {
+   "page": 1,
+   "region": "p0-r18#0",
+   "kind": "text",
+   "text": "Demand begins with a \"need\" which would include hunger, thirst, clothing, shelter, entertainment, fashion, personal hygiene, transportation, social status and other such physical, psychological and socio-cultural needs.",
+   "id": 18
+  },
+  {
+   "page": 2,
+   "region": "p1-r0#0",
+   "kind": "text",
+   "text": "These needs are satisfied by \"products\". For example, different foods³ satisfy hunger, different drinks satisfy thirst, different dresses satisfy the need for clothing, different vehicles satisfy the need for transportation, and so on. Of course, a product may be demanded to satisfy more than one need simultaneously. A dress could satisfy the need for clothing and fashion. An automobile could satisfy the need for transportation and display of status.",
+   "id": 19
+  },
+  {
+   "page": 2,
+   "region": "p1-r1#0",
+   "kind": "text",
+   "text": "Once a product has been identified to satisfy a need or set of needs, the consumer must choose from amongst available \"brands\" so as to maximize her utility. The brand is the final level at which a decision of purchase⁴ is made by the consumer. Put simply, a consumer purchases brands, not products.",
+   "id": 20
+  },
+  {
+   "page": 2,
+   "region": "p1-r2#0",
+   "kind": "text",
+   "text": "An example will clarify our classification. A consumer perceives a need for home entertainment. There are several products that could satisfy this need including a radio, music system, television set and so on. Suppose a consumer decides that a television set is the product that will give him/her the greatest amount of utility per rupee spent on it. She would then face a choice between brands of television sets to buy from.",
+   "id": 21
+  },
+  {
+   "page": 2,
+   "region": "p1-r3#0",
+   "kind": "text",
+   "text": "We further conceptualize products as:",
+   "id": 22
+  },
+  {
+   "page": 2,
+   "region": "p1-r4",
+   "kind": "list",
+   "items": [
+    "Intra-need and inter-need products",
+    "Intra-product and inter-product brands"
+   ],
+   "id": 23
+  },
+  {
+   "page": 2,
+   "region": "p1-r5#0",
+   "kind": "text",
+   "text": "By intra- (inter-) need goods we mean goods that satisfy the same (different) needs. Similarly, intra- (inter) product brands refer to brands that satisfy the same (different) pre-defined need or set of needs. Some examples will make our classification clear: television sets, music systems and a radio may be considered intra-need products. Going one level further, LG or Samsung television are intra-product brands. Or for instance, sandwiches and pizzas may be considered intra-need products when the product is food and the need is satisfying hunger. Intra-product brands could be Pizza Hut or Dominos, when the product is pizza. Pizzas and mineral water are inter-need products since they satisfy different needs, hunger and thirst and the products are food and drink respectively.",
+   "id": 24
+  },
+  {
+   "page": 2,
+   "region": "p1-r6",
+   "kind": "section_header",
+   "text": "THE ECONOMICS APPROACH TO CONSUMER CHOICE",
+   "id": 25
+  },
+  {
+   "page": 2,
+   "region": "p1-r7#0",
+   "kind": "text",
+   "text": "Based on the above categorization, we present our observations on the microeconomic approach to consumer choice:",
+   "id": 26
+  },
+  {
+   "page": 2,
+   "region": "p1-r8",
+   "kind": "list",
+   "items": [
+    "Microeconomics does not consider the level (needs, products or brands) at which a consumer makes a choice as important."
+   ],
+   "id": 27
+  },
+  {
+   "page": 2,
+   "region": "p1-r9",
+   "kind": "list",
+   "items": [
+    "The equi-marginal principle has been widely applied to the case of inter-need products or to inter-product brands."
+   ],
+   "id": 28
+  },
+  {
+   "page": 2,
+   "region": "p1-r10",
+   "kind": "list",
+   "items": [
+    "Consumer behaviour researchers (Walters and Bergiel, 1989) argue that demand for goods is likely to be more spontaneous than based on a calculated equi-marginal approach. If this is so, then decision-making becomes critical at the level of intra-product brand choice. In this case, the equi-marginal principle may not be the appropriate decision rule. An alternative decision rule is therefore proposed."
+   ],
+   "id": 29
+  },
+  {
+   "page": 2,
+   "region": "p1-r11#0",
+   "kind": "text",
+   "text": "The equi-marginal principle as given by Equation (1) is justified in most economics textbooks using simple illustrations. However, a closer look at these examples reveals that the nature of the choice sets is ambiguous. Take for instance, sweatshirts and pizzas (Stiglitz, 1997), champagne and perfume (Browning and Zupan, 1999) or food and medicine (Mansfield and Yohe, 2000). Is the consumer choosing between inter-need products or between inter-product brands? This question may not be interesting to an economist but are these choice sets meaningful to a consumer. For instance, what is a \"sweatshirt\" and a \"pizza\"? We may be making a decision as to how much of our clothing needs must we satisfy and how much of our hunger must be satisfied, so that we maximize overall utility. But when it comes to actually purchasing a sweatshirt and eating a pizza, we as consumers choose between brands, i.e. Brand-A sweatshirt for Rs. 100 and Brand-B pizza for Rs. 50. If these examples are rewritten as specific brands, then as per our categorization they all refer to inter-product brands. And upto this level, the equi-marginal principle does seem logical.",
+   "id": 30
+  },
+  {
+   "page": 2,
+   "region": "p1-r12#0",
+   "kind": "text",
+   "text": "Though the equi-marginal principle seems a logical rule for inter-product brand choice, consumer behaviour researchers argue that economists need to take into account the spontaneity of consumers in choosing a product (Walters and Bergiel, 1989, pp. 375-376).",
+   "id": 31
+  },
+  {
+   "page": 2,
+   "region": "p1-r13#0",
+   "kind": "text",
+   "text": "The ranking (of preferences by consumers) is much less factual than found in economics. The consumer simply says, \"We are going to buy a new floor polisher this month and next month we can see about new clothes for the kids\".",
+   "id": 32
+  },
+  {
+   "page": 2,
+   "region": "p1-r14#0",
+   "kind": "text",
+   "text": "Marginal analysis is based on an explicit comparison of products. Often in the real world, the individual does not even think in terms of comparisons. The",
+   "id": 33
+  },
+  {
+   "page": 3,
+   "region": "p2-r0#0",
+   "kind": "text",
+   "text": "TV, and TV, (i.e. two brands of televisions) and an inter-need product, pizzas (Z). The intra-product brands satisfy the same need, entertainment, whereas the inter-need products satisfy distinct needs, entertainment and hunger.",
+   "id": 34
+  },
+  {
+   "page": 3,
+   "region": "p2-r1#0",
+   "kind": "text",
+   "text": "For the present, let us assume that there is no binding budget constraint. The consumption of each product is also subject to the law of diminishing utility. Given the marginal utility per rupee for each product as in Table 1, the consumer would choose to buy a unit of TV, followed by a unit of TV, followed by a unit of Z.",
+   "id": 35
+  },
+  {
+   "page": 3,
+   "region": "p2-r2",
+   "kind": "caption",
+   "text": "Table 1: Application of Equi-marginal Principle with Intra-product Brand Choice",
+   "id": 36
+  },
+  {
+   "page": 3,
+   "region": "p2-r3",
+   "kind": "table",
+   "text": "Quantity MU_TV1/P_TV1 MU_TV2/P_TV2 MU_Z/P_Z 1 20 15 10 2 2 1 8 - - - - - - - -",
+   "id": 37
+  },
+  {
+   "page": 3,
+   "region": "p2-r4#0",
+   "kind": "text",
+   "text": "only consideration absolutely necessary to make a decision is that a consumer is able to say, \"I want that\".",
+   "id": 38
+  },
+  {
+   "page": 3,
+   "region": "p2-r5#0",
+   "kind": "text",
+   "text": "We articulate this spontaneity as: when you are hungry, you decide that you want a pizza. When you run out of soap, you need to buy it. Does this mean that consumer choice is really irrelevant? We think not. Spontaneity at the product level need not mean spontaneity at the brand level: When you want to eat a pizza it does not mean that you will not buy medicine. When you want champagne, there is no need to forget about perfume. Consumers can and often do make trade-offs at the brand level. You want soap and pizza, but could choose an expensive soap and less pizza or a cheap soap and more pizza. You buy a cheap champagne but more of your favourite perfume. It is not rare to see shoppers in a department store trying to reach a decision comparing the various discount offers, choosing amongst brands.",
+   "id": 39
+  },
+  {
+   "page": 3,
+   "region": "p2-r6#0",
+   "kind": "text",
+   "text": "However, consumer choice cannot be restricted to only inter-product brand choice. There are trade-offs not only between one product and another but also within product categories. For instance, you want soap, but which brand? You want to buy shirts, but which brand? Should I buy four of this brand or six of the other? Examples of intra-product brand choice are unfortunately not discussed per se in microeconomics. Moreover, as we will see, in the case of intra-product choice the equi-marginal principle is not the appropriate rule.",
+   "id": 40
+  },
+  {
+   "page": 3,
+   "region": "p2-r7#0",
+   "kind": "text",
+   "text": "It is also pertinent to mention that though brand choice is of greater relevance to management studies, Managerial Economics texts (Keat and Young, 2000; Samuelson and Marks, 1999; Salvatore, 1996) make no reference to the equi-marginal principle. Management texts relating to marketing and consumer behaviour (Kotler, 1993; Engel et. al., 1995; Hawkins et. al., 1986; Assael, 1998; Schiffman and Kanuk, 1991; Mowen, 1987) too make little or no reference to the equi-marginal principle. One reason for this void between an economics approach and a management approach to consumer choice is perhaps that economists overlook the importance of brands whereas managers focus on it.",
+   "id": 41
+  },
+  {
+   "page": 3,
+   "region": "p2-r8",
+   "kind": "section_header",
+   "text": "INTRA-PRODUCT BRAND CHOICE AND AN ALTERNATIVE DECISION-RULE FOR UTILITY MAXIMIZATION",
+   "id": 42
+  },
+  {
+   "page": 3,
+   "region": "p2-r9#0",
+   "kind": "text",
+   "text": "We are now ready to see why the equi-marginal principle is logical for inter-product but not for intra-product brand choice. We do so with a simple example. A consumer is faced with a choice between two intra-product brands,",
+   "id": 43
+  },
+  {
+   "page": 3,
+   "region": "p2-r10#0",
+   "kind": "text",
+   "text": "Is this the likely outcome in a real-world situation? Quite possibly not, for what is missed by the equi-marginal principle in the case of \"intra-product\" brand choice is that with the purchase of TV, the need for the first unit of TV, no longer exists. The consumer, once she buys TV, considers the marginal utility per rupee from second unit of TV, the second unit of TV, and the first unit of Z for her next spending decision. We reiterate that the consumer will consider buying the first unit of Z after the purchase of TV, since this is an inter-need product; purchasing the first unit of TV, does not satisfy hunger.",
+   "id": 44
+  },
+  {
+   "page": 3,
+   "region": "p2-r11#0",
+   "kind": "text",
+   "text": "Consider a second example specifically related to intra-product brand choice. In Table 2 we give a consumer's marginal utility derived per rupee from two brands of shirts, A (premium-brand) and B (unbranded), with prices P_A and P_B as Rs. 100 and Rs. 50 respectively.",
+   "id": 45
+  },
+  {
+   "page": 3,
+   "region": "p2-r12#0",
+   "kind": "text",
+   "text": "Given a budget constraint (I) of Rs. 400, for utility maximization based on Equation (1), the consumer",
+   "id": 46
+  },
+  {
+   "page": 3,
+   "region": "p2-r13",
+   "kind": "caption",
+   "text": "Table 2: Marginal Utility per Rupee from Brand-A and Brand-B",
+   "id": 47
+  },
+  {
+   "page": 3,
+   "region": "p2-r14",
+   "kind": "table",
+   "text": "Quantity MU_A/P_A MU_B/P_B 1 5 4 2 4 3 3 3 2 4 2 1 5 1 0",
+   "id": 48
+  },
+  {
+   "page": 4,
+   "region": "p3-r0#0",
+   "kind": "text",
+   "text": "would buy three of A and two of B. This principle for utility maximization would be relevant if A and B were inter-need products like shirts and pizzas satisfying different needs like clothing and food respectively. However, where A and B are intra-product brands, that is they satisfy the same need of clothing, the consumer, once she has chosen A as her first item for consumption, will not compare the second unit of A and first unit of B when she must decide whether to buy an additional A or B. With her purchase of the first A, the consumer has already partially satisfied her need for clothing. To decide which shirt to buy next (after the first unit of A), she will consider the marginal utility from a second shirt, i.e. a second A and a second B.7",
+   "id": 49
+  },
+  {
+   "page": 4,
+   "region": "p3-r1#0",
+   "kind": "text",
+   "text": "We use these simple examples to propose a decision rule for intra-good product choice:",
+   "id": 50
+  },
+  {
+   "page": 4,
+   "region": "p3-r2",
+   "kind": "formula",
+   "text": "Maximize [(MU/P), (MU/P), ...] (2) A,B,...",
+   "id": 51
+  },
+  {
+   "page": 4,
+   "region": "p3-r3#0",
+   "kind": "text",
+   "text": "for each quantity, Q = 1,2,3, .... and P Q + P Q + ... = I",
+   "id": 52
+  },
+  {
+   "page": 4,
+   "region": "p3-r4#0",
+   "kind": "text",
+   "text": "According to Equation 2, the consumer would choose to buy four premium-brand shirts (A) only, rather than three of A and two of B as with Equation 1.",
+   "id": 53
+  },
+  {
+   "page": 4,
+   "region": "p3-r5",
+   "kind": "section_header",
+   "text": "ILLUSTRATING THE DECISION RULE GRAPHICALLY",
+   "id": 54
+  },
+  {
+   "page": 4,
+   "region": "p3-r6#0",
+   "kind": "text",
+   "text": "In Figure 1,8 utility maximization with Equation 1 implies that the consumer must be along a horizontal line, say Y-Y, along which marginal utility derived per rupee from consumption of A and B are equal and budget is exhausted. With reference to our second example above, the consumer exhausts her budget of Rs. 400 with three units of A and two units of B. Suppose her budget is increased to Rs. 550, then following Equation 1, the consumer moves down to line Y'-Y', consuming four units of A and three units of B to maximize utility.",
+   "id": 55
+  },
+  {
+   "page": 4,
+   "region": "p3-r7",
+   "kind": "figure",
+   "src": "data/clean/figures/1831706/p3-r7.webp",
+   "alt": "A diagram illustrating the equi-marginal principle of utility maximization with two downward-sloping curves labeled MUA/PA and MUB/PB plotted against quantity Q.",
+   "caption": "Figure 1: Product Choice under Equi-marginal Principle of Utility Maximization",
+   "figure_kind": "diagram",
+   "text": "",
+   "image_text": "MU/P Y Y Y' Y' MU/P MU/P 2 3 4 Q",
+   "id": 56
+  },
+  {
+   "page": 4,
+   "region": "p3-r9",
+   "kind": "figure",
+   "src": "data/clean/figures/1831706/p3-r9.webp",
+   "alt": "A line chart showing two downward-sloping curves labeled MUA/PA and MUB/PB, with vertical dashed lines at points X and X' on the horizontal axis.",
+   "caption": "Figure 2: Intra-product Brand Choice under Alternative Rule",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "MU/P X X' MU/P MU/P X X' Q",
+   "id": 57
+  },
+  {
+   "page": 5,
+   "region": "p4-r0",
+   "kind": "figure",
+   "src": "data/clean/figures/1831706/p4-r0.webp",
+   "alt": "A diagram showing two intersecting downward-sloping lines labeled MUA/PA and MUB/PB, with an equilibrium point labeled e.",
+   "caption": "Figure 3: Switch-loyalty for Brands",
+   "figure_kind": "diagram",
+   "text": "",
+   "image_text": "MU/P MU/P MU/P Q",
+   "id": 58
+  },
+  {
+   "page": 5,
+   "region": "p4-r2",
+   "kind": "figure",
+   "src": "data/clean/figures/1831706/p4-r2.webp",
+   "alt": "A diagram showing two intersecting curves labeled MU/Pi and MUB/PB, with intersection points marked as d and d', representing a concept of divide-loyalty between brands.",
+   "caption": "Figure 4: Divide-loyalty between Brands",
+   "figure_kind": "diagram",
+   "text": "",
+   "image_text": "MU/P MU/P MU/P MU/P",
+   "id": 59
+  },
+  {
+   "page": 5,
+   "region": "p4-r4#0",
+   "kind": "text",
+   "text": "The above decision rule, we have argued, is relevant when A and B are inter-need products, satisfying different needs. When A and B are intra-product brands satisfying the same need the consumer's choice will be based on Equation 2. In this case, instead of utility maximizing combinations of A and B being along a horizontal line, the consumer's frame of reference would be a vertical line, say X-X in Figure 2. For each quantity of the good, she will choose the brand that gives her greater marginal utility per rupee, brand-A in this case. This process will be repeated till her budget is exhausted.",
+   "id": 60
+  },
+  {
+   "page": 5,
+   "region": "p4-r5#0",
+   "kind": "text",
+   "text": "from A to B at point e. Variety seeking or divided-loyalty between brands A and B is illustrated in Figure 4 wherein the consumer prefers brand-B until point d, changing to A between d and d', and thereafter reverting to brand-B.",
+   "id": 61
+  },
+  {
+   "page": 5,
+   "region": "p4-r6#0",
+   "kind": "text",
+   "text": "The proposed decision rule for intra-product brand choice allows for greater stickiness of demand for a brand to changes in budget and prices. Returning to Figure 1, following Equation 1, an increase in budget would lead the consumer to move down, say from Y-Y to Y'-Y' consuming more of both, A and B. However, if the consumer were to follow Equation 2, a budget increase will mean moving out along the x-axis from line X-X to X'-X' in Figure 2. In this case the increase in budget does not translate into an increase in demand for both, A and B; rather her increase in budget is translated to a higher demand for brand-A only.",
+   "id": 62
+  },
+  {
+   "page": 5,
+   "region": "p4-r7#0",
+   "kind": "text",
+   "text": "The decision rule based on Equation 2 is useful to understand concepts such as undivided brand loyalty, switch-loyalty and divided-loyalty (Mowen and Minor, 1998). Figure 1 and 2 illustrate undivided loyalty for brand-A. Figure 3 illustrates a switch in brand loyalty",
+   "id": 63
+  },
+  {
+   "page": 6,
+   "region": "p5-r0",
+   "kind": "figure",
+   "src": "data/clean/figures/1831706/p5-r0.webp",
+   "alt": "A line chart showing the effect of an increase in the price of product A on a consumer's product choice, with three downward-sloping lines representing marginal utility per price ratios.",
+   "caption": "Figure 5: Effect of an Increase in P_A on Consumer's Product Choice",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "MU/P_i MU_A/P_A MU_A/P_A' MU_B/P_B X Q",
+   "id": 64
+  },
+  {
+   "page": 6,
+   "region": "p5-r2#0",
+   "kind": "text",
+   "text": "The effect of a change in price of A or B on demand is not easy to illustrate with the MU/P_i curves since there is both, a substitution effect and a real budget effect of a price change. However, it is clear from Figure 5 that an increase in price of P_A to P_A' will mean an inward shift of MU_A/P_A to MU_A/P_A'. What we can then say is that for any given quantity of B, the demand for A must be relatively lower with MU_A/P_A' than with MU_A/P_A. In other words, Q_A/Q_B decreases with an increase in P_A, for any utility maximizing combination of A and B. If the consumer were to base her decisions on Equation (2), this need not be so and the consumer would continue her complete preference for brand-A; in Figure 5 the shift in MU_A/P_A does not affect the consumer's brand choice for A.",
+   "id": 65
+  },
+  {
+   "page": 6,
+   "region": "p5-r3#0",
+   "kind": "text",
+   "text": "Several other possible reactions to budget and price changes are possible depending on the shape and position of the MU/P_i curves and the quantum of budget and price changes. What our alternative decision rule for intra-product brand choice does show is the possibility for greater brand loyalty than may be expected from an application of the equi-marginal principle of utility maximization.",
+   "id": 66
+  },
+  {
+   "page": 6,
+   "region": "p5-r4",
+   "kind": "section_header",
+   "text": "CONCLUSION",
+   "id": 67
+  },
+  {
+   "page": 6,
+   "region": "p5-r5#0",
+   "kind": "text",
+   "text": "The neoclassical decision rule for utility maximization remains relevant to inter-need product choice. However, in today's world, intra-product brand choice satisfying a unique need or choosing between competing brands is important to firms and marketers who need to",
+   "id": 68
+  },
+  {
+   "page": 6,
+   "region": "p5-r6#0",
+   "kind": "text",
+   "text": "comprehend consumer behaviour. By introducing a more realistic utility maximization decision rule for intra-product brand choice, we are able to understand the possibility of consumers' brand loyalty as well as stickiness of brand choice to both budget and price changes. This could have a significant bearing on demand estimation, which a priori considers a downward sloping demand curve as model specification.",
+   "id": 69
+  },
+  {
+   "page": 6,
+   "region": "p5-r7",
+   "kind": "section_header",
+   "text": "END NOTES",
+   "id": 70
+  },
+  {
+   "page": 6,
+   "region": "p5-r8",
+   "kind": "list",
+   "items": [
+    "1. I wish to thank the referee for invaluable comments made on the first draft of this paper.",
+    "2. From here on we use the term product only.",
+    "3. Pizzas, burgers, dosas are possible foods or products to satisfy hunger; water, orange juice, colas are different drinks or products to satisfy thirst; a scooter, car, SUV are the different products to satisfy the need for transportation, etc.",
+    "4. The consumer does choose between products, but the actual purchase-decision is made between brands.",
+    "5. In our examples and graphical presentations, we ignore problems associated in dealing with discrete quantities.",
+    "6. The marginal utility from the second unit of TV_1 and TV_2 could be zero, but this will not change our decision to buy TV_1, TV_2, and then Z if we were basing our decision on the equi-marginal principle.",
+    "7. Consider a situation where Brand B offers the customer benefits that Brand A does not. In such a case the consumer may exhibit variety seeking behaviour and want to consume greater number of brands rather than more of the same brand. Therefore, he may evaluate the first unit of B with the second unit of A; and we are back to the equi-marginal principle."
+   ],
+   "id": 71
+  },
+  {
+   "page": 7,
+   "region": "p6-r0#0",
+   "kind": "text",
+   "text": "Implementation and Control, 7th edition, New Delhi, Prentice Hall of India Private Limited.",
+   "id": 72
+  },
+  {
+   "page": 7,
+   "region": "p6-r1#0",
+   "kind": "text",
+   "text": "Mansfield, E. and Yohe, G. (2000), Microeconomics: Theory and Applications, 10th edition, New York, W.W. Norton and Company, Inc.",
+   "id": 73
+  },
+  {
+   "page": 7,
+   "region": "p6-r2#0",
+   "kind": "text",
+   "text": "Mowen, J.C and Minor, M. (1998), Consumer Behaviour, 5th edition, New Jersey: Prentice-Hall International, Inc.",
+   "id": 74
+  },
+  {
+   "page": 7,
+   "region": "p6-r3#0",
+   "kind": "text",
+   "text": "Mowen, J.C. (1987), Consumer Behaviour, New York, Macmillan Publishing Company.",
+   "id": 75
+  },
+  {
+   "page": 7,
+   "region": "p6-r4#0",
+   "kind": "text",
+   "text": "Salvatore, D. (1996), Managerial Economics in a Global Economy, 3rd edition, Boston, Irwin McGraw-Hill.",
+   "id": 76
+  },
+  {
+   "page": 7,
+   "region": "p6-r5#0",
+   "kind": "text",
+   "text": "Samuelson, W.F. and Marks, S.G. (1999), Managerial Economics, 3rd edition, Fort Worth, The Dryden Press.",
+   "id": 77
+  },
+  {
+   "page": 7,
+   "region": "p6-r6#0",
+   "kind": "text",
+   "text": "Schiffman, L.G. and Kanuk, L.L. (1991), Consumer Behaviour, 4th edition, New Jersey, Prentice-Hall International, Inc.",
+   "id": 78
+  },
+  {
+   "page": 7,
+   "region": "p6-r7#0",
+   "kind": "text",
+   "text": "Stiglitz, J.E. (1997), Economics, 2nd edition, New York, W.W. Norton and Company, Inc.",
+   "id": 79
+  },
+  {
+   "page": 7,
+   "region": "p6-r8#0",
+   "kind": "text",
+   "text": "Walters, C.G. and Bergiel, B.J. (1989), Consumer Choice: A Decision-making Approach, Cincinnati, South-Western Publishing Co.",
+   "id": 80
+  },
+  {
+   "page": 7,
+   "region": "p6-r9#0",
+   "kind": "text",
+   "text": "However, it can be argued that this is really a case of inter- need products, rather than intra-product brands. This is because the brands are not satisfying the same needs.",
+   "id": 81
+  },
+  {
+   "page": 7,
+   "region": "p6-r10",
+   "kind": "list",
+   "items": [
+    "8. Graphs are not drawn to scale. Also, in general, MU/P, curves need not be linear."
+   ],
+   "id": 82
+  },
+  {
+   "page": 7,
+   "region": "p6-r11",
+   "kind": "section_header",
+   "text": "REFERENCES",
+   "id": 83
+  },
+  {
+   "page": 7,
+   "region": "p6-r12#0",
+   "kind": "text",
+   "text": "Assael, H. (1998), Consumer Behaviour and Marketing Action, 6th edition, Cincinnati, International Thomson Press.",
+   "id": 84
+  },
+  {
+   "page": 7,
+   "region": "p6-r13#0",
+   "kind": "text",
+   "text": "Browning, E.K. and Zupan, M.A. (1999), Microeconomic Theory and Applications, Reading, Addison-Wesley.",
+   "id": 85
+  },
+  {
+   "page": 7,
+   "region": "p6-r14#0",
+   "kind": "text",
+   "text": "Engel, J.F., Blackwell, R.D. and Miniard, P.W. (1995), Consumer Behaviour, 8th edition, Fort Worth, The Dryden Press.",
+   "id": 86
+  },
+  {
+   "page": 7,
+   "region": "p6-r15#0",
+   "kind": "text",
+   "text": "Hawkins, D.H, Best, R.J. and Coney, K.A. (1986), Consumer Behaviour: Implications for Marketing Strategy, Plano, Business Publications, Inc.",
+   "id": 87
+  },
+  {
+   "page": 7,
+   "region": "p6-r16#0",
+   "kind": "text",
+   "text": "Keat, P.G. and Young, P.K.Y. (2000), Managerial Economics: Tools for Today's Decision Makers, New Jersey, Prentice- Hall International, Inc.",
+   "id": 88
+  },
+  {
+   "page": 7,
+   "region": "p6-r17#0",
+   "kind": "text",
+   "text": "Kotler, P. (1993), Marketing Management: Analysis, Planning,",
+   "id": 89
+  }
+ ]
+}

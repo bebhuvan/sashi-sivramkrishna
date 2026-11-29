@@ -1,0 +1,662 @@
+{
+ "meta": {
+  "work_id": 40843189,
+  "title": "Telegraph road",
+  "title_printed": "Telegraph Road",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2019-10-13",
+  "venue": "Times of India",
+  "kind": "column",
+  "standfirst": null,
+  "source_url": "https://www.academia.edu/40843189/Telegraph_Road",
+  "academia": {
+   "work_id": 40843189,
+   "title": "Telegraph Road",
+   "url": "https://www.academia.edu/40843189/Telegraph_Road",
+   "venue": "Times of India",
+   "year": 2019,
+   "abstract": "Times of India,  2019Article published in the Times of India on William O'Shaughnessy",
+   "attachment_id": 61128617,
+   "download_url": "https://www.academia.edu/attachments/61128617/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/61128617/thumbnails/1.jpg"
+  },
+  "flags": [
+   "author not found in the document: Sashi Sivramkrishna"
+  ],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-r0",
+    "kind": "page_header",
+    "text": "11/5/2019",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r1",
+    "kind": "page_header",
+    "text": "Telegraph Road | Bengaluru News - Times of India",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r2",
+    "kind": "page_header",
+    "text": "English",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r3",
+    "kind": "page_header",
+    "text": "| Epaper (http://epaperbeta.timesoﬁndia.com/) | GadgetsNow",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r4",
+    "kind": "page_header",
+    "text": "(https://www.gadgetsnow.com/)",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r5",
+    "kind": "page_header",
+    "text": "Get Exclusive Offers & Deals at Great Indian Festival …",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r6",
+    "kind": "page_header",
+    "text": "SIGN IN",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r7",
+    "kind": "page_number",
+    "text": "14",
+    "why": "page_number"
+   },
+   {
+    "page": 1,
+    "region": "p0-r8",
+    "kind": "page_header",
+    "text": "CITY",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r9",
+    "kind": "page_header",
+    "text": "(https://timesoﬁndia.indiatimes.com/)",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r10",
+    "kind": "page_header",
+    "text": "City (https://timesoﬁndia.indiatimes.com/city)",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r11",
+    "kind": "page_header",
+    "text": "Bengaluru (https://timesoﬁndia.indiatimes.com/city/bangalore)",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r12",
+    "kind": "page_header",
+    "text": "Mumbai (https://timesoﬁndia.indiatimes.com/city/mumbai)",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r13",
+    "kind": "page_header",
+    "text": "Delhi (h",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r14",
+    "kind": "page_header",
+    "text": "Civic Issues (https://timesoﬁndia.indiatimes.com/city/bangalore?cfmid=14000000)",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r15",
+    "kind": "page_header",
+    "text": "Crime (https://timesoﬁndia.indiatimes.com/city/bangalore?cfmid=2000000)",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r16",
+    "kind": "page_header",
+    "text": "Politics (https://tim",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r17",
+    "kind": "page_header",
+    "text": "NEWS (HTTPS://TIMESOFINDIA.INDIATIMES.COM/)",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r18",
+    "kind": "page_header",
+    "text": "/",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r19",
+    "kind": "page_header",
+    "text": "CITY NEWS (HTTPS://TIMESOFINDIA.INDIATIMES.COM/CITY)",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r20",
+    "kind": "page_header",
+    "text": "/",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r21",
+    "kind": "page_header",
+    "text": "BENGALURU NEWS (HTTPS://TIMESOFINDIA.INDIATIMES.COM/CITY/BANGALORE)",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r22",
+    "kind": "page_header",
+    "text": "/",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r23",
+    "kind": "page_header",
+    "text": "TELEGRAPH ROAD",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r46",
+    "kind": "page_footer",
+    "text": "(https://timesoﬁndia.indiatimes.com/city/bengaluru/telegraph-road/articleshow/71557982.cms)",
+    "why": "page_footer"
+   },
+   {
+    "page": 1,
+    "region": "p0-r47",
+    "kind": "page_footer",
+    "text": "(https://timesoﬁndia.indiatimes.com/city/bengaluru/i-t-raids-expose-chinks-in-neet-process/articleshow/71562691.cms)",
+    "why": "page_footer"
+   },
+   {
+    "page": 1,
+    "region": "p0-r48",
+    "kind": "page_footer",
+    "text": "(https://timesoﬁndia.indiatimes.com/city/bengaluru/hd-kumaraswamys-budget-okayed-without-modiﬁcations/articleshow/71562654.cms)",
+    "why": "page_footer"
+   },
+   {
+    "page": 1,
+    "region": "p0-r49",
+    "kind": "page_footer",
+    "text": "(https://timesoﬁndia.indiatimes.com/city seat-scam-soars-to-rs-300-crore-ed-ma probe/articleshow/71562637.cms)",
+    "why": "page_footer"
+   },
+   {
+    "page": 1,
+    "region": "p0-r50",
+    "kind": "page_footer",
+    "text": "https://timesofindia.indiatimes.com/city/bengaluru/telegraph-road/articleshow/71557982.cms",
+    "why": "page_footer"
+   },
+   {
+    "page": 1,
+    "region": "p0-r51",
+    "kind": "page_number",
+    "text": "1/18",
+    "why": "page_number"
+   },
+   {
+    "page": 2,
+    "region": "p1-r0",
+    "kind": "page_header",
+    "text": "11/5/2019",
+    "why": "page_header"
+   },
+   {
+    "page": 2,
+    "region": "p1-r1",
+    "kind": "page_header",
+    "text": "Telegraph Road | Bengaluru News - Times of India",
+    "why": "page_header"
+   },
+   {
+    "page": 2,
+    "region": "p1-r12",
+    "kind": "page_footer",
+    "text": "https://timesofindia.indiatimes.com/city/bengaluru/telegraph-road/articleshow/71557982.cms",
+    "why": "page_footer"
+   },
+   {
+    "page": 2,
+    "region": "p1-r13",
+    "kind": "page_number",
+    "text": "2/18",
+    "why": "page_number"
+   },
+   {
+    "page": 3,
+    "region": "p2-r0",
+    "kind": "page_header",
+    "text": "11/5/2019",
+    "why": "page_header"
+   },
+   {
+    "page": 3,
+    "region": "p2-r1",
+    "kind": "page_header",
+    "text": "Telegraph Road | Bengaluru News - Times of India",
+    "why": "page_header"
+   },
+   {
+    "page": 3,
+    "region": "p2-r22",
+    "kind": "page_footer",
+    "text": "(https://timesoﬁndia.indiatimes.com/city/bengaluru/telegraph- road/articleshow/71557982.cms) (https://timesoﬁndia.indiatimes.com/city/bengaluru/i- t-raids-expose-chinks-in-neet- process/articleshow/71562691.cms) (https://timesoﬁndia.indiatimes.com/city/bengaluru/hd- kumaraswamys-budget-okayed-without- modiﬁcations/articleshow/71562654.cms) (https://timesoﬁndia.indiatimes.com/city seat-scam-soars-to-rs-300-crore-ed-ma probe/articleshow/71562637.cms)",
+    "why": "page_footer"
+   },
+   {
+    "page": 3,
+    "region": "p2-r23",
+    "kind": "page_footer",
+    "text": "https://timesofindia.indiatimes.com/city/bengaluru/telegraph-road/articleshow/71557982.cms",
+    "why": "page_footer"
+   },
+   {
+    "page": 3,
+    "region": "p2-r24",
+    "kind": "page_number",
+    "text": "3/18",
+    "why": "page_number"
+   },
+   {
+    "page": 1,
+    "region": "p0-r24#0",
+    "kind": "text",
+    "text": "TOP SEARCHES:",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r25#0",
+    "kind": "text",
+    "text": "Election results (https://timesoﬁndia.indiatimes.com/elections/results)",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r26#0",
+    "kind": "text",
+    "text": "Exit Polls (https://timesoﬁndia.indiatimes.com/elections/exit-polls)",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r27#0",
+    "kind": "text",
+    "text": "Karnataka e",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r30#0",
+    "kind": "text",
+    "text": "(/articleshowprint/71557982.cms)",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r32#0",
+    "kind": "text",
+    "text": "Read More",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r34#0",
+    "kind": "text",
+    "text": "nondescript street (https://timesoﬁndia.indiatimes.com/topic/street) in Bengaluru’s Richmond Town; O’Shaughnessy Road",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r35#0",
+    "kind": "text",
+    "text": "(https://timesoﬁndia.indiatimes.com/topic/OShaughnessy-Road). In a world that has succumbed to the telecommunications",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r37#0",
+    "kind": "text",
+    "text": "means of modern communications – the electric telegraph (https://timesoﬁndia.indiatimes.com/topic/telegraph) – in India, 180",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-r2#0",
+    "kind": "text",
+    "text": "Ad",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-r3#0",
+    "kind": "text",
+    "text": "Shahnaz Husain O¨cial",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-r4#0",
+    "kind": "text",
+    "text": "Shahenna Plus Hair Cleanser Normal...",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-r5#0",
+    "kind": "text",
+    "text": "VISIT SITE",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-r17#0",
+    "kind": "text",
+    "text": "singing out their telegraph code (https://timesoﬁndia.indiatimes.com/topic/telegraph-code) All the way down the Telegraph",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-r19",
+    "kind": "section_header",
+    "text": "TOP DEALS",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-r20",
+    "kind": "table",
+    "text": "Samsung Galaxy Note 10 (Aura Glow, 8GB… ฀69999.00 ฀75,000 (7% Oﬀ) BUY (https://timesoﬁndia indiatimes com/aﬃliate amazon cms? Vivo S1 (Blue, 6GB RAM, 128GB Storag… ฀18990.00 ฀22,990 (18% Oﬀ) BUY (https://timesoﬁndia indiatimes com/aﬃliate amazon cms? BPL 564 L Frost Free Side-by-Side… ฀38999.00 ฀65,",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-r21#0",
+    "kind": "text",
+    "text": "(https://www.timesprime.com/membership/swiggy-super/? utm_source=toiWebarticle&utm_medium=TT10&utm_campaign=NevS)",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-r31",
+   "kind": "caption",
+   "text": "TRANSMISSION LOSSES: Whoever painted this road sign certainly had not heard of the name O’Shaughnessy before –...",
+   "id": 7
+  },
+  {
+   "page": 1,
+   "region": "p0-r33#0",
+   "kind": "text",
+   "text": "BENGALURU: Few of us would care to know the name, let alone make an eﬀort in trying to spell or pronounce it, of a rather",
+   "id": 9
+  },
+  {
+   "page": 1,
+   "region": "p0-r36#0",
+   "kind": "text",
+   "text": "revolution, drowning in information, it is paradoxical that we may be completely unaware of the person who set up the ﬁrst",
+   "id": 12
+  },
+  {
+   "page": 1,
+   "region": "p0-r38#0",
+   "kind": "text",
+   "text": "years ago.",
+   "id": 14
+  },
+  {
+   "page": 1,
+   "region": "p0-r39#0",
+   "kind": "text",
+   "text": "By the Charter Act of 1833, the East India Company’s trading powers were revoked and it was given sole responsibility of",
+   "id": 15
+  },
+  {
+   "page": 1,
+   "region": "p0-r40#0",
+   "kind": "text",
+   "text": "government. The transition of the Company from merchant to merchant-ruler by the acquisition of diwani in 1765 and ﬁnally, to",
+   "id": 16
+  },
+  {
+   "page": 1,
+   "region": "p0-r41#0",
+   "kind": "text",
+   "text": "ruler in 1833 was complete. While its territorial expansion across India would continue, its dominance over trade and commerce",
+   "id": 17
+  },
+  {
+   "page": 1,
+   "region": "p0-r42#0",
+   "kind": "text",
+   "text": "ceased. It was at this critical juncture in the Company’s history that a young medical doctor of just about 24 years of age arrived",
+   "id": 18
+  },
+  {
+   "page": 1,
+   "region": "p0-r43#0",
+   "kind": "text",
+   "text": "in India, William O’ Shaughnessy. He was one amongst many who migrated from Ireland to India at that time in search of work",
+   "id": 19
+  },
+  {
+   "page": 1,
+   "region": "p0-r44#0",
+   "kind": "text",
+   "text": "with the Company. After a brief stint with the army, he became Professor of Chemistry at the Medical College in Calcutta (now",
+   "id": 20
+  },
+  {
+   "page": 1,
+   "region": "p0-r45#0",
+   "kind": "text",
+   "text": "Kolkata).",
+   "id": 21
+  },
+  {
+   "page": 2,
+   "region": "p1-r6#0",
+   "kind": "text",
+   "text": "Like many of his contemporaries, O’Shaughnessy’s interests were not restricted to his academic qualiﬁcations. Electricity was a subject that fascinated him and there is evidence of this in an interesting set of correspondences published in the Philosophical Magazine and Journal (Volume XXIII, July-December 1843) pertaining to the analysis of and solution to lightning strikes. In 1838, severe lightning strikes during a storm damaged the Government House in Calcutta at several places including the ceiling, walls and glass panes. O’Shaughnessy when called upon to inspect the damages by the Civil Architect actually expressed surprise at the minimal damage that the lightning strike had on the building. While he agreed that the iron at the point of the spear attached to the ﬁgure of Britannia on the top of the dome attracted the lightning, he believed that more lightning-conductors had to be installed on the building at closer distances to render the building safe from future strikes. His report was acknowledged by the Governor-General, Lord Auckland.",
+   "id": 26
+  },
+  {
+   "page": 2,
+   "region": "p1-r7#0",
+   "kind": "text",
+   "text": "It was 1839, however, that O’Shaughnessy, inspired by attempts being carried out in England, Europe and America, would carry out the ﬁrst experiment in India to establish, “at a cheap rate, telegraphical communications, acting through electrical agencies, certain and infallible in their indications, perceptible alike by night and day, in all varieties of weather and season, and, lastly, so swift in their nature, that the greatest distances concerned bear scarcely any proportion to the inconceivably brief period in which the signal can be conveyed.”",
+   "id": 27
+  },
+  {
+   "page": 2,
+   "region": "p1-r8#0",
+   "kind": "text",
+   "text": "The experiment to test a viable telegraph system in India was conducted by O’Shaughnessy in Calcutta’s Botanical Gardens in May of that year. After a thorough examination of the current technologies available at the time – from “telegraphs of common electricity” to those by “chemical decomposition” and “volta-magnetic deﬂection” – O’Shaughnessy studied in great depth their limitations which ranged from their inappropriateness to local weather conditions, insulations, eﬃcacy over long distances, delicateness, sensitivity to external disturbances and cost eﬀectiveness. Finally he set up his own experiment, covering a distance of 21 miles of iron wire installed on 15-foott-high bamboo poles. Several pulsating devices were tried out and the shocks at the end of the lines were tested for their strength and accuracy. At the end of his considerable experiment, O’Shaughnessy was convinced that the telegraph would soon result in the “annihilation of time and space in the accomplishment of correspondence”.",
+   "id": 28
+  },
+  {
+   "page": 2,
+   "region": "p1-r9#0",
+   "kind": "text",
+   "text": "The details of his experiment were published in the Journal of the Asiatic Society of Bengal and are impressive, but what followed on the very next page of the same journal is even crazier. It was an entitled “Extracts from a Memoir on the Preparations of the Indian Hemp, or Gunjah, (Cannabis Indica), their eﬀects on the Animal system in Health, and their utility in the Treatment of Tetanus and other Convulsive Diseases.” The paper is a seminal work not just popular uses and forms in which cannabis was consumed but also documentation of records of actual clinical trials conducted by O’Shaughnessy on patients suﬀering from a range of convulsive diseases including rheumatism, cholera, tetanus and hydrophobia. He also consults with Sanskrit, Arabic and Persian scholars, recording the history and medicinal uses of Indian cannabis. His conclusion was categorical; there was an urgent need for the West to acknowledge the usefulness of this “powerful and valuable substance” and add it to the repertoire of physicians.",
+   "id": 29
+  },
+  {
+   "page": 2,
+   "region": "p1-r10#0",
+   "kind": "text",
+   "text": "Just as I completed reading through O’Shaughnessy’s work on hemp and was ready to wrap up this part of the essay, I found another report by him. It was called a “Memorandum of Experiments on the Explosion of Gunpowder under Water by the Galvanic Battery” The sheer range of subjects that O’Shaughnessy dabbled in was truly remarkable; in fact, prior to his coming to India, his research had laid the foundation for what is the most common sight in a hospital – drips – or intravenous ﬂuid and electrolyte-replacement therapy.",
+   "id": 30
+  },
+  {
+   "page": 2,
+   "region": "p1-r11#0",
+   "kind": "text",
+   "text": "O’Shaughnessy returned to England in 1841 but just three years later set sail back to India. Soon after Lord Dalhousie took over as Governor-General of the Company and began consolidating its reign over India, a serious initiative was launched in 1849 under the charge of O’Shaughnessy to build a system of telegraphs throughout the country. By 1850 the trials were complete and a proposal was drawn for political and mercantile telegraph lines not just throughout India but also between India and England via the Persian Gulf. By March 1854, a temporary ﬂying line of some 750 miles was opened between Calcutta and Agra",
+   "id": 31
+  },
+  {
+   "page": 3,
+   "region": "p2-r2#0",
+   "kind": "text",
+   "text": "and just a few months later, a similar line was opened connecting Calcutta, Madras (now Chennai) and Bombay (now Mumbai).",
+   "id": 32
+  },
+  {
+   "page": 3,
+   "region": "p2-r3#0",
+   "kind": "text",
+   "text": "In a matter of just more than two years, a total of 3500 miles of telegraph lines had been laid across India.",
+   "id": 33
+  },
+  {
+   "page": 3,
+   "region": "p2-r4#0",
+   "kind": "text",
+   "text": "While we are often awestruck by these advances in science and technology that seemed to have come with colonization, it is",
+   "id": 34
+  },
+  {
+   "page": 3,
+   "region": "p2-r5#0",
+   "kind": "text",
+   "text": "easy to forget its use to enforce authority and dominance by colonial rulers and subjugate the colonized. The success in",
+   "id": 35
+  },
+  {
+   "page": 3,
+   "region": "p2-r6#0",
+   "kind": "text",
+   "text": "quelling the Mutiny of 1857 was partly but signiﬁcantly because of the use of telegraphic communications to move troops in",
+   "id": 36
+  },
+  {
+   "page": 3,
+   "region": "p2-r7#0",
+   "kind": "text",
+   "text": "time and to speciﬁc places by the British. The addiction of a vast number of Chinese people to opium by the Company to",
+   "id": 37
+  },
+  {
+   "page": 3,
+   "region": "p2-r8#0",
+   "kind": "text",
+   "text": "ﬁnance its trade deﬁcits with India on account of tea imports and the subsequent opium wars that ensued shows how such an",
+   "id": 38
+  },
+  {
+   "page": 3,
+   "region": "p2-r9#0",
+   "kind": "text",
+   "text": "extraordinary substance like cannabis was used as a weapon of political and economic strategy. But have things really",
+   "id": 39
+  },
+  {
+   "page": 3,
+   "region": "p2-r10#0",
+   "kind": "text",
+   "text": "changed?",
+   "id": 40
+  },
+  {
+   "page": 3,
+   "region": "p2-r11#0",
+   "kind": "text",
+   "text": "While science and technology has contributed immensely to improving standards of living it cannot be completely",
+   "id": 41
+  },
+  {
+   "page": 3,
+   "region": "p2-r12#0",
+   "kind": "text",
+   "text": "disassociated from its political and military aspects. O’Shaughnessy returned to England in 1860 and drifted into oblivion before",
+   "id": 42
+  },
+  {
+   "page": 3,
+   "region": "p2-r13#0",
+   "kind": "text",
+   "text": "his death in 1889.",
+   "id": 43
+  },
+  {
+   "page": 3,
+   "region": "p2-r14#0",
+   "kind": "text",
+   "text": "Walking down O’Shaughnessy Road, watching almost everyone on their mobile phones, I wondered whether O’Shaughnessy",
+   "id": 44
+  },
+  {
+   "page": 3,
+   "region": "p2-r15#0",
+   "kind": "text",
+   "text": "had actually liberated us or instead, incarcerated us in a world of too much communication.",
+   "id": 45
+  },
+  {
+   "page": 3,
+   "region": "p2-r16#0",
+   "kind": "text",
+   "text": "And the birds up on the wires and the telegraph poles They can always ﬂy away from this rain and this cold You can hear them",
+   "id": 46
+  },
+  {
+   "page": 3,
+   "region": "p2-r18#0",
+   "kind": "text",
+   "text": "Road (Mark Knopﬂer, Dire Straits)",
+   "id": 48
+  }
+ ]
+}

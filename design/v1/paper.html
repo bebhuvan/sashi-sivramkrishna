@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India’s failed transition to a gold currency in the 1860s</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..700&family=Schibsted+Grotesk:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <a class="home" href="index.html">Sashi Sivramkrishna</a>
+    <nav aria-label="Sections">
+      <a href="index.html#writing">Writing</a>
+      <a href="index.html#research" aria-current="page">Research</a>
+      <a href="index.html#lectures">Lectures</a>
+      <a href="index.html#films">Films</a>
+      <a href="index.html#about">About</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch colour theme">Dark</button>
+  </header>
+
+  <main class="article">
+    <p class="kicker"><a href="index.html#research">Research</a> in money and the rupee</p>
+    <h1>India’s failed transition to a gold currency in the 1860s</h1>
+    <p class="standfirst">Why the colonial government came close to putting India on gold half a century before it finally did, and what stopped it.</p>
+
+    <dl class="provenance">
+      <dt>First published</dt><dd><i>Economic &amp; Political Weekly</i></dd>
+      <dt>Original</dt><dd><a href="#">Read the published PDF</a></dd>
+      <dt>Reading time</dt><dd>28 minutes</dd>
+    </dl>
+
+    <p class="proto-note">Prototype: the text below is sample copy for judging the reading layout. It is not Sashi’s writing.</p>
+
+    <div class="body">
+      <p>In the middle of the nineteenth century, the rupee was a silver coin, and the question of whether it should stay one was argued in Calcutta, Bombay and London for the better part of a decade. The case for gold looked strong on paper. Gold was flowing into India to pay for cotton during the American Civil War, and merchants were already using sovereigns in some ports.<span class="fn-ref"><a href="#fn1" id="r1">1</a></span><span class="sidenote" id="fn1"><b>1</b>Sample note. Footnotes from the original paper sit in the margin on wide screens and inline on phones, so the reader never has to jump to the end.</span></p>
+      <p>Yet the proposals that went up the chain kept coming back. Officials worried about the cost of a new coinage, about what a fall in the value of silver would do to the government’s accounts, and about whether a currency built for a trading elite would serve the cultivator who paid his revenue in small coin.</p>
+      <h2>The arithmetic of a currency change</h2>
+      <p>A change of standard is never only a technical decision. It decides who carries the loss when the old metal falls in value, and who gains when the new one is scarce. Reading the correspondence of the period with that in mind turns a dry episode of monetary administration into a story about power.<span class="fn-ref"><a href="#fn2" id="r2">2</a></span><span class="sidenote" id="fn2"><b>2</b>Sample note with a citation, set in the sans so it reads as apparatus rather than argument.</span></p>
+      <blockquote>Sample block quotation. Archival passages and long quotations from the original sources are set off with a single indigo rule.</blockquote>
+      <p>The layout keeps one column of about sixty-five characters, generous leading, and old-style figures so that dates like 1864 and 1866 sit quietly in the line instead of shouting from it.</p>
+    </div>
+
+    <div class="after">
+      <h2>Cite this</h2>
+      <p class="cite">Sivramkrishna, Sashi. “India’s Failed Transition to a Gold Currency in the 1860s.” <i>Economic &amp; Political Weekly</i>.</p>
+      <h2>More on money and the rupee</h2>
+      <ul class="papers">
+        <li><a href="#">The role that currency played in the Great Bengal Famine of 1770</a><span class="where">Essay</span></li>
+        <li><a href="#">The genesis of the rupee as modern money</a><span class="where"><i>Econfinity</i>, 2020</span></li>
+        <li><a href="#">Remembering B.R. Ambedkar as a monetary economist</a><span class="where"><i>Moneycontrol</i>, 2023</span></li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="cols">
+      <div><p>Every piece here links to where it was first published. Text is reproduced with the author’s permission.</p></div>
+      <ul><li><a href="#">YouTube</a></li><li><a href="#">Academia.edu</a></li></ul>
+      <ul><li><a href="#">llms.txt</a></li><li><a href="#">RSS</a></li></ul>
+    </div>
+  </footer>
+</div>
+<script>
+const btn = document.querySelector(".theme-toggle");
+const isDark = () => (document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")) === "dark";
+const label = () => { btn.textContent = isDark() ? "Light" : "Dark"; };
+btn.addEventListener("click", () => {
+  const next = isDark() ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+  try { localStorage.setItem("theme", next); } catch (e) {}
+  label();
+});
+label();
+</script>
+</body>
+</html>

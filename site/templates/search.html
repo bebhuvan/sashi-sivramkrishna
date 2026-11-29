@@ -1,0 +1,134 @@
+{% extends "base.html" %}
+{% set section = 'search' %}
+{% block title %}Search | Sashi Sivramkrishna{% endblock %}
+{% block og_title %}Search the archive{% endblock %}
+{% block description %}Search the full text of Sashi Sivramkrishna’s columns, papers and lecture transcripts.{% endblock %}
+{% block head %}<meta name="robots" content="noindex, follow">
+<link rel="preload" href="/pagefind/pagefind.js" as="script" crossorigin>{% endblock %}
+{% block main %}
+<header class="pagehead">
+  <h1>Search</h1>
+  <p class="dateline"><span>The full text of every column, paper and lecture transcript, and the films.</span><span>{{ n_works }} pieces, {{ n_lectures }} lectures and talks</span></p>
+</header>
+<section class="listing grid">
+  <div class="side">
+    <nav class="subject-nav search-filter" aria-label="Search in">
+      <h2 class="label">Search in</h2>
+      <ul>
+        <li><a href="?" data-in="" aria-current="page">Everything</a></li>
+        <li><a href="?in=Writing" data-in="Writing">Writing</a></li>
+        <li><a href="?in=Research" data-in="Research">Research</a></li>
+        <li><a href="?in=Lectures" data-in="Lectures">Lectures</a></li>
+        <li><a href="?in=Films" data-in="Films">Films</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="body">
+    <form class="searchbox" role="search" action="/search/" method="get">
+      <label class="visually-hidden" for="q">Search the archive</label>
+      <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Rupee, sectoral balances, Buchanan…" autofocus>
+      <input type="hidden" name="in" value="">
+    </form>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ol class="catalogue results"></ol>
+    <button class="more-results" type="button" hidden>Show more</button>
+    <noscript><p class="search-status">Search needs JavaScript. Every piece is also listed under <a href="/writing/">Writing</a>, <a href="/research/">Research</a> and <a href="/lectures/">Lectures</a>.</p></noscript>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script type="module">
+const pf = await import("/pagefind/pagefind.js");
+await pf.options({ excerptLength: 32 });
+pf.init();
+const q = document.getElementById("q"), status = document.querySelector(".search-status"),
+      list = document.querySelector(".results"), more = document.querySelector(".more-results"),
+      scope = document.querySelector('input[name="in"]'), links = [...document.querySelectorAll(".search-filter a")];
+const params = new URLSearchParams(location.search);
+q.value = params.get("q") || ""; scope.value = params.get("in") || "";
+const PAGE = 12; let hits = [], shown = 0, run = 0;
+const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+
+function sync() {
+  const p = new URLSearchParams();
+  if (q.value.trim()) p.set("q", q.value.trim());
+  if (scope.value) p.set("in", scope.value);
+  history.replaceState(null, "", "?" + p);
+  links.forEach(a => {
+    a.toggleAttribute("aria-current", a.dataset.in === scope.value);
+    const lp = new URLSearchParams(p); a.dataset.in ? lp.set("in", a.dataset.in) : lp.delete("in"); a.href = "?" + lp;
+  });
+}
+
+// Pagefind falls back to loose matches (a lone "Z" for "zzqqxx"); keep a result only if a highlighted
+// word or the title shares its opening letters with a word of the query.
+const norm = w => w.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]/g, "");
+function relevant(d, term) {
+  const words = (term + " " + variant(term)).split(/\s+/).map(norm).filter(Boolean);
+  const marks = [...d.excerpt.matchAll(/<mark>(.*?)<\/mark>/g)].map(m => norm(m[1]));
+  const title = (d.meta.title || "").toLowerCase().split(/\s+/).map(norm);
+  return words.some(t => {
+    const head = t.slice(0, 4);
+    return marks.some(m => m.length >= Math.min(3, t.length) && (m.startsWith(head) || t.startsWith(m.slice(0, 4))))
+        || title.some(w => w.length >= Math.min(3, t.length) && w.startsWith(head));
+  });
+}
+
+const SPELLINGS = [[/isation/g, "ization"], [/ization/g, "isation"], [/ise(s|d)?\b/g, "ize$1"], [/ize(s|d)?\b/g, "ise$1"],
+  [/yse(s|d)?\b/g, "yze$1"], [/yze(s|d)?\b/g, "yse$1"], [/our\b/g, "or"], [/tre\b/g, "ter"], [/ter\b/g, "tre"], [/ogue\b/g, "og"]];
+function variant(term) {
+  return term.split(/\s+/).map(w => {
+    if (w.length < 5) return w;
+    for (const [re, to] of SPELLINGS) { const v = w.replace(re, to); if (v !== w) return v; }
+    return w;
+  }).join(" ");
+}
+
+async function render() {
+  const term = q.value.trim();
+  const batch = (await Promise.all(hits.slice(shown, shown + PAGE).map(h => h.data()))).filter(d => relevant(d, term));
+  // The films page holds several films: point a hit at the film whose section matched.
+  for (const d of batch) {
+    const sub = (d.sub_results || []).find(r => r.url.includes("#") && r.title && r.title !== d.meta.title);
+    if (sub && (d.filters.section || [])[0] === "Films") { d.url = sub.url.replace("#t-", "#"); d.meta.title = sub.title; d.excerpt = sub.excerpt; d.meta.kicker = "Film"; }
+  }
+  list.insertAdjacentHTML("beforeend", batch.map(d => `<li>
+    <span class="when">${esc(d.filters.section?.[0] || "")}</span>
+    <div><h2><a href="${d.url}">${esc(d.meta.title || "")}</a></h2>
+    <p class="venue">${esc(d.meta.kicker || "")}</p>
+    <p class="sum">${d.excerpt}</p></div></li>`).join(""));
+  const tried = Math.min(PAGE, hits.length - shown);
+  shown += tried;
+  more.hidden = shown >= hits.length || batch.length < tried;
+  return batch.length;
+}
+
+async function search() {
+  const mine = ++run, term = q.value.normalize("NFKC").trim();
+  sync();
+  if (!term) { list.innerHTML = ""; status.textContent = ""; more.hidden = true; return; }
+  const opts = scope.value ? { filters: { section: scope.value } } : {};
+  const res = await pf.debouncedSearch(term, opts, 180);
+  if (res === null || mine !== run) return;
+  // Indian and British spellings sit beside American ones in this archive (demonetisation and
+  // demonetization, labour and labor): search the other spelling too and merge.
+  const alt = variant(term);
+  const extra = alt !== term ? (await pf.search(alt, opts)).results : [];
+  if (mine !== run) return;
+  const seen = new Map();
+  for (const r of [...res.results, ...extra]) if (!seen.has(r.id) || seen.get(r.id).score < r.score) seen.set(r.id, r);
+  hits = [...seen.values()].sort((a, b) => b.score - a.score); shown = 0; list.innerHTML = "";
+  const found = hits.length ? await render() : 0;
+  if (mine !== run) return;
+  const where = scope.value ? " in " + scope.value : "";
+  status.textContent = found ? `${hits.length} ${hits.length === 1 ? "result" : "results"} for “${term}”${where}` : `Nothing found for “${term}”${where}.`;
+  if (!found) { list.innerHTML = ""; more.hidden = true; }
+}
+
+q.addEventListener("input", search);
+document.querySelector(".searchbox").addEventListener("submit", e => { e.preventDefault(); search(); });
+links.forEach(a => a.addEventListener("click", e => { e.preventDefault(); scope.value = a.dataset.in; search(); q.focus(); }));
+more.addEventListener("click", render);
+sync(); search();
+</script>
+{% endblock %}

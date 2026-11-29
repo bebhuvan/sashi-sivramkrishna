@@ -1,0 +1,1929 @@
+{
+ "meta": {
+  "work_id": 38078317,
+  "title": "Paradox of plenty: Norway’s macroeconomic policy dilemmas during the oil price crash, 2014-15",
+  "title_printed": "Paradox of plenty: Norway’s macroeconomic policy dilemmas during the oil price crash, 2014-15",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2018-12-20",
+  "venue": "Journal of Post Keynesian Economics",
+  "kind": "journal_article",
+  "standfirst": null,
+  "source_url": "https://www.academia.edu/38078317/Paradox_of_plenty_Norway_s_macroeconomic_policy_dilemmas_during_the_oil_price_crash_2014_15",
+  "academia": {
+   "work_id": 38078317,
+   "title": "Paradox of plenty: Norway’s macroeconomic policy dilemmas during the oil price crash, 2014-15",
+   "url": "https://www.academia.edu/38078317/Paradox_of_plenty_Norway_s_macroeconomic_policy_dilemmas_during_the_oil_price_crash_2014_15",
+   "venue": "Journal of Post Keynesian Economics",
+   "year": 2018,
+   "abstract": "Norway, a country at the top of global rankings in terms of gross domestic product (GDP) per capita and human development was also in an enviable position with large current account and fiscal surpluses, as well as a massive stock of public assets. Then came a shock; between June 2014 and early 2016 oil prices tumbled by more than 70 percent. As a major oil exporter, Norway's current account was severely impacted but could this actually draw Norway into a macroeconomic crisis? Couldn't it just fund its way out of the contractionary pressures building up in the economy using its stock of foreign currency reserves being held in a sovereign wealth fund? This article explores the fiscal and monetary policy challenges that Norway faced in preempting falling GDP growth and rising unemployment while at the same time, warding off a housing bubble going bust.",
+   "attachment_id": 61128853,
+   "download_url": "https://www.academia.edu/attachments/61128853/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/61128853/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-r9",
+    "kind": "page_footer",
+    "text": "Full Terms & Conditions of access and use can be found at http://www.tandfonline.com/action/journalInformation?journalCode=mpke20",
+    "why": "page_footer"
+   },
+   {
+    "page": 8,
+    "region": "p7-text#chart",
+    "kind": "text",
+    "text": "SDFI ($) Oil Tax ($) Statoil (NOK) SDFI ($) NOK 153 Oil tax NOK 174 Statoil NOK 15 SDFI ($) Balance NOK 149 SNOFD NOK  193",
+    "why": "text_inside_vector_chart"
+   },
+   {
+    "page": 20,
+    "region": "p19-text#chart",
+    "kind": "text",
+    "text": "SI0 2006 2012 2009 2015 Current account deﬁcit Current account surplus",
+    "why": "text_inside_vector_chart"
+   },
+   {
+    "page": 20,
+    "region": "p19-text#chart",
+    "kind": "text",
+    "text": "(X – M) > 0 Fiscal deﬁcit (G – T) > 0",
+    "why": "text_inside_vector_chart"
+   },
+   {
+    "page": 1,
+    "region": "p0-r0",
+    "kind": "title",
+    "text": "Journal of Post Keynesian Economics",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r1#0",
+    "kind": "text",
+    "text": "ISSN: 0160-3477 (Print) 1557-7821 (Online) Journal homepage: http://www.tandfonline.com/loi/mpke20",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r5#0",
+    "kind": "text",
+    "text": "To link to this article: https://doi.org/10.1080/01603477.2018.1533413",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r7#0",
+    "kind": "text",
+    "text": "Submit your article to this journal",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r8#0",
+    "kind": "text",
+    "text": "View Crossmark data",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#2",
+    "kind": "text",
+    "text": "Sashi Sivramkrishna",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#15",
+    "kind": "text",
+    "text": "Sashi Sivramkrishna is with the Department of Economics, Kautilya Entrepreneurship and Management Institute in Bengaluru, India Color versions of one or more of the figures in the article can be found online at www.tandfonline.com/mpke.",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#16",
+    "kind": "text",
+    "text": "1The stock being so large, the returns would suffice. \u0001 2018 Taylor & Francis Group, LLC",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#17",
+    "kind": "text",
+    "text": "JOURNAL OF POST KEYNESIAN ECONOMICS https://doi.org/10.1080/01603477.2018.1533413",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#6",
+    "kind": "text",
+    "text": "2Mohsin, S., and Holter, M. “Norway to Start Withdrawals from Oil Fund to Plug Deficits/” Bloomberg Business, October 7, 2015. Accessed on November 3, 2015, http://www.bloomberg.com/news/articles/2015-10-06/norway-budget-proposes-boosting-oil-spending-by-14-nrk-says 3Crouch, D. “Slowing Economy Forc",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#7",
+    "kind": "text",
+    "text": "2 S. SIVRAMKRISHNA",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#6",
+    "kind": "text",
+    "text": "This ultimately destroys traditional industry and exports, making the country over-reliant on just the export of the natural resource. 6Kim, Susanna (2014), Why Norwegians are Millionaires and Americans are Paupers, ABC News, January 11, accessed on November 2, 2015, http://abcnews.go.com/Business/n",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#7",
+    "kind": "text",
+    "text": "http://www.macdonaldlaurier.ca/files/pdf/ MLICommentaryPoelzer02-15-V7-WebReady.pdf 8Klein, Matthew (2015), How Will the Oil Crash Affect Norway? FT Alphaville, February 17, accessed on November 13, 2015, http://ftalphaville.ft.com/2015/02/17/2119329/how-will-the-oil-crash-affect-norway/",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#8",
+    "kind": "text",
+    "text": "JOURNAL OF POST KEYNESIAN ECONOMICS 3",
+    "why": "clutter"
+   },
+   {
+    "page": 24,
+    "region": "p23-text#10",
+    "kind": "text",
+    "text": "JOURNAL OF POST KEYNESIAN ECONOMICS 23",
+    "why": "clutter"
+   },
+   {
+    "page": 25,
+    "region": "p24-text#3",
+    "kind": "text",
+    "text": "24 S. SIVRAMKRISHNA",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": [
+    {
+     "id": 4,
+     "kind": "text",
+     "text": "To cite this article: Sashi Sivramkrishna (2018): Paradox of plenty: Norway’s macroeconomic policy dilemmas during the oil price crash, 2014-15, Journal of Post Keynesian Economics, DOI: 10.1080/01603"
+    },
+    {
+     "id": 40,
+     "kind": "text",
+     "text": "5The “resource curse” refers to the phenomenon wherein countries or regions endowed with natural resources end up with not just low rates of growth and underdevelopment but also exploitation and wides"
+    }
+   ]
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-r4#0",
+   "kind": "text",
+   "text": "To cite this article: Sashi Sivramkrishna (2018): Paradox of plenty: Norway’s macroeconomic policy dilemmas during the oil price crash, 2014-15, Journal of Post Keynesian Economics, DOI: 10.1080/01603477.2018.1533413",
+   "id": 4
+  },
+  {
+   "page": 2,
+   "region": "p1-text#0",
+   "kind": "text",
+   "text": "Paradox of plenty: Norway’s macroeconomic policy",
+   "id": 9
+  },
+  {
+   "page": 2,
+   "region": "p1-text#1",
+   "kind": "text",
+   "text": "dilemmas during the oil price crash, 2014-15",
+   "id": 10
+  },
+  {
+   "page": 2,
+   "region": "p1-text#3",
+   "kind": "text",
+   "text": "ABSTRACT Norway, a country at the top of global rankings in terms of gross domestic product (GDP) per capita and human development was also in an enviable position with large current account and fiscal surpluses, as well as a massive stock of public assets. Then came a shock; between June 2014 and early 2016 oil prices tumbled by more than 70 percent. As a major oil exporter, Norway’s current account was severely impacted but could this actually draw Norway into a macroeconomic crisis? Couldn’t it just fund its way out of the contractionary pressures building up in the economy using its stock of foreign currency reserves being held in a sovereign wealth fund? This article explores the fiscal and monetary policy challenges that Norway faced in preempting falling GDP growth and rising unemployment while at the same time, warding off a housing bubble going bust.",
+   "id": 12
+  },
+  {
+   "page": 2,
+   "region": "p1-text#4",
+   "kind": "text",
+   "text": "KEYWORDS Norway; fiscal policy; monetary policy; sectoral financial balances; sovereign wealth funds",
+   "id": 13
+  },
+  {
+   "page": 2,
+   "region": "p1-text#5",
+   "kind": "text",
+   "text": "Facing a dramatic fall in oil prices between June 2014 and the end of 2015,",
+   "id": 14
+  },
+  {
+   "page": 2,
+   "region": "p1-text#6",
+   "kind": "text",
+   "text": "Norway, a major oil exporter with large accumulated foreign exchange",
+   "id": 15
+  },
+  {
+   "page": 2,
+   "region": "p1-text#7",
+   "kind": "text",
+   "text": "(FX) reserves chose to compensate the fall in effective demand with a mas-",
+   "id": 16
+  },
+  {
+   "page": 2,
+   "region": "p1-text#8",
+   "kind": "text",
+   "text": "sive dose of fiscal spending. Intuitively, it may seem that even if a country",
+   "id": 17
+  },
+  {
+   "page": 2,
+   "region": "p1-text#9",
+   "kind": "text",
+   "text": "like Norway slipped into a recession it would not pose a great challenge to",
+   "id": 18
+  },
+  {
+   "page": 2,
+   "region": "p1-text#10",
+   "kind": "text",
+   "text": "policymakers; after all, any adverse impact on output and employment",
+   "id": 19
+  },
+  {
+   "page": 2,
+   "region": "p1-text#11",
+   "kind": "text",
+   "text": "could be compensated for by increased government spending drawn from the flow of income accruing on its accumulated FX surpluses1 or if neces-",
+   "id": 20
+  },
+  {
+   "page": 2,
+   "region": "p1-text#12",
+   "kind": "text",
+   "text": "sary, from its stock of FX denominated assets. The popular commentary at",
+   "id": 21
+  },
+  {
+   "page": 2,
+   "region": "p1-text#13",
+   "kind": "text",
+   "text": "that time certainly seemed to think so. An extract from Bloomberg is a",
+   "id": 22
+  },
+  {
+   "page": 2,
+   "region": "p1-text#14",
+   "kind": "text",
+   "text": "case-in-point:",
+   "id": 23
+  },
+  {
+   "page": 3,
+   "region": "p2-text#0",
+   "kind": "text",
+   "text": "Norway predicts it will for the first time need to withdraw cash from its $820 billion sovereign wealth fund as Western Europe’s biggest oil exporter uses a record chunk of its petroleum revenue to cover budget holes and stimulate the economy.2",
+   "id": 27
+  },
+  {
+   "page": 3,
+   "region": "p2-text#1",
+   "kind": "text",
+   "text": "In quite the same vein, the Financial Times reported:",
+   "id": 28
+  },
+  {
+   "page": 3,
+   "region": "p2-text#2",
+   "kind": "text",
+   "text": "An economic slowdown in Norway is forcing the government to dip into its vast oil savings for the first time as it cuts taxes in an attempt to boost faltering growth and accelerate its economic transformation.3",
+   "id": 29
+  },
+  {
+   "page": 3,
+   "region": "p2-text#3",
+   "kind": "text",
+   "text": "This opinion of popular commentators was not entirely misplaced as Norway itself had adopted a fiscal policy rule stipulating that any stimulus spending had to be financed by using its FX rather than simply drawing on its accounts at the central bank or what is commonly referred to as “printing money.” Although economists often deliberate on the dangers of “printing money” in the context of current account deficits and exchange rate depreciation, relatively few contemplate on the macroeconomic challenges of funding fiscal spending from FX reserves. Norway’s policy response and the dilemmas it faced during the period of crashing oil prices provides an opportunity to do so.",
+   "id": 30
+  },
+  {
+   "page": 3,
+   "region": "p2-text#4",
+   "kind": "text",
+   "text": "The Norwegian economy at the eve of the crisis",
+   "id": 31
+  },
+  {
+   "page": 3,
+   "region": "p2-text#5",
+   "kind": "text",
+   "text": "Norway’s gross domestic product (GDP) per capita in nominal terms is amongst the highest in the world at close to US$100,000 (World Bank 2016) and its rank is at the very top of the Human Development Index with an absolute score of 0.944 (UNDP 2015, 2). Its macroeconomic parameters are enviable with a considerable stock of public assets (negative public debt) along with a substantial current account surplus in the balance of payments, all at the same time. With low and stable inflation, the Norwegian economy was nothing short of a macroeconomic idyll. Oil was discovered in the Norwegian continental shelf in 1969, by 1971 Norway was an oil producer and soon after, an oil exporter. The inflow of foreign exchange (hereafter $4) took its toll on the Norwegian krone (NOK); in 1978, it reached an all-time high of 4.66 to the U.S. dollar. But Norway’s learning was quick; it thereafter used oil revenues wisely to support growth and development while at the same time avoided both, the",
+   "id": 32
+  },
+  {
+   "page": 4,
+   "region": "p3-text#0",
+   "kind": "text",
+   "text": "resource curse as well as the Dutch Disease.5 Although Norway’s political",
+   "id": 35
+  },
+  {
+   "page": 4,
+   "region": "p3-text#1",
+   "kind": "text",
+   "text": "institutions, social norms, and the legal system debilitated the resource curse (Larsen 2004), the Dutch Disease was preempted by investing most of the foreign exchange earnings in foreign assets through a sovereign wealth fund (SWF) called Government Pension Fund Global (GPFG). Since then, NOK never reached the 1978 exchange rate level. The closest call was when it almost touched 5 NOK/dollar in 2009 after the Great Recession of 2008 hammered the U.S. dollar. By 2014, systematic additions to GPFG enabled Norway to accumulate foreign currency denominated assets to the tune of some US$825 billion or a staggering US$174,000 per capita (SWFI nd). Barry Bosworth, economist at Brookings Institute, asserted that \"Norway has done an excellent job of saving and investing a portion of its oil revenues for future generations.”6 Although it is often claimed that GPFG “should benefit the society as a whole, including future generations”7 its purpose was to primarily isolate mainland Norway from oil revenues, financially at least.",
+   "id": 36
+  },
+  {
+   "page": 4,
+   "region": "p3-text#2",
+   "kind": "text",
+   "text": "Nonetheless, the growth of Norway has been nothing less than spectacular. The reason for this was articulated by Øystein Olsen, Governor of Norges Bank (Norway’s central bank):",
+   "id": 37
+  },
+  {
+   "page": 4,
+   "region": "p3-text#3",
+   "kind": "text",
+   "text": "The ripple effects from activities on the continental shelf to the wider economy have been wide-ranging. A growing number of firms have targeted the oil industry. A state-of-the-art oil service industry has emerged. For many firms, the contracts on the Norwegian continental shelf have been a springboard to new export markets (Olsen 2015).",
+   "id": 38
+  },
+  {
+   "page": 4,
+   "region": "p3-text#4",
+   "kind": "text",
+   "text": "Norway benefitted more from real economy externalities of oil production than financial flows of foreign currency per se. Although just about 2 percent of total employment in Norway is directly in petroleum production, “the demand from the petroleum sector constituted about 12 percent of the GDP in 2012” (Holden 2013, 14), which in turn contributed to almost 11 percent of total employment not including “all the hoteliers, restaurateurs, cab drivers, and others who benefit from the prosperity that the oil windfall has brought.”8",
+   "id": 39
+  },
+  {
+   "page": 4,
+   "region": "p3-text#5",
+   "kind": "text",
+   "text": "5The “resource curse” refers to the phenomenon wherein countries or regions endowed with natural resources end up with not just low rates of growth and underdevelopment but also exploitation and widespread poverty, stark inequalities, corruption and crime, pollution and environmental degradation, and so on. The Dutch Disease is more the economic consequence of exporting natural resources which leads to an appreciation of the domestic currency, inflation, increased imports and high wage costs.",
+   "id": 40
+  },
+  {
+   "page": 5,
+   "region": "p4-text#0",
+   "kind": "text",
+   "text": "Between 2003 and 2013, petroleum investments increased more than 100 percent, from NOK 100 billion to some NOK 225 billion or more than 8% of Norway’s GDP. At an average exchange rate of 6.5 NOK/dollar prevailing at that time, this works out to annual investments of more than US$30 billion—for a country of about 5 million people, this was Norway’s engine of growth. These investments benefitted several manufacturing and engineering companies so that almost 25 percent of mainland exports were from oil-related industries (Olsen 2015). Consider, for instance, Norway’s service and supply industry that “supplies goods and services for all stages of the value chain, including seismic and engineering services and drilling rig equipment; valves, nuts and hoses for the shipyard industry; and advanced offshore supply and service vessels and subsea technology” (Norwegian Petroleum 2015). The industry includes more than 1,250 companies; with a turnover of more than NOK 500 billion, it is Norway’s second-largest industry after the oil and gas.",
+   "id": 44
+  },
+  {
+   "page": 5,
+   "region": "p4-text#1",
+   "kind": "text",
+   "text": "A closer look, however, suggests that Norway may have not been able to completely insulate itself from the Dutch Disease. A major study by the International Labour Organization (ILO) reveals the gap between real wage growth and labor productivity growth in Norway is probably one of the highest in the world. Between 1999 and 2007, although labor productivity growth was just below 2 percent, real wage grew at approximately 2.6 percent. This trend, however, “worsened” between 2008 and 2011 labor productivity growth turned negative although real wages continued to grow at close to 2 percent. (ILO 2013, 14) The impact of this is reflected in Norway’s labor costs, which is now significantly higher than other advanced countries in the European Area (Figure 1). Without corresponding increases in productivity, Norway’s competitiveness has increasingly come under stress.",
+   "id": 45
+  },
+  {
+   "page": 5,
+   "region": "p4-text#2",
+   "kind": "text",
+   "text": "0",
+   "id": 46
+  },
+  {
+   "page": 5,
+   "region": "p4-text#3",
+   "kind": "text",
+   "text": "10",
+   "id": 47
+  },
+  {
+   "page": 5,
+   "region": "p4-text#4",
+   "kind": "text",
+   "text": "20",
+   "id": 48
+  },
+  {
+   "page": 5,
+   "region": "p4-text#5",
+   "kind": "text",
+   "text": "30",
+   "id": 49
+  },
+  {
+   "page": 5,
+   "region": "p4-text#6",
+   "kind": "text",
+   "text": "40",
+   "id": 50
+  },
+  {
+   "page": 5,
+   "region": "p4-text#7",
+   "kind": "text",
+   "text": "50",
+   "id": 51
+  },
+  {
+   "page": 5,
+   "region": "p4-text#8",
+   "kind": "text",
+   "text": "60",
+   "id": 52
+  },
+  {
+   "page": 5,
+   "region": "p4-text#9",
+   "kind": "text",
+   "text": "Norway Sweden Denmark Belgium Lithuania Romania Figure 1. Average hourly labor costs (in euro).",
+   "id": 53
+  },
+  {
+   "page": 5,
+   "region": "p4-text#10",
+   "kind": "text",
+   "text": "Source: http://www.thelocal.se/20140331/sweden-tops-eus-hourly-labor-costs.",
+   "id": 54
+  },
+  {
+   "page": 5,
+   "region": "p4-text#11",
+   "kind": "text",
+   "text": "4 S. SIVRAMKRISHNA",
+   "id": 55
+  },
+  {
+   "page": 6,
+   "region": "p5-text#0",
+   "kind": "text",
+   "text": "The onset of the Dutch Disease is more starkly visible in a “two-tier development in the manufacturing sector in Norway, with industries linked to oil and gas expanding and other industries shrinking” (IMF 2013, 9) in terms of market share. Traditional industries including paper and base metals like aluminum were rapidly losing ground in the global economic landscape. Since 1990, Norway lost 60 percent of its non-oil manufacturing share of world exports (ibid, 7). However, with high growth in real wages, Norway accomplished tremendous improvement in standards of living over the last few decades.",
+   "id": 56
+  },
+  {
+   "page": 6,
+   "region": "p5-text#1",
+   "kind": "text",
+   "text": "Then came the adverse shock; in June 2014 oil prices were at US$110/ barrel but over the next 18 months, slumped to sub-30 levels. With Iran coming into the fold of global suppliers after sanctions were lifted (on January 18, 2015), there were pointers at that time that the slide was far from over and oil prices could have dropped to an abysmal $10 per barrel. Norway produced about half a barrel of oil per day per capita, exporting almost all of it, and accounted for almost 70% of its total goods exports in 2011 (ibid, 3). As oil prices began to decline, Norway’s non-oil sector once again came into focus as the country’s only hope of sustaining macroeconomic stability and growth. Although this article focuses on the policy challenges Norway faced until early 2016, the situation did ease thereafter. From lows of about US$30 at the beginning of 2016, oil prices gradually reclaimed US$50 levels by the end of the year. Crude oil prices since then have steadily risen and by June 2018 crossed US$70/barrel. Nonetheless, there are important lessons to infer from Norway’s experience on the challenges to expansionary fiscal policy that is funded by drawing on a country’s FX reserves.",
+   "id": 57
+  },
+  {
+   "page": 6,
+   "region": "p5-text#2",
+   "kind": "text",
+   "text": "Deconstructing Norway’s fiscal policy rule",
+   "id": 58
+  },
+  {
+   "page": 6,
+   "region": "p5-text#3",
+   "kind": "text",
+   "text": "At the core of Norway’s strategy in managing its wealth from oil, and the Dutch Disease in particular, is its fiscal policy rule that stipulates,",
+   "id": 59
+  },
+  {
+   "page": 6,
+   "region": "p5-text#4",
+   "kind": "text",
+   "text": "Gradual phasing-in of oil revenues in the Norwegian economy in line with the expected real returns on the Government Pension Fund Global, estimated at 4 per cent.9 The fiscal rule permits spending more than the expected return on the Fund in a cyclical downturn, while the use of oil revenues should lie below the expected return when capacity utilisation in the economy is high (Royal Ministry of Finance 2012, 2).",
+   "id": 60
+  },
+  {
+   "page": 6,
+   "region": "p5-text#5",
+   "kind": "text",
+   "text": "The economic implications of this process are, however, not as obvious as it they may seem. What does it mean for a sovereign country that issues",
+   "id": 61
+  },
+  {
+   "page": 6,
+   "region": "p5-text#6",
+   "kind": "text",
+   "text": "9With the expected real rate of return on GPFG reduced from 3 percent to 4 percent, Norway’s fiscal spending would be further tightened.",
+   "id": 62
+  },
+  {
+   "page": 6,
+   "region": "p5-text#7",
+   "kind": "text",
+   "text": "See OECD Economic Surveys, Norway, January 2018, accessed on June 23, 2018, https://www.oecd.org/eco/surveys/norway-2018-OECD-economic-survey-overview.pdf",
+   "id": 63
+  },
+  {
+   "page": 6,
+   "region": "p5-text#8",
+   "kind": "text",
+   "text": "JOURNAL OF POST KEYNESIAN ECONOMICS 5",
+   "id": 64
+  },
+  {
+   "page": 7,
+   "region": "p6-text#0",
+   "kind": "text",
+   "text": "its own currency—and Norway does issue its own krone—to “fund” its budget from an SWF? After all, any economically sovereign country that “prints” its own currency could always fund its budget deficit. Norway’s decision to instead adhere to the fiscal rule gives rise to several interesting macroeconomic dilemmas; rather than enabling the use of fiscal policy as the primary countercyclical policy tool, it not only constrains the quantum of fiscal spending but adversely affects the foreign exchange rate thereby transferring the onus onto monetary policy to stabilize the economy. Furthermore, by not “printing” its own currency, Norway’s fiscal rule also restricts the amount and composition of financial asset accumulation of the private sector, which becomes especially important during a crisis when the private sector begins the process of deleveraging.",
+   "id": 65
+  },
+  {
+   "page": 7,
+   "region": "p6-text#1",
+   "kind": "text",
+   "text": "To understand these policy dilemmas that Norway faced, we must first analyze the effects of (a) the foreign exchange operation and (b) changes in reserve money with the banking sector when Norway phases-in oil revenues into the national budget.",
+   "id": 66
+  },
+  {
+   "page": 7,
+   "region": "p6-text#2",
+   "kind": "text",
+   "text": "Figures 2 and 3 schematically present the foreign exchange operations in the process of using oil revenues to fund the budget; the numbers shown (in NOK) are from Norway’s 2013 and 2014 national budgets respectively (Norwegian Ministry of Finance 2014, 2015). There are three principal sources of oil revenues to the Norwegian government; from sale of its own petroleum—the State Direct Financial Interest (SDFI); second, dividends received from Statoila multinational oil company in which the Norwegian government has a 67 percent stake; and third, from taxes paid by other oil and gas companies. In pre-2014 years, $ from SDFI were usually transferred directly to GPFG in toto and without conversion of $ revenues into NOK.",
+   "id": 67
+  },
+  {
+   "page": 7,
+   "region": "p6-text#3",
+   "kind": "text",
+   "text": "SDFI ($)",
+   "id": 68
+  },
+  {
+   "page": 7,
+   "region": "p6-text#4",
+   "kind": "text",
+   "text": "Oil tax ($)",
+   "id": 69
+  },
+  {
+   "page": 7,
+   "region": "p6-text#5",
+   "kind": "text",
+   "text": "Statoil (NOK)",
+   "id": 70
+  },
+  {
+   "page": 7,
+   "region": "p6-text#6",
+   "kind": "text",
+   "text": "SNOFD NOK 149",
+   "id": 71
+  },
+  {
+   "page": 7,
+   "region": "p6-text#7",
+   "kind": "text",
+   "text": "Oil tax balance NOK 51",
+   "id": 72
+  },
+  {
+   "page": 7,
+   "region": "p6-text#8",
+   "kind": "text",
+   "text": "Add to GPFG",
+   "id": 73
+  },
+  {
+   "page": 7,
+   "region": "p6-text#9",
+   "kind": "text",
+   "text": "NOK 194 (in $)",
+   "id": 74
+  },
+  {
+   "page": 7,
+   "region": "p6-text#10",
+   "kind": "text",
+   "text": "SDFI ($) NOK 143",
+   "id": 75
+  },
+  {
+   "page": 7,
+   "region": "p6-text#11",
+   "kind": "text",
+   "text": "Oil Tax",
+   "id": 76
+  },
+  {
+   "page": 7,
+   "region": "p6-text#12",
+   "kind": "text",
+   "text": "NOK 187",
+   "id": 77
+  },
+  {
+   "page": 7,
+   "region": "p6-text#13",
+   "kind": "text",
+   "text": "Statoil NOK 14",
+   "id": 78
+  },
+  {
+   "page": 7,
+   "region": "p6-text#14",
+   "kind": "text",
+   "text": "Figure 2. Funding Norway’s structural non-oil fiscal deficit (SNOFD), 2013.",
+   "id": 79
+  },
+  {
+   "page": 7,
+   "region": "p6-text#15",
+   "kind": "text",
+   "text": "6 S. SIVRAMKRISHNA",
+   "id": 80
+  },
+  {
+   "page": 8,
+   "region": "p7-text#0",
+   "kind": "text",
+   "text": "Statoil dividends were transferred to the government10 in NOK from",
+   "id": 81
+  },
+  {
+   "page": 8,
+   "region": "p7-text#1",
+   "kind": "text",
+   "text": "Statoil’s bank accounts. Lastly, although the oil and gas companies earned revenues in $ from oil sales in foreign markets they settled their tax obligations to the Norwegian government in NOK by selling $ to banks to procure the necessary amount of NOK. The Norwegian government “used” a portion from these revenues received from Statoil and oil taxes to cover mainland Norway’s structural non-oil fiscal deficit, SNOFD. The leftover cash (NOK) if any is then converted back into $and added to GPFG. In 2013, while SDFI revenues worth NOK 143 billion were transferred directly to GPFG in $ (without conversion into NOK and re-conversion into $), oil company tax revenues were converted into NOK 187 billion11 (Norwegian Ministry of Finance 2014). Along with Statoil’s revenues of NOK 14 billion, a total (cash flow) of NOK 344 billion in oil revenues was received by the government (i.e. excluding NOK 143 billion of SDFI revenue). The government ran a structural non-oil fiscal deficit (total expenditure minus revenue receipts in mainland Norway12) of approximately NOK 150 billion, which meant that NOK 51 billion13 had to be re-con-",
+   "id": 82
+  },
+  {
+   "page": 8,
+   "region": "p7-text#2",
+   "kind": "text",
+   "text": "verted from NOK into $and then added to GPFG. From these flows we can infer that the supply of $to the market was NOK 187 billion (conversion of oil company $-taxes to NOK) while $ demanded (for deposition into GPFG) was only NOK 51 billion worth. This excess supply of",
+   "id": 83
+  },
+  {
+   "page": 8,
+   "region": "vector-p7-0",
+   "kind": "figure",
+   "src": "data/clean/figures/38078317/vector-p7-0.webp",
+   "alt": "A flow diagram illustrating the funding sources and allocation for Norway's structural non-oil fiscal deficit in 2014.",
+   "caption": null,
+   "figure_kind": "diagram",
+   "text": "",
+   "image_text": "",
+   "id": 84
+  },
+  {
+   "page": 8,
+   "region": "p7-text#3",
+   "kind": "text",
+   "text": "Add to GPFG NOK 149 (in $)",
+   "id": 85
+  },
+  {
+   "page": 8,
+   "region": "p7-text#4",
+   "kind": "text",
+   "text": "Figure 3. Funding Norway’s structural non-oil fiscal deficit (SNOFD), 2014.",
+   "id": 86
+  },
+  {
+   "page": 8,
+   "region": "p7-text#5",
+   "kind": "text",
+   "text": "10More precisely, the government’s account in Norges Bank.",
+   "id": 87
+  },
+  {
+   "page": 8,
+   "region": "p7-text#6",
+   "kind": "text",
+   "text": "11Figures from “Estimated Accounts 2013” have been used.",
+   "id": 88
+  },
+  {
+   "page": 8,
+   "region": "p7-text#7",
+   "kind": "text",
+   "text": "Only net cash flow from petroleum activities (not accrued revenue from petroleum activities) are considered. Numbers mentioned have also been rounded off. 12Stated in the budget report as “revenue excluding petroleum revenue.”",
+   "id": 89
+  },
+  {
+   "page": 8,
+   "region": "p7-text#8",
+   "kind": "text",
+   "text": "13NOK 51 b ¼ NOK 187 b þ NOK 14 b – NOK 150 b.",
+   "id": 90
+  },
+  {
+   "page": 8,
+   "region": "p7-text#9",
+   "kind": "text",
+   "text": "JOURNAL OF POST KEYNESIAN ECONOMICS 7",
+   "id": 91
+  },
+  {
+   "page": 9,
+   "region": "p8-text#0",
+   "kind": "text",
+   "text": "$(¼ NOK 136 billion) actually exerts pressure on NOK to appreciate in forex markets.14 It would seem obvious that the sharply falling oil prices and its adverse impact on Norway’s exports would automatically cause the NOK to depreciate. Instead, with non-oil fiscal deficit increasing, phasing-in of oil revenues ceteris paribus actually exerts pressure on NOK to appreciate as compared to good times when non-oil deficits are lower. In other words, increased supply of $ to the market for the Norwegian government to obtain NOK (to fund domestic spending) and lesser subsequent demand for $ for reconversion and deposition in GPFC, exerted pressure on the NOK to appreciate. This can be seen from figures for 201415 (Norwegian",
+   "id": 92
+  },
+  {
+   "page": 9,
+   "region": "p8-text#1",
+   "kind": "text",
+   "text": "Ministry of Finance 2015) after the oil-price slump had begun and necessitating a larger non-oil fiscal deficit. Figure 3 delineates this effect clearly as the excess supply of $ increases with lower levels of re-conversion of NOK into $ for deposition into GPFG. This would happen even if tax revenues from oil companies are falling (which would ceteris paribus lead to a fall in conversion of $ into NOK and lesser appreciation of NOK) because the Norwegian government would resort to sale of $ from SDFI to meet the requirement of NOK to fund the deficit. In the extreme case (which did not arise in 2014–15) where revenues from SDFI also turn out to be inadequate, the government would could begin converting the $ returns accruing in GPFG or even a portion of accumulated stock of assets to fund the SNOFD. This gives rise to an interesting corollary; increasing non-oil fiscal deficit puts pressure on NOK to appreciate relative to a situation of lower non-oil fiscal deficits as long as $ are converted into NOK to “fund” the",
+   "id": 93
+  },
+  {
+   "page": 9,
+   "region": "p8-text#2",
+   "kind": "text",
+   "text": "0",
+   "id": 94
+  },
+  {
+   "page": 9,
+   "region": "p8-text#3",
+   "kind": "text",
+   "text": "10",
+   "id": 95
+  },
+  {
+   "page": 9,
+   "region": "p8-text#4",
+   "kind": "text",
+   "text": "20",
+   "id": 96
+  },
+  {
+   "page": 9,
+   "region": "p8-text#5",
+   "kind": "text",
+   "text": "30",
+   "id": 97
+  },
+  {
+   "page": 9,
+   "region": "p8-text#6",
+   "kind": "text",
+   "text": "40",
+   "id": 98
+  },
+  {
+   "page": 9,
+   "region": "p8-text#7",
+   "kind": "text",
+   "text": "50",
+   "id": 99
+  },
+  {
+   "page": 9,
+   "region": "p8-text#8",
+   "kind": "text",
+   "text": "60",
+   "id": 100
+  },
+  {
+   "page": 9,
+   "region": "p8-text#9",
+   "kind": "text",
+   "text": "Sweden Denmark Netherlands France Germany Norway Figure 4. Personal Income Tax Rate (%) in Norway, 2014. Source: www.tradingeconomics.com. Personal Income Tax Rate is a tax collected from individuals and is imposed on different sources of income like labor, pensions, interest and dividends. The benchmark used refers to the Top Marginal Tax Rate for individuals.",
+   "id": 101
+  },
+  {
+   "page": 9,
+   "region": "p8-text#10",
+   "kind": "text",
+   "text": "14The final exchange rate of NOK, however, depends on several other factors including international interest rate differential, capital flows, current account balance of mainland Norway, and so on.",
+   "id": 102
+  },
+  {
+   "page": 9,
+   "region": "p8-text#11",
+   "kind": "text",
+   "text": "15See Footnote 11 for figures used and rounding off.",
+   "id": 103
+  },
+  {
+   "page": 9,
+   "region": "p8-text#12",
+   "kind": "text",
+   "text": "8 S. SIVRAMKRISHNA",
+   "id": 104
+  },
+  {
+   "page": 10,
+   "region": "p9-text#0",
+   "kind": "text",
+   "text": "deficit. This is because higher non-oil fiscal deficits results in a larger excess supply of $, providing the Norwegian government with more NOK for its spending.",
+   "id": 105
+  },
+  {
+   "page": 10,
+   "region": "p9-text#1",
+   "kind": "text",
+   "text": "In spite of the increasing non-oil fiscal deficit after the oil slump, when both oil revenues as well as the non-oil budget are considered, Norway continues running a fiscal surplus. This surplus which is the sum of net addition of oil revenues to GPFG plus revenues from interest and dividends accruing from existing GPFG investments is essentially net accumulation of financial assets by the Norwegian government (ostensibly on behalf of its citizens). Correspondingly, these financial assets are financial liabilities of the rest of the world to Norway.",
+   "id": 106
+  },
+  {
+   "page": 10,
+   "region": "p9-text#2",
+   "kind": "text",
+   "text": "The implications of Norway’s fiscal rule on bank reserves and public debt",
+   "id": 107
+  },
+  {
+   "page": 10,
+   "region": "p9-text#3",
+   "kind": "text",
+   "text": "Norway’s fiscal rule is often considered prudent (Daniel 2007, 11) but the fundamental question is whether conversion of $ into NOK to fund the non-oil fiscal deficit really necessary? Put differently, how do (economically) sovereign countries that do not have such flows of oil revenues fund fiscal deficits? Do they, for instance, sell dollars from their foreign exchange reserves to fund its fiscal deficit? Certainly not; the essential difference in the Norwegian strategy and the conventional “printing money” option lies in the implications of government spending on bank reserves. A short detour into the economics of money is necessary at this point.16 Sovereign nations, even those without oil revenues, can create unlimited quantities of their own money—this money comes into existence when the government spends. However, in a modern economy this does not happen through “printing” of currency but rather through creation of reserves by the central bank. Government spending results in an injection of reserve money into the banking system. This state money or reserve money is required by the banking system to settle interbank claims as well as claims of the state on the private sector. Excessive expenditure by the state may, however, result in more money with the private sector which can exert inflationary pressure on prices. The government would have to drain the economy of disposable income (with non-banking private sector) through taxes.17 Reserves then flow from banks back to the central bank. The drain-",
+   "id": 108
+  },
+  {
+   "page": 10,
+   "region": "p9-text#4",
+   "kind": "text",
+   "text": "ing of excessive reserves is important for an additional reason; excess reserves in the banking system would push interest rates in interbank",
+   "id": 109
+  },
+  {
+   "page": 10,
+   "region": "p9-text#5",
+   "kind": "text",
+   "text": "16The argument that follows here is drawn from a post Keynesian perspective or, more specifically, Modern Money Theory (MMT).",
+   "id": 110
+  },
+  {
+   "page": 10,
+   "region": "p9-text#6",
+   "kind": "text",
+   "text": "However, it is interesting to note that Norges Bank propounds a very similar view.",
+   "id": 111
+  },
+  {
+   "page": 10,
+   "region": "p9-text#7",
+   "kind": "text",
+   "text": "See, for instance, Norges Bank (2011).",
+   "id": 112
+  },
+  {
+   "page": 10,
+   "region": "p9-text#8",
+   "kind": "text",
+   "text": "17Taxes serve other important purposes like reducing inequalities, diverting resources, etc. From a monetary standpoint we do not consider them here.",
+   "id": 113
+  },
+  {
+   "page": 10,
+   "region": "p9-text#9",
+   "kind": "text",
+   "text": "JOURNAL OF POST KEYNESIAN ECONOMICS 9",
+   "id": 114
+  },
+  {
+   "page": 11,
+   "region": "p10-text#0",
+   "kind": "text",
+   "text": "money markets down, perhaps all the way down to a lower bound like the reverse repo rate. To ensure that the central bank is able to maintain interest rates at the target level, more reserves will have to be drained out— here, instead of taxation, the central bank can resort to sale of bonds. When banks and other institutions purchase these bonds, reserve money flows back to the central bank and the interest rate moves back up to its target level. The sale of bonds is essentially a monetary policy operation to maintain interest rates and not a fiscal policy instrument to fund deficits (Wray 2012; Tymoigne and Wray 2013). At the same time, government bonds or national public debt enables the private sector to hold interest-yielding, low-risk financial assets or claims over on the government. From this basic understanding of reserve money flows induced by government budgets, it is possible to compare the difference between Norway’s fiscal rule and a country where the fiscal deficit in not funded through sale of dollars. As discussed above, oil companies must pay their taxes to the Norwegian government in NOK (say, x). For this they first convert $to NOK-deposits in banks. When taxes are remitted to the government, reserves in the banking system will fall to the extent of taxes (x). From this amount, the government may use an amount (say, y) to fund the non-oil fiscal deficit. When spent, reserves in the banking system will increase by the same amount (y). Finally, the government will re-convert the remaining amount (x – y) back into $. When these $ are bought by the government, banks will receive the amount (x – y) as NOK-reserves. In this way, the total amount of reserves drained from the system on account of the oil tax (x) goes back into the banking system as spending (y) and re-purchase of $(x – y).18 On account of Norway’s fiscal rule that mandates use of oil rev-",
+   "id": 115
+  },
+  {
+   "page": 11,
+   "region": "p10-text#1",
+   "kind": "text",
+   "text": "enues, deficit spending does not cause any change in reserves with the banking system (Aamodt 2012, 2014).",
+   "id": 116
+  },
+  {
+   "page": 11,
+   "region": "p10-text#2",
+   "kind": "text",
+   "text": "Consider now a situation where the government does not fund its deficit from $ revenues. Government spending injects reserves into the banking system (x).19 To preempt inflation, the government would need to drain",
+   "id": 117
+  },
+  {
+   "page": 11,
+   "region": "p10-text#3",
+   "kind": "text",
+   "text": "the system with taxes (say, t). However, excess reserves remaining in the system (x – t) may drive interest rates below the target level so that government may have to resort bond sales (b). If, however, the government were to achieve the same condition as Norway (i.e. no change in bank reserve position) we must have t þ b ¼ x. Therefore, by funding its non-oil fiscal deficit from oil revenues, Norway can avoid additional20 tax (t) as well as",
+   "id": 118
+  },
+  {
+   "page": 11,
+   "region": "p10-text#4",
+   "kind": "text",
+   "text": "bond sales (b). As seen in Figure 4 and 5 this difference is clearly reflected",
+   "id": 119
+  },
+  {
+   "page": 11,
+   "region": "p10-text#5",
+   "kind": "text",
+   "text": "18I.e. x ¼ (x – y) þ y.",
+   "id": 120
+  },
+  {
+   "page": 11,
+   "region": "p10-text#6",
+   "kind": "text",
+   "text": "19This is true even if the government deficit is funded through bond sales. See Juniper et al. (2013). 20Taxes are nonetheless required as part of the non-oil budget.",
+   "id": 121
+  },
+  {
+   "page": 11,
+   "region": "p10-text#7",
+   "kind": "text",
+   "text": "10 S. SIVRAMKRISHNA",
+   "id": 122
+  },
+  {
+   "page": 12,
+   "region": "p11-text#0",
+   "kind": "text",
+   "text": "in lower marginal tax rates, as well as in domestic government debt of Norway vis-\u0001a-vis some other high-income countries.",
+   "id": 123
+  },
+  {
+   "page": 12,
+   "region": "p11-text#1",
+   "kind": "text",
+   "text": "The low quantum of government bonds in circulation, however, restricted Norway’s monetary policy options; in particular, a quantitative easing (QE) program to lower yields through aggressive bond purchases by the central bank. Moreover, this scarcity of government bonds also impacted the composition of net financial asset accumulation by the domestic private sector. We will return to these issues later in the article.",
+   "id": 124
+  },
+  {
+   "page": 12,
+   "region": "p11-text#2",
+   "kind": "text",
+   "text": "The impact of the 2014-15 fall in oil price on Norway",
+   "id": 125
+  },
+  {
+   "page": 12,
+   "region": "p11-text#3",
+   "kind": "text",
+   "text": "In March 2015, the Governor of Norges Bank emphatically declared, “we are about to leave behind us 15 golden years” (Olsen 2015). Although Norway’s trade surplus declined by more than 41 percent between November 2014 and November 2015 (Statistics Norway 2015a), the immediate concern of the oil crisis was with respect to investment demand in mainland Norway, its engine of growth. A decline in the price of oil led to a sharp drop in investments related to the oil industry. Growing at an average rate of some 14 percent annually between 2011 and 2013, investment demand after the oil crash declined sharply as major oil producers shelved investments in new and ongoing projects. Statoil, for instance, cut planned investments in the giant Johan Sverdup oilfield by 12 percent from the original level and further cuts at that point of time were likely.21 Overall, nominal oil investment was down by 20 percent after the oil price crash.22 The scenario looked bleaker with every fall in oil prices.",
+   "id": 126
+  },
+  {
+   "page": 12,
+   "region": "p11-text#4",
+   "kind": "text",
+   "text": "The tone of reports on Norway’s economic situation changed drastically through 2015. In January 2016 Planet Energy News declared;",
+   "id": 127
+  },
+  {
+   "page": 12,
+   "region": "p11-text#5",
+   "kind": "text",
+   "text": "0",
+   "id": 128
+  },
+  {
+   "page": 12,
+   "region": "p11-text#6",
+   "kind": "text",
+   "text": "10",
+   "id": 129
+  },
+  {
+   "page": 12,
+   "region": "p11-text#7",
+   "kind": "text",
+   "text": "20",
+   "id": 130
+  },
+  {
+   "page": 12,
+   "region": "p11-text#8",
+   "kind": "text",
+   "text": "30",
+   "id": 131
+  },
+  {
+   "page": 12,
+   "region": "p11-text#9",
+   "kind": "text",
+   "text": "40",
+   "id": 132
+  },
+  {
+   "page": 12,
+   "region": "p11-text#10",
+   "kind": "text",
+   "text": "50",
+   "id": 133
+  },
+  {
+   "page": 12,
+   "region": "p11-text#11",
+   "kind": "text",
+   "text": "60",
+   "id": 134
+  },
+  {
+   "page": 12,
+   "region": "p11-text#12",
+   "kind": "text",
+   "text": "70",
+   "id": 135
+  },
+  {
+   "page": 12,
+   "region": "p11-text#13",
+   "kind": "text",
+   "text": "80",
+   "id": 136
+  },
+  {
+   "page": 12,
+   "region": "p11-text#14",
+   "kind": "text",
+   "text": "90",
+   "id": 137
+  },
+  {
+   "page": 12,
+   "region": "p11-text#15",
+   "kind": "text",
+   "text": "100",
+   "id": 138
+  },
+  {
+   "page": 12,
+   "region": "p11-text#16",
+   "kind": "text",
+   "text": "France Germany Netherlands Denmark Sweden Norway Figure 5. Government Debt to GDP Ratio, 2014. Source: www.tradingeconomics.com.",
+   "id": 139
+  },
+  {
+   "page": 12,
+   "region": "p11-text#17",
+   "kind": "text",
+   "text": "21Market Watch, “Statoil Sees Spending Cut at Johan Sverdrup Field,” January 18, 2015. Accessed on January 22, 2016, http://www.marketwatch.com/story/statoil-sees-spending-cut-at-johan-sverdrup-field-2016-01-18 22Mohsin, S. and Holter, M., “Norway Faces 20% Drop in Oil Investment after Prices Slump,” Bloomberg Business, November 24, 2015. Accessed on November 27, http://www.bloomberg.com/news/articles/2015-11-24/norway-oil-companies-to-deepen-spending-cuts-amid-sub-50-crude",
+   "id": 140
+  },
+  {
+   "page": 12,
+   "region": "p11-text#18",
+   "kind": "text",
+   "text": "JOURNAL OF POST KEYNESIAN ECONOMICS 11",
+   "id": 141
+  },
+  {
+   "page": 13,
+   "region": "p12-text#0",
+   "kind": "text",
+   "text": "Norway’s oil “industry is in a crisis now, we can’t deny that,” Bente Nyland, director general of the Norwegian Petroleum Directorate, told Bloomberg … The financial crisis was nothing compared to this,” said Teodor Sveen Nilsen, an analyst at Swedbank. “Exploration activity will drop. It’s not good for Norway and not good for the Norwegian shelf.”23",
+   "id": 142
+  },
+  {
+   "page": 13,
+   "region": "p12-text#1",
+   "kind": "text",
+   "text": "The impact of the decline in investment demand caused a sharp decline in Norway’s GDP growth rate from 2.4 percent in 2014 to about 1.25 percent in 2015.24 The unemployment rate also showed a sharp increase by",
+   "id": 143
+  },
+  {
+   "page": 13,
+   "region": "p12-text#2",
+   "kind": "text",
+   "text": "more than a percent from about 3.25 percent in June 2014 to 4.6 percent in January 201625, the highest in a decade. In 2015, some 35,000 jobs were cut in the oil industry alone.26 With the oil industry in doldrums, Norway’s policy focus had to shift to its mainland economy to ensure that the impact of the oil crisis was dampened. However, adherence to the fiscal rule meant that any increase in non-oil fiscal deficits put pressure on NOK to appreciate. This by itself negatively impacted mainland exports and reduced current account surplus, throwing Norway into a vicious circle of slowing growth and appreciation of NOK. A monetary policy response through lowering of the interest rate was therefore deemed necessary to depreciate the NOK and stimulate mainland exports, enhance non-oil investment demand and boost Norway’s competitiveness through a reduction in high labor costs.27 Between December 2014 and September 2015, Norges Bank cut rates from 1.5 percent down to 0.75 percent. Further cuts were expected in 2016. It is important to recognize that NOK had depreciated more on account of reduction in interest rates than decline in oil exports per se. The instantaneous reaction of NOK to the rate cut made this relationship clear;",
+   "id": 144
+  },
+  {
+   "page": 13,
+   "region": "p12-text#3",
+   "kind": "text",
+   "text": "The quarter-point cut immediately resulted in a further weakening of the Norwegian krone, which had been trading at below NOK 8.2 to the US dollar earlier this week. Within minutes of the announcement of the interest rate cut, it suddenly cost NOK 8.45 to buy one US dollar.28",
+   "id": 145
+  },
+  {
+   "page": 13,
+   "region": "p12-text#4",
+   "kind": "text",
+   "text": "To an extent, cuts in interest rates helped mainland Norway’s exports (mainly fish, chemical products and machinery) to increase by almost 5",
+   "id": 146
+  },
+  {
+   "page": 13,
+   "region": "p12-text#5",
+   "kind": "text",
+   "text": "23Planet Energy, “Norway Declares Crisis in Oil Industry as Devaluation Continues,” January 18, 2016. Accessed on January 24, http://planetenergynews.com/2016/01/18/norway-declares-crisis-in-oil-industry-as-devaluation-continues/ 24Focus Economics, GDP in Norway, n.d., https://www.focus-economics.com/country-indicator/norway/gdp 25Durden, T., “Norway Pushes Panic Button: ‘We’re in a Crisis Now, We Can’t Deny That,’\", Zero Hedge, January 15, 2016. Accessed on January 22, 2016, http://www.zerohedge.com/news/2016-01-15/norway-pushes-panic-button-were-crisis-now-we-cant-deny 26Pandey, A., “Norwegian Krone Tumbles to 13-Year Low after Central Bank Slashes Interest Rate,” International Business Times, September 24, 2015. Accessed on November 23, http://www.ibtimes.com/norwegian-krone-tumbles-13-year-low-after-central-bank-slashes-interest-rate-2111914 27A depreciating NOK would reduce labor cost in dollar terms.",
+   "id": 147
+  },
+  {
+   "page": 13,
+   "region": "p12-text#6",
+   "kind": "text",
+   "text": "28Norway’s News in English, “Krone Falls on Interest Rate Cut,” September 24, 2015. Accessed on November 25, 2015, http://www.newsinenglish.no/2015/09/24/krone-falls-on-interest-rate-cut/",
+   "id": 148
+  },
+  {
+   "page": 13,
+   "region": "p12-text#7",
+   "kind": "text",
+   "text": "12 S. SIVRAMKRISHNA",
+   "id": 149
+  },
+  {
+   "page": 14,
+   "region": "p13-text#0",
+   "kind": "text",
+   "text": "percent between November 2014 and November 2015 (Statistics Norway 2015a). The tourism and hotel business was also a beneficiary of these cuts (Strautin¸\u0003s 2015). The question that arose at that point of time was how much further could Norway go with interest rate cuts from the level of just 0.75 percent? A Norwegian economist warned “then we have no tools left, except for fiscal policy, as interest rates are very, very low.”29 However, three monetary policy options still existed for Norway at the beginning of 2016; first, quantitative easing, second, intervention in the FX market to depreciate the krone and third, lowering interest rates. Under a QE program, the central bank injects reserves into the system by buying securities in the market from banks, pension funds and insurance companies. Apart from additional liquidity in the market, the price of securities would rise and with it, yields fall. The objective of QE in the U.S. postrecession was to influence long-term interest rates so as to increase private sector direct spending as well as re-direct savings from bonds to the stock market which in turn would indirectly stimulate spending through the wealth effect. Several questions about the efficacy of QE had been raised from the U.S. experience. In a world of endogenous money,30 banks create",
+   "id": 150
+  },
+  {
+   "page": 14,
+   "region": "p13-text#1",
+   "kind": "text",
+   "text": "money and mere pumping of reserves does not mean banks will loan them out. Lending ultimately depends on demand for credit and quality of borrowers; it is demand-driven and not supply-constrained. Furthermore, when bonds are sold by financial institutions to the central bank, proceeds from sales may be used to reduce debt (repair balance sheets) rather than make new loans (Lavoie 2015, 229). Similarly, although QE incentivizes buying stocks by increasing opportunity cost of holding bonds, stock purchases ultimately depend on expectations of corporate performance and will not automatically happen simply because returns on bonds are lowered. But more than these issues, the problem for Norway was the low level of existing public debt (see Figure 5), perhaps one of the lowest in the developed world, which limited the overall extent of QE possible. The second option for Norges Bank was to depreciate NOK through direct intervention in the forex market. However, such forex market intervention was consequently not a preferred policy option of the Norwegian central bank:",
+   "id": 151
+  },
+  {
+   "page": 14,
+   "region": "p13-text#2",
+   "kind": "text",
+   "text": "Norges Bank has the capacity to intervene in the foreign exchange market, but normally the Bank will not use interventions … Norges Bank has not intervened in the foreign exchange market since January 1999. (Norges Bank 2006)",
+   "id": 152
+  },
+  {
+   "page": 14,
+   "region": "p13-text#3",
+   "kind": "text",
+   "text": "29Milne, R., “Norway Cuts Interest Rates to Record Low,” Financial Times, June 18, 2015. Accessed on November 20,",
+   "id": 153
+  },
+  {
+   "page": 14,
+   "region": "p13-text#4",
+   "kind": "text",
+   "text": "2015, http://www.ft.com/cms/s/0/4802d964-1599-11e5-8e6a-00144feabdc0.html#axzz3xgeOLj4P.",
+   "id": 154
+  },
+  {
+   "page": 14,
+   "region": "p13-text#5",
+   "kind": "text",
+   "text": "The economist quoted was Hilde Bjørnland of BI Business School in Oslo, Norway.",
+   "id": 155
+  },
+  {
+   "page": 14,
+   "region": "p13-text#6",
+   "kind": "text",
+   "text": "30The literature on endogenous money theory is extensive. It has now been endorsed by the Bank of England. A recent study by Michael McLeay et al. (2014) provides a useful summary.",
+   "id": 156
+  },
+  {
+   "page": 14,
+   "region": "p13-text#7",
+   "kind": "text",
+   "text": "JOURNAL OF POST KEYNESIAN ECONOMICS 13",
+   "id": 157
+  },
+  {
+   "page": 15,
+   "region": "p14-text#0",
+   "kind": "text",
+   "text": "The final monetary policy option open to Norges Bank was to set the target interest rate down to zero and possibly even go further into negative territory.31 With the European Central Bank (ECB) taking deposit rates into negative territory in September 2015,32 and Norway’s Scandinavian",
+   "id": 158
+  },
+  {
+   "page": 15,
+   "region": "p14-text#1",
+   "kind": "text",
+   "text": "neighbors, Sweden and Denmark having done so earlier, many economic commentators were certain that it was only a matter of time before Norway followed suit.",
+   "id": 159
+  },
+  {
+   "page": 15,
+   "region": "p14-text#2",
+   "kind": "text",
+   "text": "[Olsen] hinted at the prospect of negative rates in future when he said the bank’s reserve rate, a less important instrument than the policy rate, had been set to minus 0.25 per cent for the first time.33",
+   "id": 160
+  },
+  {
+   "page": 15,
+   "region": "p14-text#3",
+   "kind": "text",
+   "text": "The idea behind negative interest rates is to discourage saving by households and accumulation of reserves by banks and to induce spending and lending respectively. Two concerns arise from reduction of interest rates; first, the impact of low interest rates on spending and inflation and second, fueling asset bubbles. The interest rate cuts by the Norges Bank and consequent depreciation of NOK had already triggered price inflation in Norway. In September 2015 it touched 3.1 percent,34 breaching the nom-",
+   "id": 161
+  },
+  {
+   "page": 15,
+   "region": "p14-text#4",
+   "kind": "text",
+   "text": "inal anchor of 2.5 percent. With further cuts and depreciation of NOK likely, rising import costs were also expected to fuel inflation. However, priorities of Norges Bank were clear—increasing investment and growth to alleviate unemployment.",
+   "id": 162
+  },
+  {
+   "page": 15,
+   "region": "p14-text#5",
+   "kind": "text",
+   "text": "[Olsen] emphasized the bank has a flexible inflation target and needs to take into account output and employment as he battles a slowdown that risks stalling Scandinavia’s richest economy.35",
+   "id": 163
+  },
+  {
+   "page": 15,
+   "region": "p14-text#6",
+   "kind": "text",
+   "text": "This was the situation in September 2015; by the end of the year depressed oil prices would halve, exacerbating Norway’s macroeconomic policy predicament.36 Meanwhile, Norway had to contend with another",
+   "id": 164
+  },
+  {
+   "page": 15,
+   "region": "p14-text#7",
+   "kind": "text",
+   "text": "threat that added to its policy dilemmas of an appreciating NOK and the countervailing monetary policy strategy of keeping interest rates low; a housing bubble going bust that even threatened to drag the country into a recession. The 2008 global financial crisis was a reminder of the impending",
+   "id": 165
+  },
+  {
+   "page": 15,
+   "region": "p14-text#8",
+   "kind": "text",
+   "text": "31This will work only in cashless economy, else people may hoard cash.",
+   "id": 166
+  },
+  {
+   "page": 15,
+   "region": "p14-text#9",
+   "kind": "text",
+   "text": "32Deposit rates are –0.3 percent presently. See Blackstone, B., “ECB Cuts Rates, Announces Stimulus to Combat Low Inflation,” Wall Street Journal, September 4, 20014. Accessed on December 2, 2015, http://www.wsj.com/ articles/ecb-cuts-interest-rates-in-surprise-move-1409832304 33Sunday Morning Herald (2015), Norway Cuts Rates to Cope with ’New Era for the Economy’, September 25, accessed on December 12, 2015, http://www.smh.com.au/business/markets/norway-cuts-rates-to-cope-with-new-era-for-the-economy-20150925-gjures.html 34Norway’s News in English (2015), Norges Bank: No Rate Interest Cut, November 5, accessed on December 5, 2015, https://www.newsinenglish.no/2015/11/05/norges-bank-no-interest-rate-cut/ 35Mohsin, Saleha (2015), Oil Risk Blows Up Inflation Goal as Norway Targets Krone, Bloomberg Business, September 24, accessed on December 2, 2015, http://www.bloomberg.com/news/articles/2015-09-24/oil-risk-blows-up-inflation-goal-as-norway-steps-up-currency-war 36To reiterate, although the situation has steadily improved since then with rising oil prices we have focused attention on Norway’s policy challenges during the period of crisis.",
+   "id": 167
+  },
+  {
+   "page": 15,
+   "region": "p14-text#10",
+   "kind": "text",
+   "text": "14 S. SIVRAMKRISHNA",
+   "id": 168
+  },
+  {
+   "page": 16,
+   "region": "p15-text#0",
+   "kind": "text",
+   "text": "dangers of such an asset bubble bursting and the importance of macroeconomic policy to contend with them.",
+   "id": 169
+  },
+  {
+   "page": 16,
+   "region": "p15-text#1",
+   "kind": "text",
+   "text": "Norway’s housing bubble",
+   "id": 170
+  },
+  {
+   "page": 16,
+   "region": "p15-text#2",
+   "kind": "text",
+   "text": "The inception of Norway’s housing bubble can be traced back to the early 1990s when property prices began to rise with its booming oil economy. Even the Great Recession of 2008 did not dampen the housing bubble; prices in fact appreciated more than 50 percent between 2009 and 2015 (Figure 6). The growing threat of an unsustainable property bubble even prompted the IMF (in 2012) to cut Norway’s growth forecast.37 However,",
+   "id": 171
+  },
+  {
+   "page": 16,
+   "region": "p15-text#3",
+   "kind": "text",
+   "text": "housing prices continued relentlessly on its upward path not just during the oil price boom (2009 to 2013) but even when oil prices began falling in 2014. The housing boom was sustained primarily by local households— only a small portion of investments came from cross-border investors (Kneip 2012). The reason for the bubble has been widely studied (Tranøy 2008); amongst them were Norway’s stable economy, low interest rates (Hott and Jokipii 2011), low inflation, low volatility, booming investment, rising incomes, and high standard of living.",
+   "id": 172
+  },
+  {
+   "page": 16,
+   "region": "p15-text#4",
+   "kind": "text",
+   "text": "The fear that negative interest rates would set off further speculation in housing was well founded; both Denmark and Sweden had experienced this downside of negative rates. Apartment prices escalated by some 60 percent in Copenhagen soon after Danish interest rates went negative in 2012.38 A",
+   "id": 173
+  },
+  {
+   "page": 16,
+   "region": "p15-text#5",
+   "kind": "text",
+   "text": "greater worry for these countries, including Norway, was the growing levels of household debt that underlay the bubble. Debt to disposable income",
+   "id": 174
+  },
+  {
+   "page": 16,
+   "region": "p15-text#6",
+   "kind": "text",
+   "text": "0",
+   "id": 175
+  },
+  {
+   "page": 16,
+   "region": "p15-text#7",
+   "kind": "text",
+   "text": "100",
+   "id": 176
+  },
+  {
+   "page": 16,
+   "region": "p15-text#8",
+   "kind": "text",
+   "text": "200",
+   "id": 177
+  },
+  {
+   "page": 16,
+   "region": "p15-text#9",
+   "kind": "text",
+   "text": "300",
+   "id": 178
+  },
+  {
+   "page": 16,
+   "region": "p15-text#10",
+   "kind": "text",
+   "text": "400",
+   "id": 179
+  },
+  {
+   "page": 16,
+   "region": "p15-text#11",
+   "kind": "text",
+   "text": "500",
+   "id": 180
+  },
+  {
+   "page": 16,
+   "region": "p15-text#12",
+   "kind": "text",
+   "text": "600",
+   "id": 181
+  },
+  {
+   "page": 16,
+   "region": "p15-text#13",
+   "kind": "text",
+   "text": "700",
+   "id": 182
+  },
+  {
+   "page": 16,
+   "region": "p15-text#14",
+   "kind": "text",
+   "text": "800",
+   "id": 183
+  },
+  {
+   "page": 16,
+   "region": "p15-text#15",
+   "kind": "text",
+   "text": "900",
+   "id": 184
+  },
+  {
+   "page": 16,
+   "region": "p15-text#16",
+   "kind": "text",
+   "text": "1992 1995 2000 2005 2010 2015 Figure 6. Multi-dwelling House Price Index, Norway. Source: Statistics Norway, https://www.ssb. no/statistikkbanken/SelectVarVal/saveselections.asp. 1992 ¼ 100",
+   "id": 185
+  },
+  {
+   "page": 16,
+   "region": "p15-text#17",
+   "kind": "text",
+   "text": "37Reuters (2012), IMF Cuts Norway Growth Forecast on Housing Bubble Fears, February 2, accessed on December 16, 2015, http://www.reuters.com/article/norway-imf-idUSO9E8C201B20120202 38Weinberg, C., “In Copenhagen, Apartment Prices Jump 60% After Rates Go Negative,” Bloomberg Business, October 21, 2015. Accessed on December 24, http://www.bloomberg.com/news/articles/2015-10-21/60-house-price-surge-in-copenhagen-adds-to-bubble-drum-beat",
+   "id": 186
+  },
+  {
+   "page": 16,
+   "region": "p15-text#18",
+   "kind": "text",
+   "text": "JOURNAL OF POST KEYNESIAN ECONOMICS 15",
+   "id": 187
+  },
+  {
+   "page": 17,
+   "region": "p16-text#0",
+   "kind": "text",
+   "text": "ratio in the first quarter of 2015 stood at 228.8 percent (Statistics Norway 2015b), whereas young Norwegians of age 30 had an average debt equivalent to three times their disposable income.39 As we know from the 2008 subprime crisis in the United States, build-up of household debt can trigger a bust in the housing bubble. Household debt cannot be sustained forever; at some point households will have to repair their balance sheets. This may in turn trigger the desire for increased savings and a corresponding cut in consumption spending, plunging the Norwegian economy into recession (Olsen 2015). The solution to diffusing the bubble was to raise interest rates as well as letting NOK appreciate. But these options ran counter to the stipulated monetary policy of low interest rates to trigger investment demand, raise GDP growth and employment. Norway’s tradeoff in many ways seems similar to a deficit-ridden country and this in spite of public assets of more than a million NOK per capita. Having highlighted several elements of Norway’s policy dilemmas we now attempt to draw a more holistic picture of Norway’s crisis and interconnected implications of its policy response by putting these parameters together using the sectoral financial balances (SFB) model.",
+   "id": 188
+  },
+  {
+   "page": 17,
+   "region": "p16-text#1",
+   "kind": "text",
+   "text": "The SFB model",
+   "id": 189
+  },
+  {
+   "page": 17,
+   "region": "p16-text#2",
+   "kind": "text",
+   "text": "The SFB model developed by the post Keynesian economist, Wynne Godley, builds on the double entry accounting axiom that every debit has a corresponding credit or for every asset there must be a corresponding liability. These fundamental accounting axioms must hold true, an identity or a truism. If we divide an economy into three sectors, namely, the private domestic sector, the domestic government sector, and external (consisting of both private and government) sector then net financial asset accumulation across these sectors must sum to zero. Therefore,",
+   "id": 190
+  },
+  {
+   "page": 17,
+   "region": "p16-text#3",
+   "kind": "text",
+   "text": "T – G",
+   "id": 191
+  },
+  {
+   "page": 17,
+   "region": "p16-text#4",
+   "kind": "text",
+   "text": "ð Þ þ S – I",
+   "id": 192
+  },
+  {
+   "page": 17,
+   "region": "p16-text#5",
+   "kind": "text",
+   "text": "ð Þ þ M – X",
+   "id": 193
+  },
+  {
+   "page": 17,
+   "region": "p16-text#6",
+   "kind": "text",
+   "text": "ð Þ ¼ 0 (1)",
+   "id": 194
+  },
+  {
+   "page": 17,
+   "region": "p16-text#7",
+   "kind": "text",
+   "text": "where G ¼ government expenditure, T ¼ tax revenues, S ¼ private sector savings, I ¼ private sector investment, M ¼ imports, and X ¼ exports.40 Note that a current account surplus (deficit) where X – M > 0 (X – M < 0) implies outflow (inflow) of capital from (into) the domestic economy and accumulation of liabilities (assets) by foreigners. Rewriting equation (1) we get,",
+   "id": 195
+  },
+  {
+   "page": 17,
+   "region": "p16-text#8",
+   "kind": "text",
+   "text": "39Olsen quoted in Klein, M., “How Will the Oil Crash Affect Norway?” FT Alphaville, February 17, 2015. Accessed on November 13, 2015, http://ftalphaville.ft.com/2015/02/17/2119329/how-will-the-oil-crash-affect-norway/ 40Though we usually speak of imports and exports, these include goods and services, as well as nontradable items on the current account.",
+   "id": 196
+  },
+  {
+   "page": 17,
+   "region": "p16-text#9",
+   "kind": "text",
+   "text": "16 S. SIVRAMKRISHNA",
+   "id": 197
+  },
+  {
+   "page": 18,
+   "region": "p17-text#0",
+   "kind": "text",
+   "text": "S – I",
+   "id": 198
+  },
+  {
+   "page": 18,
+   "region": "p17-text#1",
+   "kind": "text",
+   "text": "ð Þ ¼ G – T",
+   "id": 199
+  },
+  {
+   "page": 18,
+   "region": "p17-text#2",
+   "kind": "text",
+   "text": "ð Þ þ X – M",
+   "id": 200
+  },
+  {
+   "page": 18,
+   "region": "p17-text#3",
+   "kind": "text",
+   "text": "ð Þ (2)",
+   "id": 201
+  },
+  {
+   "page": 18,
+   "region": "p17-text#4",
+   "kind": "text",
+   "text": "Equation (2) establishes that net asset accumulation of the private sector must entail a corresponding accumulation of liabilities by at least one of the two sectors; the government and/or the foreign sector. In the case of Norway, a current account surplus (X – M > 0) implies that a fiscal surplus (G – T < 0) is still compatible with net financial asset accumulation by the domestic private sector. However, when the extent of fiscal surplus exceeds the current account surplus, the domestic private sector must turn to accumulating net financial liabilities. In other words, although Norway could be a net creditor to the rest of the world, the Norwegian domestic private sector could be accumulating net financial liabilities (debt) if government surpluses are sufficiently large. This, for instance, is evident from Table 1 when the Norwegian private sector began leveraging between 2006 and 2008 and again between 2012 and 2014.",
+   "id": 202
+  },
+  {
+   "page": 18,
+   "region": "p17-text#5",
+   "kind": "text",
+   "text": "This The SFB equation can also be mapped on to a 4-quadrant (Q-1 to Q-4) graph as in Figure 7. The line SI0 drawn at an angle of 45",
+   "id": 203
+  },
+  {
+   "page": 18,
+   "region": "p17-text#6",
+   "kind": "text",
+   "text": "\u0002 through",
+   "id": 204
+  },
+  {
+   "page": 18,
+   "region": "p17-text#7",
+   "kind": "text",
+   "text": "the origin is a set of points where (S – I) ¼ 0. All points to the right (left) of the SI line are points where S – I > 0 (S – I < 0), that is, the domestic private sector is accumulating a positive quantity of net financial assets (liabilities). Each of the dashed lines parallel to the SI line are possible combinations of fiscal and current account balances that yield a certain level of net financial asset accumulation by the domestic private sector; for example, SI1 yields 1 percent net financial asset accumulation, whereas points on SI–1 imply a 1 percent net financial accumulation of liabilities by the domestic private sector.",
+   "id": 205
+  },
+  {
+   "page": 18,
+   "region": "p17-text#8",
+   "kind": "text",
+   "text": "A limitation of the SFB equation is that it does not establish cause and effect. However, because it is an identity that must hold true, desired or",
+   "id": 206
+  },
+  {
+   "page": 18,
+   "region": "p17-text#9",
+   "kind": "text",
+   "text": "Table 1. Norway’s sectoral financial balances, 2006–2017 Year (G - T) (X - M) (S - I) GDP growth rate %",
+   "id": 207
+  },
+  {
+   "page": 18,
+   "region": "p17-text#10",
+   "kind": "text",
+   "text": "Sectoral financial balances are % of gross domestic product (GDP). Domestic private sector net financial asset accumulation (S - I) is computed from Equation (2). Sources: (G - T) and (X - M) from www.tradingeconomics. com; GDP growth rate from http://www.indexmundi.com/norway/gdp_real_growth_rate.html; (G - T) and (X - M) for 2015-2017) from Nicolaisen (2015); and growth rate forecast 2015 and 2016 from https://www.focus-economics.com/country-indicator/norway/gdp.",
+   "id": 208
+  },
+  {
+   "page": 18,
+   "region": "p17-text#11",
+   "kind": "text",
+   "text": "JOURNAL OF POST KEYNESIAN ECONOMICS 17",
+   "id": 209
+  },
+  {
+   "page": 18,
+   "region": "p17-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><td>2006</td><td>18</td><td>17.2</td><td>0.8</td><td>2.4</td></tr><tr><td>2007</td><td>17.1</td><td>14.2</td><td>2.9</td><td>2.9</td></tr><tr><td>2008</td><td>18.7</td><td>17.8</td><td>0.9</td><td>0.4</td></tr><tr><td>2009</td><td>10.3</td><td>13.1</td><td>2.8</td><td>1.6</td></tr><tr><td>2010</td><td>11</td><td>12.4</td><td>1.4</td><td>0.6</td></tr><tr><td>2011</td><td>13.4</td><td>14.6</td><td>1.2</td><td>0.96</td></tr><tr><td>2012</td><td>13.8</td><td>12.4</td><td>1.4</td><td>2.75</td></tr><tr><td>2013</td><td>11.3</td><td>10</td><td>1.3</td><td>0.74</td></tr><tr><td>2014</td><td>9.1</td><td>8.5</td><td>0.6</td><td>2.24</td></tr><tr><td>2015</td><td>6</td><td>7.2</td><td>0.8</td><td>1.25</td></tr><tr><td>2016</td><td>5.7</td><td>7.5</td><td>1.8</td><td>1</td></tr><tr><td>2017</td><td>5.6</td><td>7.1</td><td>1.5 —</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 210
+  },
+  {
+   "page": 19,
+   "region": "p18-text#0",
+   "kind": "text",
+   "text": "exogenously induced changes in a sector’s financial balances will have cyclical repercussions on the economy; the feedback to the equation working through changes in income.",
+   "id": 211
+  },
+  {
+   "page": 19,
+   "region": "p18-text#1",
+   "kind": "text",
+   "text": "Changes in Norway’s SFB",
+   "id": 212
+  },
+  {
+   "page": 19,
+   "region": "p18-text#2",
+   "kind": "text",
+   "text": "Table 1 above summarizes Norway’s SFB (illustrated in Figure 8) and annual real GDP growth rate between 2006 and 2014 along with forecasts for the years 2015 and 2016. Over the years, the desire of the foreign sector to accumulate liabilities as seen in Norway’s current account surplus has been met by net financial asset accumulation by the Norwegian government in GPFG. At the same time, the domestic private sector also desired to leverage their incomes and accumulate financial liabilities. Institutions like the Norwegian State Housing Bank (Husbanken 2011) supported household sector investment through provision of “start loan, housing allowance, and housing grant … [so] that more people [were] able to obtain their own place to live either as a home owner or a tenant.” This",
+   "id": 213
+  },
+  {
+   "page": 19,
+   "region": "p18-text#3",
+   "kind": "text",
+   "text": "Fiscal surplus – (G – T) > 0",
+   "id": 214
+  },
+  {
+   "page": 19,
+   "region": "p18-text#4",
+   "kind": "text",
+   "text": "Q-2 Q-1 SI-1",
+   "id": 215
+  },
+  {
+   "page": 19,
+   "region": "p18-text#5",
+   "kind": "text",
+   "text": "SI0 SI1",
+   "id": 216
+  },
+  {
+   "page": 19,
+   "region": "p18-text#6",
+   "kind": "text",
+   "text": "A",
+   "id": 217
+  },
+  {
+   "page": 19,
+   "region": "p18-text#7",
+   "kind": "text",
+   "text": "B -1",
+   "id": 218
+  },
+  {
+   "page": 19,
+   "region": "p18-text#8",
+   "kind": "text",
+   "text": "Current account deﬁcit -1 1 Current account surplus (X – M) < 0 (X – M) > 0 1",
+   "id": 219
+  },
+  {
+   "page": 19,
+   "region": "p18-text#9",
+   "kind": "text",
+   "text": "Q-3 Q-4",
+   "id": 220
+  },
+  {
+   "page": 19,
+   "region": "p18-text#10",
+   "kind": "text",
+   "text": "Fiscal deﬁcit (G – T) > 0 Figure 7. The SFB template.",
+   "id": 221
+  },
+  {
+   "page": 19,
+   "region": "p18-text#11",
+   "kind": "text",
+   "text": "18 S. SIVRAMKRISHNA",
+   "id": 222
+  },
+  {
+   "page": 20,
+   "region": "p19-text#0",
+   "kind": "text",
+   "text": "trend was broken in the aftermath of the 2008 crisis when net financial asset accumulation turned positive or, in other words, a period of deleveraging by the domestic private sector. As can be seen from Table 1, private sector net financial asset accumulation turned sharply positive in 2009 to almost 3 percent of GDP. In Figure 8, this is shown as a movement to a point below SI0. Once GDP growth accelerated in 2012, the domestic private sector returned to net accumulation of financial liabilities (i.e, a movement to a point above SI0).",
+   "id": 223
+  },
+  {
+   "page": 20,
+   "region": "p19-text#1",
+   "kind": "text",
+   "text": "The decline in exports and current account balance (Statistics Norway 2015c) triggered by the sharp decline in oil prices was an exogenous shock to Norway. As Governor Olsen pointed out, the contagious impact of this has been on investment in both, oil and non-oil sectors;",
+   "id": 224
+  },
+  {
+   "page": 20,
+   "region": "p19-text#2",
+   "kind": "text",
+   "text": "Lower demand for goods and services from the petroleum sector has spillover effects on the mainland economy … weaker growth prospects may reduce the willingness of mainland firms to invest. (Olsen 2015) Forecasts of Norges Bank (Nicolaisen 2015) showed that from 2015 onwards, the fall in Norway’s fiscal surplus was likely to exceed the fall in",
+   "id": 225
+  },
+  {
+   "page": 20,
+   "region": "p19-text#3",
+   "kind": "text",
+   "text": "Fiscal surplus – (G – T) > 0",
+   "id": 226
+  },
+  {
+   "page": 20,
+   "region": "vector-p19-0",
+   "kind": "figure",
+   "src": "data/clean/figures/38078317/vector-p19-0.webp",
+   "alt": "A macroeconomic diagram showing the relationship between fiscal balance and current account balance over time, with data points labeled for specific years.",
+   "caption": null,
+   "figure_kind": "diagram",
+   "text": "",
+   "image_text": "",
+   "id": 227
+  },
+  {
+   "page": 20,
+   "region": "p19-text#4",
+   "kind": "text",
+   "text": "(X – M) < 0",
+   "id": 228
+  },
+  {
+   "page": 20,
+   "region": "p19-text#5",
+   "kind": "text",
+   "text": "Figure 8. Norway’s Changing SFB. JOURNAL OF POST KEYNESIAN ECONOMICS 19",
+   "id": 229
+  },
+  {
+   "page": 21,
+   "region": "p20-text#0",
+   "kind": "text",
+   "text": "current account surplus (see last three rows of Table 1). From Equation (2) this means that the domestic private sector would begin deleveraging, turning from a position of net financial liability to asset accumulation, just like what happened in 2009 (a point below SI0). Although, as mentioned above, the SFB model does not establish causality, we attempt to articulate how this adjustment could take place and its implications for the Norwegian economy.",
+   "id": 230
+  },
+  {
+   "page": 21,
+   "region": "p20-text#1",
+   "kind": "text",
+   "text": "The fall in exports and investment demand would have continued to contagiously impact industrial production and manufacturing (Statistics Norway 2015d, 2015e), and consequently GDP growth (Royal Ministry of Finance 2016). These changes would further induce changes in endogenous variables, such as savings, tax collections, and imports, necessitating further adjustments in income. Figure 8 demarcates the policy space available for Norway—the shaded area; if current account surpluses continued to shrink (the vertical dotted line moves leftwards) and the domestic private sector began deleveraging (desires a higher level of net financial asset accumulation) then the government would have had to be willing to accommodate these changes by running smaller surpluses (larger non-oil fiscal deficits) as shown by the bold arrows.",
+   "id": 231
+  },
+  {
+   "page": 21,
+   "region": "p20-text#2",
+   "kind": "text",
+   "text": "But Norway faced several macroeconomic challenges in implementing such an accommodative fiscal policy. First, its fiscal rule requires “funding” of non-oil deficits with sale of $ so that any reduction in fiscal surplus (coming from an increase in non-oil fiscal deficit) puts pressure on NOK to appreciate. Second, even if oil revenues fell to zero, as long as the fiscal rule stipulates that the non-oil fiscal deficit is to be funded from GPFG, Norway would have “at worst” reached a balanced budget (i.e., zero fiscal deficits). In this case, there was no fiscal policy space available for Norway to accommodate domestic private sector deleveraging; the maximum net financial asset accumulation by the domestic private sector is entirely dependent on its current account surplus.41 With oil exports falling,",
+   "id": 232
+  },
+  {
+   "page": 21,
+   "region": "p20-text#3",
+   "kind": "text",
+   "text": "Norway desperately needed to boost its non-oil exports to accommodate private sector deleveraging. Unfortunately, Norway’s non-oil trade balance was in deficit for decades and stood at 7 percent of GDP in 2013 (IMF 2013, 3). The reversal to a non-oil trade surplus would not have been easy in the context of a global slowdown as well as Norway’s high labor costs and declining competitiveness. Finally, massive deleveraging by the household sector was an imminent possibility at the start of 2016. The disruption of a deleveraging episode could have been further heightened by the fact that “non-financial assets accounted for about half of the total household",
+   "id": 233
+  },
+  {
+   "page": 21,
+   "region": "p20-text#4",
+   "kind": "text",
+   "text": "41In Figures 7 and 8, a balanced government budget would mean moving along the X-axis. Only a current account surplus can ensure domestic private sector net financial asset accumulation, that is, a point on an SI line that lies below SI0.",
+   "id": 234
+  },
+  {
+   "page": 21,
+   "region": "p20-text#5",
+   "kind": "text",
+   "text": "20 S. SIVRAMKRISHNA",
+   "id": 235
+  },
+  {
+   "page": 22,
+   "region": "p21-text#0",
+   "kind": "text",
+   "text": "assets in Norway. If non-financial assets are evaluated at market prices, the share of illiquid assets rises to nearly 80 percent of household financial assets” (IMF 2013, 15). The danger of stagnating growth and rising unemployment could have meant a sharp decline in household sector investment in housing. It was therefore imperative for the Norwegian government to contain negative sentiments from taking over even as consumer confidence is plummeted from 18.6 in 2014-Q3 to -4.1 in 2015-Q3. (EFTA 2015, 145).",
+   "id": 236
+  },
+  {
+   "page": 22,
+   "region": "p21-text#1",
+   "kind": "text",
+   "text": "With self-imposed limitations on fiscal policy, Norway turned to monetary policy by cutting interest rates and “forcing” a depreciation of NOK. This by itself could have boosted non-oil investment and, at the same time, the resulting sharp depreciation of NOK could have encouraged non-oil exports (increase current account surplus). The exchange rate depreciation was further expected to reduce real wage in Norway and bolster international competitiveness. If this re-allocation of resources from the oil sector to the tradable non-oil sector took place, there was a good chance that Norway would have seen a revival in GDP growth. However, given the global economic landscape at that time, this positive scenario seemed rather overoptimistic. In particular, worldwide capital expenditure in the upstream oil and gas industry fell by some 23 percent in 2015;42 an industry in which",
+   "id": 237
+  },
+  {
+   "page": 22,
+   "region": "p21-text#2",
+   "kind": "text",
+   "text": "Norway had a strong presence. Norway’s fiscal rule by constraining the non-oil fiscal deficit had limited the policy space to counter the adverse oil price shock. Perhaps the best situation Norway could hope for was a rebound in oil prices, which was indeed what happened; 2016 saw oil prices almost doubling.",
+   "id": 238
+  },
+  {
+   "page": 22,
+   "region": "p21-text#3",
+   "kind": "section_header",
+   "text": "Conclusion",
+   "id": 239
+  },
+  {
+   "page": 22,
+   "region": "p21-text#4",
+   "kind": "text",
+   "text": "We have attempted to analyze Norway’s macroeconomic policy dilemmas arising from an exogenous shock of a dramatic oil price slump between June 2014 and early 2016. Our analysis reveals that “funding” the non-oil deficit from oil tax revenues or GPFG could not have really bailed Norway out of the crisis. In fact, as shown by the SFB model, without the possibility of running an overall budget deficit, the fiscal policy space available to Norway was constrained to the small shaded area in Figure 8. Perhaps Norway could have considered delinking the fiscal deficit from $ revenues. By running fiscal deficits, “funded” by issuance of national government debt, it would have also allowed the domestic private sector to increase its net financial asset accumulation outside the private sector and/or the foreign sector while pursuing their deleveraging goals. In other words, the",
+   "id": 240
+  },
+  {
+   "page": 22,
+   "region": "p21-text#5",
+   "kind": "text",
+   "text": "42Statista, Upstream oil industry capital expenditures worldwide from 2010 to 2017, accessed on June 24, 2018, https://www.statista.com/statistics/654847/global-upstream-oil-industry-capex/",
+   "id": 241
+  },
+  {
+   "page": 22,
+   "region": "p21-text#6",
+   "kind": "text",
+   "text": "JOURNAL OF POST KEYNESIAN ECONOMICS 21",
+   "id": 242
+  },
+  {
+   "page": 23,
+   "region": "p22-text#0",
+   "kind": "text",
+   "text": "policy space available to Norway could have extended into the fourth quadrant in Figure 8, even if it continued to run a current account surplus. Norwegian households were instead compelled to hold risky real assets rather than low-risk government financial assets. These insights have been drawn from the SFB equation.",
+   "id": 243
+  },
+  {
+   "page": 23,
+   "region": "p22-text#1",
+   "kind": "text",
+   "text": "Does this mean that oil revenues have not served Norway in any way? As we have already seen above the oil and gas sector did spark off an investment boom in Norway but success ultimately came from sound political choices, public investment in health and education, social equality, and a supportive investment environment. As an aside and for sake of completeness it is important to point out one difference that Norway enjoys from $ earnings that other countries may not, at least to the same degree. The government can use its stock of $ to buy goods and services in the international market without buying $ in the market and depreciation of NOK. But then what could Norway buy without hurting its own domestic industry? Perhaps its large foreign currency reserves may only be useful in an emergency situation. But here again foreign countries might resist any massive spending by Norway as it would impact their domestic inflation and exchange rates.",
+   "id": 244
+  },
+  {
+   "page": 23,
+   "region": "p22-text#2",
+   "kind": "text",
+   "text": "Finally, Norway’s macroeconomic policy dilemmas teach us an important lesson; stabilization policy can prove to be equally challenging at both ends of the macroeconomic spectrum. Surplus fiscal and current account balances accompanied with large FX reserves pose their own set of challenges when dealing with macroeconomic crises.",
+   "id": 245
+  },
+  {
+   "page": 23,
+   "region": "p22-text#3",
+   "kind": "section_header",
+   "text": "References",
+   "id": 246
+  },
+  {
+   "page": 23,
+   "region": "p22-text#4",
+   "kind": "text",
+   "text": "Aamodt, E. 2012. The Petroleum Fund Mechanism and Norges Bank’s Foreign Exchange Purchases for the GPFG, Economic Commentaries., No. 3/2012, Norges Bank, Norway. Aamodt, E. 2014. The Petroleum Fund Mechanism and Associated Foreign Exchange Transactions by Norges Bank, Economic Commentaries., No. 2/2014, Norges Bank, Norway.",
+   "id": 247
+  },
+  {
+   "page": 23,
+   "region": "p22-text#5",
+   "kind": "text",
+   "text": "Daniel, P. 2007. “Oil Revenues and Fiscal Policy, The PRMPS/COCPO Training Workshop, The World Bank, May 2007.”",
+   "id": 248
+  },
+  {
+   "page": 23,
+   "region": "p22-text#6",
+   "kind": "text",
+   "text": "http://www1.worldbank.org/publicsector/pe/ ExtractiveIndustriesCourse/PhilipDaniel.ppt EFTA. 2015. “European Free Trade Association, Tide Turning.” http://ec.europa.eu/economy_finance/eu/forecasts/2015_autumn/non_efta_en.pdf Holden, S. 2013. “Avoiding the Resource Curse: The Case Norway.” http://folk.uio.no/sholden/wp/resource-curse-norway-13.pdf Hott, C., and T. Jokipii. 2011. “Housing Bubbles and Interest Rates.” http://www.snb.ch/n/ mmr/reference/sem_2011_06_23_hott/source/sem_2011_06_23_hott.pdf Husbanken. 2011. “The Norwegian State Housing Bank’s Role.” http://www.husbanken.no/ english/about-the-housing-bank/the-housing-banks-role/ ILO. 2013. International Labour Organization, Global Wage Report 2012/13: Wages and Equitable Growth., Geneva.",
+   "id": 249
+  },
+  {
+   "page": 23,
+   "region": "p22-text#7",
+   "kind": "text",
+   "text": "22 S. SIVRAMKRISHNA",
+   "id": 250
+  },
+  {
+   "page": 24,
+   "region": "p23-text#0",
+   "kind": "text",
+   "text": "IMF. 2013. International Monetary Fund, IMF Country Report No. 13/273, Norway 2013 Article IV Consultation, Selected Issues, Washington.",
+   "id": 251
+  },
+  {
+   "page": 24,
+   "region": "p23-text#1",
+   "kind": "text",
+   "text": "Juniper, J., T. P. Sharpe, and M. J. Watts. 2013. Why Hasn’t Post-Keynesian Economics Embraced the Principles of Modern Monetary Theory?, Presented at the First World Keynes Conference., Izmir, Turkey, June 26–29.",
+   "id": 252
+  },
+  {
+   "page": 24,
+   "region": "p23-text#2",
+   "kind": "text",
+   "text": "Kneip, A. 2012. Norwegian Economy – Rock Solid: Foreign Real Estate Investments. in Norway, Catella Real Estate AG KAG, http://www.oslomipim.no/wp-content/uploads/ 2012/10/presentasjon_02.pdf Larsen, E. R. 2004. Escaping the Natural Resource Curse and the Dutch Disease? Norway’s Catching Up with and Forging ahead of Its Neighbors, Statistics Norway, Research Department, Discussion Paper 377, May 2004, www.ssb.no/publikasjoner/pdf/dp377.pdf Lavoie, M.",
+   "id": 253
+  },
+  {
+   "page": 24,
+   "region": "p23-text#3",
+   "kind": "text",
+   "text": "2015.",
+   "id": 254
+  },
+  {
+   "page": 24,
+   "region": "p23-text#4",
+   "kind": "text",
+   "text": "Post-Keynesian Economics: New Foundations.",
+   "id": 255
+  },
+  {
+   "page": 24,
+   "region": "p23-text#5",
+   "kind": "text",
+   "text": "UK: Edward Elgar Publishing Ltd.",
+   "id": 256
+  },
+  {
+   "page": 24,
+   "region": "p23-text#6",
+   "kind": "text",
+   "text": "McLeay, M., A. Radia, and R. Thomas. 2014. Money Creation in the Modern Economy, Bank of England, Quarterly Bulletin 2014/Q1.",
+   "id": 257
+  },
+  {
+   "page": 24,
+   "region": "p23-text#7",
+   "kind": "text",
+   "text": "Nicolaisen, J. 2015. The Outlook for the Norwegian Economy, Norges Bank, 23 June, http:// www.norges-bank.no/pages/103564/20150623_charts_jn.pdf?v¼6/23/2015103729AM&ft¼. pdf Norges Bank. 2006. “Monetary Policy.” http://www.norges-bank.no/en/about/Mandate-and-core-responsibilities/Monetary-policy-in-Norway/ Norges Bank. 2011. “The Management of Bank Reserves: The System in Norway.” http:// www.norges-bank.no/en/Liquidity-and-markets/The-liquidity-management-system/The-management-of-bank-reserves-The-system-in-Norway/ Norwegian Ministry of Finance. 2014. Government of Norway, Budget 2014 – A Summary, www.statsbudsjettet.no/Upload/ … 2014/ … /pdf/national_budget_2014.pdf Norwegian Ministry of Finance. 2015. Government of Norway, Budget 2015 – A Summary, www.statsbudsjettet.no/Upload/Statsbudsjett … /national_budget2015.pdf Norwegian Petroleum. 2015. The Service and Supply Industry, http://www.norskpetroleum. no/en/economy/service-and-supply-industry/ Olsen, Ø. 2015. Oil and the Norwegian economy – the Challenges Ahead, Norges Bank, March,",
+   "id": 258
+  },
+  {
+   "page": 24,
+   "region": "p23-text#8",
+   "kind": "text",
+   "text": "http://www.norges-bank.no/en/Published/Speeches/2015/27032015-Olsen-New- York/ Royal Ministry of Finance. 2012. Government of Norway, The National Budget 2012, http://www.statsbudsjettet.no/upload/Statsbudsjett_2012/dokumenter/pdf/nb_summary. pdf Royal Ministry of Finance. 2016. Government of Norway, The National Budget 2016 – A Summary,",
+   "id": 259
+  },
+  {
+   "page": 24,
+   "region": "p23-text#9",
+   "kind": "text",
+   "text": "http://www.statsbudsjettet.no/upload/Statsbudsjett_2016/dokumenter/pdf/ nationalbudget2016.pdf Statistics Norway. 2015a. External Trade in Goods, November 2015, Preliminary Figures, https://www.ssb.no/en/utenriksokonomi/statistikker/muh/maaned/2015-12-15 Statistics Norway. 2015b. Financial accounts, Q1 2015, https://www.ssb.no/en/nasjonalregnskap-og-konjunkturer/statistikker/finsek/kvartal/2015-06-26 Statistics Norway. 2015c. Balance of payments, Q3 2015, https://www.ssb.no/en/utenriksokonomi/statistikker/ur Statistics Norway. 2015d. Index of industrial production, November 2015, https://www.ssb. no/en/energi-og-industri/statistikker/pii Statistics Norway. 2015e. Index of Orders in Manufacturing, Q3 2015, https://www.ssb.no/ en/energi-og-industri/statistikker/osi",
+   "id": 260
+  },
+  {
+   "page": 25,
+   "region": "p24-text#0",
+   "kind": "text",
+   "text": "Strautin¸\u0003s, P. 2015. The Economic Outlook for Norway – It’s Stormy Outside, but the Refuge is Comfortable",
+   "id": 262
+  },
+  {
+   "page": 25,
+   "region": "p24-text#1",
+   "kind": "text",
+   "text": "R\u0004iga, DNB Banka, http://www.nccl.lv/data/Logos/Strautins_ NorwayMacro_Oct%2013.pdf SWFI. nd. Norway Government Pension Fund Global, http://www.swfinstitute.org/swfs/ norway-government-pension-fund-global/ Tranøy, B. S. 2008. “Bubble, Bust and More Boom: The Political Economy of Housing in Norway.” Comparative European Politics 6 (3):325–45.",
+   "id": 263
+  },
+  {
+   "page": 25,
+   "region": "p24-text#2",
+   "kind": "text",
+   "text": "Tymoigne, \u0005E., and L. R. Wray. 2013. Modern Money Theory 101: A Reply to Critics, Working Paper No. 778, Levy Economics Institute of Bard College, November, http:// www.levyinstitute.org/pubs/wp_778.pdf UNDP. 2015. Human Development Report 2015 – Work for human development, Briefing note for countries on the 2015 Human Development Report – Norway, http://hdr.undp. org/sites/all/themes/hdr_theme/country-notes/NOR.pdf World Bank. 2016. http://data.worldbank.org/indicator/NY.GDP.PCAP.CD Wray, L. R. 2012. Modern Money Theory: A Primer on Macroeconomics for Sovereign Monetary Systems. New York: Palgrave Macmillan.",
+   "id": 264
+  }
+ ]
+}

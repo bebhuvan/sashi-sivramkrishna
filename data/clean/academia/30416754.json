@@ -1,0 +1,848 @@
+{
+ "meta": {
+  "work_id": 30416754,
+  "title": "The role that currency played in the Great Bengal Famine of 1770",
+  "title_printed": "The Role That Currency Played in the Great Bengal Famine of 1770",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2016-12-12",
+  "venue": "The Wire",
+  "kind": "column",
+  "standfirst": "About 250 years ago, Bengal suffered a debilitating famine under colonial rule, partially brought on by changes in the colonial currency system.",
+  "source_url": "https://www.academia.edu/30416754/The_Role_That_Currency_Played_in_the_Great_Bengal_Famine_of_1770",
+  "academia": {
+   "work_id": 30416754,
+   "title": "The Role That Currency Played in the Great Bengal Famine of 1770",
+   "url": "https://www.academia.edu/30416754/The_Role_That_Currency_Played_in_the_Great_Bengal_Famine_of_1770",
+   "venue": "more",
+   "year": null,
+   "abstract": "About 250 years ago, Bengal suffered a debilitatingfamine under colonial rule, partially brought on bychanges in the colonial currency system.",
+   "attachment_id": 50861174,
+   "download_url": "https://www.academia.edu/attachments/50861174/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/50861174/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-r0",
+    "kind": "page_header",
+    "text": "12/13/2016",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r1",
+    "kind": "page_header",
+    "text": "The Role That Currency Played in the Great Bengal Famine of 1770",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r6",
+    "kind": "figure",
+    "text": "A contemporary print of the Madras famine of 1877 showing the distribution of relief in Bellary, Madras Presidency. From the Illustrated London News, (1877). Image used for representation. Credit: Wikimedia Commons A contemporary print of the Madras famine of 1877 showing the distribution of relief in Bellary, Madras Presidency. From the Illustrated London News, (1877). Image used for representation. Credit: Wikimedia Commons",
+    "why": "figure_drop:other"
+   },
+   {
+    "page": 1,
+    "region": "p0-r7",
+    "kind": "caption",
+    "text": "A contemporary print of the Madras famine of 1877 showing the distribution of relief in Bellary, Madras Presidency. From the Illustrated London News, (1877). Image used for representation. Credit: Wikimedia Commons",
+    "why": "caption_of_unpublished_figure"
+   },
+   {
+    "page": 1,
+    "region": "p0-r8",
+    "kind": "page_footer",
+    "text": "http://thewire.in/85592/currency-famine-1770-bengal-india/",
+    "why": "page_footer"
+   },
+   {
+    "page": 1,
+    "region": "p0-r9",
+    "kind": "page_number",
+    "text": "1/8",
+    "why": "page_number"
+   },
+   {
+    "page": 7,
+    "region": "p6-r0",
+    "kind": "page_header",
+    "text": "12/13/2016",
+    "why": "page_header"
+   },
+   {
+    "page": 7,
+    "region": "p6-r1",
+    "kind": "page_header",
+    "text": "The Role That Currency Played in the Great Bengal Famine of 1770",
+    "why": "page_header"
+   },
+   {
+    "page": 7,
+    "region": "p6-r48",
+    "kind": "page_footer",
+    "text": "http://thewire.in/85592/currency-famine-1770-bengal-india/",
+    "why": "page_footer"
+   },
+   {
+    "page": 7,
+    "region": "p6-r49",
+    "kind": "page_number",
+    "text": "7/8",
+    "why": "page_number"
+   },
+   {
+    "page": 8,
+    "region": "p7-r0",
+    "kind": "page_header",
+    "text": "12/13/2016",
+    "why": "page_header"
+   },
+   {
+    "page": 8,
+    "region": "p7-r1",
+    "kind": "page_header",
+    "text": "The Role That Currency Played in the Great Bengal Famine of 1770",
+    "why": "page_header"
+   },
+   {
+    "page": 8,
+    "region": "p7-r17",
+    "kind": "page_footer",
+    "text": "http://thewire.in/85592/currency-famine-1770-bengal-india/",
+    "why": "page_footer"
+   },
+   {
+    "page": 8,
+    "region": "p7-r18",
+    "kind": "page_number",
+    "text": "8/8",
+    "why": "page_number"
+   },
+   {
+    "page": 1,
+    "region": "p0-r2",
+    "kind": "section_header",
+    "text": "ECONOMY",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#0",
+    "kind": "text",
+    "text": "12/13/2016 The Role That Currency Played in the Great Bengal Famine of 1770",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#1",
+    "kind": "text",
+    "text": "http://thewire.in/85592/currency­famine­1770­bengal­india/ 2/8",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#0",
+    "kind": "text",
+    "text": "12/13/2016 The Role That Currency Played in the Great Bengal Famine of 1770",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#1",
+    "kind": "text",
+    "text": "http://thewire.in/85592/currency­famine­1770­bengal­india/ 3/8",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#0",
+    "kind": "text",
+    "text": "12/13/2016 The Role That Currency Played in the Great Bengal Famine of 1770",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#1",
+    "kind": "text",
+    "text": "http://thewire.in/85592/currency­famine­1770­bengal­india/ 4/8",
+    "why": "clutter"
+   },
+   {
+    "page": 5,
+    "region": "p4-text#0",
+    "kind": "text",
+    "text": "12/13/2016 The Role That Currency Played in the Great Bengal Famine of 1770",
+    "why": "clutter"
+   },
+   {
+    "page": 5,
+    "region": "p4-text#1",
+    "kind": "text",
+    "text": "http://thewire.in/85592/currency­famine­1770­bengal­india/ 5/8",
+    "why": "clutter"
+   },
+   {
+    "page": 6,
+    "region": "p5-text#0",
+    "kind": "text",
+    "text": "12/13/2016 The Role That Currency Played in the Great Bengal Famine of 1770",
+    "why": "clutter"
+   },
+   {
+    "page": 6,
+    "region": "p5-text#1",
+    "kind": "text",
+    "text": "http://thewire.in/85592/currency­famine­1770­bengal­india/ 6/8",
+    "why": "clutter"
+   },
+   {
+    "page": 6,
+    "region": "p5-text#6",
+    "kind": "section_header",
+    "text": "What to read next:",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-r2#0",
+    "kind": "text",
+    "text": "Yemen at High Risk of",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-r3#0",
+    "kind": "text",
+    "text": "Famine as Frozen Bank",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-r4#0",
+    "kind": "text",
+    "text": "Funds Curb Food",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-r5#0",
+    "kind": "text",
+    "text": "Imports",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-r6#0",
+    "kind": "text",
+    "text": "In \"World\"",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-r7#0",
+    "kind": "text",
+    "text": "'Painful Sights':",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-r8#0",
+    "kind": "text",
+    "text": "Chittaprosad on BJP",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-r9#0",
+    "kind": "text",
+    "text": "Icon S.P. Mookerjee's",
+    "why": "clutter"
+   },
+   {
+    "page": 8,
+    "region": "p7-r5#0",
+    "kind": "text",
+    "text": "Log in with",
+    "why": "clutter"
+   },
+   {
+    "page": 8,
+    "region": "p7-r6#0",
+    "kind": "text",
+    "text": "or sign up with Disqus or pick a name",
+    "why": "clutter"
+   },
+   {
+    "page": 8,
+    "region": "p7-r7",
+    "kind": "section_header",
+    "text": "Disqus is a discussion network",
+    "why": "clutter"
+   },
+   {
+    "page": 8,
+    "region": "p7-r9#0",
+    "kind": "text",
+    "text": "Read full terms and conditions",
+    "why": "clutter"
+   },
+   {
+    "page": 8,
+    "region": "p7-r10#0",
+    "kind": "text",
+    "text": "Name",
+    "why": "clutter"
+   },
+   {
+    "page": 8,
+    "region": "p7-r11#0",
+    "kind": "text",
+    "text": "Email",
+    "why": "clutter"
+   },
+   {
+    "page": 8,
+    "region": "p7-r12#0",
+    "kind": "text",
+    "text": "Password",
+    "why": "clutter"
+   },
+   {
+    "page": 8,
+    "region": "p7-r13#0",
+    "kind": "text",
+    "text": "By signing up, you agree to the Disqus Basic Rules, Terms of Service, and Privacy Policy.",
+    "why": "clutter"
+   },
+   {
+    "page": 8,
+    "region": "p7-r14#0",
+    "kind": "text",
+    "text": "By posting, you agree to the Disqus Basic Rules, Terms of Service, and Privacy Policy.",
+    "why": "clutter"
+   },
+   {
+    "page": 8,
+    "region": "p7-r15#0",
+    "kind": "text",
+    "text": "Be the first to comment.",
+    "why": "clutter"
+   },
+   {
+    "page": 8,
+    "region": "p7-r16",
+    "kind": "list",
+    "text": "Powered by Disqus Subscribe yourname@email com",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": [
+    {
+     "id": 89,
+     "kind": "list",
+     "text": "Disqus never moderates or censors. The rules on this community are its own. Your email is safe with us. It's only used for moderation and optional notifications. Don't be a jerk or do anything illegal"
+    }
+   ]
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 2,
+   "region": "p1-text#2",
+   "kind": "text",
+   "text": "*“The lack of money is the root of all evil” – Mark Twain*",
+   "id": 6
+  },
+  {
+   "page": 2,
+   "region": "p1-text#3",
+   "kind": "text",
+   "text": "History, they say, repeats itself. I hope this isn’t true, because history tells us of a terrifying episode some 250 years ago when the lack of currency was responsible, partly at least, for a massive famine that struck Bengal in 1770, claiming some ten million lives or a third of its entire population. Obviously, it is inappropriate, if not imprudent, to draw simplistic parallels between the situation then and the present currency shortage caused by the demonetisation of high­value rupee notes. Not only have options to hard currency and institutional environment undergone a sea of change over centuries, but in terms of impact, even the most pessimistic estimates only see a slowdown of growth rather than anything close to a famine­like situation. Nonetheless, it is interesting to recall history for a couple of reasons; first, to observe a certain commonality in the role money played in these episodes and second, at the margin, going by the several reports that have appeared in the last few days, there have been several instances of disruption, dispossession and even death.",
+   "id": 7
+  },
+  {
+   "page": 2,
+   "region": "p1-text#4",
+   "kind": "text",
+   "text": "Currency, as is commonly known, was for a long time inextricably linked to precious metals, primarily, gold and silver. For centuries, perhaps millennia, India had always received a steady inflow of these precious metals from its commodity trade surpluses with the rest of the world, which was converted into money or hoarded as jewellery and ornaments. The Romans, Venetians, Portuguese, Dutch and English were all at one point of time or another concerned over the export of their bullion and coin to India in exchange for oriental luxuries. In the seventeenth century, Surat alone is said to have received from its trade with the Persian Gulf about half million sterling per annum in specie. The export of bullion from England became the most scathing weapon in the hands of the bullionists – those who believed that wealth was defined by the amount of precious metals owned by a nation – against the East India Company. Nonetheless, as long as the Company was a mere merchant, it had little option but to conduct its trade on the basis of bullion and coin.",
+   "id": 8
+  },
+  {
+   "page": 2,
+   "region": "p1-text#5",
+   "kind": "text",
+   "text": "The Battle of Plassey and subsequent grant of *diwani* in 1765 to the East India Company changed all this. Post diwani, there was a sudden increase in the outflow of bullion from India to England, along with a sharp decline in silver exports to India. The table below gives us a quantitative picture of this dismal story. From an average of around",
+   "id": 9
+  },
+  {
+   "page": 3,
+   "region": "p2-text#2",
+   "kind": "text",
+   "text": "£500,000 annually in the mid­18th century, export of specie by the East India Company to India collapsed to a trickle between the late 1760s and 1785; it rose gradually thereafter and was especially high during 1802–3 (£1,772,085) and 1804–5 (£1,952,651) when it became necessary for Marquis Wellesley to import specie to fund the Company’s aggressive territorial expansion plans in India.",
+   "id": 12
+  },
+  {
+   "page": 3,
+   "region": "p2-text#3",
+   "kind": "text",
+   "text": "Exports by the East India Company of bullion to India, 1708–1810 (in £ sterling)",
+   "id": 13
+  },
+  {
+   "page": 3,
+   "region": "p2-text#4",
+   "kind": "text",
+   "text": "CREDIT: WILLIAM MILBURN, ORIENTAL COMMERCE, 1813.",
+   "id": 14
+  },
+  {
+   "page": 3,
+   "region": "p2-text#5",
+   "kind": "text",
+   "text": "The decline in specie imports in the last quarter of the 18th century was not because exports from India were not in demand in the West; rather, it was the right of diwani that ensured the revenues of Bengal passing into the Company’s coffers.  It then became possible for the Company to utilise the large annual revenue surpluses for purchasing commodities to be exported (called investments), doing away with the necessity of importing specie.",
+   "id": 15
+  },
+  {
+   "page": 3,
+   "region": "p2-text#6",
+   "kind": "text",
+   "text": "W.W. Hunter, historian and member of the Indian Civil Service, describes how revenues were channelised to investment. In Birbhum district, out of £90,000 collected through taxes and duties a net surplus of some £60,000 was employed for the purchase of silks, muslins, cotton cloths and other articles to be sold in Leadenhall Street, the headquarters of the Company. In short, the revenues of Bengal supplied the means of providing the expenditure for",
+   "id": 16
+  },
+  {
+   "page": 3,
+   "region": "p2-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><th>Years</th><th>Bullion (£)</th><th>Average per annum(£)</th></tr><tr><td>1708/9 –</td><td>1733/4</td><td>12,189,147</td><td>420,315</td></tr><tr><td>1734/5 –</td><td>1759/60</td><td>15,239,115</td><td>586,119</td></tr><tr><td>1760/1 –</td><td>1765/6</td><td>842,381</td><td>140,396</td></tr><tr><td>1766/7 –</td><td>1771/2</td><td>968,289</td><td>161,381</td></tr><tr><td>1772/3 –</td><td>1775/6</td><td>72,911</td><td>18,227</td></tr><tr><td>1776/7 –</td><td>1784/5</td><td>156,106</td><td>17,345</td></tr><tr><td>1785/6 –</td><td>1792/3</td><td>4,476,207</td><td>559,525</td></tr><tr><td>1793/4 –</td><td>1809/10</td><td>8,988,165</td><td>528,715</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 17
+  },
+  {
+   "page": 4,
+   "region": "p3-text#2",
+   "kind": "text",
+   "text": "purchases in Bengal, reducing the net annual influx of specie to a pittance.",
+   "id": 20
+  },
+  {
+   "page": 4,
+   "region": "p3-text#3",
+   "kind": "section_header",
+   "text": "Hawala of another kind",
+   "id": 21
+  },
+  {
+   "page": 4,
+   "region": "p3-text#4",
+   "kind": "text",
+   "text": "In his classic work, *The Principles of Money Applied to the Present State of Bengal*, published in 1773, James Steuart cites several other reasons that further fuelled the scarcity. The relatively undervalued silver in Bengal proved a profitable source to finance the growing tea trade with China. Within a span of just three years, some £720,000 of specie was sent out of Bengal to China. The widespread corruption and plunder by the servants of the Company not only transferred the wealth of the country to these individuals but was also sent out of the country through ingenious means. These included the purchase of diamonds and the private funding of the China tea trade of the Company and even of other foreign trading companies. The French and Dutch, who would earlier bring in a large quantity of specie, were now able to borrow funds in India from Company servants to finance their trade with China. The servants looking for ways to remit their wealth were repaid by the foreign companies in Europe using the proceeds from these sales. The annual tribute paid to the Mughal Emperor in Delhi also added to the specie outflow from Bengal. Finally, the necessity to fund expenditures (including military) in the other presidencies of the Company, namely Madras and Bombay, also meant the substantial export of specie out of Bengal.",
+   "id": 22
+  },
+  {
+   "page": 4,
+   "region": "p3-text#5",
+   "kind": "text",
+   "text": "The governor of Bengal, Harry Verelst, estimated the deficiency of import of precious metals into Bengal for the years 1757–66 to be about £8 million. When other forms of remittances from Bengal were added to this, including the king’s tribute, the actual outflow of specie could have touched some £13,000,000. He remarked that this was, “a sum so immense as will scarce gain credit with those who have not been at the trouble of examining the particulars”. While a combination of easy money and scientific discoveries set off the industrial revolution in England in the second half of the eighteenth century, Bengal, at about the same time, receded into misery – the shortages in specie import added to the woes created by the vitiated currency system that was implemented at the beginning of the 18th century with the decline of the Mughal Empire.",
+   "id": 23
+  },
+  {
+   "page": 5,
+   "region": "p4-text#2",
+   "kind": "text",
+   "text": "The declining specie inflows into Bengal, combined with a corrupted administrative apparatus, dragged Bengal into an economic abyss and ultimately, famine. Hunter’s descriptions of this catastrophe are heart wrenching:",
+   "id": 26
+  },
+  {
+   "page": 5,
+   "region": "p4-text#3",
+   "kind": "text",
+   "text": "There may have been several root causes for the Great Famine of Bengal. Utmost, of course, was the Company’s ruthlessness in the collection of land taxes and that too in cash. But the one definitive factor which exacerbated the destruction wrought by the Bengal Famine of 1770 was the prevailing confusion in the currency system along with an absolute shortage of currency for trade and commerce. Money for day­to­day transactions became scarce. In rural Bengal, rupees alone had amounted to about two­thirds of the currency. Money became so dear that prices of all other goods slumped; the scarcity of money was accompanied by deflation. Artisans, weavers and workers were thrown out of work due to the slump in demand. The credit market collapsed beause of the creditors fearing that they would be repaid in overvalued gold. Without credit and in the absence of traders, equalising supply and demand became difficult and had a destabilising effect on the economy.",
+   "id": 27
+  },
+  {
+   "page": 5,
+   "region": "p4-text#4",
+   "kind": "text",
+   "text": "“At present the distress is so great”, wrote the English inhabitants in 1769, published later in the *Calcutta Review,* “that every merchant in",
+   "id": 28
+  },
+  {
+   "page": 5,
+   "region": "p4-text#5",
+   "kind": "text",
+   "text": "All through the stifling summer of 1770 the people went on dying. The husbandmen sold their cattle, they sold their implements of agriculture, they devoured their seed­grain, they sold their sons and daughters, till at length no buyer of children could be found, they ate the leaves of trees and the grass of the field and in June 1770 the Resident at the Durbar affirmed that the living were feeding on the dead. Day and night a torrent of famished and disease­stricken wretches poured into the great cities. At an early period of the year pestilence had broken out. In March we find smallpox at Moorshedabad … The streets were blocked up with promiscuous heaps of the dying and dead. Interment could not do its work quick enough even the dogs and jackals, the public scavengers of the East, became unable to accomplish their revolting work, and the multitude of mangled and festering corpses at length threatened the existence of the citizens.",
+   "id": 29
+  },
+  {
+   "page": 6,
+   "region": "p5-text#2",
+   "kind": "text",
+   "text": "Calcutta is in danger of becoming bankrupt, or running a risk of ruin by attachments on his goods.”  Hunter mentions that merchants deserted their trade and began “locking up their fortunes in their treasure­chests.” But it is in the work of Verelst that we find a petition of the Armenian merchants settled in Calcutta, which captures the then prevailing situation, starkly, “the necessity of coin now felt in this capital, amongst the many intolerable evils arising from it, affects every individual to that degree, that the best houses, with magazines full of goods, are distressed for daily provisions and that not only a general bankruptcy is to be feared, but a real famine, in the midst of wealth and plenty.”  As one present­day historian, Richard Stevenson, put it, “The Famine of 1770 was a simple famine. The British had removed a large fraction of the coinage, evidently, which destroyed the mechanism of the exchange of goods. It is difficult to buy food when there is no money.”",
+   "id": 32
+  },
+  {
+   "page": 6,
+   "region": "p5-text#3",
+   "kind": "text",
+   "text": "But I must mention a grimly insightful comment by the French scholar, Abbe Raynal that caught my attention while scrutinising some historical records: “all the Europeans, especially the English, were possessed of granaries, and these very granaries the famishing natives respected.  Private houses were so too. There was no revolt; no murders; not the least violence prevailed. The unhappy Indians, resigned to a quiet despair, confined themselves to the request of that succour they did not obtain, and peaceably waited the relief of death.”",
+   "id": 33
+  },
+  {
+   "page": 6,
+   "region": "p5-text#4",
+   "kind": "text",
+   "text": "On seeing the defenceless expression on an old woman’s face when the bank announced it had run out of cash, I realised why Raynal may have thought it significant to have recorded this observation some 250 years ago.",
+   "id": 34
+  },
+  {
+   "page": 6,
+   "region": "p5-text#5",
+   "kind": "text",
+   "text": "*Portions of this essay were extracted from the author’s book,* In Search of Stability: Economics of Money, History of the Rupee",
+   "id": 35
+  },
+  {
+   "page": 7,
+   "region": "p6-r10#0",
+   "kind": "text",
+   "text": "Bengal Village",
+   "id": 45
+  },
+  {
+   "page": 7,
+   "region": "p6-r11#0",
+   "kind": "text",
+   "text": "In \"History\"",
+   "id": 46
+  },
+  {
+   "page": 7,
+   "region": "p6-r12#0",
+   "kind": "text",
+   "text": "The Pan Himalayan",
+   "id": 47
+  },
+  {
+   "page": 7,
+   "region": "p6-r13#0",
+   "kind": "text",
+   "text": "Reality that Awaits",
+   "id": 48
+  },
+  {
+   "page": 7,
+   "region": "p6-r14#0",
+   "kind": "text",
+   "text": "South Asia",
+   "id": 49
+  },
+  {
+   "page": 7,
+   "region": "p6-r15#0",
+   "kind": "text",
+   "text": "In \"Diplomacy\"",
+   "id": 50
+  },
+  {
+   "page": 7,
+   "region": "p6-r16#0",
+   "kind": "text",
+   "text": "Categories: Economy (http://thewire.in/category/economy/), Featured",
+   "id": 51
+  },
+  {
+   "page": 7,
+   "region": "p6-r17#0",
+   "kind": "text",
+   "text": "(http://thewire.in/category/featured/), History (http://thewire.in/category/history/), South Asia",
+   "id": 52
+  },
+  {
+   "page": 7,
+   "region": "p6-r18#0",
+   "kind": "text",
+   "text": "(http://thewire.in/category/external-affairs/south-asia/), World (http://thewire.in/category/external-",
+   "id": 53
+  },
+  {
+   "page": 7,
+   "region": "p6-r19#0",
+   "kind": "text",
+   "text": "affairs/world/)",
+   "id": 54
+  },
+  {
+   "page": 7,
+   "region": "p6-r20#0",
+   "kind": "text",
+   "text": "Tagged as: Bengal (http://thewire.in/tag/bengal/), Bengal famine",
+   "id": 55
+  },
+  {
+   "page": 7,
+   "region": "p6-r21#0",
+   "kind": "text",
+   "text": "(http://thewire.in/tag/bengal-famine/), British Raj (http://thewire.in/tag/british-raj/), curency",
+   "id": 56
+  },
+  {
+   "page": 7,
+   "region": "p6-r22#0",
+   "kind": "text",
+   "text": "famine (http://thewire.in/tag/curency-famine/), currency shortages (http://thewire.in/tag/currency-",
+   "id": 57
+  },
+  {
+   "page": 7,
+   "region": "p6-r23#0",
+   "kind": "text",
+   "text": "shortages/), demonetisation (http://thewire.in/tag/demonetisation/), diwani",
+   "id": 58
+  },
+  {
+   "page": 7,
+   "region": "p6-r24#0",
+   "kind": "text",
+   "text": "(http://thewire.in/tag/diwani/), East India Company (http://thewire.in/tag/east-india-company/)",
+   "id": 59
+  },
+  {
+   "page": 7,
+   "region": "p6-r25",
+   "kind": "list",
+   "items": [
+    "0 comments Comments"
+   ],
+   "id": 60
+  },
+  {
+   "page": 7,
+   "region": "p6-r26",
+   "kind": "list",
+   "items": [
+    "The Wire Community"
+   ],
+   "id": 61
+  },
+  {
+   "page": 7,
+   "region": "p6-r27",
+   "kind": "list",
+   "items": [
+    "Login"
+   ],
+   "id": 62
+  },
+  {
+   "page": 7,
+   "region": "p6-r28",
+   "kind": "list",
+   "items": [
+    "Disqus"
+   ],
+   "id": 63
+  },
+  {
+   "page": 7,
+   "region": "p6-r29",
+   "kind": "list",
+   "items": [
+    "Facebook"
+   ],
+   "id": 64
+  },
+  {
+   "page": 7,
+   "region": "p6-r30",
+   "kind": "list",
+   "items": [
+    "Twitter"
+   ],
+   "id": 65
+  },
+  {
+   "page": 7,
+   "region": "p6-r31",
+   "kind": "list",
+   "items": [
+    "Google"
+   ],
+   "id": 66
+  },
+  {
+   "page": 7,
+   "region": "p6-r32",
+   "kind": "list",
+   "items": [
+    "1"
+   ],
+   "id": 67
+  },
+  {
+   "page": 7,
+   "region": "p6-r33",
+   "kind": "list",
+   "items": [
+    "Recommend Recommended"
+   ],
+   "id": 68
+  },
+  {
+   "page": 7,
+   "region": "p6-r34",
+   "kind": "list",
+   "items": [
+    "Discussion Recommended!"
+   ],
+   "id": 69
+  },
+  {
+   "page": 7,
+   "region": "p6-r35#0",
+   "kind": "text",
+   "text": "Recommending means this is a discussion worth sharing. It gets",
+   "id": 70
+  },
+  {
+   "page": 7,
+   "region": "p6-r36#0",
+   "kind": "text",
+   "text": "shared to your followers' Disqus feeds, and gives the creator",
+   "id": 71
+  },
+  {
+   "page": 7,
+   "region": "p6-r37#0",
+   "kind": "text",
+   "text": "kudos!",
+   "id": 72
+  },
+  {
+   "page": 7,
+   "region": "p6-r38",
+   "kind": "list",
+   "items": [
+    "Find More Discussions"
+   ],
+   "id": 73
+  },
+  {
+   "page": 7,
+   "region": "p6-r39",
+   "kind": "list",
+   "items": [
+    "Share"
+   ],
+   "id": 74
+  },
+  {
+   "page": 7,
+   "region": "p6-r40",
+   "kind": "list",
+   "items": [
+    "Share this discussion on"
+   ],
+   "id": 75
+  },
+  {
+   "page": 7,
+   "region": "p6-r41",
+   "kind": "list",
+   "items": [
+    "Twitter"
+   ],
+   "id": 76
+  },
+  {
+   "page": 7,
+   "region": "p6-r42",
+   "kind": "list",
+   "items": [
+    "Facebook"
+   ],
+   "id": 77
+  },
+  {
+   "page": 7,
+   "region": "p6-r43",
+   "kind": "list",
+   "items": [
+    "Sort by Best"
+   ],
+   "id": 78
+  },
+  {
+   "page": 7,
+   "region": "p6-r44",
+   "kind": "list",
+   "items": [
+    "Best"
+   ],
+   "id": 79
+  },
+  {
+   "page": 7,
+   "region": "p6-r45",
+   "kind": "list",
+   "items": [
+    "Newest"
+   ],
+   "id": 80
+  },
+  {
+   "page": 7,
+   "region": "p6-r46",
+   "kind": "list",
+   "items": [
+    "Oldest"
+   ],
+   "id": 81
+  },
+  {
+   "page": 7,
+   "region": "p6-r47#0",
+   "kind": "text",
+   "text": "Start the discussion…",
+   "id": 82
+  },
+  {
+   "page": 8,
+   "region": "p7-r2#0",
+   "kind": "text",
+   "text": "Attach",
+   "id": 83
+  },
+  {
+   "page": 8,
+   "region": "p7-r3#0",
+   "kind": "text",
+   "text": "Choose File",
+   "id": 84
+  },
+  {
+   "page": 8,
+   "region": "p7-r4#0",
+   "kind": "text",
+   "text": "No file chosen",
+   "id": 85
+  },
+  {
+   "page": 8,
+   "region": "p7-r8",
+   "kind": "list",
+   "items": [
+    "Disqus never moderates or censors. The rules on this community are its own. Your email is safe with us. It's only used for moderation and optional notifications. Don't be a jerk or do anything illegal. Everything is easier that way."
+   ],
+   "id": 89
+  }
+ ]
+}

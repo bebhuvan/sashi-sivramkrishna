@@ -1,0 +1,2135 @@
+{
+ "meta": {
+  "work_id": 1861868,
+  "title": "Macroeconomic and environmental history: the impact of currency depreciation on forests in British India, 1873-1893",
+  "title_printed": "Macroeconomic and Environmental History:  The Impact of Currency Depreciation on Forests in British India, 1873-1893*",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": null,
+  "venue": "more",
+  "kind": "journal_article",
+  "standfirst": null,
+  "source_url": "https://www.academia.edu/1861868/Macroeconomic_and_Environmental_History_The_Impact_of_Currency_Depreciation_on_Forests_in_British_India_1873_1893",
+  "academia": {
+   "work_id": 1861868,
+   "title": "Macroeconomic and Environmental History:  The Impact of Currency Depreciation on Forests in British India, 1873-1893",
+   "url": "https://www.academia.edu/1861868/Macroeconomic_and_Environmental_History_The_Impact_of_Currency_Depreciation_on_Forests_in_British_India_1873_1893",
+   "venue": "more",
+   "year": null,
+   "abstract": "The impact of the macroeconomic context, particularly monetary disturbances, on the environment has been hitherto ignored in the study of Indian environmental history. Th e links between macroeconomics and the environment, however, have been extensively studied and debated in recent times in connection with the structural adjustment programmes (SAPs) that many developing countries have been induced to adopt. A closer examination of India’s monetary history reveals that there exist many similarities between the eff ects of SAPs and those of monetary disturbances in the last quarter of the nineteenth century due to the depreciation of the rupee. Th is paper traces out how an exogenously induced change in the macroeconomic environment may have led to policies that prompted increased deforestation. Moreover, in the private sector too the depreciation of rupee may have led to higher levels of investment and exports of environmentally sensitive products, further accentuating the adverse impact on forests. Although not conclusive in quantitative terms, this study nonetheless attempts to show that colonial policies cannot be studied from a purely ideological, political, or real-economic point of view; the macroeconomy, particularly monetary variables that were sometimes beyond control of governments, may also have induced changes in deforestation rates.",
+   "attachment_id": 26180096,
+   "download_url": "https://www.academia.edu/attachments/26180096/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/26180096/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 13,
+    "region": "p12-text#chart",
+    "kind": "text",
+    "text": "Exchange Rate  Depreciation  Budget Investment Exports Increase revenue, increase forest exploitation  Decrease expenditure, decrease forest  protection Railways  Public Works  Private investment (jute, tea, cotton)  Fall in rupee price of exports, output  increases Increased speculation, reduced trade ",
+    "why": "text_inside_vector_chart"
+   },
+   {
+    "page": 20,
+    "region": "p19-text#chart",
+    "kind": "text",
+    "text": "0 500 1000 1500 2000 2500 3000 3500 1876 1881 1886 1891 1896 1901 1906 1911 Year Rupees\u0003('000s) Gros s \u0003R evenue E xpenditure S urplus",
+    "why": "text_inside_vector_chart"
+   },
+   {
+    "page": 21,
+    "region": "p20-text#chart",
+    "kind": "text",
+    "text": "0 5 10 15 20 25 30 35 1864-69 1869-74 1874-79 1879-84 1884-89 1889-94 1894-99 1899-04 1904-09 1909-14 Quinquennial Period Rupees (millions) Gross Revenue Expenditure Surplus Source: R.S. Troup, *he Work of the Forest Department in India*, Superintendent ",
+    "why": "text_inside_vector_chart"
+   },
+   {
+    "page": 22,
+    "region": "p21-text#chart",
+    "kind": "text",
+    "text": "0 5 10 15 20 25 30 35 40 45 50 1864-69 1869-74 1874-79 1879-84 1884-89 1889-94 1894-99 1899-04 1904-09 1909-14 Quinquennial period Percentage",
+    "why": "text_inside_vector_chart"
+   },
+   {
+    "page": 31,
+    "region": "p30-text#chart",
+    "kind": "text",
+    "text": "Graph 4. Quantity of timber exported from British India to  foreign countries on private account Source: Based on data compiled from Digital South Asia Library, Statistical Ab- stracts Relating to British India, 1868-1904, http://dsal.uchicago.edu/statistics/ 0 10000 20000 30000 40000 50000 60000 70000 80000 90000 1868 1872 1876 1880 1884 1888 1892 1896 1900 1904 Year Timber exports in cubic tons",
+    "why": "text_inside_vector_chart"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#0",
+    "kind": "text",
+    "text": "GE",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#1",
+    "kind": "section_header",
+    "text": "119",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#0",
+    "kind": "text",
+    "text": "RESEARCH ARTICLES / SIVRAMKRISHNA",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#1",
+    "kind": "section_header",
+    "text": "120",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#0",
+    "kind": "text",
+    "text": "GE",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#1",
+    "kind": "section_header",
+    "text": "121",
+    "why": "clutter"
+   },
+   {
+    "page": 5,
+    "region": "p4-text#0",
+    "kind": "text",
+    "text": "RESEARCH ARTICLES / SIVRAMKRISHNA",
+    "why": "clutter"
+   },
+   {
+    "page": 5,
+    "region": "p4-text#1",
+    "kind": "section_header",
+    "text": "122",
+    "why": "clutter"
+   },
+   {
+    "page": 6,
+    "region": "p5-text#0",
+    "kind": "text",
+    "text": "GE",
+    "why": "clutter"
+   },
+   {
+    "page": 6,
+    "region": "p5-text#1",
+    "kind": "section_header",
+    "text": "123",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-text#0",
+    "kind": "text",
+    "text": "RESEARCH ARTICLES / SIVRAMKRISHNA",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-text#1",
+    "kind": "section_header",
+    "text": "124",
+    "why": "clutter"
+   },
+   {
+    "page": 8,
+    "region": "p7-text#0",
+    "kind": "text",
+    "text": "GE",
+    "why": "clutter"
+   },
+   {
+    "page": 8,
+    "region": "p7-text#1",
+    "kind": "section_header",
+    "text": "125",
+    "why": "clutter"
+   },
+   {
+    "page": 37,
+    "region": "p36-text#0",
+    "kind": "text",
+    "text": "RESEARCH ARTICLES / SIVRAMKRISHNA",
+    "why": "clutter"
+   },
+   {
+    "page": 37,
+    "region": "p36-text#1",
+    "kind": "section_header",
+    "text": "154",
+    "why": "clutter"
+   },
+   {
+    "page": 38,
+    "region": "p37-text#0",
+    "kind": "text",
+    "text": "GE",
+    "why": "clutter"
+   },
+   {
+    "page": 38,
+    "region": "p37-text#1",
+    "kind": "section_header",
+    "text": "155",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-r2#0",
+   "kind": "text",
+   "text": "wish the Committee to bear this fact prominently in mind, that right throughout the statement I have to make, the one difficulty with which the Indian Government have to contend is the fall in exchange—it has a blighting and withering influence in every direction.",
+   "id": 2
+  },
+  {
+   "page": 1,
+   "region": "p0-r3#0",
+   "kind": "text",
+   "text": "Lord George Hamilton, Secretary of State for (British) India.1",
+   "id": 3
+  },
+  {
+   "page": 2,
+   "region": "p1-text#2",
+   "kind": "section_header",
+   "text": "Introduction",
+   "id": 6
+  },
+  {
+   "page": 2,
+   "region": "p1-text#3",
+   "kind": "text",
+   "text": "h e impact of macroeconomic variables on the environment has been widely explored by economists and policy analysts. h ese studies have, however, by and large dealt with contemporary concerns. Since the 1980s many developing countries facing severe macroeconomic imbalances have been forced to adopt structural adjustment programmes (SAPs). Such programmes, it is argued, have had an adverse impact on their environment, particularly under the form of increased rates of deforestation. In this paper, I attempt to study something similar, though not quite the same. In the third quarter of the nineteenth century, India went through a distinctive phase in terms of the value and stability of its currency, the rupee. h is is evident in Graph 1, which shows the exchange rate of the rupee between 1835 and 1914.2 h e periods 1835 to 1873 and 1893 to 1914 were clearly ones of relative stability in the rupee-sterling exchange rate as compared to the period 1873-1893, over which the rupee depreciated by almost 50 per cent. h is exogenously induced disturbance in currency value af ected several other macroeconomic elements, including the quantum of home charges that had to be remitted annually to Britain, government revenues and expenditure, debt and investment, and foreign trade. Did these macroeconomic changes, which are akin to certain ef ects of SAPs, have an impact on India’s environment? Finding an answer to this question dei nes the objective of this paper. h e issue is hitherto unexplored in Indian environmental history. I begin with a search through some recent studies on SAPs and the environment for possible linkages between macroeconomic and",
+   "id": 7
+  },
+  {
+   "page": 2,
+   "region": "p1-text#4",
+   "kind": "text",
+   "text": "* h e author gratefully acknowledges the criticisms and suggestions of the editor and referees. However, responsibility for i nal contents of this article is solely the author’s 1 UK Parliament Proceedings, 4 September 1895, http://hansard.millbanksystems. com/commons/1895/sep/04/east-india-revenue-accounts#S4V0036P0_18950904_ HOC_44.",
+   "id": 8
+  },
+  {
+   "page": 2,
+   "region": "p1-text#5",
+   "kind": "text",
+   "text": "2 £-s-d or pounds-shillings-pence was the pre-decimal coinage of Britain in which 12 pence (12d.) = 1 shilling and 20 shillings (20s.) = £1. h is made 240d. = £1.",
+   "id": 9
+  },
+  {
+   "page": 3,
+   "region": "p2-text#2",
+   "kind": "text",
+   "text": "environmental variables. Having done so, I present an abridged account of India’s currency history from 1835 to 1917 followed by a qualitative evaluation of the discourses during and of that period on how this currency depreciation had a “blighting and withering” - though sometimes quite the opposite - inluence on various macroeconomic elements. If indeed the macroeconomic impact of a falling rupee was as signiicant as it was made out to be by commentators of that time, then it is my contention that the ensuing efect on the environment could also have been important. he environment-sensitive variables I have chosen to investigate are restricted to those related, directly or indirectly, to forests, such Graph 1. Sterling-Rupee exchange rate 0 5 10 15 20 25 30 1835-6 1841-2 1847-8 1853-4 1860-1 1866-7 1872-3 1878-9 1884-5 1890-1 1896-7 1902-3 1908-9 1914-5",
+   "id": 12
+  },
+  {
+   "page": 3,
+   "region": "p2-text#3",
+   "kind": "section_header",
+   "text": "Year",
+   "id": 13
+  },
+  {
+   "page": 3,
+   "region": "p2-text#4",
+   "kind": "section_header",
+   "text": "Pence per rupee",
+   "id": 14
+  },
+  {
+   "page": 3,
+   "region": "p2-text#5",
+   "kind": "text",
+   "text": "Source: B.R. Ambedkar, *History of Indian Currency & Banking*, Second Impression, hacker and Company Limited, Bombay, 1947, pp.66-67 and 174.",
+   "id": 15
+  },
+  {
+   "page": 4,
+   "region": "p3-text#2",
+   "kind": "text",
+   "text": "as revenues from forests and forestry, timber exports, increased area under cultivation of food and commercial crops, expansion of plantations, a slowing down or increased investment in sectors like the railways and public works, and forest policy.3 Given that we i nd only sparse mention of specii c and direct linkages between the rupee-sterling exchange rate and the environment, I will attempt to deduce possible connections in two stages: i rst, between currency depreciation and various macroeconomic phenomena; second, between these macroeconomic phenomena and environmentally sensitive variables. Moreover, since currency depreciation could have af ected environmentally sensitive variables in contradictory directions, and many of the ef ects are not discretely observable in quantitative data, the nature of my analysis will be more exploratory than computational. h e i nal section will summarize the justii cation for and i ndings of my study, and in doing so will also critique Indian environmental historical research, which I believe has either failed to recognize or not given adequate importance to the environmental impact of macroeconomic disturbances.",
+   "id": 18
+  },
+  {
+   "page": 4,
+   "region": "p3-text#3",
+   "kind": "text",
+   "text": "The Contemporary Discourse on SAPs and the Environment",
+   "id": 19
+  },
+  {
+   "page": 4,
+   "region": "p3-text#4",
+   "kind": "text",
+   "text": "As mentioned in the Introduction above, this paper perceives an analogy between the impact of the World Bank’s SAPs on the environment and the depreciation of the rupee in the nineteenth century. It is important for me to make clear that my brief review of contemporary discourse on SAPs is not intended to be an evaluation of empirical results or methodologies adopted by these studies; rather, its purpose is specii cally to cull out articulated *theoretical linkages* between macroeconomic and environmental variables. I will then attempt to make a case of their relevance and importance in the context of Indian history. h e oil shock of the 1970s, growing foreign debt, mismanagement of domestic economies, and the tightening of interest rates",
+   "id": 20
+  },
+  {
+   "page": 4,
+   "region": "p3-text#5",
+   "kind": "text",
+   "text": "3 Other variables pertaining to the environment like soil erosion, wildlife, biodiversity and water resources have been left out of our study.",
+   "id": 21
+  },
+  {
+   "page": 5,
+   "region": "p4-text#2",
+   "kind": "text",
+   "text": "on foreign borrowings led to a inancial crisis in many developing countries in the 1980s. As growth rates plummeted and unemployment soared in these countries, their governments turned to the World Bank and International Monetary Fund (IMF) for bail-out packages to service their debt and allow them continued access to foreign loans. However, these packages came with a set of terms and conditions widely referred to as “structural adjustment programs”, or SAPs, which aimed at comprehensive economic reform of their inancially unsound domestic economies and unsustainable policies and programs. It is not the objectives of SAPs, namely growth, eficiency, alleviation of poverty and sustainable development, that are *per se* controversial. Rather, opponents to these market-oriented reforms contend that the various instruments of SAPs lead to outcomes that are in fact contrary to the stated objectives, amongst which is their negative impact on environment and sustainability. Broadly speaking, SAPs have promoted the removal of all kinds of distortions in the internal and external tax structure, price controls, subsidies, iscal policies and asset ownership to allow economies to become more competitive and their production more in line with resource endowments and comparative advantage. Among the instruments and policies implemented under SAPs, of speciic interest to us are:",
+   "id": 24
+  },
+  {
+   "page": 5,
+   "region": "p4-text#3",
+   "kind": "text",
+   "text": "Devaluation of domestic currency",
+   "id": 25
+  },
+  {
+   "page": 5,
+   "region": "p4-text#4",
+   "kind": "text",
+   "text": "• 4 Reduction of iscal deicits",
+   "id": 26
+  },
+  {
+   "page": 5,
+   "region": "p4-text#5",
+   "kind": "text",
+   "text": "• Increased inlow of foreign investment",
+   "id": 27
+  },
+  {
+   "page": 5,
+   "region": "p4-text#6",
+   "kind": "text",
+   "text": "•",
+   "id": 28
+  },
+  {
+   "page": 5,
+   "region": "p4-text#7",
+   "kind": "text",
+   "text": "One way that crisis-ridden countries can alleviate their diiculties in servicing foreign debt is by letting the market determine exchange rates between domestic and foreign currencies, and then opening their economies to foreign trade. Exchange rates are essentially the price of home currency vis-à-vis foreign currencies and should relect market demand for and supply of currencies. An overvalued currency, i.e., an excessively high price of domestic currency encourages imports but makes exports uncompetitive, thereby putting a country’s trade ac-",
+   "id": 29
+  },
+  {
+   "page": 5,
+   "region": "p4-text#8",
+   "kind": "text",
+   "text": "4 Devaluation is a planned and purposefully executed correction in exchange rates, whereas depreciation in currency value is an outcome of market forces.",
+   "id": 30
+  },
+  {
+   "page": 6,
+   "region": "p5-text#2",
+   "kind": "text",
+   "text": "count in perpetual dei cit. If countries are to be in a position to service their debts by having a trade account surplus, a devaluation of their home currency is essential, so that exports become more competitive and imports costlier. For many underdeveloped countries, given their comparative advantage in primary products like minerals and metal ores, agricultural commodities and forest produce, currency devaluation and the consequent increased exportation of these products are expected to adversely impact the environment. An example is Mali, where SAPs led to an increase in the area under cotton cultivation from 14,000 acres in 1960 to 63,000 in 1993.5 However, many studies have found no overriding empirical evidence to wholly support the claim of pessimists who reject SAPs *in toto*. Countries which do not have a comparative advantage in these environmentally sensitive goods would actually not see any increase in their rates of deforestation. On the other hand, those countries which do have a comparative advantage in such products, and are forest-rich, may experience an increase in exports with “a negative impact on the forest and biodiversity sectors, although they would contribute to the overall economic restructuring”.6 Nonetheless, I will attempt to study the relevance of this linkage between exchange rate changes and environmental variables in Indian history. Another important policy in SAPs is the control and correction of domestic i scal or budgetary imbalances. Many developing countries were spending in excess of their revenue earning capacities because of internal mismanagement and external shocks. h e consequences of budgetary dei cits were many and serious: high inl ation rates, high interest rates to enable government borrowing, high exchange rates of domestic currency, trade account dei cits, crowding out of private investment, and poor credit worthiness. h e overall result of all these effects was, however, one: a lower long-term economic growth rate of the",
+   "id": 33
+  },
+  {
+   "page": 6,
+   "region": "p5-text#3",
+   "kind": "text",
+   "text": "5 J. Winpenny, “Case Study for Mali”, in *Structural Adjustment, the Environ- ment, and Sustainable Development*, D. Reed (ed.), Earthscan Publications Limited, London 1996, p. 96.",
+   "id": 34
+  },
+  {
+   "page": 6,
+   "region": "p5-text#4",
+   "kind": "text",
+   "text": "6 R.A. Sedjo, *Macroeconomics and Forest Sustainability in the Developing World*, Resources for the Future, Discussion Paper, DP 05-47, 2005, p. 9.",
+   "id": 35
+  },
+  {
+   "page": 7,
+   "region": "p6-text#2",
+   "kind": "text",
+   "text": "economy. Under SAPs it was, therefore, considered of utmost priority to pressurize countries to correct their budgetary imbalances, which essentially translates into reducing expenditure and increasing revenues. Eforts to increase government revenues usually focus on widening the tax base and more eicient administration of tax collection. Government revenue can also be enhanced by generating higher returns on the government’s investments, including those in public sector enterprises or other commercial activities. Generating resources from privatization of state-owned enterprises to repay debt and thereby lower annual interest outgoings has also been considered an important policy option. On the expenditure side, governments may resort to cuts in the recruitment of new employees, subsidies and credit facilities, poverty alleviation programmes, health and education spending, and so on. In many cases, such expenditure-reducing policies could directly afect forestry and environment protection programmes. here could also be indirect impacts of expenditure cuts on deforestation; for instance, a reduction in agricultural subsidies and credit could force small and marginal farmers to expand cultivation into marginal lands, especially forests, to maintain crop yields.7 Once again, the currency regime in Indian history led to a situation wherein budgetary control became crucial; the then Government of India had to look at ways and means to increase revenues and, at the same time, curtail its expenditure. If correction of iscal imbalances can be hypothesized as afecting the environment in contemporary economies, there is no reason why this may not have been so a century and half ago, especially in a situation where “the rural sector, comprising agriculture, and ancillary activities such as animal husbandry, forestry and ishing, was the foundation of the colonial economy”.8 A key component of SAPs has been the removal of barriers inhibiting the free low of capital across nations. he increased inlow of foreign capital is seen as unfavourable to the environment because",
+   "id": 38
+  },
+  {
+   "page": 7,
+   "region": "p6-text#3",
+   "kind": "text",
+   "text": "7 J.M. Shandra, E. Shor, G. Maynard, and B. London, “Debt, Structural Adjustment, and Deforestation: A Cross-National Study”, in *Journal of World-Systems Research*, XIV, 1, 2008, p. 3.",
+   "id": 39
+  },
+  {
+   "page": 7,
+   "region": "p6-text#4",
+   "kind": "text",
+   "text": "8 B.R. Tomlinson*, he Economy of Modern India, 1860-1970*, Cambridge University Press, New Delhi 1998, p. 30.",
+   "id": 40
+  },
+  {
+   "page": 8,
+   "region": "p7-text#2",
+   "kind": "text",
+   "text": "of increased activity in sectors in which developing countries have a comparative advantage, such as mining, logging, ranching and agriculture. Although hypothetically convincing, the empirical validity of these claims has not been established. h is link between foreign investment and the environment may, however, have been very important in Indian environmental history given the importance of foreign investment l ows into the construction of the railways, public works and agriculture-plantation based industries.",
+   "id": 43
+  },
+  {
+   "page": 8,
+   "region": "p7-text#3",
+   "kind": "text",
+   "text": "As mentioned above, the question of the existence of a link between SAPs and the environment, which many studies have sought to establish or reject, is beyond the scope of this paper. For the sake of completeness it is only necessary to mention that the general conclusion that emerges from these studies is the dii  culty “to demonstrate *empirically* a connection between structural adjustment programs and deterioration of forests”.9 h is is because the perceived theoretical linkage between SAPs and forest cover outcomes assumes a homogenous context; in reality this is not so. Variations across countries and local situations – including the ways in which governments may react, in regulatory terms, to changes in economic trends – make the prediction of cause and ef ect in this area extremely difi cult. Perhaps the directional impact of SAPs or development policy lending (DPL) is best summarized in a World Bank report:",
+   "id": 44
+  },
+  {
+   "page": 8,
+   "region": "p7-text#4",
+   "kind": "text",
+   "text": "h is document … asserts that it is clear that relatively large-scale economic changes *can* have signii cant impacts upon forests. However, there is great variability in outcomes in forests from such changes across the many dif erent countries and situations covered in the studies reviewed. … It also is clear that the generic model referred to above cannot be built at this point. Further information on what is driving the observed changes locally … is necessary.10",
+   "id": 45
+  },
+  {
+   "page": 8,
+   "region": "p7-text#5",
+   "kind": "text",
+   "text": "India’s Currency History, 1835-1914",
+   "id": 46
+  },
+  {
+   "page": 8,
+   "region": "p7-text#6",
+   "kind": "text",
+   "text": "India’s colonial currency history from the beginning of the nineteenth century till its independence from British rule can be divided into several",
+   "id": 47
+  },
+  {
+   "page": 8,
+   "region": "p7-text#7",
+   "kind": "text",
+   "text": "9 Sedjo, *Macroeconomics and Forest Sustainability* cit., p. 12. Emphasis my own. 10 World Bank, *Development Policy Lending and Forest Outcomes Inl uences, Interactions, and Due Diligence*, Report n. 33537-GLB, 2005. Emphasis original.",
+   "id": 48
+  },
+  {
+   "page": 9,
+   "region": "p8-text#0",
+   "kind": "text",
+   "text": "RESEARCH ARTICLES / SIVRAMKRISHNA",
+   "id": 49
+  },
+  {
+   "page": 9,
+   "region": "p8-text#1",
+   "kind": "text",
+   "text": "126",
+   "id": 50
+  },
+  {
+   "page": 9,
+   "region": "p8-text#2",
+   "kind": "text",
+   "text": "more or less well deined periods.11 I focus here on the 1835-1914 period, which includes the phase of currency depreciation, 1873 to 1893. Before analyzing the linkages between currency depreciation and macroeconomic and environment-sensitive variables, I will briely describe the underlying currency regime and the basis for stability and causes of instability in rupee-sterling rates over the period under investigation.",
+   "id": 51
+  },
+  {
+   "page": 9,
+   "region": "p8-text#3",
+   "kind": "text",
+   "text": "1835-1873",
+   "id": 52
+  },
+  {
+   "page": 9,
+   "region": "p8-text#4",
+   "kind": "text",
+   "text": "he starting point chosen for this study is 1835, the year when British India went on to a monometallic silver currency. By Act XVII of 1835, the silver rupee was made the standard coin of India. With the transfer of rule from the British East India Company to the Crown in 1858, India was no longer under the control of just one company; it became accessible to all of Britain’s industrialists and inancial capitalists. With this, India’s exports grew and so did investments in the country. In spite of an inlow of gold into the country, this was not usable for currency. herefore, a large amount of silver had to be imported into India, but, given the country’s craving for precious metals, the amount of silver available for trade and commerce remained deicient. Although this phase (1835 to 1873) within the 1835 to 1893 period witnessed a failed efort at putting India on a gold standard, the one thing that distinguished it from the next phase (1873 to 1893) was stability in the gold/silver ratio. Over the previous two hundred and ifty years, the gold/silver price ratio had luctuated only slightly, within a range of 1:13.75 to 1:15.25. In 1870-71, with the gold price of silver at about 60d. per ounce, the Indian rupee was worth fractionally less than 2s. By 1893, the gold price of silver had gone down to just 39d. per ounce, so that the Indian rupee became equivalent to just 1s.3d.12",
+   "id": 53
+  },
+  {
+   "page": 9,
+   "region": "p8-text#5",
+   "kind": "text",
+   "text": "1873-1893",
+   "id": 54
+  },
+  {
+   "page": 9,
+   "region": "p8-text#6",
+   "kind": "text",
+   "text": "Even as India continued to remain on a monometallic silver standard, the 1873-1893 period was truly dramatic. he gold/silver ratio,",
+   "id": 55
+  },
+  {
+   "page": 9,
+   "region": "p8-text#7",
+   "kind": "text",
+   "text": "11 See D.K. Malhotra, *History and Problems of Indian Currency, 1835-1949: An Introductory Study*, Fifth Edition, Minerva Book Shop, Simla 1949.",
+   "id": 56
+  },
+  {
+   "page": 10,
+   "region": "p9-text#0",
+   "kind": "text",
+   "text": "GE",
+   "id": 57
+  },
+  {
+   "page": 10,
+   "region": "p9-text#1",
+   "kind": "text",
+   "text": "127",
+   "id": 58
+  },
+  {
+   "page": 10,
+   "region": "p9-text#2",
+   "kind": "text",
+   "text": "which had maintained parity over centuries, was disrupted forever. With Britain on a monometallic gold standard and India on a silver standard, the breakdown in parity was rel ected in disruption of a stable sterling-rupee exchange rate, with the rupee depreciating from Rs.10 to Rs.15 per sterling pound over 20 years. h e reasons for this change in exchange and parity rates were, in the i rst place, the dropping of silver as a money medium by the principal countries of the world, and secondly an increase in the production of silver relative to gold.13 h ough these reasons are contradicted by facts relating to the actual production of gold and silver, it is not necessary to delve further into the cause of the depreciation; most important to us is the fact that the depreciation was triggered by external and exogenous factors and was not due to India’s balance of payments position.14 h roughout the period it was hoped that the price of silver would stabilize. h e silver producers’ interests in sustaining demand for the metal maintained pressure on the U.S. government to establish bimetallism. Many international conferences were held, in which India too participated, but the i nal outcome at the International Monetary Conference held at Brussels in 1892 sealed the fate of silver. h e U.S. decided to abandon its pursuit of bimetallism and adopt a pure gold standard.",
+   "id": 59
+  },
+  {
+   "page": 10,
+   "region": "p9-text#3",
+   "kind": "text",
+   "text": "1893-1898",
+   "id": 60
+  },
+  {
+   "page": 10,
+   "region": "p9-text#4",
+   "kind": "text",
+   "text": "When the U.S. announced its decision to give up the proposal for a bimetallic standard, and therefore the purchase of silver for currency, the gold price of silver witnessed a further fall. It was only after 1898-1899 that the rupee stabilized and managed to maintain a minimum value of greater than 1s.3d; the reason perhaps being the general increase in the demand for rupees among a growing population, and a greater quantum of economic activity.15 h e 1893-1898 period is regarded as one of transition.",
+   "id": 61
+  },
+  {
+   "page": 10,
+   "region": "p9-text#5",
+   "kind": "text",
+   "text": "12 Malhotra, *History and Problems of Indian Currency* cit., pp. 5-6.",
+   "id": 62
+  },
+  {
+   "page": 10,
+   "region": "p9-text#6",
+   "kind": "text",
+   "text": "13 See, ibid., Chapter IV and B.R. Ambedkar, History of Indian Currency and Banking, Butler & Tanner Ltd, London 1947.",
+   "id": 63
+  },
+  {
+   "page": 10,
+   "region": "p9-text#7",
+   "kind": "text",
+   "text": "14 Ibid., pp. 71-80.",
+   "id": 64
+  },
+  {
+   "page": 10,
+   "region": "p9-text#8",
+   "kind": "text",
+   "text": "15 Vakil, Muranjan, *Currency and Prices in India* cit., p. 65.",
+   "id": 65
+  },
+  {
+   "page": 11,
+   "region": "p10-text#0",
+   "kind": "text",
+   "text": "RESEARCH ARTICLES / SIVRAMKRISHNA",
+   "id": 66
+  },
+  {
+   "page": 11,
+   "region": "p10-text#1",
+   "kind": "text",
+   "text": "128",
+   "id": 67
+  },
+  {
+   "page": 11,
+   "region": "p10-text#2",
+   "kind": "text",
+   "text": "1899-1914",
+   "id": 68
+  },
+  {
+   "page": 11,
+   "region": "p10-text#3",
+   "kind": "text",
+   "text": "“For once it seemed that the problem of the depreciating rupee was satisfactorily solved”.16 Over the next ifteen years India witnessed a stable sterling-rupee exchange rate (see Graph 1). he system that had evolved from Britain’s hesitancy to put India on a pure gold standard was ultimately recognized as a “gold exchange standard”. Formally, we can say that this phase in India’s monetary history began in 1899 when the sovereign and half-sovereign were made legal tender at Rs.15 = £1 (or Re.1 = 1s-4d), vide Indian Act No. XXII.17 Under the gold exchange standard, gold was not used as currency, nor was a gold mint set up in India. he essential features of this system were that both gold sovereign and silver rupees were fully legal tender, with the government undertaking exchange of sovereign for rupees but not vice-versa. he intricacies of the gold exchange standard are beyond the scope of this paper; to us what is important here is the stability of the sterling-rupee exchange rate, which, as Graph 1 shows, endured until the outbreak of the War.",
+   "id": 69
+  },
+  {
+   "page": 11,
+   "region": "p10-text#4",
+   "kind": "text",
+   "text": "Currency Depreciation, Macroeconomic Environment, and Environment",
+   "id": 70
+  },
+  {
+   "page": 11,
+   "region": "p10-text#5",
+   "kind": "text",
+   "text": "he passion that the depreciation of rupee aroused is quite akin to the familiar outbursts of resentment against the World Bank and the IMF for their implementation of SAPs. A few remarks reproduced below will give a feel of how economists of the time perceived the situation. Vakil and Muranjan summarized the efect of this “evil” phase as “very grave” and one which put the people of India in “most serious diiculties”.18 MacLeod described it in the following terms: “A monetary crisis of the most momentous gravity has arrived in the afairs of India … which have brought India onto the verge of bankruptcy. he Government themselves describe the state of the country as ‘*intolerable*’”.19 In the",
+   "id": 71
+  },
+  {
+   "page": 11,
+   "region": "p10-text#6",
+   "kind": "text",
+   "text": "16 Ambedkar, *History of Indian Currency* cit., p. 152.",
+   "id": 72
+  },
+  {
+   "page": 11,
+   "region": "p10-text#7",
+   "kind": "text",
+   "text": "17 One rupee is written as Re. whereas rupees are written as Rs.",
+   "id": 73
+  },
+  {
+   "page": 11,
+   "region": "p10-text#8",
+   "kind": "text",
+   "text": "18 Vakil, Muranjan, *Currency and Prices in India* cit., p. 34, 38.",
+   "id": 74
+  },
+  {
+   "page": 12,
+   "region": "p11-text#0",
+   "kind": "text",
+   "text": "GE",
+   "id": 75
+  },
+  {
+   "page": 12,
+   "region": "p11-text#1",
+   "kind": "text",
+   "text": "129",
+   "id": 76
+  },
+  {
+   "page": 12,
+   "region": "p11-text#2",
+   "kind": "text",
+   "text": "Introduction to his book, Monson George stated that he had “endeavoured to call attention to the great evil to the universe, and India and Great Britain in particular, caused by the depreciation in the gold value of silver”.20 According to Shirras, who was on special duty in the Finance Department of the Government of India, “No period of our currency history is so rich in literature as is the third period, 1874-1893 … the currency machine was the master of man, not the man of machine”.21 But, as we shall see, it is more than passion that makes the currency depreciation of the late nineteenth century comparable to SAPs. h ere are three broad categories within which I seek to study the link between currency depreciation and the macroeconomic environment: budget, investment and trade. If these elements of macroeconomy were indeed severely impacted by the currency depreciation, it is quite likely that there could have been signii cant repercussions on the environment, particularly forests and forest policy. Figure 1 below outlines my line of argument.",
+   "id": 77
+  },
+  {
+   "page": 12,
+   "region": "p11-text#3",
+   "kind": "text",
+   "text": "forests and the Budget",
+   "id": 78
+  },
+  {
+   "page": 12,
+   "region": "p11-text#4",
+   "kind": "text",
+   "text": "h e depreciation of the rupee proved to be an “embarrassment” to the Government of India when its annual budgetary exercises began to go awry. Every year the Government had to reimburse the expenditure incurred in England by the Secretary of State for India. h ese “home charges” or “drain”, which had to be paid in (gold) sterling, needed a larger and larger amount of rupees with the falling gold price of silver.22 h e situation worsened with the gradual increase in home charges over the years so that “the rupee cost of the gold payments grew both by reason of the growth in their mag-",
+   "id": 79
+  },
+  {
+   "page": 12,
+   "region": "p11-text#5",
+   "kind": "text",
+   "text": "19 H. Dunning MacLeod, *Indian Currency*, Longmans, Green & Co., London 1898, p. v. Emphasis original.",
+   "id": 80
+  },
+  {
+   "page": 12,
+   "region": "p11-text#6",
+   "kind": "text",
+   "text": "20 E.G. Monson, *h e Silver and Indian Currency Questions: Treated in a Practi- cal Manner*, Ei  ngham Wilson & Co., London 1914, p. 5.",
+   "id": 81
+  },
+  {
+   "page": 12,
+   "region": "p11-text#7",
+   "kind": "text",
+   "text": "21 G. Findlay Shirras, *Indian Finance and Banking*, Macmillan & Co., London 1920, p. 114.",
+   "id": 82
+  },
+  {
+   "page": 12,
+   "region": "p11-text#8",
+   "kind": "text",
+   "text": "22 h is “Drain” became a symbol of economic nationalism and rallying point for one of India’s earliest nationalist movements led by Dadabhoi Naoroji.",
+   "id": 83
+  },
+  {
+   "page": 13,
+   "region": "p12-text#0",
+   "kind": "text",
+   "text": "RESEARCH ARTICLES / SIVRAMKRISHNA",
+   "id": 84
+  },
+  {
+   "page": 13,
+   "region": "p12-text#1",
+   "kind": "text",
+   "text": "130",
+   "id": 85
+  },
+  {
+   "page": 13,
+   "region": "p12-text#2",
+   "kind": "text",
+   "text": "nitude, and also by reason of the contraction of the medium, i.e. the appreciation of gold in which they were payable”. 23 To Desai, it was not the home charges *per se* that were the problem; “he Drain created problems of repayment *because* it was incurred in terms of Pound Sterling then based on gold and paid in Rupees based on silver. Since the Rupee was depreciating against the pound the domestic burden of servicing the debt was getting heavier during 1870’s and 1880’s”.24 Between 1873 and 1893 the rupee value of home charges increased from 147 to 270 million; more than the combined revenues from land and customs duties.",
+   "id": 86
+  },
+  {
+   "page": 13,
+   "region": "p12-text#3",
+   "kind": "text",
+   "text": "In hindsight one might suppose that the problem the Government of India was undergoing at that time was merely a depreciating currency. However, it is important to realize that an even greater problem was the uncertainty in anticipating the gold value of silver and therefore the extent and duration of the fall in the rupee, which changed “as much as 17 per cent within the course of one year”. 25",
+   "id": 87
+  },
+  {
+   "page": 13,
+   "region": "p12-text#4",
+   "kind": "text",
+   "text": "23 Ambedkar, *History of Indian Currency* cit., p. 83.",
+   "id": 88
+  },
+  {
+   "page": 13,
+   "region": "p12-text#5",
+   "kind": "text",
+   "text": "24 Lord M. Desai, *Drains, Hoards and Foreigners: Does he Nineteenth Cen- tury Indian Economy Have any Lessons for he Twenty First Century India?*, Reserve Bank Of India First P. R. Brahmananda Memorial Lecture, http://rbidocs.rbi.org. in/rdocs/Speeches/Pdfs/58008.pdf, p. 4. Emphasis my own.",
+   "id": 89
+  },
+  {
+   "page": 13,
+   "region": "p12-text#6",
+   "kind": "text",
+   "text": "25 J. McGuire, “India, Britain, Precious Metals and the World Economy: he",
+   "id": 90
+  },
+  {
+   "page": 13,
+   "region": "p12-text#7",
+   "kind": "text",
+   "text": "figure 1. Possible impacts of exchange rate depreciation",
+   "id": 91
+  },
+  {
+   "page": 13,
+   "region": "vector-p12-0",
+   "kind": "figure",
+   "src": "data/clean/figures/1861868/vector-p12-0.webp",
+   "alt": "A flow chart illustrating the potential impacts of exchange rate depreciation on budget, investment, and exports.",
+   "caption": null,
+   "figure_kind": "diagram",
+   "text": "",
+   "image_text": "",
+   "id": 92
+  },
+  {
+   "page": 14,
+   "region": "p13-text#0",
+   "kind": "text",
+   "text": "GE",
+   "id": 93
+  },
+  {
+   "page": 14,
+   "region": "p13-text#1",
+   "kind": "text",
+   "text": "131",
+   "id": 94
+  },
+  {
+   "page": 14,
+   "region": "p13-text#2",
+   "kind": "text",
+   "text": "As Walter Bagehot, editor of *h e Economist*, put it in 1877, “How long the fall in the value of silver will continue no one can say”.26 Sir David Barbour calculated that the additional burden imposed on the i nances of India by the fall in exchange from 1s.6d. to 1s.5d. would be more than 10 million rupees.27 h e outcome at the end of each year was not only uncertain but also put increasing pressure on the Government of India to raise revenues to provide for unexpected contingencies emanating from the currency depreciation. Table 1 shows how dif erences in anticipated and realized rupee-sterling exchange rates impacted the budgetary process; making budget calculations and arrangements had become nothing more than illusory. With limited revenue sources available to the Government of India and an increasing and uncertain expenditure, a crisis in Indian i nance was fast developing. Even as early as 1877, Bagehot observed, “the whole interest of the debate on the Indian budget centered in the discussion on the value of silver”.28 A few years later, the situation had become more serious: “h e discussion of the Indian budget of 1879 in Parliament will not improbably be long referred to as marking the commencement of a new epoch in Indian i nance.”29 In 1880, Fawcett made an urgent plea: “Enough has probably now been said to prove that the time has arrived when, in order to restore the i nances of India and prevent them from drifting into hopeless embarrassment, it is absolutely essential that the policy of ‘rigid economy in every branch in the public service’, which has been recently announced by the Government, should be carried out with promptitude and thoroughness”.30 And in the early years of the last decade of the nineteenth century, Ellstaetter observed that “in",
+   "id": 95
+  },
+  {
+   "page": 14,
+   "region": "p13-text#3",
+   "kind": "text",
+   "text": "Role of the State Between 1873 and 1893”, in *Evolution of the World Economy, Precious Metals and India*, J. McGuire, P. Bertola, and P. Reeves (eds), Oxford University Press, New Delhi 2001, pp. 179-198, p. 181.",
+   "id": 96
+  },
+  {
+   "page": 14,
+   "region": "p13-text#4",
+   "kind": "text",
+   "text": "26 W. Bagehot, *On the Depreciation of Silver*, Henry S. King & Co., London 1877, p. 6.",
+   "id": 97
+  },
+  {
+   "page": 14,
+   "region": "p13-text#5",
+   "kind": "text",
+   "text": "27 Vakil, Muranjan, *Currency and Prices in India* cit., pp. 40-41.",
+   "id": 98
+  },
+  {
+   "page": 14,
+   "region": "p13-text#6",
+   "kind": "text",
+   "text": "28 Bagehot, *On the Depreciation of Silver* cit., p. 66.",
+   "id": 99
+  },
+  {
+   "page": 14,
+   "region": "p13-text#7",
+   "kind": "text",
+   "text": "29 H. Fawcett, *Indian Finance: h ree Essays*, MacMillan & Co., London 1880, p. 115.",
+   "id": 100
+  },
+  {
+   "page": 14,
+   "region": "p13-text#8",
+   "kind": "text",
+   "text": "30 Ibid., p. 149.",
+   "id": 101
+  },
+  {
+   "page": 15,
+   "region": "p14-text#0",
+   "kind": "text",
+   "text": "RESEARCH ARTICLES / SIVRAMKRISHNA",
+   "id": 102
+  },
+  {
+   "page": 15,
+   "region": "p14-text#1",
+   "kind": "text",
+   "text": "132",
+   "id": 103
+  },
+  {
+   "page": 15,
+   "region": "p14-text#2",
+   "kind": "text",
+   "text": "Table 1. fluctuations in exchange and rupee cost of gold payments",
+   "id": 104
+  },
+  {
+   "page": 15,
+   "region": "p14-text#3",
+   "kind": "text",
+   "text": "Financial Year Estimated Rate of Exchange on which the budget of the year was framed",
+   "id": 105
+  },
+  {
+   "page": 15,
+   "region": "p14-text#4",
+   "kind": "text",
+   "text": "Rate of Exchange actually realised on the average during the year",
+   "id": 106
+  },
+  {
+   "page": 15,
+   "region": "p14-text#5",
+   "kind": "text",
+   "text": "Changes in the rupee cost of sterling payments consequent upon changes between the estimated and realised exchange rates.",
+   "id": 107
+  },
+  {
+   "page": 15,
+   "region": "p14-text#6",
+   "kind": "text",
+   "text": "All figures indicate an",
+   "id": 108
+  },
+  {
+   "page": 15,
+   "region": "p14-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><th>increase</th><th>in the</th></tr><tr><th>necessary</th><th>rupee outlay,</th></tr><tr><th>except</th><th>for those</th></tr><tr><th>preceded</th><th>by (-), which</th></tr><tr><th>indicate</th><th>a decrease..</th></tr><tr><th>(s-d*</th><th>per rupee) (s-d</th><th>per rupee)</th><th>(&#x27;000 rupees)</th></tr><tr><td>1874-75</td><td>1-10.4</td><td>1-10.2</td><td>1,591</td></tr><tr><td>1875-76</td><td>1-9.9</td><td>1-9.6</td><td>1,957</td></tr><tr><td>1876-77</td><td>1-8.5</td><td>1-8.5</td><td>(-)76</td></tr><tr><td>1877-78</td><td>1-9.2</td><td>1-8.8</td><td>3,843</td></tr><tr><td>1878-79</td><td>1-8.4</td><td>1-7.8</td><td>5,687</td></tr><tr><td>1879-80</td><td>1-7.0</td><td>1-8.0</td><td>(-)8,440</td></tr><tr><td>1880-81</td><td>1.8.0</td><td>1-8.0</td><td>424</td></tr><tr><td>1881-82</td><td>1-8.0</td><td>1-7.9</td><td>1,017</td></tr><tr><td>1882-83</td><td>1-8.0</td><td>1-7.5</td><td>3,746</td></tr><tr><td>1883-84</td><td>1-7.5</td><td>1-7.5</td><td>(-)362</td></tr><tr><td>1884-85</td><td>1.7.5</td><td>1-7.3</td><td>1,897</td></tr><tr><td>1885-86</td><td>1-7.0</td><td>1-6.3</td><td>5,682</td></tr><tr><td>1886-87</td><td>1-6.0</td><td>1-5.4</td><td>6,517</td></tr><tr><td>1887-88</td><td>1-5.5</td><td>1-4.9</td><td>7,190</td></tr><tr><td>1888-89</td><td>1-4.9</td><td>1-4.4</td><td>7,798</td></tr><tr><td>1889-90</td><td>1-4.4</td><td>1-4.6</td><td>(-)2,731</td></tr><tr><td>1890-91</td><td>1-4.6</td><td>1-6.1</td><td>(-)23,551</td></tr><tr><td>1891-92</td><td>1-5.3</td><td>1-4.7</td><td>8,009</td></tr></table>",
+   "caption": null,
+   "notes": [
+    "Source: B.R. Ambedkar, History of Indian Currency cit., p. 107.",
+    "the present depressed conditions of the rates of exchange the situation",
+    "of the Indian Government has become decidedly critical. he amounts",
+    "which are needed to meet the gold demands have become, owing to",
+    "the renewed decline in the rates of exchange, even much greater than"
+   ],
+   "id": 109
+  },
+  {
+   "page": 16,
+   "region": "p15-text#0",
+   "kind": "text",
+   "text": "GE",
+   "id": 110
+  },
+  {
+   "page": 16,
+   "region": "p15-text#1",
+   "kind": "text",
+   "text": "133",
+   "id": 111
+  },
+  {
+   "page": 16,
+   "region": "p15-text#2",
+   "kind": "text",
+   "text": "was expected by Sir David Barbour in his very pessimistic estimate for 1893-4; and the dei cit will accordingly be considerably greater”. Rothermund considered that by 1893 “the bankruptcy of the British Indian government was imminent”.31 h e home charge, moreover, was not the only outgoing in terms of (gold) sterling; expenses for European troops maintained in India, pensions and non-ef ective allowances payable in England, and stores purchased in England for consumption in India were other payments that had to be remitted abroad. “In order that this dei cit should not become chronic, the means of relief adopted must be drastic. h is is only possible by either a reduction of expenditures, or by an increase of income”, wrote Karl Ellstaetter. 32 All this bears witness to the urgency and criticality of the situation of India’s budget that had developed on account of the depreciation of the rupee and the consequent pressure on the Government of India to set right its burgeoning budgetary imbalances by increasing revenues and cutting back expenditures; an outcome not unlike what some countries later experienced under SAPs. It now remains to be seen how this increased pressure on revenue generation and expenditure cuts could have specii - cally impacted the environment at that time and whether there exists any tangible qualitative evidence to that ef ect.",
+   "id": 112
+  },
+  {
+   "page": 16,
+   "region": "p15-text#3",
+   "kind": "text",
+   "text": "Two main viewpoints hold sway in the study of colonial India’s environmental history: one is that of Guha, who argued that “organized forestry in colonial India developed in response to the revenue and strategic needs of empire”; the other is exemplii ed by Grove, who claims that “the roots of Forest-Department practices lie principally in the desiccationist movement”.33 From these contrasting viewpoints, a consensual perspective has emerged that situates Guha and Grove’s arguments in dif erent periods. In the last decades of the nineteenth",
+   "id": 113
+  },
+  {
+   "page": 16,
+   "region": "p15-text#4",
+   "kind": "text",
+   "text": "31 D. Rothermund, *An Economic History of India: From Pre-colonial Times to 1991*, Second Edition, Routledge, London 1993, p. 43.",
+   "id": 114
+  },
+  {
+   "page": 16,
+   "region": "p15-text#5",
+   "kind": "text",
+   "text": "32 K. Ellstaetter, *h e Indian Silver Currency: An Historical and Economic Study*, translated by J.L. Laughlin, University of Chicago Press, Chicago 1895, p. 73. 33 A. Skaria, “Timber Conservancy, Desiccationism and Scientii c Forestry: h e Dangs 1840s-1920s”, in *Nature and the Orient: h e Environmental History of South and Southeast Asia*, R.H. Grove, V. Damodaran, and S. Sangwan (eds), Oxford University Press, Delhi 1998, pp. 596-635.",
+   "id": 115
+  },
+  {
+   "page": 17,
+   "region": "p16-text#0",
+   "kind": "text",
+   "text": "RESEARCH ARTICLES / SIVRAMKRISHNA",
+   "id": 116
+  },
+  {
+   "page": 17,
+   "region": "p16-text#1",
+   "kind": "text",
+   "text": "134",
+   "id": 117
+  },
+  {
+   "page": 17,
+   "region": "p16-text#2",
+   "kind": "text",
+   "text": "century the Forest Departments were transformed, “with commercial considerations of revenue becoming the warp to [their] weft”.34 Based on a quantitative content analysis of the *Indian Forester,* Weil too agrees with the view that “the Forest Service embraced an increasingly exploitationist argument – emphasizing proits, the cultivation of commercial species, and the development of new minor forest products … (and) obviated the need for a broad based, ecological, understanding of forests”.35 But why this shift in forest policy? To Weil, “the deeper reasons for the shift to a commercial orientation require consideration of the internal culture of the Forest Service along with its bureaucratic context – particularly its competition with, and sense of inferiority to, the Civil Service and the engineers”.36 he Forest Policy Resolution of 1894 gave the district oicer a superior position to the forester’s by oicially declaring that “whenever an efective demand for culturable land exists and can only be met from forest area, the land should ordinarily be relinquished without hesitation”.37 I, however, contend that a more obvious reason for this shift towards commercialization of forests may have been the growing pressure on the Government of India to generate additional revenue from new sources to meet its inancial obligations. his pressure to generate revenues may have in fact been the root cause for giving District Oicers of the Revenue Department an upper hand vis-à-vis the foresters; contrary to Weil’s argument that the Forest Department adopted a more commercial posture because of an inferiority complex towards civil services. hough many environmental historians agree that there was an increasing drift of the Forest Department towards “revenue generation”, we generally cannot ind deinitive statements that this was speciically triggered by the currency depreciation. A few remarks by an oicial of the Indian Forest Department, however, do suggest that this",
+   "id": 118
+  },
+  {
+   "page": 17,
+   "region": "p16-text#3",
+   "kind": "text",
+   "text": "34 Ibid., p. 596.",
+   "id": 119
+  },
+  {
+   "page": 17,
+   "region": "p16-text#4",
+   "kind": "text",
+   "text": "35 B. Weil, “Conservation, Exploitation, and Cultural Change in the Indian Forest Service, 1875-1927”, in *Environmental History*, 11, 2006, p. 337. 36 Ibid., p. 322.",
+   "id": 120
+  },
+  {
+   "page": 17,
+   "region": "p16-text#5",
+   "kind": "text",
+   "text": "37 Ibid., p. 335; *National Forest Policy 1894*.",
+   "id": 121
+  },
+  {
+   "page": 17,
+   "region": "p16-text#6",
+   "kind": "text",
+   "text": "38 G.H. Strettell, *New Source of Revenue for India,* Marlborough & Co., London 1878. Emphasis my own.",
+   "id": 122
+  },
+  {
+   "page": 18,
+   "region": "p17-text#0",
+   "kind": "text",
+   "text": "GE",
+   "id": 123
+  },
+  {
+   "page": 18,
+   "region": "p17-text#1",
+   "kind": "text",
+   "text": "135",
+   "id": 124
+  },
+  {
+   "page": 18,
+   "region": "p17-text#2",
+   "kind": "text",
+   "text": "change in attitude may have indeed been driven by a desperate need for revenue generated by the emerging crisis in the macroeconomy, including the depreciation of the rupee. George H. Strettell published a book entitled *New Source of Revenue for India* in 1878, a few years after the depreciation of the rupee, where he makes an ardent plea for the developing of extensive bamboo cultivation for paper-making.38 h e title of the book and a paragraph entitled “*Present time* specially suited for this enquiry” captures the link between the currency question and pressure on the state to increase revenues.",
+   "id": 125
+  },
+  {
+   "page": 18,
+   "region": "p17-text#3",
+   "kind": "text",
+   "text": "*At a time* when it is necessary to borrow eight and a-half millions to defray the expenses of famine relief, and *when the future of the sil- ver question is wholly uncertain*, the importance of developing every source of wealth must be apparent …39 A careful reading of Strettell’s work and the underlying tone of his proposal reveals the sense of urgency and necessity for the Forest Department to raise revenues:",
+   "id": 126
+  },
+  {
+   "page": 18,
+   "region": "p17-text#4",
+   "kind": "text",
+   "text": "It has often struck me, while engaged in my oi  cial duties in the Indian Forest Department, that a large revenue might be derived from plants which are looked upon as mere weeds … I should be failing in my duty, if I did not draw prominent attention to a source of revenue which has, for reasons which I have attempted to give, hitherto remained comparatively neglected. …h e raw material might be sold at such a price as to add considerably to the Imperial revenue …My object in writing this essay is to show that the revenue of India may be largely increased … It is because of the deep interest I take in the opening out of the i bre trade of India, and because I am convinced that an energetic and thorough enquiry into the subject will result in a great gain to the revenue of that country, that I have written his essay in the interests of the Government whose servant I am.40",
+   "id": 127
+  },
+  {
+   "page": 18,
+   "region": "p17-text#5",
+   "kind": "text",
+   "text": "h ough foresters like Strettell had obviously seen a pressing need for the Forest Department to generate revenues, some equally eminent persons argued, instead, that the Forest Department was not directly called upon to contribute to India’s increased need for revenue. h e Strachey brothers, who modestly claimed that “there is hardly a great department of the administration for the management of which, at some time, one or other of us has not been responsible",
+   "id": 128
+  },
+  {
+   "page": 18,
+   "region": "p17-text#6",
+   "kind": "text",
+   "text": "39 Ibid., p. 38. Emphasis my own.",
+   "id": 129
+  },
+  {
+   "page": 18,
+   "region": "p17-text#7",
+   "kind": "text",
+   "text": "40 Ibid., pp. 37-38.",
+   "id": 130
+  },
+  {
+   "page": 19,
+   "region": "p18-text#0",
+   "kind": "text",
+   "text": "RESEARCH ARTICLES / SIVRAMKRISHNA",
+   "id": 131
+  },
+  {
+   "page": 19,
+   "region": "p18-text#1",
+   "kind": "text",
+   "text": "136",
+   "id": 132
+  },
+  {
+   "page": 19,
+   "region": "p18-text#2",
+   "kind": "text",
+   "text": "…”, commented speciically on the role of the Forest Department. heir tone is rather desiccationist:41",
+   "id": 133
+  },
+  {
+   "page": 19,
+   "region": "p18-text#3",
+   "kind": "text",
+   "text": "he stationary condition of the net forest revenue has been rather a matter of satisfaction than otherwise. he forest administration, which is of comparatively recent creation, looks to the future interests of the community more than to perfect proit, and is more occupied in the preservation and improvement of State forests than in realizing an immediate large revenue. he gross revenue is now, however, close to £700,000.42",
+   "id": 134
+  },
+  {
+   "page": 19,
+   "region": "p18-text#4",
+   "kind": "text",
+   "text": "his remark is actually quite ambiguous because, in spite of absolving the Forest Department from proit-making, it nonetheless points out to an increase in gross revenue generation by the Department. And this trend of increasing forest revenues is borne out by other records as well, as shown in Graph 2, which refers to United Provinces (U.P.), and Graphs 3a and 3b, which refer to all of British India.",
+   "id": 135
+  },
+  {
+   "page": 19,
+   "region": "p18-text#5",
+   "kind": "text",
+   "text": "Although the trend in increasing revenues and surpluses illustrated in Graphs 2 and 3a coincides quite closely with the period of currency depreciation, one cannot hastily assume a deinitive causal connection between them because, as is commonly known, this was also the period when the construction of the railways was driving up the demand for timber. However, the role of the Forest Department as a provider of timber to the railways was itself contested, and here too a conlict of views was fought out in which revenue generation gained the upper hand. In my treatise on environment change in colonial India, I pointed out that “diferences emerged between diferent levels of government” as to whether sale of timber to the railways should be the priority of the Forest Department.43 “he state government argued that forests were preserved at considerable cost and should be exploited for sale of timber and other produce without restriction. he Governor of Bengal, Sir Charles Elliot, initially disagreed, holding that this would interfere with aforestation,",
+   "id": 136
+  },
+  {
+   "page": 19,
+   "region": "p18-text#6",
+   "kind": "text",
+   "text": "41 Sir J. Strachey, Lt-Gen. R. Strachey, *he Finances and Public Works of India, 1869-1881*, Kegan, Paul, Trench & Co., London 1882, p. vii.",
+   "id": 137
+  },
+  {
+   "page": 19,
+   "region": "p18-text#7",
+   "kind": "text",
+   "text": "42 Ibid., p. 29.",
+   "id": 138
+  },
+  {
+   "page": 19,
+   "region": "p18-text#8",
+   "kind": "text",
+   "text": "43 K. Sivaramakrishnan, *Modern Forests: Statemaking and Environmental Change in Colonial Eastern India*, Oxford University Press, New Delhi 1999, p. 137.",
+   "id": 139
+  },
+  {
+   "page": 20,
+   "region": "p19-text#0",
+   "kind": "text",
+   "text": "GE",
+   "id": 140
+  },
+  {
+   "page": 20,
+   "region": "p19-text#1",
+   "kind": "text",
+   "text": "137",
+   "id": 141
+  },
+  {
+   "page": 20,
+   "region": "p19-text#2",
+   "kind": "text",
+   "text": "which was for him the primary function of the Forest Department. h at he had to defer to more pressing dei nitions of the Forest Department as a ‘quasi-commercial agency’ is not surprising given the large proi ts from forest operations in the i rst two decades”.44",
+   "id": 142
+  },
+  {
+   "page": 20,
+   "region": "p19-text#3",
+   "kind": "text",
+   "text": "Graph 2. forest revenue, expenditure and surplus: united Provinces",
+   "id": 143
+  },
+  {
+   "page": 20,
+   "region": "p19-text#4",
+   "kind": "text",
+   "text": "Source: C.G. Trevor and E. Smythies, *Practical Forest Management*, Government Press, United Provinces, Allahabad, 1923, p. 20.",
+   "id": 144
+  },
+  {
+   "page": 20,
+   "region": "vector-p19-0",
+   "kind": "figure",
+   "src": "data/clean/figures/1861868/vector-p19-0.webp",
+   "alt": "A line graph showing the trends in forest revenue, expenditure, and surplus in the United Provinces from 1876 to 1911.",
+   "caption": null,
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "",
+   "id": 145
+  },
+  {
+   "page": 20,
+   "region": "p19-text#5",
+   "kind": "text",
+   "text": "44 Ibid., p. 137.",
+   "id": 146
+  },
+  {
+   "page": 21,
+   "region": "p20-text#0",
+   "kind": "text",
+   "text": "RESEARCH ARTICLES / SIVRAMKRISHNA",
+   "id": 147
+  },
+  {
+   "page": 21,
+   "region": "p20-text#1",
+   "kind": "text",
+   "text": "138",
+   "id": 148
+  },
+  {
+   "page": 21,
+   "region": "p20-text#2",
+   "kind": "text",
+   "text": "Graph 3a. financial results of forest administration in Bri-",
+   "id": 149
+  },
+  {
+   "page": 21,
+   "region": "p20-text#3",
+   "kind": "text",
+   "text": "tish India",
+   "id": 150
+  },
+  {
+   "page": 21,
+   "region": "vector-p20-0",
+   "kind": "figure",
+   "src": "data/clean/figures/1861868/vector-p20-0.webp",
+   "alt": "A line chart showing the gross revenue, expenditure, and surplus of the Forest Department in India over quinquennial periods from 1864 to 1914.",
+   "caption": null,
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "",
+   "id": 151
+  },
+  {
+   "page": 21,
+   "region": "p20-text#4",
+   "kind": "text",
+   "text": "Government Printing, Calcutta, 1917, p. 63.",
+   "id": 152
+  },
+  {
+   "page": 21,
+   "region": "p20-text#5",
+   "kind": "text",
+   "text": "Graph 3b also shows some interesting aspects concerning the Forest Department’s expenditure. he ratio of surplus to gross revenues, which was around 36% in the 1860s, declined over the next two decades, but then began to increase steadily. his growth in absolute revenues and revenue/surplus ratio relects the changing agenda of Forest Departments, which I believe was, to some extent at least, driven by “real” (or more precisely, monetary) macroeconomic dis-",
+   "id": 153
+  },
+  {
+   "page": 22,
+   "region": "p21-text#0",
+   "kind": "text",
+   "text": "GE",
+   "id": 154
+  },
+  {
+   "page": 22,
+   "region": "p21-text#1",
+   "kind": "text",
+   "text": "139",
+   "id": 155
+  },
+  {
+   "page": 22,
+   "region": "p21-text#2",
+   "kind": "text",
+   "text": "turbances rather than a more insidious “subtext in the story of the consolidation of imperial control over India”.45",
+   "id": 156
+  },
+  {
+   "page": 22,
+   "region": "p21-text#3",
+   "kind": "text",
+   "text": "*Investment Impacts on Forests*",
+   "id": 157
+  },
+  {
+   "page": 22,
+   "region": "p21-text#4",
+   "kind": "text",
+   "text": "Like contemporary SAPs, the depreciating silver rupee also had an ef ect on foreign investment in India and consequently on the environment. h e question, however, is whether a depreciating rupee had a net positive or negative ef ect on investment in India. Generally speak-",
+   "id": 158
+  },
+  {
+   "page": 22,
+   "region": "p21-text#5",
+   "kind": "text",
+   "text": "Graph 3b. Percentage surplus to gross revenue in forest administration in British India",
+   "id": 159
+  },
+  {
+   "page": 22,
+   "region": "p21-text#6",
+   "kind": "text",
+   "text": "Source: Troup, *h e Work of the Forest Department in India* cit., p. 63.",
+   "id": 160
+  },
+  {
+   "page": 22,
+   "region": "vector-p21-0",
+   "kind": "figure",
+   "src": "data/clean/figures/1861868/vector-p21-0.webp",
+   "alt": "A line chart showing the fluctuation of a percentage value across various quinquennial periods from 1864-69 to 1909-14.",
+   "caption": null,
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "",
+   "id": 161
+  },
+  {
+   "page": 22,
+   "region": "p21-text#7",
+   "kind": "text",
+   "text": "45 M. Rangarajan, “Production, Desiccation and Forest management in the Central Provinces 1850-1930”, in Grove et al. (eds), *Nature and the Orient* cit., p. 576.",
+   "id": 162
+  },
+  {
+   "page": 23,
+   "region": "p22-text#0",
+   "kind": "text",
+   "text": "RESEARCH ARTICLES / SIVRAMKRISHNA",
+   "id": 163
+  },
+  {
+   "page": 23,
+   "region": "p22-text#1",
+   "kind": "text",
+   "text": "140",
+   "id": 164
+  },
+  {
+   "page": 23,
+   "region": "p22-text#2",
+   "kind": "text",
+   "text": "ing, a depreciating currency has contradictory efects on investment decisions. On the one hand, when the exchange rate of the currency of country X falls, foreign companies in country Y may increase investment because they can buy more per unit of currency Y. On the other, once they have invested, a continued depreciation of currency X would mean that proits, when repatriated in terms of currency Y, shrink. his is a disincentive for companies in country Y to invest in country X. Ellstaetter argued that the net impact of currency depreciation on investment was negative: “If India had no depreciating standard, their industries would surely have had a very much larger capital at their disposal”, indicating that the declining proit repatriation efect from continual rupee depreciation was dominant.46 Other commentators of that time also seemed to think so. MacLeod (1898) conjectured that reduced inlow of capital to India due to currency depreciation between 1861 and the 1898 was more than £100,000,000.47 In 1892 David Barbour, Finance Minister to the Indian Government, similarly articulated the impact of the depreciation on the construction of the railways: “he fear of a fall in silver, however, stands in the way of their construction … the small, though certain, proit which Indian railways are likely to return for the irst few years the risk of investing capital in a country with a silver standard deters the prudent investor, while such railways have no attraction for the more speculative”.48 he depreciation and instability of the rupee made the raising of capital increasingly diicult and expensive for both the Government of India and private investors. For instance, the government had to guarantee minimum returns on the stocks of the railway companies. Since this capital was raised in England, a decline in the gold price of silver obviously meant an increase in the quantum of rupee payments. In a dispatch to the Secretary of State for India, the government pleaded:",
+   "id": 165
+  },
+  {
+   "page": 23,
+   "region": "p22-text#3",
+   "kind": "text",
+   "text": "We are forced, therefore, either to increase our sterling liabilities, to which course there are so many objections, or to do without the railways required for",
+   "id": 166
+  },
+  {
+   "page": 23,
+   "region": "p22-text#4",
+   "kind": "text",
+   "text": "46 Ellstaetter, *he Indian Silver Currency* cit., p.53.",
+   "id": 167
+  },
+  {
+   "page": 23,
+   "region": "p22-text#5",
+   "kind": "text",
+   "text": "47 Dunning MacLeod, *Indian Currency* cit., p. 42.",
+   "id": 168
+  },
+  {
+   "page": 23,
+   "region": "p22-text#6",
+   "kind": "text",
+   "text": "48 Sir D. Barbour, *he Silver Crisis: India’s Financial and Commercial Suferings*, J.E. Cornish, Manchester 1892, p. 5.",
+   "id": 169
+  },
+  {
+   "page": 24,
+   "region": "p23-text#0",
+   "kind": "text",
+   "text": "GE",
+   "id": 170
+  },
+  {
+   "page": 24,
+   "region": "p23-text#1",
+   "kind": "text",
+   "text": "141",
+   "id": 171
+  },
+  {
+   "page": 24,
+   "region": "p23-text#2",
+   "kind": "text",
+   "text": "the commercial development of this country, and its protection against invasion and the ef ects of famine.49",
+   "id": 172
+  },
+  {
+   "page": 24,
+   "region": "p23-text#3",
+   "kind": "text",
+   "text": "With almost 50 per cent of Britain’s foreign investment abroad made in the transportation sector, a slowing down of investment in the railways would have had a “positive” environmental impact, given the sector’s gluttonous demand for timber.50 However, when we look at the growth rates in the laying down of railway tracks, they are so spectacular that it is hard to see any dampening ef ect of the currency depreciation on investment in this sector: “In 1860 there were about 850 miles of track open in the subcontinent, 16,000 by 1890 …”.51 An enormous volume of sleepers was required for this new construction. Each new mile of railway track required 1760 sleepers. One tree yielded 3 to 5 broad gauge and 6 to 10 narrow gauge sleepers.52 In spite of this growth rate in the railway network and the consequent demand for timber, it is dii  cult to dismiss the counterfactual claim that had it not been for the rupee depreciation these growth rates may have been even higher. h e development of other public works such as irrigation tanks and canals also suf ered on account of the Government’s dii  culties in raising capital.53 With inadequate domestic savings, the government had to tap foreign capital. As long as gold/silver parity existed, this was not problematic. However, when the gold price of silver fell the government had to increasingly issue sterling debt as foreign investors were not willing to hold rupee debt. h is led to an increase in silver rupee expenditure in servicing sterling debt and outl ows for repayment of principal on maturity, with the result that “the expansion of extraordinary public works did not proceed at a pace",
+   "id": 173
+  },
+  {
+   "page": 24,
+   "region": "p23-text#4",
+   "kind": "text",
+   "text": "49 Ambedkar, *History of Indian Currency* cit., p. 90.",
+   "id": 174
+  },
+  {
+   "page": 24,
+   "region": "p23-text#5",
+   "kind": "text",
+   "text": "50 R. John, G. Ietto Gillies, H. Cox, and N. Grimwade, *Global Business Strat- egy*, Cengage Learning EMEA, 1997, p.18.",
+   "id": 175
+  },
+  {
+   "page": 24,
+   "region": "p23-text#6",
+   "kind": "text",
+   "text": "51 Tomlinson, *h e Economy of Modern India* cit., p. 55.",
+   "id": 176
+  },
+  {
+   "page": 24,
+   "region": "p23-text#7",
+   "kind": "text",
+   "text": "52 E.P. Flint, “Deforestation and Land Use in Northern India with a Focus on Sal (Shorea robusta) Forests, 1880-1980”, in Grove et al. (eds), *Nature and the Orient* cit., pp. 421-458, p. 437.",
+   "id": 177
+  },
+  {
+   "page": 24,
+   "region": "p23-text#8",
+   "kind": "text",
+   "text": "53 h ese “public works” accounted for almost 20 per cent of Britain foreign investments abroad. See John et al. (eds), *Global Business Strategy* cit., p. 18.",
+   "id": 178
+  },
+  {
+   "page": 25,
+   "region": "p24-text#0",
+   "kind": "text",
+   "text": "RESEARCH ARTICLES / SIVRAMKRISHNA",
+   "id": 179
+  },
+  {
+   "page": 25,
+   "region": "p24-text#1",
+   "kind": "text",
+   "text": "142",
+   "id": 180
+  },
+  {
+   "page": 25,
+   "region": "p24-text#2",
+   "kind": "text",
+   "text": "demanded by the needs of the country”.54 he impact of this slowdown of investment in public works can be expected to have dampened agricultural expansion. At the same time, the depreciation presumably had an opposite efect on exports and the spatial expansion of crop cultivation. he possibility of such impacts, ambiguous as they may be, is nonetheless important to recognize.",
+   "id": 181
+  },
+  {
+   "page": 25,
+   "region": "p24-text#3",
+   "kind": "text",
+   "text": "Private business investment in India, though not guaranteed by the government like the railways and public works, may also have been afected by increasing risk from the declining sterling value of accumulated proits due to a depreciating silver rupee. he growth of the cotton, jute and tea industry may therefore have been impeded to some extent by the prevailing currency situation, though at the same time a greater purchasing power of sterling would have meant an incentive to invest in as well as export from India. According to Jevons, it is the latter trend that prevailed. hanks to the falling rupee, merchant princes of Bombay and Calcutta made large fortunes in the export trade, which were reinvested in cotton and jute mills in India.55 Table 2 shows the “growth of these industries as a result of capital invested during the period of falling exchange”.56 In the case of investment in the tea industry, Rungta points out that even though the price of tea luctuated a great deal on account of the luctuations in the exchange rate, particularly around 1890, the low of investment was determined primarily by the rate of growth of the market. his is substantiated by the Darjeeling and Terai Planters Association’s memorandum to the Viceroy of India, which states that “whatever diiculties they meet with in procuring inancial assistance from the capitalists in England are … attributable to over-production of tea, and not to any deterrent efects produced upon English capitalists by the luctuations in Exchange”.57 In fact, the steady decline in rupee value may have contributed to",
+   "id": 182
+  },
+  {
+   "page": 25,
+   "region": "p24-text#4",
+   "kind": "text",
+   "text": "54 Ambedkar, *History of Indian Currency* cit., p. 88.",
+   "id": 183
+  },
+  {
+   "page": 25,
+   "region": "p24-text#5",
+   "kind": "text",
+   "text": "55 H. Stanley Jevons, *Money, Banking and Exchange in India*, Superintendent Government Central Press, Simla 1922, p. 128.",
+   "id": 184
+  },
+  {
+   "page": 25,
+   "region": "p24-text#6",
+   "kind": "text",
+   "text": "56 Ibid., p. 128.",
+   "id": 185
+  },
+  {
+   "page": 25,
+   "region": "p24-text#7",
+   "kind": "text",
+   "text": "57 R. Shyam Rungta, *he Rise of Business Corporations in India, 1851-1900*, Cambridge University Press, Cambridge 1970, p. 171.",
+   "id": 186
+  },
+  {
+   "page": 26,
+   "region": "p25-text#0",
+   "kind": "text",
+   "text": "GE",
+   "id": 187
+  },
+  {
+   "page": 26,
+   "region": "p25-text#1",
+   "kind": "text",
+   "text": "143",
+   "id": 188
+  },
+  {
+   "page": 26,
+   "region": "p25-text#2",
+   "kind": "text",
+   "text": "jute”.58 What concerns us here, however, is the impact of industrial growth on the environment; to estimate it, we must look at the role played by currency depreciation in the growth of agricultural export. Agricultural Trade and forests",
+   "id": 189
+  },
+  {
+   "page": 26,
+   "region": "p25-text#3",
+   "kind": "text",
+   "text": "Perhaps the most direct outcome of a depreciating currency is increased exports. One of the concerns with SAPs was the impact of currency devaluation on increased exports of environmentally sensitive commodities and goods. I pose a similar question here: Did the",
+   "id": 190
+  },
+  {
+   "page": 26,
+   "region": "p25-text#4",
+   "kind": "text",
+   "text": "Table 2. Growth of Cotton and Jute Manufactures betwe-",
+   "id": 191
+  },
+  {
+   "page": 26,
+   "region": "p25-text#5",
+   "kind": "text",
+   "text": "58 J. McGuire, “India, Britain, Precious Metals and the World Economy: h e Role of the State Between 1873 and 1893”, in McGuire et al. (eds), *Evolution of the World Economy* cit., p. 181. Emphasis my own.",
+   "id": 192
+  },
+  {
+   "page": 26,
+   "region": "p25-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><th>en 1878-79 and</th><th>1898-99</th></tr><tr><th>1878-79</th><th>1898-99 Percentage</th><th>Increase</th></tr><tr><th>Cotton Manufacture</th></tr><tr><td>Number of mills</td><td>58</td><td>174</td><td>200</td></tr><tr><td>Number of looms</td><td>12,983</td><td>37,288</td><td>187</td></tr><tr><td>Number of spindles</td><td>1,436,464</td><td>4,463,342</td><td>211</td></tr></table>",
+   "caption": "Table 2. Growth of Cotton and Jute Manufactures betwe-",
+   "notes": [
+    "Source: Stanley Jevons, Money, Banking and Exchange in India cit., p. 128."
+   ],
+   "id": 193
+  },
+  {
+   "page": 26,
+   "region": "p25-pdf-table1",
+   "kind": "table",
+   "html": "<table><tr><th>Cotton Manufacture</th></tr><tr><th>Number of mills</th><th>58</th><th>174</th><th>200</th></tr><tr><th>Number of looms</th><th>12,983</th><th>37,288</th><th>187</th></tr><tr><th>Number of spindles</th><th>1,436,464</th><th>4,463,342</th><th>211</th></tr><tr><th>Authorised capital*</th><th>57.1</th><th>150.4</th><th>163</th></tr><tr><th>Jute Manufacture</th></tr><tr><td>Number of mills</td><td>22</td><td>33</td><td>50</td></tr><tr><td>Number of looms</td><td>4,946</td><td>13,421</td><td>172</td></tr><tr><td>Number of spindles</td><td>70,840</td><td>279,482</td><td>294</td></tr><tr><td>Authorised capital*</td><td>26.7</td><td>49.3</td><td>85</td></tr></table>",
+   "caption": null,
+   "notes": [
+    "Source: Stanley Jevons, Money, Banking and Exchange in India cit., p. 128.",
+    "the overall growth in overseas demand for Indian tea and have been",
+    "an incentive to invest in the tea industry.",
+    "As regards private investment, the generally accepted view is that",
+    "“depreciation facilitated expansion of small scale commodity produc-",
+    "tion such as wheat, cotton, jute, tea and other primary products and",
+    "also led to the rise of two factory based industries in India: textiles and"
+   ],
+   "id": 194
+  },
+  {
+   "page": 27,
+   "region": "p26-text#0",
+   "kind": "text",
+   "text": "RESEARCH ARTICLES / SIVRAMKRISHNA",
+   "id": 195
+  },
+  {
+   "page": 27,
+   "region": "p26-text#1",
+   "kind": "text",
+   "text": "144",
+   "id": 196
+  },
+  {
+   "page": 27,
+   "region": "p26-text#2",
+   "kind": "text",
+   "text": "rupee depreciation stimulate (investment and) exports of goods and commodities in the late nineteenth century? his impact is important to us because Indian exports predominantly consisted of a range of environmentally sensitive commodities and goods, including timber, bamboo, plantation products such as tea and rubber, agricultural produce such as wheat and sugarcane, and commercial crops such as jute. Table 3 shows the composition of India’s export products. Before answering this question, I must mention that many economists and economic historians of the early twentieth century believed that the depreciation of the rupee *per se* may not have had a signiicant impact on export. For instance, Vakil and Muranjan argued that the advantage of a depreciating rupee to Indian exporters was only a transient; a beneit accruing to Indian exporters only in the time interval between the depreciation of currency and the proportionate increase in domestic price levels.59 Ambedkar too argued that the long-term impact of rupee depreciation was a steep increase in price levels without a corresponding increase in nominal wages. “he conclusion, therefore, is that the falling rupee exchange could not have disturbed established trade relations or displaced the commodities that entered international trade”.60 he depreciation would thus have beneited Indian producers but left labour worse of, with lower real wages. In spite of the argument that domestic price increases would have nulliied the beneits of a fall in the rupee, a continual depreciation of currency could have meant a sustained beneit to exporters, since price adjustments occurred with a time lag. Moreover, in India the habit of hoarding precious metals resulted in the non-monetization of silver into coins, so that price increases may not have been commensurate with the surpluses in the balance of payments. In this regard, Schmidt commented: “Prices in the silver countries have admittedly not risen, and the equilibrium of trade has therefore not been reestablished in the manner which the text books lead us to anticipate. But I even doubt whether conditions such as would produce a rise in prices exist in the silver countries”.61",
+   "id": 197
+  },
+  {
+   "page": 27,
+   "region": "p26-text#3",
+   "kind": "text",
+   "text": "59 Vakil, Muranjan, *Currency and Prices in India* cit., p.42.",
+   "id": 198
+  },
+  {
+   "page": 27,
+   "region": "p26-text#4",
+   "kind": "text",
+   "text": "60 Ambedkar, *History of Indian Currency* cit., p. 105.",
+   "id": 199
+  },
+  {
+   "page": 27,
+   "region": "p26-text#5",
+   "kind": "text",
+   "text": "61 H. Schmidt, *he Silver Question in its Social Aspect: An Enquiry into the*",
+   "id": 200
+  },
+  {
+   "page": 28,
+   "region": "p27-text#0",
+   "kind": "text",
+   "text": "GE",
+   "id": 201
+  },
+  {
+   "page": 28,
+   "region": "p27-text#1",
+   "kind": "text",
+   "text": "145",
+   "id": 202
+  },
+  {
+   "page": 28,
+   "region": "p27-text#2",
+   "kind": "text",
+   "text": "tors including the opening of the Suez canal in 1869, the replacing of sailing vessels with steamships, an expanding railway network within India, declining freight rates and the elimination of the middleman. In this changing global macroeconomic environment, “the steady depreciation of silver-based currencies such as rupee against the gold-based currencies of Europe and North America kept Indian export prices competitive in the 1870s, 1880s and early 1890s”.64",
+   "id": 203
+  },
+  {
+   "page": 28,
+   "region": "p27-text#3",
+   "kind": "text",
+   "text": "*Existing Depression of Trade, and the Present Position of the Bimetallic Controversy*, Ei  ngham Wilson, London 1886, p. 34.",
+   "id": 204
+  },
+  {
+   "page": 28,
+   "region": "p27-text#4",
+   "kind": "text",
+   "text": "62 Tomlinson, *h e Economy of Modern India* cit., p. 119.",
+   "id": 205
+  },
+  {
+   "page": 28,
+   "region": "p27-text#5",
+   "kind": "text",
+   "text": "63 Ellstaetter, *h e Indian Silver Currency* cit., p.26.",
+   "id": 206
+  },
+  {
+   "page": 28,
+   "region": "p27-text#6",
+   "kind": "text",
+   "text": "64 Tomlinson, *h e Economy of Modern India* cit., p. 53.",
+   "id": 207
+  },
+  {
+   "page": 28,
+   "region": "p27-text#7",
+   "kind": "text",
+   "text": "Table 3. Indian exports (percentage share in total export value) ",
+   "id": 208
+  },
+  {
+   "page": 28,
+   "region": "p27-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><td>Commodity</td><td>1860-1</td><td>1870-1</td><td>1880-1</td><td>1890-1</td><td>1900-1</td></tr><tr><td>Raw cotton</td><td>22.3</td><td>35.2</td><td>17.8</td><td>16.5</td><td>9.4</td></tr><tr><td>Cotton goods</td><td>2.4</td><td>2.5</td><td>4.2</td><td>9.5</td><td>9.4</td></tr><tr><td>Indigo</td><td>5.7</td><td>5.8</td><td>4.8</td><td>3.1</td><td>2</td></tr><tr><td>Food grains</td><td>10.2</td><td>8.1</td><td>17.1</td><td>19.5</td><td>13.1</td></tr><tr><td>Raw jute</td><td>1.2</td><td>4.7</td><td>5.2</td><td>7.6</td><td>10.1</td></tr><tr><td>Jute goods</td><td>1.1</td><td>0.6</td><td>1.5</td><td>2.5</td><td>7.3</td></tr><tr><td>Hides &amp; skin</td><td>2</td><td>3.7</td><td>5</td><td>4.7</td><td>10.7</td></tr><tr><td>Opium</td><td>30.9</td><td>19.5</td><td>18.2</td><td>9.2</td><td>8.8</td></tr><tr><td>Oilseed</td><td>5.4</td><td>6.4</td><td>8.6</td><td>9.3</td><td>8.3</td></tr><tr><td>Tea</td><td>0.5</td><td>2.1</td><td>4.2</td><td>5.5</td><td>9</td></tr></table>",
+   "caption": "Table 3. Indian exports (percentage share in total export",
+   "notes": [
+    "Source: Tomlinson, h e Economy of Modern India cit., p. 52.",
+    "Although it is dii cult to pinpoint a specii c causal link between",
+    "rupee depreciation and export growth in the late nineteenth century,",
+    "there is extensive evidence that India did witness growth in exports in",
+    "this period. h e reasons are many, including “the world trade boom",
+    "that began in the 1870s and lasted, with some minor interruptions,",
+    "until 1913...”62 accompanied by a “complete revolution in the condi-",
+    "tions of trade in the country”,63 which arose from a multitude of fac-"
+   ],
+   "id": 209
+  },
+  {
+   "page": 29,
+   "region": "p28-text#0",
+   "kind": "text",
+   "text": "RESEARCH ARTICLES / SIVRAMKRISHNA",
+   "id": 210
+  },
+  {
+   "page": 29,
+   "region": "p28-text#1",
+   "kind": "text",
+   "text": "146",
+   "id": 211
+  },
+  {
+   "page": 29,
+   "region": "p28-text#2",
+   "kind": "text",
+   "text": "Rather than as a positive development, Hyndman perceived this export growth as one which arose from India’s desperation for gold to remit its obligated charges to Britain: “Many millions more tons of agricultural produce [had to be exported] in order to make up the amount of the drain for home payments in gold”.65 his viewpoint is further exempliied by Schmidt who saw a continued pressure for Indian exports to increase in order to receive enough gold to balance the budget of the Indian Government.",
+   "id": 212
+  },
+  {
+   "page": 29,
+   "region": "p28-text#3",
+   "kind": "text",
+   "text": "India has been developed and protected by English capital for many years past, and for these services she owes a yearly payment to England which, to a very large extent, has to be made on the gold basis. As silver has fallen, the burden of these payments has increased, and India has had to augment her exports to re-establish the balance. he larger ofers of her produce resulting from this cause, together with the possibility of obtaining it for less gold, owing to the lower price of silver, brought about the irst fall in the prices of the gold countries, which took place in the quotations of the produce of the East. As exchange continued to fall India had to still further increase her exports and, taught by necessity, she began more and more to turn her attention to the cultivation and production of articles which, hitherto, had been chiely supplied by gold countries, her exports of which would therefore enjoy to the full the beneit of the lower price of silver, i.e., wheat, cotton, hides, etc.66",
+   "id": 213
+  },
+  {
+   "page": 29,
+   "region": "p28-text#4",
+   "kind": "text",
+   "text": "he increased export of goods and commodities from India was not a matter of choice, it was a necessity. Viewed in this way, it is then apparent why the Forest Policy Resolution of 1894 would have favoured agriculture expansion over forest preservation.67 Whichever way we choose to look at the possible reasons for export growth, the outcome was unequivocal: Indian commodity exports increased signiicantly. For instance, “in 1891-5… about 17 per cent of the wheat harvest was exported, as against 8 per cent of the rice harvest”. 68 he export of jute bales from Calcutta almost doubled, from 173,255 in",
+   "id": 214
+  },
+  {
+   "page": 29,
+   "region": "p28-text#5",
+   "kind": "text",
+   "text": "65 H.M. Hyndman, *he Bankruptcy of India: An Enquiry into the Administration of India under the Crown*, Swan Sonnenschein, Lowrey & Co., London 1886, p. 210. 66 Schmidt, *he Silver Question* cit., p.10.",
+   "id": 215
+  },
+  {
+   "page": 29,
+   "region": "p28-text#6",
+   "kind": "text",
+   "text": "67 See footnote 37 above.",
+   "id": 216
+  },
+  {
+   "page": 29,
+   "region": "p28-text#7",
+   "kind": "text",
+   "text": "68 Tomlinson, *he Economy of Modern India* cit., p. 61.",
+   "id": 217
+  },
+  {
+   "page": 30,
+   "region": "p29-text#0",
+   "kind": "text",
+   "text": "GE",
+   "id": 218
+  },
+  {
+   "page": 30,
+   "region": "p29-text#1",
+   "kind": "text",
+   "text": "147",
+   "id": 219
+  },
+  {
+   "page": 30,
+   "region": "p29-text#2",
+   "kind": "text",
+   "text": "1880-81 to about 363,770 in 1894-5.69 Tea also “grew spectacularly during the last quarter of the nineteenth century, when tea production increased from 6,000,000 lb in 1872 to 75,000,000 lb in 1900”.70 Tea exports, which were a very substantial portion of total production, rose sharply from about 33 million lb in 1877-8 to about 58 million lb in 1882-83.71 Graph 4 below shows the upward trend in the export of timber (mainly teak) between 1868 and 1904. Since “the great export staples, on which India’s whole trade depends, [were] mainly agricultural”,72 these increases in production “exercised a major inl uence on the rural economy from about 1870 until the late 1920s”.73 h e link between agriculture and forests has always been close, though primarily a negative one. As Flint points out, “deforestation, driven by agricultural expansion and aggravated by the extraction of forest biomass at unsustainable levels, has long been recognized as the dominant trend in the history of Indian land use”.75 h is negative relationship can only have been accentuated during the export boom of the late nineteenth century, in which the production of agricultural commodities witnessed substantial increases. h e increased production presumably came from both a temporal expansion, whereby “farmers increased the proportion of arable land which was cropped more than once per year”, and a “spatial expansion; and, of all the land available for such expansion, forest land was the easiest to convert. However, the latter was in no way insignii cant; Roy estimates that between 1885 and 1938, cultivable area",
+   "id": 220
+  },
+  {
+   "page": 30,
+   "region": "p29-text#3",
+   "kind": "text",
+   "text": "69 T. Sethia, “h e Rise of the Jute Manufacturing Industry in Colonial India: A Global Perspective”, in *Journal of World History*, 7, 1, 1996, p. 79. 70 R.P. Behal, “Power Structure, Discipline and Labour in Assam Tea Plantations during Colonial Rule”, in *Coolies,Capital,and Colonialism: Studies in Indian Labour History*, R.P. Behal and M. van der Linden (eds), Cambridge University Press, Cambridge 2007, p. 143.",
+   "id": 221
+  },
+  {
+   "page": 30,
+   "region": "p29-text#4",
+   "kind": "text",
+   "text": "71 W.W. Hunter, *h e Indian Empire: Its People, History and Products*, Asian Educational Services, New Delhi 1905 (reprint 2005).",
+   "id": 222
+  },
+  {
+   "page": 30,
+   "region": "p29-text#5",
+   "kind": "text",
+   "text": "72 H.J. Tozer, *British India and Its Trade*, Harper & Brothers, London 1902, p. 8. 73 Tomlinson, *h e Economy of Modern India* cit., p.59.",
+   "id": 223
+  },
+  {
+   "page": 30,
+   "region": "p29-text#6",
+   "kind": "text",
+   "text": "74 E.P. Flint, “Deforestation and Land Use in Northern India with a Focus on Sal (Shorea robusta) Forests, 1880-1980” in Grove et al. (eds), *Nature and the Orient* cit., p. 421.",
+   "id": 224
+  },
+  {
+   "page": 31,
+   "region": "vector-p30-0",
+   "kind": "figure",
+   "src": "data/clean/figures/1861868/vector-p30-0.webp",
+   "alt": "A line graph showing the fluctuating quantity of timber exported from British India to foreign countries on private account between 1868 and 1904.",
+   "caption": null,
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "",
+   "id": 225
+  },
+  {
+   "page": 31,
+   "region": "p30-text#0",
+   "kind": "text",
+   "text": "RESEARCH ARTICLES / SIVRAMKRISHNA",
+   "id": 226
+  },
+  {
+   "page": 31,
+   "region": "p30-text#1",
+   "kind": "text",
+   "text": "148",
+   "id": 227
+  },
+  {
+   "page": 31,
+   "region": "p30-text#2",
+   "kind": "text",
+   "text": "in coastal Madras increased by sixty million acres”.75 he increase in arable land area was not limited to the subsistence agricultural sector; agricultural clearance for cash crops such as cotton, tea and sugar also destroyed large areas of forest during the colonial period.76 Moreover, this commercialization was “driven by trans-local markets. Between 1880 and 1925, the real volume of trade to and from India doubled. he value of export quintupled between 1870 and",
+   "id": 228
+  },
+  {
+   "page": 31,
+   "region": "p30-text#3",
+   "kind": "text",
+   "text": "75 T. Roy, *Rethinking Economic Change in India: Labour and Livelihood*, Routledge, London 2005, p. 35.",
+   "id": 229
+  },
+  {
+   "page": 31,
+   "region": "p30-text#4",
+   "kind": "text",
+   "text": "76 Flint, *Deforestation and Land Use* cit., p. 432.",
+   "id": 230
+  },
+  {
+   "page": 32,
+   "region": "p31-text#0",
+   "kind": "text",
+   "text": "GE",
+   "id": 231
+  },
+  {
+   "page": 32,
+   "region": "p31-text#1",
+   "kind": "text",
+   "text": "149",
+   "id": 232
+  },
+  {
+   "page": 32,
+   "region": "p31-text#2",
+   "kind": "text",
+   "text": "1914. More than half of Indian exports now consisted of agricultural goods such as grains, seeds, raw cotton and raw jute. h e age of the artisan had ended, and the age of the peasant had arrived”.77 h is is also evident from the changing composition of exported products presented in Table 4. h e conl ict between the civil service and forest oi  cials, with the former gaining the edge, has already been highlighted above. h us, the conversion of forests to agricultural lands could only have accelerated during this period.",
+   "id": 233
+  },
+  {
+   "page": 32,
+   "region": "p31-text#3",
+   "kind": "text",
+   "text": "Writing in 1897, Brandis describes how domestic agricultural growth impacted forests during the Indian cotton boom, c. 1860-65, which came about as an ef ect of the American Civil War and the resulting drop in the supply on the international market. h ere is no reason to suppose the situation would have been any dif erent with the extensive increases in cotton cultivation in the 1880s.",
+   "id": 234
+  },
+  {
+   "page": 32,
+   "region": "p31-text#4",
+   "kind": "text",
+   "text": "In certain forest tracts the watershed of the timber trade has entirely changed since the American war has stimulated the export and cultivation of cotton. From the forests of north Canara, the former export of timber was all seawards, and fortunately it was not of great importance, and has not exhausted the forests. h e export inland was tril ing. Since the American war, however, a considerable demand of timber and bamboos for the cotton producing tracts east of Dharwar has sprung up, and brisk trade is now carried on in that direction. Similar changes in the lines of export have taken place in the Kandeish Dangs, and elsewhere in many places.78",
+   "id": 235
+  },
+  {
+   "page": 32,
+   "region": "p31-text#5",
+   "kind": "text",
+   "text": "Evidence of the impact of expansion of plantations on forests is strong. For instance, Reisz reports of rubber tapping on deforestation; “Indian exports peaked in 1869 and then declined rapidly as the rubber forest retreated under extraction pressure. In 1869, Gustav Mann, Assistant Conservator of Forests in Bengal, claimed rubber tappers would fell trees ‘with axes, or, if this was too troublesome, collect i rewood and burn them down, so as to render the operation of tapping more convenient than it would have been had",
+   "id": 236
+  },
+  {
+   "page": 32,
+   "region": "p31-text#6",
+   "kind": "text",
+   "text": "77 Roy, *Rethinking Economic Change in India* cit., p.35.",
+   "id": 237
+  },
+  {
+   "page": 32,
+   "region": "p31-text#7",
+   "kind": "text",
+   "text": "78 D. Brandis, *Forestry in India: Origins and Early Developments*, with a foreword by Samar Singh, Natraj Publishers, Dehra Dun 1994 (original 1897), p.30. 79 E. Reisz, *Free Trade and the Pursuit of Hegemony: Imperial Britain in Global Rubber Markets, 1860-1922*, http://www.ehs.org.uk/othercontent/reisz.htm, p. 3.",
+   "id": 238
+  },
+  {
+   "page": 33,
+   "region": "p32-text#0",
+   "kind": "text",
+   "text": "RESEARCH ARTICLES / SIVRAMKRISHNA",
+   "id": 239
+  },
+  {
+   "page": 33,
+   "region": "p32-text#1",
+   "kind": "text",
+   "text": "150",
+   "id": 240
+  },
+  {
+   "page": 33,
+   "region": "p32-text#2",
+   "kind": "text",
+   "text": "land is very good, and large trees add enormously to the expense of clearings. It is not cutting them down which is so expensive, it is cutting them up and getting rid of them by burning, or otherwise, after the former is done”.80 Hunter graphically describes the process of bringing new land into condition, for which “the jungle should be cut down in December, and burned on the spot in February”.81 In his study of Ceylon (now Sri Lanka), Meyer too found that “forest destruction intensiied (c.1870) with the development of new plantation products such as tea, coconut and rubber … like in India”.82 heir need for land for the expansion of production required tea planters to prevent “the state’s Forest Department, their competitor for control of forest lands, from gaining control over wide forest are-",
+   "id": 241
+  },
+  {
+   "page": 33,
+   "region": "p32-text#3",
+   "kind": "text",
+   "text": "Table 4. Approximate area in ‘000 acres occupied by cot-",
+   "id": 242
+  },
+  {
+   "page": 33,
+   "region": "p32-text#4",
+   "kind": "text",
+   "text": "80 E. Money, *he Cultivation and Manufacture of Tea*, Fourth edition, W.B. Whittingham & Co., Calcutta,1883, p. 34.",
+   "id": 243
+  },
+  {
+   "page": 33,
+   "region": "p32-text#5",
+   "kind": "text",
+   "text": "81 Hunter, *he Indian Empire* cit., p. 508.",
+   "id": 244
+  },
+  {
+   "page": 33,
+   "region": "p32-text#6",
+   "kind": "text",
+   "text": "82 E. Meyer, “Forests, Chena Cultivation, Plantations and the Colonial State in Ceylon 1840-1940”, in Grove et al. (eds) *Nature and the Orient* cit., p. 799.",
+   "id": 245
+  },
+  {
+   "page": 33,
+   "region": "p32-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><th>ton and wheat</th></tr><tr><th>Province</th><th>Wheat</th><th>Cotton</th></tr><tr><th>1877-78</th><th>1882-83</th><th>1877-78</th><th>1882-83</th></tr><tr><td>Madras</td><td>16</td><td>27</td><td>1,000</td><td>1,456</td></tr><tr><td>Bombay &amp; Sind</td><td>915</td><td>1,626</td><td>1,420</td><td>2,640</td></tr><tr><td>Punjab</td><td>7,000</td><td>6,731</td><td>660</td><td>860</td></tr><tr><td>Central Provinces</td><td>3,600</td><td>3,619</td><td>810</td><td>612</td></tr></table>",
+   "caption": "Table 4. Approximate area in ‘000 acres occupied by cot-",
+   "notes": [
+    "Source: Hunter, he Indian Empire cit., p. 501.",
+    "the trees been left standing’ ”.79 In his practical guide on tea culti-",
+    "vation, Money describes how planters would have to get rid of the",
+    "jungle before undertaking a new venture: “In Bengal I do not think",
+    "the nature of the jungle on land contemplated signiies much. As a",
+    "rule, the thicker the jungle the richer the soil; but in seeking for a",
+    "site large trees should not be a sine qua non. Much of the coarse grass"
+   ],
+   "id": 246
+  },
+  {
+   "page": 34,
+   "region": "p33-text#0",
+   "kind": "text",
+   "text": "GE",
+   "id": 247
+  },
+  {
+   "page": 34,
+   "region": "p33-text#1",
+   "kind": "text",
+   "text": "151",
+   "id": 248
+  },
+  {
+   "page": 34,
+   "region": "p33-text#2",
+   "kind": "text",
+   "text": "as”.83 Furthermore, and this ef ect is largely overlooked, many crops, including tea “generate negative environmental impacts because of their indirect ef ects, for example, during the processing stage after the crops are harvested”. 84 h is was all the more true in the nineteenth century during the expansion of tea cultivation in India, when for every 500 acres under tea another 400 was needed for charcoal.85 h is led to the “wholesale destruction of forests that (took) place in all Tea districts, in order to supply charcoal for Tea”.86 Money’s guide also brings out the sensitivity of British demand to the (sterling) price of tea: “Quotations last year receded step by step, and, as prices dropped, so we found the consumption grew, till for the last quarter of 1882, with its very low range of prices, the average monthly deliveries reached the unprecedented i gures of over 5.25 million pounds … a considerable check was given to deliveries of Indian Teas during the latter part of 1881 and the early part of 1882 through the rise of prices during that period”.87 Further evidence of the close connection between currency prices and the prices and production of tea can be found in a debate in the British Parliament against the closing of the mint in 1893. A Mr. Burdett-Coutts of Westminster claims that “the tea-planters of Southern India … want … a falling rupee … because, selling their tea in Europe in gold, they get, with a falling rupee, more rupees per sovereign, while at the same time, they do not pay their labourer any more of these depreciated rupees”.88 A Mr. Wylie reiterates that “exporters from India, the planters, and the British manufacturers in India, who had been making enormous proi ts by the fall in the exchange, wished",
+   "id": 249
+  },
+  {
+   "page": 34,
+   "region": "p33-text#3",
+   "kind": "text",
+   "text": "83 R.P. Tucker, “h e Depletion of India’s Forests under Imperialism: Planters, Foresters, and Peasants in Assam and Kerala”, in *h e Ends of the Earth: Perspectives on Modern Environmental History*, D. Worster (ed.), Cambridge University Press, Cambridge 1988, p. 124.",
+   "id": 250
+  },
+  {
+   "page": 34,
+   "region": "p33-text#4",
+   "kind": "text",
+   "text": "84 D. Reed, “Conclusions: Short-term Environmental Impacts Of Structural Adjustments Programs” in Reed (ed.), *Structural Adjustment* cit., p. 305. 85 Money, *h e Cultivation and Manufacture of Tea* cit., p. 2.",
+   "id": 251
+  },
+  {
+   "page": 34,
+   "region": "p33-text#5",
+   "kind": "text",
+   "text": "86 Ibid., p. 121.",
+   "id": 252
+  },
+  {
+   "page": 34,
+   "region": "p33-text#6",
+   "kind": "text",
+   "text": "87 Ibid., pp. 197-198.",
+   "id": 253
+  },
+  {
+   "page": 34,
+   "region": "p33-text#7",
+   "kind": "text",
+   "text": "88 Commons Sitting of 29 March 1898, Orders, Indian Currency, http://hansard.millbanksystems.com/commons/1898/mar/29/indian-currency",
+   "id": 254
+  },
+  {
+   "page": 35,
+   "region": "p34-text#0",
+   "kind": "text",
+   "text": "RESEARCH ARTICLES / SIVRAMKRISHNA",
+   "id": 255
+  },
+  {
+   "page": 35,
+   "region": "p34-text#1",
+   "kind": "text",
+   "text": "152",
+   "id": 256
+  },
+  {
+   "page": 35,
+   "region": "p34-text#2",
+   "kind": "text",
+   "text": "it to be allowed to decline still further”.89 Obviously then a steep depreciation in the rupee-sterling exchange rate would have inluenced the demand and thereby cultivation of tea. Rungta (1970) also gives an interesting account of how tea companies, which accounted for the largest investment in India after the railways, were responding to the currency situation when “towards the latter part of the nineties many rupee companies were converted into sterling companies, since the depreciation of the rupee gave a higher capitalized value in sterling”.90 By the last decade of the nineteenth century, when the rupee had “touched its lowest value in terms of sterling and a further fall was very unlikely in view of the currency measures of 1893”, and tea exports were booming, investment in the tea industry increased since “sterling could … buy more of the factors of production whose money cost did not rise”.91 Rungta then goes on to quote something which is of even greater interest to us, namely, the comments of a tea planter:",
+   "id": 257
+  },
+  {
+   "page": 35,
+   "region": "p34-text#3",
+   "kind": "text",
+   "text": "While the jungle, forest, bamboo, sunn and okra grass are being cut to make room for tea plants, agency houses in London, Glasgow and Calcutta were busy turning land syndicates into gardens, established gardens into companies, and companies into still bigger companies. he bones of the industry were churning with a vengeance. 92",
+   "id": 258
+  },
+  {
+   "page": 35,
+   "region": "p34-text#4",
+   "kind": "text",
+   "text": "he fact that in Assam alone the “area under tea cultivation expanded from 27,000 acres to 204,000 acres” is a clear corroboration of how the macroeconomic environment, with additional support from currency depreciation, was deinitively having an impact on the environment.93 Tucker captures the argument I have made thus far, albeit for a period just a few years later:",
+   "id": 259
+  },
+  {
+   "page": 35,
+   "region": "p34-text#5",
+   "kind": "text",
+   "text": "he impact of World War I on Assam’s forest lands centered on wartime prosper-",
+   "id": 260
+  },
+  {
+   "page": 35,
+   "region": "p34-text#6",
+   "kind": "text",
+   "text": "89 Ibid.",
+   "id": 261
+  },
+  {
+   "page": 35,
+   "region": "p34-text#7",
+   "kind": "text",
+   "text": "90 Shyam Rungta, *he Rise of Business Corporations in India* cit., p. 170. 91 Ibid., p. 172.",
+   "id": 262
+  },
+  {
+   "page": 35,
+   "region": "p34-text#8",
+   "kind": "text",
+   "text": "92 Ibid., p. 172.",
+   "id": 263
+  },
+  {
+   "page": 35,
+   "region": "p34-text#9",
+   "kind": "text",
+   "text": "93 R.P. Behal,” Power Structure, Discipline and Labour: Assam Tea Plantations during Colonial Rule”, in Behal, van der Linden (eds), *Coolies, Capital, and Co- lonialism* cit., p. 124.",
+   "id": 264
+  },
+  {
+   "page": 36,
+   "region": "p35-text#0",
+   "kind": "text",
+   "text": "GE",
+   "id": 265
+  },
+  {
+   "page": 36,
+   "region": "p35-text#1",
+   "kind": "text",
+   "text": "153",
+   "id": 266
+  },
+  {
+   "page": 36,
+   "region": "p35-text#2",
+   "kind": "text",
+   "text": "ity and expansion in the tea industry. Prices in Europe rose; acreage under tea in Assam extended rapidly; and dividends to the planters rose correspondingly.94",
+   "id": 267
+  },
+  {
+   "page": 36,
+   "region": "p35-text#3",
+   "kind": "text",
+   "text": "If a depreciating rupee encouraged Indian exports, a countervailing ef ect was the l uctuations and uncertainty in exchange rates that accompanied the overall downward trend in the rate. Without efi cient hedging institutions, there was the danger that returns from speculation could overshadow those from trade, thereby driving out genuine exchange of goods and service between India and other gold currency countries of the world. Ellstaetter narrates how severe the impact on trade could be:",
+   "id": 268
+  },
+  {
+   "page": 36,
+   "region": "p35-text#4",
+   "kind": "text",
+   "text": "h e native merchants of Kurrachee, an exceedingly l ourishing seaport at the mouth of the Indus, because the i rms engaged in the importation of cotton goods lost heavily in 1890 by the sudden rise of exchange, and the exporters of grain also had lost heavily by the fall in 1891, resolved, as a consequence, in 1892 to buy no more European goods.95",
+   "id": 269
+  },
+  {
+   "page": 36,
+   "region": "p35-text#5",
+   "kind": "text",
+   "text": "h e overall impact of currency depreciation on export growth may, however, be considered positive. Based on a regression analysis, Brahmananda found that “except in regard to cof ee, the downward trend in exchange rate seems to have had an upward ef ect upon the quantity of export of every other commodity … for a one percent decrease in exchange rate, the quantity of export went up by about 0.4 percent …”.96 In another important quantitative study, Nugent argued that the exogenous depreciation of silver relative to gold-based currencies benei ted the former. Between 1871 and 1899 India, for instance, witnessed “with a single exception … the largest 2-decade increase in real per capita income in its history”.97",
+   "id": 270
+  },
+  {
+   "page": 36,
+   "region": "p35-text#6",
+   "kind": "text",
+   "text": "94 R.P. Tucker, “h e Depletion of India’s Forests under Imperialism: Planters, Foresters, and Peasants in Assam and Kerala”, in Worster (ed.), *h e Ends of the Earth* cit., p. 124.",
+   "id": 271
+  },
+  {
+   "page": 36,
+   "region": "p35-text#7",
+   "kind": "text",
+   "text": "95 K. Ellstaetter, *h e Indian Silver Currency* cit., p.23-24.",
+   "id": 272
+  },
+  {
+   "page": 36,
+   "region": "p35-text#8",
+   "kind": "text",
+   "text": "96 P.R. Brahmananda, *Money, Income and Prices in 19th Century India: A His- torical, Quantitative and h eoretical Study*, Himalaya Publishing House, Mumbai 2001, p. 481.",
+   "id": 273
+  },
+  {
+   "page": 36,
+   "region": "p35-text#9",
+   "kind": "text",
+   "text": "97 J.B. Nugent, “Exchange-Rate Movements and Economic Development in the Late-Nineteenth Century”, *Journal of Political Economy*, 81, 5.",
+   "id": 274
+  },
+  {
+   "page": 37,
+   "region": "p36-text#2",
+   "kind": "text",
+   "text": "his investigation shows the various possible, though opposing, linkages between the macroeconomic environment and forests, triggered of by a depreciating and unstable currency. he net efect is no doubt a purely empirical question, which is complicated by other simultaneous macroeconomic events and socio-political changes. he communication and transport revolution of the 1850s and 1860s – which included the inauguration of the Indian telegraph system in 1854, the overland cable connection to Europe in 1868, the opening of the Suez Canal in 1869, and the laying of the sub-marine cable in 1870 - transformed the relationship between central (British) and provincial (India) governments, ultimately allowing a greater degree of inancial centralization and control.98 hese simultaneous events only add to the complexity of my research but do not play down the importance of the exchange rate depreciation on the economy. In fact, Sir Charles Muir even put its importance at a level greater than others.",
+   "id": 277
+  },
+  {
+   "page": 37,
+   "region": "p36-text#3",
+   "kind": "text",
+   "text": "Wars, famine, and drought have often inlicted losses on the Exchequer far greater than the charge that threatens us in the present year. But such calamities pass away; the loss is limited; and when it has been provided for the inances are again on sure and stable ground. his is not the case with the present cause of anxiety (rupee depreciation). Its immediate efects are serious enough … but that which adds signiicance to it is that the end cannot be seen; the future is involved in uncertainty.99",
+   "id": 278
+  },
+  {
+   "page": 37,
+   "region": "p36-text#4",
+   "kind": "text",
+   "text": "Summary and Conclusion",
+   "id": 279
+  },
+  {
+   "page": 37,
+   "region": "p36-text#5",
+   "kind": "text",
+   "text": "his study has attempted to establish a linkage between two facets of Indian history: inancial and environmental. Although these two areas have been the separate focus of contemporary research in the context of structural adjustment programmes, their connection has never been explored so far. More often than not, historians have investigated “real” causes rather than “monetary” ones for deforesta-",
+   "id": 280
+  },
+  {
+   "page": 37,
+   "region": "p36-text#6",
+   "kind": "text",
+   "text": "98 S. Bhattacharya, *he Financial Foundations of the British Raj: Ideas and In- terests in the Reconstruction of Indian Public Finance, 1858-1872*, Revised Edition, Orient Longman, New Delhi 2005, p.3.",
+   "id": 281
+  },
+  {
+   "page": 37,
+   "region": "p36-text#7",
+   "kind": "text",
+   "text": "99 Quoted from Ambedkar, *History of Indian Currency* cit., p. 114-115.",
+   "id": 282
+  },
+  {
+   "page": 38,
+   "region": "p37-text#2",
+   "kind": "text",
+   "text": "tion and forest policy in the nineteenth century. It is quite possible, however, that monetary disturbances could in fact have been the root, or at least a signii cant, cause in the shifting priorities and policies of India’s colonial government.",
+   "id": 285
+  },
+  {
+   "page": 38,
+   "region": "p37-text#3",
+   "kind": "text",
+   "text": "In my opinion, the environment in Indian history must be seen as part of a whole. h e policies and decisions of the Forest Department and its colonial representatives were situated within a macroeconomic context in which personal beliefs and views may have played an important role in shaping outcomes. At the same time, the larger economic context, including the larger global macroeconomic context, certainly exerted pressures on individuals and institutions and led to outcomes that were not always the same as those originally intended. h is is evident in recent literature on the impact of SAPs on the environment, where researchers and policymakers have highlighted the close linkages that exist between macroeconomic policy and the environment. h ere is no reason to believe that these linkages were not as vital in the past, especially in nineteenth century colonial India, whose economy was in many ways more “open” than today, and hence more vulnerable to international i nancial and monetary disturbances. As we have seen in Table 4 above, in the year 1880-81 just three commodities (raw cotton, food grains and opium) accounted for more than half the total value of exports. h e situation in colonial India was thus more akin to that of many present African economies that are dependent on the exportation of relatively few primary commodities, thereby making forests and environment highly vulnerable to macroeconomic disturbances; precisely the economies in which the implementation of SAPs has been regarded as most problematic, at least in so far as its adverse impact on the environment is concerned. Our paper is an attempt to extend this contemporary model of SAP-environment linkages to a dif erent, but not entirely dissimilar context in Indian history.",
+   "id": 286
+  }
+ ]
+}

@@ -1,0 +1,576 @@
+{
+ "meta": {
+  "work_id": 40843210,
+  "title": "Tales of the rupee",
+  "title_printed": "Tales of the Rupee",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2019-09-15",
+  "venue": "Times of India",
+  "kind": "column",
+  "standfirst": null,
+  "source_url": "https://www.academia.edu/40843210/Tales_of_the_Rupee",
+  "academia": {
+   "work_id": 40843210,
+   "title": "Tales of the Rupee",
+   "url": "https://www.academia.edu/40843210/Tales_of_the_Rupee",
+   "venue": "Times of India",
+   "year": 2019,
+   "abstract": "A short article published in the Times of India on India's cotton boom of the 1860s and the appeals for India to move on to a gold currency.",
+   "attachment_id": 61128681,
+   "download_url": "https://www.academia.edu/attachments/61128681/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/61128681/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-r0",
+    "kind": "page_header",
+    "text": "11/5/2019",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r1",
+    "kind": "page_header",
+    "text": "Tales of the Rupee | Bengaluru News - Times of India",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r2",
+    "kind": "page_header",
+    "text": "| Epaper (http://epaperbeta.timesoﬁndia.com/) | GadgetsNow",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r3",
+    "kind": "page_header",
+    "text": "English",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r4",
+    "kind": "page_header",
+    "text": "Get Exclusive Offers & Deals at Great Indian Festival …",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r5",
+    "kind": "page_header",
+    "text": "SIGN IN",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r6",
+    "kind": "page_number",
+    "text": "14",
+    "why": "page_number"
+   },
+   {
+    "page": 1,
+    "region": "p0-r7",
+    "kind": "page_header",
+    "text": "(https://timesoﬁndia.indiatimes.com/) City (https://timesoﬁndia.indiatimes.com/city) Bengaluru (https://timesoﬁndia.indiatimes.com/city/bangalore) Mumbai (https://timesoﬁndia.indiatimes.com/city/mumbai) Delhi (h",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r8",
+    "kind": "page_header",
+    "text": "Civic Issues (https://timesoﬁndia.indiatimes.com/city/bangalore?cfmid=14000000) Crime (https://timesoﬁndia.indiatimes.com/city/bangalore?cfmid=2000000) Politics (https://tim",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r9",
+    "kind": "page_header",
+    "text": "NEWS (HTTPS://TIMESOFINDIA.INDIATIMES.COM/) / CITY NEWS (HTTPS://TIMESOFINDIA.INDIATIMES.COM/CITY) / BENGALURU NEWS (HTTPS://TIMESOFINDIA.INDIATIMES.COM/CITY/BANGALORE) / TALES OF THE RUPEE",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r15",
+    "kind": "page_footer",
+    "text": "(https://timesoﬁndia.indiatimes.com/city/bengaluru/tales-of-the-rupee/articleshow/71130395.cms) (https://timesoﬁndia.indiatimes.com/city/bengaluru/from-polite-letters-to-the-rude-comments/articleshow/71130450.cms) (https://timesoﬁndia.indiatimes.com/city/bengaluru/10-passengers-injured-as-private-bus-gutted/articleshow/71130775.cms) (https://timesoﬁndia.indiatimes.com/city student-gets-award/articleshow/711306",
+    "why": "page_footer"
+   },
+   {
+    "page": 1,
+    "region": "p0-r16",
+    "kind": "page_footer",
+    "text": "https://timesofindia.indiatimes.com/city/bengaluru/tales-of-the-rupee/articleshow/71130395.cms 1/17",
+    "why": "page_footer"
+   },
+   {
+    "page": 2,
+    "region": "p1-r0",
+    "kind": "page_header",
+    "text": "11/5/2019",
+    "why": "page_header"
+   },
+   {
+    "page": 2,
+    "region": "p1-r1",
+    "kind": "page_header",
+    "text": "Tales of the Rupee | Bengaluru News - Times of India",
+    "why": "page_header"
+   },
+   {
+    "page": 2,
+    "region": "p1-r45",
+    "kind": "page_footer",
+    "text": "https://timesofindia.indiatimes.com/city/bengaluru/tales-of-the-rupee/articleshow/71130395.cms",
+    "why": "page_footer"
+   },
+   {
+    "page": 2,
+    "region": "p1-r46",
+    "kind": "page_number",
+    "text": "2/17",
+    "why": "page_number"
+   },
+   {
+    "page": 3,
+    "region": "p2-r0",
+    "kind": "page_header",
+    "text": "11/5/2019",
+    "why": "page_header"
+   },
+   {
+    "page": 3,
+    "region": "p2-r1",
+    "kind": "page_header",
+    "text": "Tales of the Rupee | Bengaluru News - Times of India",
+    "why": "page_header"
+   },
+   {
+    "page": 3,
+    "region": "p2-r14",
+    "kind": "page_footer",
+    "text": "https://timesofindia.indiatimes.com/city/bengaluru/tales-of-the-rupee/articleshow/71130395.cms",
+    "why": "page_footer"
+   },
+   {
+    "page": 3,
+    "region": "p2-r15",
+    "kind": "page_number",
+    "text": "3/17",
+    "why": "page_number"
+   },
+   {
+    "page": 1,
+    "region": "p0-r10#0",
+    "kind": "text",
+    "text": "TOP SEARCHES: Election results (https://timesoﬁndia.indiatimes.com/elections/results) Exit Polls (https://timesoﬁndia.indiatimes.com/elections/exit-polls) Karnataka e",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-r2#0",
+    "kind": "text",
+    "text": "Shahenna Plus Hair Cleanser Normal...",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-r6",
+    "kind": "section_header",
+    "text": "LATEST COMMENT",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-r7#0",
+    "kind": "text",
+    "text": "Thanks for publishing very informative\" Tales of the Rupee\"",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-r8#0",
+    "kind": "text",
+    "text": "Mohd",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-r9#0",
+    "kind": "text",
+    "text": "SEE ALL COMMENTS ADD COMMENT",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-r10",
+    "kind": "section_header",
+    "text": "TOP DEALS",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-r11",
+    "kind": "table",
+    "text": "Samsung Galaxy Note 10 (Aura Glow, 8GB… ฀69999.00 ฀75,000 (7% Oﬀ) BUY Vivo S1 (Blue, 6GB RAM, 128GB Storag… ฀18990.00 ฀22,990 (18% Oﬀ) BUY BPL 564 L Frost Free Side-by-Side… ฀38999.00 ฀65,990 (41% Oﬀ) BUY Kodak 80 cm (32 inches) HD Ready LE… ฀8999.00 ฀20,990 (58% Oﬀ) BUY",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-r12#0",
+    "kind": "text",
+    "text": "(https://www.timesprime.com/membership/swiggy-super/? utm_source=toiWebarticle&utm_medium=TT10&utm_campaign=NevS)",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-r13#0",
+    "kind": "text",
+    "text": "(https://timesoﬁndia.indiatimes.com/city/bengaluru/tales- of-the-rupee/articleshow/71130395.cms) (https://timesoﬁndia.indiatimes.com/city/bengaluru/from- polite-letters-to-the-rude- comments/articleshow/71130450.cms) (https://timesoﬁndia.indiatimes.com/city/bengaluru/10- passengers-injured-as-privat",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-r13#0",
+   "kind": "text",
+   "text": "BENGALURU: The rupee (http://timesoﬁndia.indiatimes.com/topic/rupee) was introduced as standard money in 1542 by the ethnic Pashtun Sultan, Sher Shah Suri, four years after he had taken control of the Mughal Empire. Little would he have imagined that it would survive the rise and fall of empires, to remain, even some ﬁve centuries later, the currency unit of India. The word rupee had a speciﬁc quantitative meaning; it was a silver coin with a weight of approximately 176 grains troy or 11.4 grams and purity of close to 96 percent. It then became the common unit of account against which prices of all other goods and services are expressed. Like metallic coins of that period, the value of the rupee was ﬁxed in terms of its weight and purity while its purchasing power varied with the market price of silver. Suri’s rule, however, lasted for just a few years; it was the Mughals who returned to power and developed the rupee into one of most exemplary coinages of the world by maintaining its weight and purity across their mints, over centuries.",
+   "id": 3
+  },
+  {
+   "page": 1,
+   "region": "p0-r14#0",
+   "kind": "text",
+   "text": "Silver was widely used for currency in northern India but gold was the preferred metal for currency in the south, probably on account of its long history (http://www.speakingtree.in/topics/thoughts/history) of trade with the Roman Empire. Coins were struck in two denominations: the varaha, hun or pagoda and the smaller coin, the panam or fanam. Copper coins – daam in the north and kasu in the south – also circulated widely across India for small value transactions.",
+   "id": 4
+  },
+  {
+   "page": 2,
+   "region": "p1-r3#0",
+   "kind": "text",
+   "text": "The decline of the Mughal Empire in the north and the Vijayanagar Empire in the south brought about the collapse of medieval",
+   "id": 6
+  },
+  {
+   "page": 2,
+   "region": "p1-r4#0",
+   "kind": "text",
+   "text": "Indian currency system. The rise of splintered independent kingdoms who introduced their own coinage and even resorted",
+   "id": 7
+  },
+  {
+   "page": 2,
+   "region": "p1-r5#0",
+   "kind": "text",
+   "text": "wanton debasement meant that currencies began to lose their most important property; their general and ready acceptability",
+   "id": 8
+  },
+  {
+   "page": 2,
+   "region": "p1-r6#0",
+   "kind": "text",
+   "text": "as a medium of exchange. Francis Buchanan, in his monumental survey of erstwhile Mysore of 1800-01, reported from",
+   "id": 9
+  },
+  {
+   "page": 2,
+   "region": "p1-r7#0",
+   "kind": "text",
+   "text": "Bangalore that “almost every coin of India is current here” and in Srirangapatna there were 13 diﬀerent types of coins, which",
+   "id": 10
+  },
+  {
+   "page": 2,
+   "region": "p1-r8#0",
+   "kind": "text",
+   "text": "had to be assayed by sarafs (shroﬀs) who would charge batta or commission of 2.5 percent for their services. Currency was",
+   "id": 11
+  },
+  {
+   "page": 2,
+   "region": "p1-r9#0",
+   "kind": "text",
+   "text": "reduced to bullion, to be assayed for each transaction, and the system regressed rapidly into what the economist Stanley",
+   "id": 12
+  },
+  {
+   "page": 2,
+   "region": "p1-r10#0",
+   "kind": "text",
+   "text": "Jevons termed as “currency by weight”.",
+   "id": 13
+  },
+  {
+   "page": 2,
+   "region": "p1-r11#0",
+   "kind": "text",
+   "text": "During this period there was a new power emerging in India; with their victory at Plassey and acquisition of diwani in 1765 from",
+   "id": 14
+  },
+  {
+   "page": 2,
+   "region": "p1-r12#0",
+   "kind": "text",
+   "text": "the Mughal Emperor Shah Alam II, the English East India Company had transformed itself from merchant to merchant-ruler. One",
+   "id": 15
+  },
+  {
+   "page": 2,
+   "region": "p1-r13#0",
+   "kind": "text",
+   "text": "of the foremost priorities of the Company was to re-establish a sound currency to encourage trade and exchange. However,",
+   "id": 16
+  },
+  {
+   "page": 2,
+   "region": "p1-r14#0",
+   "kind": "text",
+   "text": "the initial years of their rule led to cataclysmic disruptions; collection of taxes internally meant that net inﬂow of specie for",
+   "id": 17
+  },
+  {
+   "page": 2,
+   "region": "p1-r15#0",
+   "kind": "text",
+   "text": "coinage fell drastically from pre-diwani levels, causing a currency shortage and a collapse in trade, which in turn contributed in",
+   "id": 18
+  },
+  {
+   "page": 2,
+   "region": "p1-r16#0",
+   "kind": "text",
+   "text": "no small measure to one of the worst famines India had ever seen – the Great Bengal Famine of 1770. After several failed",
+   "id": 19
+  },
+  {
+   "page": 2,
+   "region": "p1-r17#0",
+   "kind": "text",
+   "text": "attempts of introducing bimetallism, wherein both gold and silver currencies are allowed to circulate at a ﬁxed rate, it was only",
+   "id": 20
+  },
+  {
+   "page": 2,
+   "region": "p1-r18#0",
+   "kind": "text",
+   "text": "in 1835 that the Imperial Government introduced a monometallic silver currency for the whole of British India. Although its",
+   "id": 21
+  },
+  {
+   "page": 2,
+   "region": "p1-r19#0",
+   "kind": "text",
+   "text": "design was no longer the one introduced by Suri, the Proclamation of 1835 continued to call the currency, rupee. Gold coins",
+   "id": 22
+  },
+  {
+   "page": 2,
+   "region": "p1-r20#0",
+   "kind": "text",
+   "text": "were no longer legal tender or in other words, would not be accepted by the government in discharge of obligations owed to it.",
+   "id": 23
+  },
+  {
+   "page": 2,
+   "region": "p1-r21#0",
+   "kind": "text",
+   "text": "While the rupee had endured the instability of induced by the decline of feudal empires and rise of colonial rule, it was in fact a",
+   "id": 24
+  },
+  {
+   "page": 2,
+   "region": "p1-r22#0",
+   "kind": "text",
+   "text": "boom which posed the greatest challenge to its survival. When the American Civil War erupted in 1861, Britain had to turn to",
+   "id": 25
+  },
+  {
+   "page": 2,
+   "region": "p1-r23#0",
+   "kind": "text",
+   "text": "India for raw cotton to keep its mills running. Cotton exports from India rose six-fold, from a mere £7 million to a whopping £40",
+   "id": 26
+  },
+  {
+   "page": 2,
+   "region": "p1-r24#0",
+   "kind": "text",
+   "text": "million in a matter of just three years. And with this, parts of India – particularly Bombay and the cotton growing belt of western",
+   "id": 27
+  },
+  {
+   "page": 2,
+   "region": "p1-r25#0",
+   "kind": "text",
+   "text": "India – witnessed a boom like never seen before. There were reports of people riding bullock carts with silver-lined wheels and",
+   "id": 28
+  },
+  {
+   "page": 2,
+   "region": "p1-r26#0",
+   "kind": "text",
+   "text": "carrying bags of silver rupees on poles through local festive processions. Bombay was at the epicenter of the boom; share",
+   "id": 29
+  },
+  {
+   "page": 2,
+   "region": "p1-r27#0",
+   "kind": "text",
+   "text": "prices of companies soared and with rents shooting up, land reclamation schemes proliferated. The famous Back Bay",
+   "id": 30
+  },
+  {
+   "page": 2,
+   "region": "p1-r28#0",
+   "kind": "text",
+   "text": "Reclamation Company saw its share price rise from Rs.2,000 to Rs.54,000 in the matter of three years while the land of the",
+   "id": 31
+  },
+  {
+   "page": 2,
+   "region": "p1-r29#0",
+   "kind": "text",
+   "text": "Colaba Land Company rose from Rs.1,000 to Rs.1,20,000. Individuals amassed massive quantities of wealth, speculating",
+   "id": 32
+  },
+  {
+   "page": 2,
+   "region": "p1-r30#0",
+   "kind": "text",
+   "text": "copiously on shares and land. Wages were rising too and with it the domestic trade and commerce ﬂourished. In fact, such was",
+   "id": 33
+  },
+  {
+   "page": 2,
+   "region": "p1-r31#0",
+   "kind": "text",
+   "text": "the magnitude of commerce and trade that Charles Dicken’s remarked, “people are making more money than there is money",
+   "id": 34
+  },
+  {
+   "page": 2,
+   "region": "p1-r32#0",
+   "kind": "text",
+   "text": "to make”. The boom had, however, resulted in a massive scarcity of silver for coinage in India. Money market rates shot up to",
+   "id": 35
+  },
+  {
+   "page": 2,
+   "region": "p1-r33#0",
+   "kind": "text",
+   "text": "23 percent while price of government securities crashed simply because people wanted cash.",
+   "id": 36
+  },
+  {
+   "page": 2,
+   "region": "p1-r34#0",
+   "kind": "text",
+   "text": "Even as the burgeoning demand for silver in India was driving up its price, gold discoveries in California and New South Wales",
+   "id": 37
+  },
+  {
+   "page": 2,
+   "region": "p1-r35#0",
+   "kind": "text",
+   "text": "were pushing down the price of gold. Its easy availability resulted in the increased circulation of gold In India; sometimes gold",
+   "id": 38
+  },
+  {
+   "page": 2,
+   "region": "p1-r36#0",
+   "kind": "text",
+   "text": "bars stamped by some Bombay banks were used as currency. Soon a pro-gold currency lobby emerged in Bombay and in",
+   "id": 39
+  },
+  {
+   "page": 2,
+   "region": "p1-r37#0",
+   "kind": "text",
+   "text": "Bengal too, persuading the British government to put India on to a gold standard. Several reasons were given; silver was",
+   "id": 40
+  },
+  {
+   "page": 2,
+   "region": "p1-r38#0",
+   "kind": "text",
+   "text": "becoming an inconvenient metal for large value transactions, gold was depreciating putting India’s exports and foreign inﬂows",
+   "id": 41
+  },
+  {
+   "page": 2,
+   "region": "p1-r39#0",
+   "kind": "text",
+   "text": "at a disadvantage, hedging costs on international transactions in gold sovereigns-silver rupee could be brought down, and",
+   "id": 42
+  },
+  {
+   "page": 2,
+   "region": "p1-r40#0",
+   "kind": "text",
+   "text": "even the loss due to wear and tear would be less on higher-valued gold currency transactions.",
+   "id": 43
+  },
+  {
+   "page": 2,
+   "region": "p1-r41#0",
+   "kind": "text",
+   "text": "There was a small anti-gold campaign which emerged but this was driven by government servants who hoped that an",
+   "id": 44
+  },
+  {
+   "page": 2,
+   "region": "p1-r42#0",
+   "kind": "text",
+   "text": "appreciating rupee would yield a greater number of gold sovereigns back in England. In spite of this group, by 1864 it seemed",
+   "id": 45
+  },
+  {
+   "page": 2,
+   "region": "p1-r43#0",
+   "kind": "text",
+   "text": "that the government would replace the silver rupee with a gold currency. Col Ballard, Master of the Mint in Bombay, pointed",
+   "id": 46
+  },
+  {
+   "page": 2,
+   "region": "p1-r44#0",
+   "kind": "text",
+   "text": "out, “the mints exist, it is only the mint rules which require alteration …” Finally, in 1864, Charles Trevelyan, Finance Member,",
+   "id": 47
+  },
+  {
+   "page": 3,
+   "region": "p2-r2#0",
+   "kind": "text",
+   "text": "proposed that the gold would be accepted at the treasuries of the British Indian Government. The Secretary of State for India accepted the proposal. However, gold was undervalued as currency as compared to its market rate so that very little ﬂowed into the treasuries. By 1865, the Civil War ended, India’s exports declined and the Bombay Bubble burst and with it the silver shortage ended – India’s attempt to transit to a gold currency had failed.",
+   "id": 48
+  },
+  {
+   "page": 3,
+   "region": "p2-r3#0",
+   "kind": "text",
+   "text": "If only Trevelyan overvalued gold as currency, it would have driven out the silver rupee from circulation just as it happened in France and the United States. So had the British Government purposefully stalled India adopting a gold currency? A critical question no doubt; however, an answer to the question can be found in what were perhaps the most signiﬁcant episodes in the monetary history of the nineteenth century – the subsequent decline of international bimetallism and the emergence of the gold standard.",
+   "id": 49
+  },
+  {
+   "page": 3,
+   "region": "p2-r4#0",
+   "kind": "text",
+   "text": "Meanwhile, the rupee had survived as India’s currency, continuing its tumultuous journey through history and into the present.",
+   "id": 50
+  }
+ ]
+}

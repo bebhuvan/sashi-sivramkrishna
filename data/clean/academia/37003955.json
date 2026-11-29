@@ -1,0 +1,647 @@
+{
+ "meta": {
+  "work_id": 37003955,
+  "title": "Wither the middle class?",
+  "title_printed": "Wither the Middle Class?",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2018-06-26",
+  "venue": "Newsclick",
+  "kind": "column",
+  "standfirst": "Even as India struggles to regain its growth momentum, let alone provide jobs to tens of thousands of people entering the market for work every day, there are fundamental changes taking place in labour markets around the world.",
+  "source_url": "https://www.academia.edu/37003955/Wither_the_Middle_Class",
+  "academia": {
+   "work_id": 37003955,
+   "title": "Wither the Middle Class",
+   "url": "https://www.academia.edu/37003955/Wither_the_Middle_Class",
+   "venue": "Newsclick",
+   "year": 2018,
+   "abstract": "Even as India struggles to regain its growth momentum, let alone provide jobs to tens of thousands of people entering the market for work every day, there are fundamental changes taking place in labour markets around the world.",
+   "attachment_id": 56953390,
+   "download_url": "https://www.academia.edu/attachments/56953390/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/56953390/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-r0",
+    "kind": "page_header",
+    "text": "7/8/2018",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r1",
+    "kind": "page_header",
+    "text": "Wither the Middle Class? | NewsClick",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r11",
+    "kind": "page_footer",
+    "text": "https://www.newsclick.in/wither-middle-class",
+    "why": "page_footer"
+   },
+   {
+    "page": 1,
+    "region": "p0-r12",
+    "kind": "page_number",
+    "text": "1/10",
+    "why": "page_number"
+   },
+   {
+    "page": 2,
+    "region": "p1-r0",
+    "kind": "page_header",
+    "text": "7/8/2018",
+    "why": "page_header"
+   },
+   {
+    "page": 2,
+    "region": "p1-r1",
+    "kind": "page_header",
+    "text": "Wither the Middle Class? | NewsClick",
+    "why": "page_header"
+   },
+   {
+    "page": 2,
+    "region": "p1-r36",
+    "kind": "page_footer",
+    "text": "https://www.newsclick.in/wither-middle-class",
+    "why": "page_footer"
+   },
+   {
+    "page": 2,
+    "region": "p1-r37",
+    "kind": "page_number",
+    "text": "2/10",
+    "why": "page_number"
+   },
+   {
+    "page": 3,
+    "region": "p2-r0",
+    "kind": "page_header",
+    "text": "7/8/2018",
+    "why": "page_header"
+   },
+   {
+    "page": 3,
+    "region": "p2-r1",
+    "kind": "page_header",
+    "text": "Wither the Middle Class? | NewsClick",
+    "why": "page_header"
+   },
+   {
+    "page": 3,
+    "region": "p2-r8",
+    "kind": "page_footer",
+    "text": "https://www.newsclick.in/wither-middle-class",
+    "why": "page_footer"
+   },
+   {
+    "page": 3,
+    "region": "p2-r9",
+    "kind": "page_number",
+    "text": "3/10",
+    "why": "page_number"
+   },
+   {
+    "page": 4,
+    "region": "p3-r0",
+    "kind": "page_header",
+    "text": "7/8/2018",
+    "why": "page_header"
+   },
+   {
+    "page": 4,
+    "region": "p3-r1",
+    "kind": "page_header",
+    "text": "Wither the Middle Class? | NewsClick",
+    "why": "page_header"
+   },
+   {
+    "page": 4,
+    "region": "p3-r3",
+    "kind": "caption",
+    "text": "Chart 1: Productivity change in the US manufacturing sector, 1990-2016",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 4,
+    "region": "p3-r7",
+    "kind": "page_footer",
+    "text": "https://www.newsclick.in/wither-middle-class",
+    "why": "page_footer"
+   },
+   {
+    "page": 4,
+    "region": "p3-r8",
+    "kind": "page_number",
+    "text": "4/10",
+    "why": "page_number"
+   },
+   {
+    "page": 5,
+    "region": "p4-r0",
+    "kind": "page_header",
+    "text": "7/8/2018",
+    "why": "page_header"
+   },
+   {
+    "page": 5,
+    "region": "p4-r1",
+    "kind": "page_header",
+    "text": "Wither the Middle Class? | NewsClick",
+    "why": "page_header"
+   },
+   {
+    "page": 5,
+    "region": "p4-r4",
+    "kind": "caption",
+    "text": "Chart 2: Growth in jobs and earnings by wage levels in the US, 1990-2015",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 5,
+    "region": "p4-r7",
+    "kind": "page_footer",
+    "text": "https://www.newsclick.in/wither-middle-class",
+    "why": "page_footer"
+   },
+   {
+    "page": 5,
+    "region": "p4-r8",
+    "kind": "page_number",
+    "text": "5/10",
+    "why": "page_number"
+   },
+   {
+    "page": 6,
+    "region": "p5-r0",
+    "kind": "page_header",
+    "text": "7/8/2018",
+    "why": "page_header"
+   },
+   {
+    "page": 6,
+    "region": "p5-r1",
+    "kind": "page_header",
+    "text": "Wither the Middle Class? | NewsClick",
+    "why": "page_header"
+   },
+   {
+    "page": 6,
+    "region": "p5-r7",
+    "kind": "page_footer",
+    "text": "https://www.newsclick.in/wither-middle-class",
+    "why": "page_footer"
+   },
+   {
+    "page": 6,
+    "region": "p5-r8",
+    "kind": "page_number",
+    "text": "6/10",
+    "why": "page_number"
+   },
+   {
+    "page": 1,
+    "region": "p0-r2#0",
+    "kind": "text",
+    "text": "India (/articlelist/India)",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r3#0",
+    "kind": "text",
+    "text": "International (/articlelist/International)",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r4#0",
+    "kind": "text",
+    "text": "Economy (/articlelist/Economy)",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r8#0",
+    "kind": "text",
+    "text": "(https://www.facebook.com/sharer/sharer.php?u=http://www.newsclick.in/wither-middle-class) (https://twitter.com/intent/tweet?text=Wither the Middle Class?&url=http://www.newsclick.in/wither-middle-class) (mailto:?subject=Wither the Middle Class?&body=NewsClick - http://www.newsclick.in/wither-middle",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-r35",
+    "kind": "caption",
+    "text": "Read More: The Gathering Storm Clouds (/gathering-storm-clouds)",
+    "why": "clutter"
+   },
+   {
+    "page": 6,
+    "region": "p5-r5",
+    "kind": "list",
+    "text": "Also Read: 200th Anniversary : Marx And Capitalism (/200th-anniversary-marx-and-capitalism)",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-r9",
+   "kind": "figure",
+   "src": "data/clean/figures/37003955/p0-r9.webp",
+   "alt": "A bar chart with a downward-pointing arrow overlaid on a blurred photograph of a large crowd of people.",
+   "caption": null,
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "(https://www.newsclick.in/sites/default/files/2018-06/Wither%20the%20Middle%20Class%3F.jpg)",
+   "id": 7
+  },
+  {
+   "page": 1,
+   "region": "p0-r10#0",
+   "kind": "text",
+   "text": "Even as India struggles to regain its growth momentum, let alone provide jobs to tens of thousands of people entering the market for work every day, there are fundamental changes taking place in labour markets around the world. And there are important lessons for us here. Most importantly, even if growth",
+   "id": 8
+  },
+  {
+   "page": 2,
+   "region": "p1-r2#0",
+   "kind": "text",
+   "text": "creates jobs it may not be accompanied with rising wages so that while inflation may remain in check,",
+   "id": 9
+  },
+  {
+   "page": 2,
+   "region": "p1-r3#0",
+   "kind": "text",
+   "text": "expected improvements in standards of living for the working class may not be realized, and at the same",
+   "id": 10
+  },
+  {
+   "page": 2,
+   "region": "p1-r4#0",
+   "kind": "text",
+   "text": "time, inequalities of income and wealth may worsen over time. The present primacy allotted to GDP growth",
+   "id": 11
+  },
+  {
+   "page": 2,
+   "region": "p1-r5#0",
+   "kind": "text",
+   "text": "in India may therefore not suffice to ensure development and betterment (absolute and relative) in living",
+   "id": 12
+  },
+  {
+   "page": 2,
+   "region": "p1-r6#0",
+   "kind": "text",
+   "text": "standards for a vast majority of its population.",
+   "id": 13
+  },
+  {
+   "page": 2,
+   "region": "p1-r7",
+   "kind": "section_header",
+   "text": "GLOBAL BOOM",
+   "id": 14
+  },
+  {
+   "page": 2,
+   "region": "p1-r8#0",
+   "kind": "text",
+   "text": "2016 was a significant year for the global economy; for the first time since the Global Financial Crisis (GFC)",
+   "id": 15
+  },
+  {
+   "page": 2,
+   "region": "p1-r9#0",
+   "kind": "text",
+   "text": "of 2007-2008 most advanced countries of the world including the USA, Canada, UK, Japan as well as the",
+   "id": 16
+  },
+  {
+   "page": 2,
+   "region": "p1-r10#0",
+   "kind": "text",
+   "text": "European Union showed signs of a sustained recovery in not just real GDP growth but also in terms of",
+   "id": 17
+  },
+  {
+   "page": 2,
+   "region": "p1-r11#0",
+   "kind": "text",
+   "text": "lower unemployment rates as well as low inflation. Stock markets were buoyant, private sector investment",
+   "id": 18
+  },
+  {
+   "page": 2,
+   "region": "p1-r12#0",
+   "kind": "text",
+   "text": "began picking up, factory/industrial output was strong. This trend seems robust; the 2018 World Economic",
+   "id": 19
+  },
+  {
+   "page": 2,
+   "region": "p1-r13#0",
+   "kind": "text",
+   "text": "Outlook report (https://www.imf.org/en/Publications/WEO/Issues/2018/03/20/world-economic-outlook-",
+   "id": 20
+  },
+  {
+   "page": 2,
+   "region": "p1-r14#0",
+   "kind": "text",
+   "text": "april-2018) projects“that advanced economies as a group will continue to expand above their potential",
+   "id": 21
+  },
+  {
+   "page": 2,
+   "region": "p1-r15#0",
+   "kind": "text",
+   "text": "growth rates this year and next before decelerating …” Isn’t this what economists call a Goldilocks period?",
+   "id": 22
+  },
+  {
+   "page": 2,
+   "region": "p1-r16#0",
+   "kind": "text",
+   "text": "Standard macroeconomic models would,",
+   "id": 23
+  },
+  {
+   "page": 2,
+   "region": "p1-r17#0",
+   "kind": "text",
+   "text": "however, begin to see a problem developing in",
+   "id": 24
+  },
+  {
+   "page": 2,
+   "region": "p1-r18#0",
+   "kind": "text",
+   "text": "such situations that would decelerate growth",
+   "id": 25
+  },
+  {
+   "page": 2,
+   "region": "p1-r19#0",
+   "kind": "text",
+   "text": "rates. As unemployment rates fall and approach",
+   "id": 26
+  },
+  {
+   "page": 2,
+   "region": "p1-r20#0",
+   "kind": "text",
+   "text": "the “natural rate of unemployment”, shortages in",
+   "id": 27
+  },
+  {
+   "page": 2,
+   "region": "p1-r21#0",
+   "kind": "text",
+   "text": "labour markets would trigger a rise in wages that",
+   "id": 28
+  },
+  {
+   "page": 2,
+   "region": "p1-r22#0",
+   "kind": "text",
+   "text": "could set off a wage-price spiral. This would then",
+   "id": 29
+  },
+  {
+   "page": 2,
+   "region": "p1-r23#0",
+   "kind": "text",
+   "text": "induce monetary policy interventions through",
+   "id": 30
+  },
+  {
+   "page": 2,
+   "region": "p1-r24#0",
+   "kind": "text",
+   "text": "higher interest rates to dampen private sector investment and consumption demand thereby containing",
+   "id": 31
+  },
+  {
+   "page": 2,
+   "region": "p1-r25#0",
+   "kind": "text",
+   "text": "inflation to low and stable levels.",
+   "id": 32
+  },
+  {
+   "page": 2,
+   "region": "p1-r26",
+   "kind": "section_header",
+   "text": "LOW INFLATION, LOW WAGE GROWTH",
+   "id": 33
+  },
+  {
+   "page": 2,
+   "region": "p1-r27#0",
+   "kind": "text",
+   "text": "However, things are not quite working out in textbook fashion with concerns developing in these countries",
+   "id": 34
+  },
+  {
+   "page": 2,
+   "region": "p1-r28#0",
+   "kind": "text",
+   "text": "over the behaviour of some economic parameters. Foremost amongst them is the subdued response of",
+   "id": 35
+  },
+  {
+   "page": 2,
+   "region": "p1-r29#0",
+   "kind": "text",
+   "text": "inflation rates to accelerating growth and employment. The US Fed is tentative over interest rate hikes",
+   "id": 36
+  },
+  {
+   "page": 2,
+   "region": "p1-r30#0",
+   "kind": "text",
+   "text": "simply because inflation has remained unusually low in spite of definite signs of a recovery in growth and",
+   "id": 37
+  },
+  {
+   "page": 2,
+   "region": "p1-r31#0",
+   "kind": "text",
+   "text": "employment. Looking ahead, longer term inflation forecasts",
+   "id": 38
+  },
+  {
+   "page": 2,
+   "region": "p1-r32#0",
+   "kind": "text",
+   "text": "(https://www.imf.org/external/datamapper/PCPIPCH@WEO/OEMDC) for the US over the next two to five",
+   "id": 39
+  },
+  {
+   "page": 2,
+   "region": "p1-r33#0",
+   "kind": "text",
+   "text": "years remain close to the inflation target of 2.1% while other advanced nations struggle to reach their",
+   "id": 40
+  },
+  {
+   "page": 2,
+   "region": "p1-r34#0",
+   "kind": "text",
+   "text": "target inflation rates of +2%.",
+   "id": 41
+  },
+  {
+   "page": 3,
+   "region": "p2-r2#0",
+   "kind": "text",
+   "text": "One reason for this high growth, low unemployment and low inflation combination is to be found in the labour market. In most of the above countries, annual real wage growth has remained low and much lower (https://www.bloomberg.com/graphics/2017-slow-wage-growth/) than the increments witnessed pre-GFC. However, before jumping to conclusions on the plight of labour, it is important to understand that real wages must also increase in sync with productivity increases. If the changes in real wages are greater than the latter it means that the share of labour in the national income is actually improving. And this could indeed be the case in the US. As one commentator (https://www.nytimes.com/2017/05/26/upshot/the-question-isnt-why-wage-growth-is-so-low-its-why-its-so-high.html) questioned in contrast to most others; why was US nominal wage growth so high at 2.4% when productivity growth was 0.6% and inflation at 1.4%? If so, what then is the actual cause for concern in this trend of low real wage growth?",
+   "id": 43
+  },
+  {
+   "page": 3,
+   "region": "p2-r3",
+   "kind": "section_header",
+   "text": "THE PRODUCTIVITY PARADOX",
+   "id": 44
+  },
+  {
+   "page": 3,
+   "region": "p2-r4#0",
+   "kind": "text",
+   "text": "The answer is productivity growth. Table 2 below has been constructed from OECD.Stat (http://stats.oecd.org/index.aspx?queryid=54564) database for select countries where productivity is measured as GDP per hour worked, constant prices. Average productivity has been computed for two time periods, namely, 2000-2007 and 2008-2016.",
+   "id": 45
+  },
+  {
+   "page": 3,
+   "region": "p2-r5",
+   "kind": "caption",
+   "text": "Table: Productivity decline in select advanced countries/regions, 2000-2016",
+   "id": 46
+  },
+  {
+   "page": 3,
+   "region": "p2-r6",
+   "kind": "table",
+   "text": "Country Average Productivity 2000-2007 Average Productivity 2008-2016 Canada 1.3 0.83 Germany 1.7 0.68 Japan 1.6 0.86 UK 2.2 0.07 USA 2.2 0.95 EU (28 countries) 1.7 0.80",
+   "id": 47
+  },
+  {
+   "page": 3,
+   "region": "p2-r7",
+   "kind": "title",
+   "text": "Read More: Mr. Jaitley’s Delusions About Jobs (/mr-jaitleys-delusions-about-jobs)",
+   "id": 48
+  },
+  {
+   "page": 4,
+   "region": "p3-r2#0",
+   "kind": "text",
+   "text": "As evident from Chart 1, productivity changes in the US manufacturing sector between 1990 and 2016 were even more alarming. This significant secular decline in productivity across sectors (https://www.brookings.edu/wp-content/uploads/2016/08/productivity-evidence.pdf) in the advanced world post-GFC is paradoxical. In fact, Robert Solow had raised this in 1987 when he remarked, “you can see the computer age everywhere but in the productivity statistics.”",
+   "id": 49
+  },
+  {
+   "page": 4,
+   "region": "p3-r4",
+   "kind": "figure",
+   "src": "data/clean/figures/37003955/p3-r4.webp",
+   "alt": "A bar chart showing the average annual percentage change in labor productivity across three time periods: 1990-2000, 2000-2007, and 2008-2016.",
+   "caption": "Chart 1: Productivity change in the US manufacturing sector, 1990-2016",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Average annual percentage change",
+   "id": 50
+  },
+  {
+   "page": 4,
+   "region": "p3-r5",
+   "kind": "caption",
+   "text": "Source: US Bureau of Labor Statistics (https://www.bls.gov/lpc/prodybar.htm)",
+   "id": 51
+  },
+  {
+   "page": 4,
+   "region": "p3-r6#0",
+   "kind": "text",
+   "text": "Productivity growth or output per worker per hour is critical for longer-term improvements in standards of living. When we produce a greater quantity of output from a given number of working hours, we are able to enjoy the additional fruits of our labour but can also choose in favour of increased amount of leisure time. Stagnation in productivity would mean stagnation in standards of living. Productivity growth is propelled by investment in capital goods, technological change and improved management practices. The benefits of these changes may not be realized in the immediate future but with lags over the longer-run; this could have been an underlying reason for the Solow Paradox. However, the gains from improved productivity may dissipate gradually until new technological shocks once again trigger a productivity cycle. The GFC of 2007-2008 deeply impacted private sector investment spending, which may be the reason for the declining productivity growth observed. Another compelling argument (https://www.focus-economics.com/blog/why-is-productivity-growth-so-low-23-economic-experts-weigh-in) comes from supporters of market forces; increased anti-competitive regulation, subsidies, low interest rates have allowed low-productivity firms to survive the competition from high-productivity ones. On the other hand, there are economists who think that it is the move towards financialization of the economy, rather than government and private real investment in infrastructure, science research and R&D, which is resulting in the insubstantial productivity trends.",
+   "id": 52
+  },
+  {
+   "page": 5,
+   "region": "p4-r2",
+   "kind": "section_header",
+   "text": "THE GIG ECONOMY",
+   "id": 53
+  },
+  {
+   "page": 5,
+   "region": "p4-r3#0",
+   "kind": "text",
+   "text": "While these reasons are not conclusive, there is another perspective that is fuelling a debate on the reasons for low productivity and low wage rate growth: the gig economy where work is essentially piece-work, by task, flexible and independent. This autonomy, however, comes at a cost to the worker which includes absence of trade unions, job insecurity and lack of health, insurance or retirement benefits. The gig economy has proliferated because of digital platforms and Internet technologies. Although one may hastily jump to the conclusion that workers are exploited, the McKinsey Global Institute found that while independent work accounts for 20-30% of the working age population in the US and EU (15 countries), almost 70% have opted for it as the preferred choice, only 30% do it out of necessity. While not all workers in the gig economy earn low wages, the worry is that more than 50% of most low-wage households engage in such work. The post-GFC rise in unemployment made the market for independent workers extremely competitive, driving down wages. Employers like Uber and delivery couriers are also able to equate their marginal revenues and marginal costs continuously. Workers know this and without any bargaining power whatsoever, fear asking for higher wages. Although low unemployment figures are good news, jobs are getting more polarized. At one extreme, there are the highly-skilled workers earning high real wages while at the other extreme there is a growing proportion of low-paid workers, many of whom must now find employment in the gig economy. Obviously, the average real wage seems fine but in reality the “middle-class worker” with good, old-fashioned and secure jobs is fast-shrinking. Chart 2 graphically illustrates this emerging predicament in the US labor market.",
+   "id": 54
+  },
+  {
+   "page": 5,
+   "region": "p4-r5",
+   "kind": "figure",
+   "src": "data/clean/figures/37003955/p4-r5.webp",
+   "alt": "Two bar charts comparing jobs growth and growth in earnings per worker across low-wage, middle-wage, and high-wage categories in the US from 1990 to 2015.",
+   "caption": "Chart 2: Growth in jobs and earnings by wage levels in the US, 1990-2015",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Jobs growth 80.00% 70.00% 60.00% 50.00% 41.20% 40.00% 30.00% 19.70% 36.30% 20.00% 10.00% 0.00% Low-wage Middle-wage High-wage Growth in earnings per worker 80.00% 70.00% 60.00% 58.60% 50.00% 40.00% 30.00% 14.70% 16.80% 20.00% 10.00% 0.00% Low-wage Middle-wage High-wage",
+   "id": 55
+  },
+  {
+   "page": 5,
+   "region": "p4-r6",
+   "kind": "footnote",
+   "text": "Source: US Bureau of Labor Statistics, Woods & Poole Economics, Inc., PERE National Equity Axis (http://nationalequityatlas.org/indicators/Job_and_wage_growth)",
+   "id": 56
+  },
+  {
+   "page": 6,
+   "region": "p5-r2#0",
+   "kind": "text",
+   "text": "The effects of the gig economy and increasing proportion of low-wage workers on productivity are still ambiguous; while self-motivation may enhance productivity, the flexibility offered by low-wage independent workers may incentivize firms to postpone or shift away from productivity-enhancing capital investment. The impact of these changes is still not clear but there is no doubt that labour markets in advanced countries are moving towards greater flexibility and polarization at the extremes rather than expansion of middle-class workers.",
+   "id": 57
+  },
+  {
+   "page": 6,
+   "region": "p5-r3",
+   "kind": "section_header",
+   "text": "LESSONS FOR INDIA",
+   "id": 58
+  },
+  {
+   "page": 6,
+   "region": "p5-r4#0",
+   "kind": "text",
+   "text": "India (https://thewire.in/100964/india-global-productivity-slowdown/) and many other developing countries are not exempt from this phenomenon of low productivity growth. Along with stagnation (https://thewire.in/52228/what-is-the-future-of-agriculture-in-india/) in agricultural productivity, India must also contend with the chronic slowdown in private sector corporate investment spending in recent years. While, automation in the manufacturing sector will see the need for more highly skilled workers with high wages, the signs of a low-wage gig economy are visibly manifesting itself in urban centers. The vision of India creating adequate jobs in the organized sector and building a strong middle-class (like the advanced world managed to in the second half of the twentieth century) by moving on to a higher growth trajectory seems increasingly problematic given the recent trends emerging in the developed world. To the contrary, the polarization of the working class and widening inequalities in spite of high growth may well be the unfolding reality.",
+   "id": 59
+  },
+  {
+   "page": 6,
+   "region": "p5-r6#0",
+   "kind": "text",
+   "text": "Sashi Sivramkrishna is the author of the book, In Search of Stability: Economics of Money, History of the Rupee, Manohar, New Delhi 2015.",
+   "id": 61
+  }
+ ]
+}

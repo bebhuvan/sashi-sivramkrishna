@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sashi Sivramkrishna · D</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap">
+<script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root{
+  --bg:#ffffff; --bg-2:#f5f5f8; --ink:#14151c; --ink-2:#464855; --ink-3:#6b6d7a; --rule:#e7e7ed; --rule-2:#cfd0d9;
+  --accent:#2c3c96; --accent-2:#8f9bd6; --accent-soft:rgba(44,60,150,.10);
+  --serif:"Newsreader",Georgia,serif; --head:72px; color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1016; --bg-2:#181922; --ink:#ecebe6; --ink-2:#b7b7c0; --ink-3:#8e8f9b; --rule:#24252f; --rule-2:#383a47;
+  --accent:#9cadff; --accent-2:#56609a; --accent-soft:rgba(156,173,255,.14); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1016; --bg-2:#181922; --ink:#ecebe6; --ink-2:#b7b7c0; --ink-3:#8e8f9b; --rule:#24252f; --rule-2:#383a47;
+  --accent:#9cadff; --accent-2:#56609a; --accent-soft:rgba(156,173,255,.14); color-scheme:dark}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--head) + 16px)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.55;
+  font-optical-sizing:auto;-webkit-font-smoothing:antialiased;font-variant-numeric:oldstyle-nums proportional-nums;transition:background .4s,color .4s}
+main{overflow-x:clip}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0}
+h1,h2,h3{font-weight:400}
+ul,ol{list-style:none;padding:0}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+::selection{background:var(--accent-soft)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+.meta{font-style:italic;color:var(--ink-3);font-size:15px;line-height:1.45}
+.go{font-style:italic;color:var(--accent);font-size:16px}
+.go::after{content:"\00a0→";font-style:normal;display:inline-block;transition:transform .25s}
+.go:hover::after{transform:translateX(4px)}
+.lining{font-variant-numeric:lining-nums tabular-nums}
+
+.page{max-width:74rem;margin:0 auto;padding-inline:clamp(20px,4vw,48px)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(16px,2vw,32px)}
+.sub{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));column-gap:clamp(16px,2vw,32px)}
+
+/* masthead: sticky, gains a hairline once the page scrolls */
+.mast{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid transparent;transition:border-color .3s,background .4s}
+.mast.scrolled{border-bottom-color:var(--rule)}
+.mast .grid{height:var(--head);align-items:center}
+.mast .name{grid-column:1/4;font-size:17px;font-weight:500;letter-spacing:-.005em}
+.mast nav{grid-column:4/10;display:flex;gap:28px;font-size:16px;color:var(--ink-3)}
+.mast nav a{position:relative;padding:6px 0;transition:color .2s}
+.mast nav a:hover,.mast nav a[aria-current]{color:var(--ink)}
+.mast nav a::after{content:"";position:absolute;left:0;right:0;bottom:1px;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.mast nav a:hover::after,.mast nav a[aria-current]::after{transform:scaleX(1)}
+.tools{grid-column:10/13;justify-self:end;display:flex;gap:4px;margin-right:-8px}
+.icon{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;color:var(--ink-2);transition:color .2s,background .2s}
+.icon:hover{color:var(--accent);background:var(--accent-soft)}
+.icon .sun{display:none}
+:root[data-theme="dark"] .icon .sun{display:inline}:root[data-theme="dark"] .icon .moon{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .icon .sun{display:inline}:root:not([data-theme="light"]) .icon .moon{display:none}}
+@media (max-width:900px){.mast .name{grid-column:1/9}.mast nav{display:none}.tools{grid-column:9/13}}
+
+/* opening: a title page */
+.open{padding-block:clamp(40px,7vh,88px) 0;align-items:stretch}
+.open .words{grid-column:1/9;display:flex;flex-direction:column}
+.open .role{font-style:italic;color:var(--ink-3);font-size:18px}
+.open h1{font-size:clamp(3.2rem,7.4vw,6.6rem);line-height:.94;font-weight:300;letter-spacing:-.04em;font-variation-settings:"opsz" 72;margin:18px 0 0 -.05em}
+.open h1 span{display:block}
+.open .lede{font-size:clamp(19px,1.7vw,22px);line-height:1.5;color:var(--ink-2);max-width:31rem;margin-top:32px}
+.open figure{grid-column:9/13;position:relative;min-height:440px;overflow:hidden;border-radius:2px;background:var(--bg-2)}
+.open figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:48% 64%;filter:saturate(.85)}
+.toc{margin-top:auto;padding-top:48px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:20px}
+.toc a{display:block;border-top:1px solid var(--rule-2);padding-top:12px;transition:border-color .3s}
+.toc .n{display:block;font-style:italic;font-size:14px;color:var(--accent)}
+.toc .t{display:block;font-size:20px;line-height:1.25;margin-top:2px;transition:color .2s}
+.toc .c{display:block;font-style:italic;font-size:14px;color:var(--ink-3);margin-top:2px}
+.toc a:hover{border-top-color:var(--accent)}
+:root[data-theme="dark"] .open figure img,:root[data-theme="dark"] .films img{filter:saturate(.8) brightness(.88)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .open figure img,:root:not([data-theme="light"]) .films img{filter:saturate(.8) brightness(.88)}}
+.toc a:hover .t{color:var(--accent)}
+@media (max-width:900px){.open .words,.open figure{grid-column:1/-1}.open figure{order:-1;min-height:0;aspect-ratio:4/3;margin-bottom:32px}.toc{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}}
+@media (prefers-reduced-motion:no-preference){
+  .rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+  .rise:nth-child(2){animation-delay:.08s}.rise:nth-child(3){animation-delay:.16s}.rise:nth-child(4){animation-delay:.24s}
+  .open figure.rise{animation-delay:.12s}
+  @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}}
+
+/* sections: the head stays in view while its section passes */
+.sec{margin-top:clamp(112px,12vw,160px);border-top:1px solid var(--rule-2);padding-top:28px}
+.head{grid-column:1/4;position:sticky;top:calc(var(--head) + 24px);align-self:start}
+.head .n{font-style:italic;color:var(--accent);font-size:16px}
+.head h2{font-size:clamp(30px,2.8vw,38px);line-height:1.05;font-weight:350;letter-spacing:-.02em;font-variation-settings:"opsz" 60;margin-top:2px}
+.head p{margin-top:14px;max-width:14rem}
+.head .go{display:inline-block;margin-top:18px}
+.body{grid-column:4/13}
+@media (max-width:900px){.head{grid-column:1/-1;position:static;margin-bottom:36px}.head p{max-width:30rem}.body{grid-column:1/-1}}
+
+/* I. Writing: the latest leads, then the archive by year */
+.lead{grid-column:1/6;display:block}
+.lead h3{font-size:clamp(1.7rem,2.6vw,2.25rem);line-height:1.14;letter-spacing:-.015em;margin:8px 0 14px;font-variation-settings:"opsz" 60;text-wrap:balance;transition:color .2s}
+.lead p{font-size:18px;color:var(--ink-2)}
+.follow{grid-column:6/10}
+.follow a{display:block;padding-bottom:22px}
+.follow a+a{border-top:1px solid var(--rule);padding-top:20px}
+.follow h3{font-size:20px;line-height:1.25;margin-top:6px;text-wrap:balance;transition:color .2s}
+.lead:hover h3,.follow a:hover h3{color:var(--accent)}
+@media (max-width:900px){.lead,.follow{grid-column:1/-1}.follow{margin-top:36px}}
+.years{margin-top:72px}
+.year{padding:22px 0 26px;border-top:1px solid var(--rule)}
+.year .y{grid-column:1/3;font-size:34px;line-height:1;font-weight:300;letter-spacing:-.02em;color:var(--ink-3);font-variant-numeric:lining-nums;font-variation-settings:"opsz" 60}
+.year ul{grid-column:3/10}
+.year li a{display:block;padding:7px 0}
+.year li .t{font-size:18px;line-height:1.35;transition:color .2s}
+.year li .meta{display:block;font-size:14px}
+.year li a:hover .t{color:var(--accent)}
+.year .go{display:inline-block;margin-top:8px;font-size:15px}
+.earlier{grid-column:3/10;font-size:16px;color:var(--ink-3);font-style:italic}
+.earlier a{font-style:normal;color:var(--ink-2);margin-left:12px;white-space:nowrap}
+.earlier a sup{font-style:italic;font-size:11px;color:var(--ink-3);margin-left:2px}
+.earlier a:hover{color:var(--accent)}
+@media (max-width:640px){.year .y{grid-column:1/-1;margin-bottom:10px;font-size:28px}.year ul,.earlier{grid-column:1/-1}}
+
+/* II. Lectures: a course map */
+.intro{font-size:20px;line-height:1.5;color:var(--ink-2);max-width:36rem;margin-bottom:40px}
+.map{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(16px,2vw,32px);counter-reset:part}
+.map li{border-top:1px solid var(--rule)}
+.map a{display:grid;grid-template-columns:3.25rem 1fr;column-gap:12px;padding:18px 0 22px;align-items:start}
+.map .n{font-size:44px;line-height:.9;font-weight:300;color:var(--accent-2);font-variant-numeric:lining-nums;font-variation-settings:"opsz" 72;transition:color .3s}
+.map .t{font-size:21px;line-height:1.25;transition:color .2s}
+.map .meta{display:block;margin-top:6px}
+.map a:hover .n{color:var(--accent)}
+.map a:hover .t{color:var(--accent)}
+.map .begin{display:flex;flex-direction:column;justify-content:center;gap:8px;padding:22px 0 22px 4.0625rem}
+.map .begin a{display:inline;padding:0}
+@media (max-width:640px){.map{grid-template-columns:1fr}.map .begin{padding-left:0}}
+
+/* III. Films */
+.film-lead{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));column-gap:clamp(16px,2vw,32px);align-items:end}
+.film-lead .im{grid-column:1/6;overflow:hidden;border-radius:2px}
+.film-lead img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.film-lead .txt{grid-column:6/10;padding-bottom:4px}
+.film-lead h3{font-size:clamp(1.5rem,2.2vw,1.95rem);line-height:1.15;margin:6px 0 12px;text-wrap:balance;transition:color .2s}
+.film-lead p{font-size:16px;color:var(--ink-2)}
+.film-lead .go{display:inline-block;margin-top:16px}
+.film-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,32px);margin-top:48px}
+.film-row .im{overflow:hidden;border-radius:2px}
+.film-row img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.film-row h3{font-size:17px;line-height:1.3;margin-top:12px;transition:color .2s}
+.films img{filter:saturate(.75);transition:filter .6s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.films a:hover img{filter:none;transform:scale(1.03)}
+.films a:hover h3{color:var(--accent)}
+@media (max-width:900px){.film-lead .im,.film-lead .txt{grid-column:1/-1}.film-lead .txt{margin-top:16px}.film-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* IV. Research: three themes */
+.theme{padding:28px 0 32px;border-top:1px solid var(--rule)}
+.theme:first-child{border-top:0;padding-top:4px}
+.theme .plate{grid-column:1/3;height:120px;background:var(--accent);opacity:.8;-webkit-mask:var(--src) left top/contain no-repeat;mask:var(--src) left top/contain no-repeat}
+.theme .txt{grid-column:3/10}
+.theme h3{font-size:23px;line-height:1.2}
+.theme .lede{font-size:16px;color:var(--ink-2);margin-top:6px;max-width:34rem}
+.theme ul{margin-top:16px}
+.theme li a{display:block;padding:6px 0}
+.theme li .t{font-size:17px;line-height:1.35;transition:color .2s}
+.theme li .meta{display:block;font-size:14px}
+.theme li a:hover .t{color:var(--accent)}
+@media (max-width:640px){.theme .plate{grid-column:1/-1;height:72px;margin-bottom:16px}.theme .txt{grid-column:1/-1}}
+
+/* V. Index: a book's index, with leaders */
+.index{columns:2;column-gap:clamp(24px,4vw,56px)}
+.index a{display:flex;align-items:baseline;gap:8px;padding:6px 0;break-inside:avoid;font-size:17px}
+.index .name{transition:color .2s}
+.index .dots{flex:1;border-bottom:1px dotted var(--rule-2);transform:translateY(-4px);min-width:16px}
+.index .c{font-size:15px;color:var(--ink-3);font-variant-numeric:lining-nums tabular-nums}
+.index a:hover .name{color:var(--accent)}
+@media (max-width:640px){.index{columns:1}}
+
+/* colophon */
+footer{margin-top:clamp(120px,13vw,176px);padding-bottom:120px}
+footer .grid{border-top:1px solid var(--ink);padding-top:28px;row-gap:16px}
+footer .name{grid-column:1/4;font-size:17px;font-weight:500}
+footer p{grid-column:4/10;max-width:34rem;color:var(--ink-3);font-size:16px}
+footer ul{grid-column:10/13;display:flex;flex-direction:column;gap:2px;font-size:16px;color:var(--ink-2)}
+footer a:hover{color:var(--accent)}
+@media (max-width:900px){footer .name,footer p,footer ul{grid-column:1/-1}footer ul{flex-direction:row;flex-wrap:wrap;gap:4px 20px}}
+
+/* reading page: one column, centred */
+.progress{position:fixed;left:0;top:0;height:2px;width:100%;background:var(--accent);transform-origin:left;transform:scaleX(0);z-index:40}
+.col{max-width:38rem;margin:0 auto}
+.r-head{padding-block:clamp(48px,9vh,104px) 0}
+.r-head .kick{font-style:italic;font-size:16px;color:var(--ink-3)}
+.r-head .kick a{color:var(--accent)}
+.r-head h1{font-size:clamp(2.4rem,5.6vw,3.5rem);line-height:1.06;font-weight:350;letter-spacing:-.028em;font-variation-settings:"opsz" 72;margin-top:14px;text-wrap:balance}
+.r-head .dek{margin-top:20px;font-size:clamp(19px,1.8vw,22px);line-height:1.45;color:var(--ink-2);font-style:italic}
+.byline{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:32px;padding-block:14px;border-block:1px solid var(--rule);font-size:15px;color:var(--ink-3)}
+.byline b{font-weight:500;color:var(--ink)}
+.byline span+span::before{content:"·";margin-right:10px;color:var(--rule-2)}
+.prose{margin-top:40px;font-size:20px;line-height:1.62}
+.prose p+p{margin-top:1em}
+@supports (initial-letter:2){.prose>p:first-child::first-letter{initial-letter:2;font-weight:500;margin-right:.1em;color:var(--ink)}}
+.end{margin-top:56px;padding-top:24px;border-top:1px solid var(--rule)}
+.end dl{display:grid;grid-template-columns:7.5rem 1fr;gap:10px 20px;font-size:16px}
+.end dt{font-style:italic;color:var(--ink-3)}
+.end dd a{color:var(--accent)}
+.end .next{margin-top:64px}
+.end .next h2{font-size:28px;font-weight:350;letter-spacing:-.015em;margin-bottom:12px}
+.end .next a{display:block;padding:10px 0;border-top:1px solid var(--rule)}
+.end .next .t{font-size:19px;line-height:1.3;transition:color .2s}
+.end .next .meta{display:block}
+.end .next a:hover .t{color:var(--accent)}
+@media (max-width:640px){.end dl{grid-template-columns:1fr;gap:2px}.end dd{margin-bottom:10px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="mast"><div class="page grid">
+  <a class="name" href="index.html">Sashi Sivramkrishna</a>
+  <nav aria-label="Sections"><a href="index.html#writing">Writing</a><a href="index.html#lectures">Lectures</a><a href="index.html#films">Films</a><a href="index.html#research">Research</a></nav>
+  <div class="tools"><a class="icon" href="#" aria-label="Search (press /)" title="Search (press /)"><svg viewBox="0 0 20 20" width="19" height="19" aria-hidden="true"><circle cx="8.75" cy="8.75" r="5.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a><button class="icon" type="button" data-theme-toggle><svg viewBox="0 0 20 20" width="19" height="19" aria-hidden="true"><path class="moon" d="M15.5 12.6A6.5 6.5 0 0 1 7.4 4.5a6.5 6.5 0 1 0 8.1 8.1z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><g class="sun" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="10" cy="10" r="3.4"/><path d="M10 2.5v1.6M10 15.9v1.6M2.5 10h1.6M15.9 10h1.6M4.7 4.7l1.1 1.1M14.2 14.2l1.1 1.1M4.7 15.3l1.1-1.1M14.2 5.8l1.1-1.1"/></g></svg></button></div>
+</div></header>
+<main>
+<div class="page"><div class="grid open">
+  <div class="words">
+    <p class="role rise">Economist and historian</p>
+    <h1 class="rise"><span>Sashi</span><span>Sivramkrishna</span></h1>
+    <p class="lede rise">He writes about how money works, where the rupee came from, and what the iron, forests and gold of southern India tell us about its past.</p>
+    <nav class="rise" aria-label="Contents"><ol class="toc"><li><a href="#writing"><span class="n">I</span><span class="t">Writing</span><span class="c">112 pieces</span></a></li><li><a href="#lectures"><span class="n">II</span><span class="t">Lectures</span><span class="c">125 lectures</span></a></li><li><a href="#films"><span class="n">III</span><span class="t">Films</span><span class="c">5 films</span></a></li><li><a href="#research"><span class="n">IV</span><span class="t">Research</span><span class="c">31 papers</span></a></li><li><a href="#index"><span class="n">V</span><span class="t">Index</span><span class="c">19 subjects</span></a></li></ol></nav>
+  </div>
+  <figure class="rise"><img src="../img/sashi.webp" alt="Sashi Sivramkrishna at the foot of a standing stone"></figure>
+</div></div>
+
+<section class="page" id="writing" aria-labelledby="h-writing"><div class="grid sec">
+  <header class="head"><span class="n">I</span><h2 id="h-writing">Writing</h2><p class="meta">Columns for Moneycontrol, The Wire, Mint, Deccan Herald and others, each in full.</p><a class="go" href="#">All 112 pieces</a></header>
+  <div class="body"><div class="sub"><a class="lead" href="essay.html"><span class="meta">Moneycontrol, 22 May 2025</span><h3>Bond yields and downgrades: Debunking the mainstream economic myths</h3><p>Moody’s recent downgrade of US debt rattled bond markets, triggering sharp moves in yields. But dig deeper, and you’ll find a more complex reality behind the headlines</p></a>
+  <div class="follow"><a href="essay.html"><span class="meta">Moneycontrol, 14 May 2025</span><h3>Does converting yuan into gold pose a threat to the dollar?</h3></a><a href="essay.html"><span class="meta">Moneycontrol, 30 April 2025</span><h3>Utah pays vendors in gold: Toward a gold standard?</h3></a></div></div>
+<div class="years"><div class="year sub"><span class="y">2025</span><ul><li><a href="essay.html"><span class="t">Trump’s diktats are undermining the dollar as international currency</span><span class="meta">Moneycontrol, 17 April</span></a></li><li><a href="essay.html"><span class="t">The Mar-a-Lago Accord: An imminent proposal to restructure the global financial order</span><span class="meta">Moneycontrol, 2 April</span></a></li><li><a href="essay.html"><span class="t">Trump’s tariff gambit sparks dollar dominance debate</span><span class="meta">Moneycontrol, 21 March</span></a></li><li><a href="essay.html"><span class="t">Deconstructing the DOGE narrative about government debt</span><span class="meta">Moneycontrol, 10 March</span></a></li><li><a class="go" href="#">4 more from 2025</a></li></ul></div><div class="year sub"><span class="y">2023</span><ul><li><a href="essay.html"><span class="t">A better alternative to the Congress’s poll promises in Karnataka</span><span class="meta">Moneycontrol, 18 May</span></a></li><li><a href="essay.html"><span class="t">US debt ceiling crisis: a self-inflicted wound</span><span class="meta">Moneycontrol, 4 May</span></a></li><li><a href="essay.html"><span class="t">Will Europe recede into macroeconomic instability with its proposed new fiscal rule?</span><span class="meta">Moneycontrol, 24 April</span></a></li><li><a href="essay.html"><span class="t">Remembering BR Ambedkar as a monetary economist</span><span class="meta">14 April</span></a></li><li><a class="go" href="#">9 more from 2023</a></li></ul></div><div class="year sub"><span class="y">2022</span><ul><li><a href="essay.html"><span class="t">Is UK’s return to austerity warranted?</span><span class="meta">Moneycontrol, 22 November</span></a></li><li><a href="essay.html"><span class="t">Is the Japanese miracle coming to an end?</span><span class="meta">Moneycontrol, 2 November</span></a></li><li><a href="essay.html"><span class="t">How monetary policy triumphed over fiscal policy in the UK crisis</span><span class="meta">Moneycontrol, 27 October</span></a></li><li><a href="essay.html"><span class="t">Why countries want to de-dollarize the international economy?</span><span class="meta">Moneycontrol, 13 October</span></a></li><li><a class="go" href="#">16 more from 2022</a></li></ul></div><div class="year sub"><span class="y" aria-hidden="true"></span><p class="earlier">Earlier <a href="#">2021<sup>25</sup></a><a href="#">2020<sup>14</sup></a><a href="#">2019<sup>5</sup></a><a href="#">2018<sup>5</sup></a><a href="#">2017<sup>5</sup></a><a href="#">2016<sup>3</sup></a><a href="#">2015<sup>1</sup></a></p></div></div></div>
+</div></section>
+<section class="page" id="lectures" aria-labelledby="h-lectures"><div class="grid sec">
+  <header class="head"><span class="n">II</span><h2 id="h-lectures">Lectures</h2><p class="meta">125 short lectures, 23 h 18 min. Every one has a full transcript.</p><a class="go" href="#">All lectures</a></header>
+  <div class="body"><p class="intro">A complete course in macroeconomics from a Modern Money Theory perspective. It starts with what money is, works through fiscal policy, banking and central banks, and ends with crises in other countries read through their sectoral balances.</p>
+<ol class="map"><li><a href="#"><span class="n">1</span><span><span class="t">Macroeconomics &amp; Money</span><span class="meta">27 lectures, 3 h 09 min</span></span></a></li><li><a href="#"><span class="n">2</span><span><span class="t">Fiscal Policy</span><span class="meta">21 lectures, 4 h 18 min</span></span></a></li><li><a href="#"><span class="n">3</span><span><span class="t">Modern Banking &amp; Credit</span><span class="meta">21 lectures, 3 h 51 min</span></span></a></li><li><a href="#"><span class="n">4</span><span><span class="t">Monetary Policy &amp; Central Bank Operations</span><span class="meta">25 lectures, 4 h 48 min</span></span></a></li><li><a href="#"><span class="n">5</span><span><span class="t">Inflation, Profits &amp; Unemployment</span><span class="meta">13 lectures, 3 h 11 min</span></span></a></li><li><a href="#"><span class="n">6</span><span><span class="t">International Country Studies</span><span class="meta">17 lectures, 3 h 40 min</span></span></a></li><li><a href="#"><span class="n">7</span><span><span class="t">Summary and Conclusion</span><span class="meta">1 lecture, 19 min</span></span></a></li><li class="begin"><a class="go" href="#">Start with the first lecture</a><a class="go" href="#">Take it as a course on Udemy</a></li></ol></div>
+</div></section>
+<section class="page" id="films" aria-labelledby="h-films"><div class="grid sec">
+  <header class="head"><span class="n">III</span><h2 id="h-films">Films</h2><p class="meta">Documentaries on the history and people of southern India, and a new docufiction.</p><a class="go" href="#">All films</a></header>
+  <div class="body"><div class="films">
+  <a class="film-lead" href="#"><div class="im"><img src="../img/pawgur.webp" alt="A still from The Incidents at Pawgur, 1830"></div>
+    <div class="txt"><span class="meta">Docufiction, 2026</span><h3>The Incidents at Pawgur, 1830</h3><p>Amid the stark landscapes of Pavagada in southern India, a fleeting UFO encounter draws two researchers and a local explorer into a journey that spans centuries.</p><span class="go">Watch the trailer</span></div></a>
+  <div class="film-row"><a href="#"><div class="im"><img src="../img/indigo-factory.webp" alt="" loading="lazy"></div><h3>The Indigo Factory</h3><span class="meta">Documentary, 60 min</span></a><a href="#"><div class="im"><img src="../img/curse-of-talakad.webp" alt="" loading="lazy"></div><h3>The Curse of Talakad</h3><span class="meta">Documentary, 47 min</span></a><a href="#"><div class="im"><img src="../img/a-looming-past.webp" alt="" loading="lazy"></div><h3>A Looming Past</h3><span class="meta">Documentary, 54 min</span></a><a href="#"><div class="im"><img src="../img/yes-we-can.webp" alt="" loading="lazy"></div><h3>Yes We Can</h3><span class="meta">Documentary, 2013, 55 min</span></a></div>
+</div></div>
+</div></section>
+<section class="page" id="research" aria-labelledby="h-research"><div class="grid sec">
+  <header class="head"><span class="n">IV</span><h2 id="h-research">Research</h2><p class="meta">Journal articles and working papers, each readable as a page.</p><a class="go" href="#">All 31 papers</a></header>
+  <div class="body"><div class="theme sub"><div class="plate" style="--src:url(../img/forge.png)" aria-hidden="true"></div><div class="txt">
+  <h3>Iron, forests and empire</h3><p class="lede">Traditional iron smelting on the Deccan, the charcoal it burned, and the colonial forest laws that ended it.</p>
+  <ul><li><a href="essay.html"><span class="t">Gold mining institutions in Nilgiri–Wayanad: A historical–institutional perspective</span><span class="meta">Economic &amp; Political Weekly, 2017</span></a></li><li><a href="essay.html"><span class="t">Characterization of gold mining institutions in the Nilgiri-Wayanad region of India: A historical-institutional perspective</span><span class="meta">South Asian Network for Development and Environmental Economics (SANDEE), 2017</span></a></li></ul>
+</div></div><div class="theme sub"><div class="plate" style="--src:url(../img/cart.png)" aria-hidden="true"></div><div class="txt">
+  <h3>Buchanan’s Mysore and the Great Divergence</h3><p class="lede">Living standards, farming and gold mining in southern India around 1800.</p>
+  <ul><li><a href="essay.html"><span class="t">George Gunton’s divergent view on the origin of the Great Divergence: The dynamics of social wants in England and India</span><span class="meta">Essays in Economic &amp; Business History, 2023</span></a></li><li><a href="essay.html"><span class="t">Estimating agricultural productivity in Mysore and South Canara from Buchanan’s Journey (1800–01): Positioning India in the Great Divergence debate</span><span class="meta">Economic &amp; Political Weekly, 2015</span></a></li></ul>
+</div></div><div class="theme sub"><div class="plate" style="--src:url(../img/oil-mill.png)" aria-hidden="true"></div><div class="txt">
+  <h3>Money, the rupee and crises</h3><p class="lede">How the rupee became modern money, and country crises read through who saves and who spends.</p>
+  <ul><li><a href="essay.html"><span class="t">The crux of the Argentine paradox: a sectoral financial balances perspective</span><span class="meta">NMIMS Journal of Economics &amp; Public Policy, 2019</span></a></li><li><a href="essay.html"><span class="t">Macroeconomic implications of US sanctions on Iran: a sectoral financial balances analysis</span><span class="meta">Studies in Business and Economics, 2019</span></a></li></ul>
+</div></div></div>
+</div></section>
+<section class="page" id="index" aria-labelledby="h-index"><div class="grid sec">
+  <header class="head"><span class="n">V</span><h2 id="h-index">Index</h2><p class="meta">Every subject he has written on, with the number of pieces.</p></header>
+  <div class="body"><div class="index"><a href="#"><span class="name">Agriculture and contract farming</span><span class="dots" aria-hidden="true"></span><span class="c">1</span></a><a href="#"><span class="name">Banking and credit</span><span class="dots" aria-hidden="true"></span><span class="c">19</span></a><a href="#"><span class="name">Central banks and monetary policy</span><span class="dots" aria-hidden="true"></span><span class="c">52</span></a><a href="#"><span class="name">Country crises and sectoral balances</span><span class="dots" aria-hidden="true"></span><span class="c">23</span></a><a href="#"><span class="name">Development and poverty</span><span class="dots" aria-hidden="true"></span><span class="c">15</span></a><a href="#"><span class="name">Digital money and crypto</span><span class="dots" aria-hidden="true"></span><span class="c">8</span></a><a href="#"><span class="name">The dollar and the world economy</span><span class="dots" aria-hidden="true"></span><span class="c">19</span></a><a href="#"><span class="name">Economic thought and economists</span><span class="dots" aria-hidden="true"></span><span class="c">37</span></a><a href="#"><span class="name">Environmental history</span><span class="dots" aria-hidden="true"></span><span class="c">11</span></a><a href="#"><span class="name">Fiscal policy and deficits</span><span class="dots" aria-hidden="true"></span><span class="c">44</span></a><a href="#"><span class="name">Francis Buchanan and Mysore</span><span class="dots" aria-hidden="true"></span><span class="c">10</span></a><a href="#"><span class="name">Gold</span><span class="dots" aria-hidden="true"></span><span class="c">7</span></a><a href="#"><span class="name">Gold mining in Nilgiri-Wayanad</span><span class="dots" aria-hidden="true"></span><span class="c">3</span></a><a href="#"><span class="name">The Great Divergence</span><span class="dots" aria-hidden="true"></span><span class="c">4</span></a><a href="#"><span class="name">India’s economy and budgets</span><span class="dots" aria-hidden="true"></span><span class="c">37</span></a><a href="#"><span class="name">Industry, firms and markets</span><span class="dots" aria-hidden="true"></span><span class="c">23</span></a><a href="#"><span class="name">Iron, steel and forests</span><span class="dots" aria-hidden="true"></span><span class="c">8</span></a><a href="#"><span class="name">Modern Money Theory</span><span class="dots" aria-hidden="true"></span><span class="c">33</span></a><a href="#"><span class="name">The rupee and monetary history</span><span class="dots" aria-hidden="true"></span><span class="c">16</span></a></div></div>
+</div></section>
+</main>
+<footer class="page"><div class="grid"><span class="name">Sashi Sivramkrishna</span>
+<p>Economist and historian. MA in economics, University of Bombay; PhD, Cornell. Every piece here links to where it first appeared and is reproduced with his permission. Engravings from Francis Buchanan’s <i>Journey</i> (1807). Set in Newsreader.</p>
+<ul><li><a href="#">YouTube</a></li><li><a href="#">Academia.edu</a></li><li><a href="#">Udemy course</a></li><li><a href="#">Feed</a></li><li><a href="#">Full text for machines</a></li></ul></div></footer>
+<aside class="proto-switch" aria-label="Prototype switcher"><a href="../d/index.html" aria-current=page>D · Quiet + Index</a><a href="../a/index.html">A</a><a href="../b/index.html">B</a><a href="../c/index.html">C</a><a href="essay.html">Reading page →</a></aside>
+<style>
+.proto-switch{position:fixed;z-index:50;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:2px;padding:4px;border-radius:999px;
+  background:rgba(20,20,28,.88);backdrop-filter:blur(8px);font:500 12px/1 system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.18);white-space:nowrap}
+.proto-switch a{color:#c9cbd6;padding:8px 12px;border-radius:999px;text-decoration:none}
+.proto-switch a:hover{color:#fff}
+.proto-switch a[aria-current]{background:#fff;color:#111}
+@media (max-width:520px){.proto-switch a{padding:8px 8px}}
+@media print{.proto-switch{display:none}}
+</style>
+<script>
+const root=document.documentElement;
+const isDark=()=>(root.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))==="dark";
+for(const b of document.querySelectorAll("[data-theme-toggle]")){
+  const label=()=>b.setAttribute("aria-label",isDark()?"Switch to light theme":"Switch to dark theme");
+  b.addEventListener("click",()=>{const n=isDark()?"light":"dark";root.dataset.theme=n;try{localStorage.setItem("theme",n)}catch(e){}label()});label();
+}
+</script>
+<script>
+const mast=document.querySelector(".mast");
+addEventListener("scroll",()=>mast.classList.toggle("scrolled",scrollY>8),{passive:true});
+addEventListener("keydown",ev=>{if(ev.key==="/"&&!/^(INPUT|TEXTAREA)$/.test(ev.target.tagName)){ev.preventDefault()}});
+</script>
+</body>
+</html>

@@ -1,0 +1,365 @@
+{
+ "meta": {
+  "work_id": 37003975,
+  "title": "Do bank bailouts really use taxpayers' money?",
+  "title_printed": "Do Bank Bailouts Really Use Taxpayers’ Money?",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2018-07-06",
+  "venue": "Newsclick",
+  "kind": "column",
+  "standfirst": "While this short analysis does not evaluate the options available to tackle the NPA crisis, it nonetheless makes possible, a fairer assessment of available policies by dispelling our naïve understanding of modern money and the myth that taxpayers actually fund government spending on bank recapitalisation.",
+  "source_url": "https://www.academia.edu/37003975/Do_Bank_Bailouts_Really_Use_Taxpayers_Money",
+  "academia": {
+   "work_id": 37003975,
+   "title": "Do Bank Bailouts Really Use Taxpayers' Money?",
+   "url": "https://www.academia.edu/37003975/Do_Bank_Bailouts_Really_Use_Taxpayers_Money",
+   "venue": "Newsclick",
+   "year": 2018,
+   "abstract": "While this short analysis does not evaluate the options available to tackle the NPA crisis, it nonetheless makes possible, a fairer assessment of available policies by dispelling our naïve understanding of modern money and the myth that taxpayers actually fund government spending on bank recapitalisation.",
+   "attachment_id": 56953410,
+   "download_url": "https://www.academia.edu/attachments/56953410/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/56953410/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-r0",
+    "kind": "page_header",
+    "text": "7/8/2018",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r1",
+    "kind": "page_header",
+    "text": "Do Bank Bailouts Really Use Taxpayers’ Money? | NewsClick",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r9",
+    "kind": "figure",
+    "text": "(https://www.newsclick.in/sites/default/files/2018-07/NPAs%20Crisis%20In%20India.jpg)",
+    "why": "figure_drop:other"
+   },
+   {
+    "page": 1,
+    "region": "p0-r10",
+    "kind": "caption",
+    "text": "(https://www.newsclick.in/sites/default/files/2018-07/NPAs%20Crisis%20In%20India.jpg)",
+    "why": "caption_of_unpublished_figure"
+   },
+   {
+    "page": 1,
+    "region": "p0-r11",
+    "kind": "page_footer",
+    "text": "https://www.newsclick.in/do-bank-bailouts-really-use-taxpayers-money",
+    "why": "page_footer"
+   },
+   {
+    "page": 1,
+    "region": "p0-r12",
+    "kind": "page_number",
+    "text": "1/9",
+    "why": "page_number"
+   },
+   {
+    "page": 2,
+    "region": "p1-r0",
+    "kind": "page_header",
+    "text": "7/8/2018",
+    "why": "page_header"
+   },
+   {
+    "page": 2,
+    "region": "p1-r1",
+    "kind": "page_header",
+    "text": "Do Bank Bailouts Really Use Taxpayers’ Money? | NewsClick",
+    "why": "page_header"
+   },
+   {
+    "page": 2,
+    "region": "p1-r8",
+    "kind": "page_footer",
+    "text": "https://www.newsclick.in/do-bank-bailouts-really-use-taxpayers-money",
+    "why": "page_footer"
+   },
+   {
+    "page": 2,
+    "region": "p1-r9",
+    "kind": "page_number",
+    "text": "2/9",
+    "why": "page_number"
+   },
+   {
+    "page": 3,
+    "region": "p2-r0",
+    "kind": "page_header",
+    "text": "7/8/2018",
+    "why": "page_header"
+   },
+   {
+    "page": 3,
+    "region": "p2-r1",
+    "kind": "page_header",
+    "text": "Do Bank Bailouts Really Use Taxpayers’ Money? | NewsClick",
+    "why": "page_header"
+   },
+   {
+    "page": 3,
+    "region": "p2-r7",
+    "kind": "page_footer",
+    "text": "https://www.newsclick.in/do-bank-bailouts-really-use-taxpayers-money",
+    "why": "page_footer"
+   },
+   {
+    "page": 3,
+    "region": "p2-r8",
+    "kind": "page_number",
+    "text": "3/9",
+    "why": "page_number"
+   },
+   {
+    "page": 4,
+    "region": "p3-r0",
+    "kind": "page_header",
+    "text": "7/8/2018",
+    "why": "page_header"
+   },
+   {
+    "page": 4,
+    "region": "p3-r1",
+    "kind": "page_header",
+    "text": "Do Bank Bailouts Really Use Taxpayers’ Money? | NewsClick",
+    "why": "page_header"
+   },
+   {
+    "page": 4,
+    "region": "p3-r8",
+    "kind": "page_footer",
+    "text": "https://www.newsclick.in/do-bank-bailouts-really-use-taxpayers-money",
+    "why": "page_footer"
+   },
+   {
+    "page": 4,
+    "region": "p3-r9",
+    "kind": "page_number",
+    "text": "4/9",
+    "why": "page_number"
+   },
+   {
+    "page": 5,
+    "region": "p4-r0",
+    "kind": "page_header",
+    "text": "7/8/2018",
+    "why": "page_header"
+   },
+   {
+    "page": 5,
+    "region": "p4-r1",
+    "kind": "page_header",
+    "text": "Do Bank Bailouts Really Use Taxpayers’ Money? | NewsClick",
+    "why": "page_header"
+   },
+   {
+    "page": 5,
+    "region": "p4-r5",
+    "kind": "page_footer",
+    "text": "https://www.newsclick.in/do-bank-bailouts-really-use-taxpayers-money",
+    "why": "page_footer"
+   },
+   {
+    "page": 5,
+    "region": "p4-r6",
+    "kind": "page_number",
+    "text": "5/9",
+    "why": "page_number"
+   },
+   {
+    "page": 1,
+    "region": "p0-r2#0",
+    "kind": "text",
+    "text": "Politics (/articlelist/Politics)",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r3#0",
+    "kind": "text",
+    "text": "India (/articlelist/India)",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r4#0",
+    "kind": "text",
+    "text": "Economy (/articlelist/Economy)",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r8#0",
+    "kind": "text",
+    "text": "(https://www.facebook.com/sharer/sharer.php?u=http://www.newsclick.in/do-bank-bailouts-really-use-taxpayers-money) (https://twitter.com/intent/tweet?text=Do Bank Bailouts Really Use Taxpayers’ Money? &url=http://www.newsclick.in/do-bank-bailouts-really-use-taxpayers-money) (mailto:?subject=Do Bank B",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-r3",
+    "kind": "list",
+    "text": "Also Read: IDBI-LIC – Another Disaster In The Making (/idbi-lic-another-disaster-making)",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-r4#0",
+    "kind": "text",
+    "text": "Also Read: Is India’s Banking System Becoming like Humpty Dumpty? (/indias-banking-system-becoming-humpty-dumpty)",
+    "why": "clutter"
+   },
+   {
+    "page": 5,
+    "region": "p4-r2",
+    "kind": "title",
+    "text": "Also Watch: 4 Years of Modi Government and the Banking Sector (/4-years-modi-government-and-banking-sector)",
+    "why": "clutter"
+   },
+   {
+    "page": 5,
+    "region": "p4-r4#0",
+    "kind": "text",
+    "text": "Sashi Sivramkrishna’s book on India’s macroeconomy from a Modern Money Theory perspective will be published this year.",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": [
+    {
+     "id": 25,
+     "kind": "text",
+     "text": "While this short analysis does not evaluate the options available to tackle the NPA crisis, it nonetheless makes possible, a fairer assessment of available policies by dispelling our naïve understandi"
+    }
+   ]
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 2,
+   "region": "p1-r2#0",
+   "kind": "text",
+   "text": "India faces a massive NPA problem which not only continues to grow, but is even likely to worsen. The figures (https://www.firstpost.com/business/banks-bad-loans-pile-crosses-rs-10-lakh-crore-up-rs-1-39-lakh-crore-in-march-quarter-the-npa-mess-explained-in-7-charts-4496431.html) are alarming; NPAs grew by a whopping amount of Rs.3.13 lakh crores in the financial year 2018 to cross the Rs.10 lakh crores mark, amounting to some 11% of the total loans given by the commercial banking sector. The Reserve Bank of India (RBI) has further cautioned that Public Sector Banks (PSBs), which constitute about 70% of the banking system, are likely to see their NPAs worsen (http://www.newindianexpress.com/business/2018/jun/26/banking-sector-stress-to-remain-high-this-fiscal-rbi-1833970.html) this year. India now faces one of the biggest NPA problems in the world— of crisis proportions, no doubt— with adverse implications for investment and inclusive growth.",
+   "id": 7
+  },
+  {
+   "page": 2,
+   "region": "p1-r4#0",
+   "kind": "text",
+   "text": "In situations when loans turn bad and must be written off, banks are compelled to do so against their capital, since adjustment against other creditors including depositors (bail-ins) is usually not permitted. When a bank’s capital is decimated by bad loans, bank lending suffers. Basel III norms, for instance, require capital adequacy of around 8% to 10.5% of the risk-weighted assets (bank loans) generated.",
+   "id": 9
+  },
+  {
+   "page": 2,
+   "region": "p1-r5#0",
+   "kind": "text",
+   "text": "Erosion of capital due to bad debt write-offs, therefore, constrains credit growth and consequently, investment and working capital finance across all sectors of the economy. With India’s PSBs accounting for a significant portion of NPAs, the immediate task on hand for the government is to infuse capital into these banks, meet adequacy norms, and restore their ability to lend.",
+   "id": 10
+  },
+  {
+   "page": 2,
+   "region": "p1-r6",
+   "kind": "section_header",
+   "text": "THE POLITICAL FALLOUT OF BANK BAILOUTS",
+   "id": 11
+  },
+  {
+   "page": 2,
+   "region": "p1-r7#0",
+   "kind": "text",
+   "text": "From privatisation of banks to the creation of a bad bank into which all NPAs can be hived off, from bank bail-ins to governance reforms, many solutions to the NPA crisis are being currently debated in India. However, the most pressing problem that cannot be circumvented is the recapitalization of banks. Raising money in the market would be one way to recapitalize a bank. However, a bank facing a severe NPA problem may not be able to do so in the markets without offering deep discounts on the price of its shares. Banks, especially PSBs, would therefore look to the government to infuse capital through a bailout package. A question that immediately follows is, “where does the government get the money to rescue the banks?” The most obvious answer is, “taxpayers’ money”. This leads us to rather hastily conclude that taxpayers bear the burden of rescuing a few crony capitalists, although in some instances the",
+   "id": 12
+  },
+  {
+   "page": 3,
+   "region": "p2-r2#0",
+   "kind": "text",
+   "text": "defaulters may well be over-indebted farmers. The political fallout of such a simplistic understanding of bailouts actually preempts recapitalisation plans and is instead making bank bail-ins the preferred option in many countries around the world.",
+   "id": 13
+  },
+  {
+   "page": 3,
+   "region": "p2-r3",
+   "kind": "section_header",
+   "text": "TAXES DO NOT FUND GOVERNMENT SPENDING",
+   "id": 14
+  },
+  {
+   "page": 3,
+   "region": "p2-r4#0",
+   "kind": "text",
+   "text": "At the core of this (mis)understanding lays the notion of money in neoliberal economics. It is taken for granted that taxes fund government spending. This is simply not true; state money comes into existence through government spending, by which the government effectively transfers real resources from the private sector to itself. The private sector accepts state money (an IOU or liability of the state) because it is mandatory that tax obligations be settled only in this money, issued by an economically sovereign government (rupees in India, dollars in the USA, pounds in Britain, and so on). State money consists of both, currency in circulation as well as reserve accounts held by commercial banks at the central bank. Governments, therefore, do not need taxes to spend. On the other hand, the private sector needs state money to settle its tax obligations to the state. Heterodox economics, Modern Money Theory (https://theconversation.com/explainer-what-is-modern-monetary-theory-72095) (MMT) in particular, considers taxes as one way of draining the system of money in the hands of the private sector that if left in circulation, is likely to cause inflation. Fiscal deficits are nothing more than untaxed money spent into existence by the government. If governments were to run a fiscal surplus, then all that is spent by the government would have to be “returned” to it and some more too (from our savings). The obsession over fiscal deficits is therefore unfortunate and has been hyped in order to reduce the role of governments in the real economy to the minimum possible. This has been institutionalised through legislation like the Fiscal Responsibility and Budget Management (FRBM) Act of 2003, in India.",
+   "id": 15
+  },
+  {
+   "page": 3,
+   "region": "p2-r5",
+   "kind": "section_header",
+   "text": "THE BANK RECAPITALISATION PROCESS",
+   "id": 16
+  },
+  {
+   "page": 3,
+   "region": "p2-r6#0",
+   "kind": "text",
+   "text": "Consider a situation where the government decides to override some arbitrary fiscal deficit target (usually around 3%), and instead go ahead with writing-off all bad debts and recapitalise banks through simple and straightforward deficit financing, or what economists refer to as “printing money”. This process would begin by issuing bonds to the RBI against which its account at the RBI would be credited with reserve money. This reserve money would be transferred (credited) to the accounts of commercial banks by debiting the account of the government at the RBI. However, at the same time, the commercial banks would issue equity shares to the government against the reserve money credited into its accounts at the RBI. An additional problem could arise here; all else constant, the increase in reserve money with banks (or what is called liquidity) would cause a fall in interbank money market interest rates. To siphon off the entire excess liquidity infused by the government’s purchase of bank equity, and thereby maintain its target interest rate, the RBI would “sell” the government bonds it possesses to commercial banks in exchange for reserves. On careful scrutiny, it can be seen that the set of transactions between the government and",
+   "id": 17
+  },
+  {
+   "page": 4,
+   "region": "p3-r2#0",
+   "kind": "text",
+   "text": "commercial banks amounts to nothing more than a swap of government bonds for equity shares of banks. In all these transactions, the non-banking private sector’s balance sheet undergoes absolutely no change. Moreover, no additional tax burden is levied on it by the government to raise money for the recapitalisation of banks as is commonly touted. Once recapitalised, banks can meet their capital adequacy norms and restore the supply of credit in the economy.",
+   "id": 18
+  },
+  {
+   "page": 4,
+   "region": "p3-r3#0",
+   "kind": "text",
+   "text": "What about the repayment of bonds in the longer term? Without discussing the MMT position on the myth (https://moslereconomics.com/wp-",
+   "id": 19
+  },
+  {
+   "page": 4,
+   "region": "p3-r5#0",
+   "kind": "text",
+   "text": "content/powerpoints/7DIF.pdf) that public debts impose a burden on future generations, it suffices to mention here that while the government has a long term liability (bond), it also acquires a long term asset (equity). In the short term, its interest payments on bonds could be offset by the dividend earned on equity.",
+   "id": 21
+  },
+  {
+   "page": 4,
+   "region": "p3-r6",
+   "kind": "section_header",
+   "text": "BAILOUTS OR BAIL-INS?",
+   "id": 22
+  },
+  {
+   "page": 4,
+   "region": "p3-r7#0",
+   "kind": "text",
+   "text": "The primary question about bailouts is not “where is the money for it”, but the moral hazard problem. If bad debt write offs were so easy— which is actually the case— then commercial banks can become complacent about taking risks in future. This is an issue the world continues to grapple, without any definite solution in sight. At the same time, a rejection of bank bailouts on the grounds that taxpayers are footing the bill of failed capitalists and distressed farmers, is leading governments to consider bank bail-ins as a more appropriate policy tool to deal with stressed banks. The Financial Resolution and Deposit Insurance (FRDI) Bill, 2017, has opened the doors to bank bail-ins in India, wherein bad debts of banks could be written off against the holdings of banks’ creditors including depositors and fixed deposit holders. While the FRDI has several safeguards (https://thewire.in/banking/in-defence-of-the-frdi-bill-banking-finiancial-regulators) to prevent abuse of bail-ins by banks, it could nonetheless lead to a breakdown in the public’s confidence in the banking system and a flight to cash just like it happened in Cyprus (https://voxeu.org/article/banking-crisis-bail-ins-and-money-holdings-lessons-cyprus) in 2013.",
+   "id": 23
+  },
+  {
+   "page": 5,
+   "region": "p4-r3#0",
+   "kind": "text",
+   "text": "While this short analysis does not evaluate the options available to tackle the NPA crisis, it nonetheless makes possible, a fairer assessment of available policies by dispelling our naïve understanding of modern money and the myth that taxpayers actually fund government spending on bank recapitalisation.",
+   "id": 25
+  }
+ ]
+}

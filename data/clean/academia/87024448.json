@@ -1,0 +1,246 @@
+{
+ "meta": {
+  "work_id": 87024448,
+  "title": "How Japan leveraged commercial banks for high economic growth",
+  "title_printed": "How Japan leveraged commercial banks for high economic growth",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2022-09-21",
+  "venue": "Moneycontrol",
+  "kind": "column",
+  "standfirst": "Privatising banks is no panacea. Instead, India would do well to learn from Japan’s ‘window-guidance’ system that first identified which sectors are most likely to achieve national macroeconomic objectives and thereafter ensure that these sectors receive credit cheaply and to the extent required",
+  "source_url": "https://www.academia.edu/87024448/How_Japan_leveraged_commercial_banks_for_high_economic_growth",
+  "academia": {
+   "work_id": 87024448,
+   "title": "How Japan leveraged commercial banks for high economic growth",
+   "url": "https://www.academia.edu/87024448/How_Japan_leveraged_commercial_banks_for_high_economic_growth",
+   "venue": "Moneycontrol",
+   "year": 2022,
+   "abstract": "Privatising banks is no panacea. Instead, India would do well to learn from Japan’s ‘window-guidance’ system that first identified which sectors are most likely to achieve national macroeconomic objectives and thereafter ensure that these sectors receive credit cheaply and to the extent required.",
+   "attachment_id": 91350537,
+   "download_url": "https://www.academia.edu/attachments/91350537/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/91350537/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-text#0",
+    "kind": "text",
+    "text": "1 ",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-text#5",
+    "kind": "text",
+    "text": " Representative image",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-text#8",
+    "kind": "text",
+    "text": "****",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#0",
+    "kind": "text",
+    "text": "2 ",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#3",
+    "kind": "section_header",
+    "text": "Sashi Sivramkrishna",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#4",
+    "kind": "section_header",
+    "text": "studies",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#5",
+    "kind": "section_header",
+    "text": "macroeconomics",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#6",
+    "kind": "section_header",
+    "text": "from",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#7",
+    "kind": "section_header",
+    "text": "a",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#8",
+    "kind": "section_header",
+    "text": "Modern",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#9",
+    "kind": "section_header",
+    "text": "Money",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#10",
+    "kind": "section_header",
+    "text": "Theory",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#11",
+    "kind": "section_header",
+    "text": "(MMT)",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#12",
+    "kind": "text",
+    "text": "*perspective. Views are personal and do not represent the stand of this publication.* ",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": [
+    {
+     "id": 20,
+     "kind": "text",
+     "text": "3 their ability to open branches and raise deposits made them more dependent on the BoJ for reserve money.  The discount rate was held below the money market rate so that commercial banks found it pro"
+    }
+   ]
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-text#6",
+   "kind": "text",
+   "text": "- Profit maximization by banks at the micro-level will not automatically achieve high rates of macroeconomic growth - Instead, Japan chose a system of ‘window guidance’ where they identified sectors most likely to achieve national objectives and ensured that cheap credit went to them-They directed credit to industries that could quickly grow in size and competitiveness",
+   "id": 6
+  },
+  {
+   "page": 1,
+   "region": "p0-text#7",
+   "kind": "text",
+   "text": "- Propelled by this strategy, Japan entered a phase of strong growth in the 1950s",
+   "id": 7
+  },
+  {
+   "page": 1,
+   "region": "p0-text#9",
+   "kind": "text",
+   "text": "In an exclusive interview with Moneycontrol, former Reserve Bank of India (RBI) Governor Duvvuri Subbarao clearly articulated how India adopted a mixed banking sector, with the private sector focusing almost entirely on profit maximisation while public sector banks pursued social objectives, compromising on profits.",
+   "id": 9
+  },
+  {
+   "page": 1,
+   "region": "p0-text#10",
+   "kind": "text",
+   "text": "Between these two extremes, Japan leveraged commercial banking by using a strategy called ‘window guidance’ wherein the government induced its central bank, the Bank of Japan (BoJ), to ensure that credit reaches identified sectors or even specific companies to achieve its economic objective of rapid growth, rather than purposes ‘social’ in nature, as for instance, financial inclusion and lending to microenterprises.  The latter objectives fall under the ambit of priority sector lending (PSL) in India, aimed at providing credit to weaker sections of society, which could not have been served by private sector banks motivated by profit maximisation.",
+   "id": 10
+  },
+  {
+   "page": 1,
+   "region": "p0-text#11",
+   "kind": "text",
+   "text": "To appreciate why governments may want to leverage commercial banking to achieve these objectives – be it economic growth or financial inclusion – it is important to understand the essence of modern banking.  There are essentially only two institutions which create money as legal tender, the state through its principal monetary institution, the central bank, and commercial banks.  In a modern economy, most of the obligations that arise in exchanges are settled using commercial bank money, or what is generally referred to as deposit accounts or its financial liabilities (promissory notes). The widespread acceptance of bank money has resulted from the acceptance of bank deposits",
+   "id": 11
+  },
+  {
+   "page": 2,
+   "region": "p1-text#1",
+   "kind": "text",
+   "text": "as legal tender in settling obligations, primarily payment of taxes by the private sector, owed to the state.",
+   "id": 13
+  },
+  {
+   "page": 2,
+   "region": "p1-text#2",
+   "kind": "text",
+   "text": "Commercial banking can be viewed as the extension and decentralization of the state’s monopoly power over the issue of legal tender.  Banks are not mere financial intermediaries in channelizing savings into investment; instead, they are institutions that overcome the savings constraint faced by an economy to provide finance to businesses – a prerequisite for production that generates new income and wealth, which in turn creates new savings.",
+   "id": 14
+  },
+  {
+   "page": 2,
+   "region": "p1-text#3",
+   "kind": "text",
+   "text": "When banks were *allowed* to create money that was legal tender, the question arose as to whom this money would go to.  Banks in the private sector are driven by profitability and it is assumed that market forces in a competitive environment will drive them to follow prudential lending norms that balance risk and reward while at the same time, maximize their spreads by attracting customer deposits as a cheap source of reserve money required for interbank settlements.  Private commercial banks are able to ensure credit is used effectively and efficiently by borrowers in profitable ventures that are by-and-large able to service as well as settle debts.",
+   "id": 15
+  },
+  {
+   "page": 2,
+   "region": "p1-text#4",
+   "kind": "text",
+   "text": "However, the moot question is whether profit maximization at the micro-level automatically achieves high rates of macroeconomic growth.  Although some economists may argue that this is indeed the case, Japan chose a strategy that first identified which sectors are most likely to achieve their national macroeconomic objectives and thereafter ensure that these sectors receive credit cheaply and to the extent required.",
+   "id": 16
+  },
+  {
+   "page": 2,
+   "region": "p1-text#5",
+   "kind": "text",
+   "text": "The implementation of such a strategy began in the 1930s.  Not only were specific industries protected through the passing of specific legislation like the 1936 Automobile Manufacturing Business Act, but they were also given access to long-term credit.  Companies were weaned away from capital markets by the imposition of limits on dividends, making them less attractive to investors, while making them more dependent on commercial bank credit as their main source of finance. Simultaneously, consolidation of the commercial banking sector brought down the number of banks to just 61 in 1942 from more than 1400 in 1926 so that the system could be more effectively coordinated and guided by the central bank.",
+   "id": 17
+  },
+  {
+   "page": 2,
+   "region": "p1-text#6",
+   "kind": "text",
+   "text": "This strategy was further extended after the end of the Second World War when Japan’s economy lay in tatters.  To revive its economy, the Japanese government proposed to emulate the methods of the wartime economy; however, instead of providing support to manufacturers of weapons, they redirected support to industry and more specifically, to industries that could quickly grow in size and competitiveness.  Without such intervention, finance would have naturally flowed into sectors which yielded quick profits and dividends but may not have been to compete internationally.  Companies which failed to achieve targets were cut off from cheap credit.  At the same, the government ensured protection to low-productivity sectors, which ‘mitigated social frictions that would have been brought about by rapid growth of the leading industries.’",
+   "id": 18
+  },
+  {
+   "page": 2,
+   "region": "p1-text#7",
+   "kind": "text",
+   "text": "Propelled by this strategy, Japan soon recovered and entered a phase of strong growth in the 1950s. The huge increase in demand for credit put pressure on the BoJ to increase interest rates.  To regulate the increasing volume of credit creation, the BoJ resorted to window guidance as a ‘complementary tool’ to ration credit, but it soon developed into ‘independent tool’ that could be used to provide credit to targeted sectors without the need to raise interest rates that negatively impacted all industries, across the board.  Window guidance became a permanent policy tool of the BoJ and was used effectively – both in terms of the speed and reliability in achieving desired results – along with accommodative monetary policy.   Although the commercial banks were privately owned, restricting",
+   "id": 19
+  },
+  {
+   "page": 3,
+   "region": "p2-text#0",
+   "kind": "text",
+   "text": "3 their ability to open branches and raise deposits made them more dependent on the BoJ for reserve money.  The discount rate was held below the money market rate so that commercial banks found it profitable to cooperate with the BOJ’s window guidance program.",
+   "id": 20
+  },
+  {
+   "page": 3,
+   "region": "p2-text#1",
+   "kind": "text",
+   "text": "The deregulation and liberalisation of financial markets in the 1980s led to the erosion of Japan’s window guidance strategy, replacing finance from commercial banks with capital markets.   This, along with the BoJ’s accommodative monetary policy, may have ultimately resulted in Japan’s bubble economy that expanded through the following decade but finally burst in 1990, a shock from which it has never really recovered.",
+   "id": 21
+  },
+  {
+   "page": 3,
+   "region": "p2-text#2",
+   "kind": "text",
+   "text": "While the window guidance strategy has been followed by other Asian countries like South Korea and China, implementing it in India may be fraught with challenges.  Nonetheless, to argue that the distribution of credit by privatised commercial banks pursuing profits in a competitive market environment is the *only* effective and efficient system to achieve macroeconomic objectives would be historically naïve as revealed by the success of Japan’s window guidance programme.",
+   "id": 22
+  }
+ ]
+}

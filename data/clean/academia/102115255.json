@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "work_id": 102115255,
+  "title": "Withdrawal of 2000-rupee notes from circulation: a sectoral financial balance sheet analysis",
+  "title_printed": "Withdrawal of 2000-rupee notes from circulation: A sectoral financial balance sheet analysis",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2023",
+  "venue": "FAIR-MAPS",
+  "kind": "note",
+  "standfirst": null,
+  "source_url": "https://www.academia.edu/102115255/Withdrawal_of_2000_rupee_notes_from_circulation_A_sectoral_financial_balance_sheet_analysis",
+  "academia": {
+   "work_id": 102115255,
+   "title": "Withdrawal of 2000-rupee notes from circulation: A sectoral financial balance sheet analysis",
+   "url": "https://www.academia.edu/102115255/Withdrawal_of_2000_rupee_notes_from_circulation_A_sectoral_financial_balance_sheet_analysis",
+   "venue": "FAIR-MAPS",
+   "year": 2023,
+   "abstract": "To understand the implications of withdrawing 2000-rupee notes from circulation, we analyze the changes that ensue in balance sheets of four sectors of the economy.",
+   "attachment_id": 102464940,
+   "download_url": "https://www.academia.edu/attachments/102464940/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/102464940/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 3,
+    "region": "p2-text#chart",
+    "kind": "text",
+    "text": "  Government  Central Bank (RBI)  Commercial Banks  Non-banking private  sector (NBPS)    Assets  Liabilities  Assets  Liabilities  Assets  Liabilities  Assets  Liabilities  1.          Currency     +20  Deposits     +20  Currency       -20                  Deposits       +20                      2.        Currency         -20  Currency      -20                Reserves        +20  Reserves     +20                          3.        Currency        +10  Currency     +10  Deposits     -10  Currency      +10            Reserves         -10  Reserves     -10    Deposits       -10              Currency     -10                          4.        Currency           -5      Currency         -5  Net Worth     -5          “Profit”             +5                            5.   Deposit     +5  NW              +5    Profit                 -5                  Deposit (G)      +5                            6.      Bonds         -10  Reserves         -10  Reserves      -10                  Bonds          +10                          7.  Deposit      -5  NW             -5    Deposit (G)       -5  Reserves       +5  Deposits       +5  Deposits        +5  NW                 +5          Reserves          +5                            8.      Bonds          -5  Reserves           -5  Reserves        -5                  Bonds            +5       ",
+    "why": "text_inside_vector_chart"
+   },
+   {
+    "page": 1,
+    "region": "p0-text#0",
+    "kind": "text",
+    "text": "1 ",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#0",
+    "kind": "text",
+    "text": "2 ",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#6",
+    "kind": "text",
+    "text": "……/……",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#0",
+    "kind": "text",
+    "text": "3 ",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-text#4",
+   "kind": "text",
+   "text": " Step 1: We assume that the demonetized notes in circulation amount to, say, Rs. 25 billion (this is an arbitrary figure only for illustrative purposes).  The NBPS deposits Rs.20 billion (out of the Rs. 25 billion) in commercial banks except the extinguished amount (Rs. 5 billion).  To keep the analysis simple, we have assumed that people first deposit their cash in a bank and later withdraw any amount in lower denomination currency they desire.",
+   "id": 4
+  },
+  {
+   "page": 1,
+   "region": "p0-text#5",
+   "kind": "text",
+   "text": " Step 2:  commercial banks then exchange the old currency that has been deposited by the NBPS.  The commercial banks choose to hold the amount returned as reserves (Rs.20) rather than currency.",
+   "id": 5
+  },
+  {
+   "page": 2,
+   "region": "p1-text#1",
+   "kind": "text",
+   "text": " Step 3: The NBPS withdraws Rs.10, say, in Rs.500 notes.  We assume that these are newly issued by RBI. Step 4:  The extinguished notes (Rs.5 not ‘destroyed’ by the NBPS) reduce the liabilities of the RBI and are accounted as (notional) profits.  At the same time, this results in extinguishing Rs.5 of the NBPS’ financial assets and thereby a reduction in its net worth.",
+   "id": 7
+  },
+  {
+   "page": 2,
+   "region": "p1-text#2",
+   "kind": "text",
+   "text": " Step 5:  The notional profits are transferred to the GoI by a deposit in their account held at the RBI.  There is a corresponding increase in the net worth of the GoI.",
+   "id": 8
+  },
+  {
+   "page": 2,
+   "region": "p1-text#3",
+   "kind": "text",
+   "text": " Step 6:  The increase in reserves (Rs.20) with commercial banks from the return of 2000-rupee notes less the amount drawn in 500-rupee notes (Rs.10) and extinguished notes (Rs.5) results in an increase in reserves of commercial banks at the RBI (Rs.25 – 10 – 5 = Rs.10).  This increase in bank liquidity will lead to a fall in money market interest rates (all else constant) that the RBI could drain out through an open market bond sale in order to achieve its interest rate target.",
+   "id": 9
+  },
+  {
+   "page": 2,
+   "region": "p1-text#4",
+   "kind": "text",
+   "text": " Step 7: The GoI can spend the notional profits that was deposited at the RBI without raising the fiscal deficit.  This spending happens through the banking sector and ultimately increases the net worth of the NBPS.  Note that the people who may have ‘lost’ from demonetization may not be the same as the beneficiaries of government spending.",
+   "id": 10
+  },
+  {
+   "page": 2,
+   "region": "p1-text#5",
+   "kind": "text",
+   "text": " Step 8:  The government spending once again increases liquidity in money markets which could be drained through another open market sale of bonds in order to achieve the RBI interest rate target. This short note illustrates the possible effects of demonetization and consequent monetary and fiscal policy operations on sectoral balance sheets.",
+   "id": 11
+  },
+  {
+   "page": 3,
+   "region": "vector-p2-0",
+   "kind": "figure",
+   "src": "data/clean/figures/102115255/vector-p2-0.webp",
+   "alt": "A table showing eight numbered financial transactions across four sectors: Government, Central Bank, Commercial Banks, and the Non-banking private sector.",
+   "caption": null,
+   "figure_kind": "table_image",
+   "text": "",
+   "image_text": "",
+   "id": 14
+  },
+  {
+   "page": 3,
+   "region": "p2-text#1",
+   "kind": "section_header",
+   "text": "Table 1:  Sectoral balance sheet changes on account of currency withdrawal.",
+   "id": 15
+  },
+  {
+   "page": 3,
+   "region": "p2-text#2",
+   "kind": "text",
+   "text": " 1 McLeay, Michael, Amar Radia and Ryland Thomas (2014), Money creation in modern economy, Bank of England, Quarterly Bulletin, Q1, pp. 14-27.",
+   "id": 16
+  }
+ ]
+}

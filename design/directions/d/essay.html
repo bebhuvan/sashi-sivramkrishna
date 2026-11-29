@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All debt is not the same · D</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap">
+<script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root{
+  --bg:#ffffff; --bg-2:#f5f5f8; --ink:#14151c; --ink-2:#464855; --ink-3:#6b6d7a; --rule:#e7e7ed; --rule-2:#cfd0d9;
+  --accent:#2c3c96; --accent-2:#8f9bd6; --accent-soft:rgba(44,60,150,.10);
+  --serif:"Newsreader",Georgia,serif; --head:72px; color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1016; --bg-2:#181922; --ink:#ecebe6; --ink-2:#b7b7c0; --ink-3:#8e8f9b; --rule:#24252f; --rule-2:#383a47;
+  --accent:#9cadff; --accent-2:#56609a; --accent-soft:rgba(156,173,255,.14); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1016; --bg-2:#181922; --ink:#ecebe6; --ink-2:#b7b7c0; --ink-3:#8e8f9b; --rule:#24252f; --rule-2:#383a47;
+  --accent:#9cadff; --accent-2:#56609a; --accent-soft:rgba(156,173,255,.14); color-scheme:dark}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--head) + 16px)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.55;
+  font-optical-sizing:auto;-webkit-font-smoothing:antialiased;font-variant-numeric:oldstyle-nums proportional-nums;transition:background .4s,color .4s}
+main{overflow-x:clip}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0}
+h1,h2,h3{font-weight:400}
+ul,ol{list-style:none;padding:0}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+::selection{background:var(--accent-soft)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+.meta{font-style:italic;color:var(--ink-3);font-size:15px;line-height:1.45}
+.go{font-style:italic;color:var(--accent);font-size:16px}
+.go::after{content:"\00a0→";font-style:normal;display:inline-block;transition:transform .25s}
+.go:hover::after{transform:translateX(4px)}
+.lining{font-variant-numeric:lining-nums tabular-nums}
+
+.page{max-width:74rem;margin:0 auto;padding-inline:clamp(20px,4vw,48px)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(16px,2vw,32px)}
+.sub{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));column-gap:clamp(16px,2vw,32px)}
+
+/* masthead: sticky, gains a hairline once the page scrolls */
+.mast{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid transparent;transition:border-color .3s,background .4s}
+.mast.scrolled{border-bottom-color:var(--rule)}
+.mast .grid{height:var(--head);align-items:center}
+.mast .name{grid-column:1/4;font-size:17px;font-weight:500;letter-spacing:-.005em}
+.mast nav{grid-column:4/10;display:flex;gap:28px;font-size:16px;color:var(--ink-3)}
+.mast nav a{position:relative;padding:6px 0;transition:color .2s}
+.mast nav a:hover,.mast nav a[aria-current]{color:var(--ink)}
+.mast nav a::after{content:"";position:absolute;left:0;right:0;bottom:1px;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.mast nav a:hover::after,.mast nav a[aria-current]::after{transform:scaleX(1)}
+.tools{grid-column:10/13;justify-self:end;display:flex;gap:4px;margin-right:-8px}
+.icon{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;color:var(--ink-2);transition:color .2s,background .2s}
+.icon:hover{color:var(--accent);background:var(--accent-soft)}
+.icon .sun{display:none}
+:root[data-theme="dark"] .icon .sun{display:inline}:root[data-theme="dark"] .icon .moon{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .icon .sun{display:inline}:root:not([data-theme="light"]) .icon .moon{display:none}}
+@media (max-width:900px){.mast .name{grid-column:1/9}.mast nav{display:none}.tools{grid-column:9/13}}
+
+/* opening: a title page */
+.open{padding-block:clamp(40px,7vh,88px) 0;align-items:stretch}
+.open .words{grid-column:1/9;display:flex;flex-direction:column}
+.open .role{font-style:italic;color:var(--ink-3);font-size:18px}
+.open h1{font-size:clamp(3.2rem,7.4vw,6.6rem);line-height:.94;font-weight:300;letter-spacing:-.04em;font-variation-settings:"opsz" 72;margin:18px 0 0 -.05em}
+.open h1 span{display:block}
+.open .lede{font-size:clamp(19px,1.7vw,22px);line-height:1.5;color:var(--ink-2);max-width:31rem;margin-top:32px}
+.open figure{grid-column:9/13;position:relative;min-height:440px;overflow:hidden;border-radius:2px;background:var(--bg-2)}
+.open figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:48% 64%;filter:saturate(.85)}
+.toc{margin-top:auto;padding-top:48px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:20px}
+.toc a{display:block;border-top:1px solid var(--rule-2);padding-top:12px;transition:border-color .3s}
+.toc .n{display:block;font-style:italic;font-size:14px;color:var(--accent)}
+.toc .t{display:block;font-size:20px;line-height:1.25;margin-top:2px;transition:color .2s}
+.toc .c{display:block;font-style:italic;font-size:14px;color:var(--ink-3);margin-top:2px}
+.toc a:hover{border-top-color:var(--accent)}
+:root[data-theme="dark"] .open figure img,:root[data-theme="dark"] .films img{filter:saturate(.8) brightness(.88)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .open figure img,:root:not([data-theme="light"]) .films img{filter:saturate(.8) brightness(.88)}}
+.toc a:hover .t{color:var(--accent)}
+@media (max-width:900px){.open .words,.open figure{grid-column:1/-1}.open figure{order:-1;min-height:0;aspect-ratio:4/3;margin-bottom:32px}.toc{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}}
+@media (prefers-reduced-motion:no-preference){
+  .rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+  .rise:nth-child(2){animation-delay:.08s}.rise:nth-child(3){animation-delay:.16s}.rise:nth-child(4){animation-delay:.24s}
+  .open figure.rise{animation-delay:.12s}
+  @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}}
+
+/* sections: the head stays in view while its section passes */
+.sec{margin-top:clamp(112px,12vw,160px);border-top:1px solid var(--rule-2);padding-top:28px}
+.head{grid-column:1/4;position:sticky;top:calc(var(--head) + 24px);align-self:start}
+.head .n{font-style:italic;color:var(--accent);font-size:16px}
+.head h2{font-size:clamp(30px,2.8vw,38px);line-height:1.05;font-weight:350;letter-spacing:-.02em;font-variation-settings:"opsz" 60;margin-top:2px}
+.head p{margin-top:14px;max-width:14rem}
+.head .go{display:inline-block;margin-top:18px}
+.body{grid-column:4/13}
+@media (max-width:900px){.head{grid-column:1/-1;position:static;margin-bottom:36px}.head p{max-width:30rem}.body{grid-column:1/-1}}
+
+/* I. Writing: the latest leads, then the archive by year */
+.lead{grid-column:1/6;display:block}
+.lead h3{font-size:clamp(1.7rem,2.6vw,2.25rem);line-height:1.14;letter-spacing:-.015em;margin:8px 0 14px;font-variation-settings:"opsz" 60;text-wrap:balance;transition:color .2s}
+.lead p{font-size:18px;color:var(--ink-2)}
+.follow{grid-column:6/10}
+.follow a{display:block;padding-bottom:22px}
+.follow a+a{border-top:1px solid var(--rule);padding-top:20px}
+.follow h3{font-size:20px;line-height:1.25;margin-top:6px;text-wrap:balance;transition:color .2s}
+.lead:hover h3,.follow a:hover h3{color:var(--accent)}
+@media (max-width:900px){.lead,.follow{grid-column:1/-1}.follow{margin-top:36px}}
+.years{margin-top:72px}
+.year{padding:22px 0 26px;border-top:1px solid var(--rule)}
+.year .y{grid-column:1/3;font-size:34px;line-height:1;font-weight:300;letter-spacing:-.02em;color:var(--ink-3);font-variant-numeric:lining-nums;font-variation-settings:"opsz" 60}
+.year ul{grid-column:3/10}
+.year li a{display:block;padding:7px 0}
+.year li .t{font-size:18px;line-height:1.35;transition:color .2s}
+.year li .meta{display:block;font-size:14px}
+.year li a:hover .t{color:var(--accent)}
+.year .go{display:inline-block;margin-top:8px;font-size:15px}
+.earlier{grid-column:3/10;font-size:16px;color:var(--ink-3);font-style:italic}
+.earlier a{font-style:normal;color:var(--ink-2);margin-left:12px;white-space:nowrap}
+.earlier a sup{font-style:italic;font-size:11px;color:var(--ink-3);margin-left:2px}
+.earlier a:hover{color:var(--accent)}
+@media (max-width:640px){.year .y{grid-column:1/-1;margin-bottom:10px;font-size:28px}.year ul,.earlier{grid-column:1/-1}}
+
+/* II. Lectures: a course map */
+.intro{font-size:20px;line-height:1.5;color:var(--ink-2);max-width:36rem;margin-bottom:40px}
+.map{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(16px,2vw,32px);counter-reset:part}
+.map li{border-top:1px solid var(--rule)}
+.map a{display:grid;grid-template-columns:3.25rem 1fr;column-gap:12px;padding:18px 0 22px;align-items:start}
+.map .n{font-size:44px;line-height:.9;font-weight:300;color:var(--accent-2);font-variant-numeric:lining-nums;font-variation-settings:"opsz" 72;transition:color .3s}
+.map .t{font-size:21px;line-height:1.25;transition:color .2s}
+.map .meta{display:block;margin-top:6px}
+.map a:hover .n{color:var(--accent)}
+.map a:hover .t{color:var(--accent)}
+.map .begin{display:flex;flex-direction:column;justify-content:center;gap:8px;padding:22px 0 22px 4.0625rem}
+.map .begin a{display:inline;padding:0}
+@media (max-width:640px){.map{grid-template-columns:1fr}.map .begin{padding-left:0}}
+
+/* III. Films */
+.film-lead{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));column-gap:clamp(16px,2vw,32px);align-items:end}
+.film-lead .im{grid-column:1/6;overflow:hidden;border-radius:2px}
+.film-lead img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.film-lead .txt{grid-column:6/10;padding-bottom:4px}
+.film-lead h3{font-size:clamp(1.5rem,2.2vw,1.95rem);line-height:1.15;margin:6px 0 12px;text-wrap:balance;transition:color .2s}
+.film-lead p{font-size:16px;color:var(--ink-2)}
+.film-lead .go{display:inline-block;margin-top:16px}
+.film-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,32px);margin-top:48px}
+.film-row .im{overflow:hidden;border-radius:2px}
+.film-row img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.film-row h3{font-size:17px;line-height:1.3;margin-top:12px;transition:color .2s}
+.films img{filter:saturate(.75);transition:filter .6s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.films a:hover img{filter:none;transform:scale(1.03)}
+.films a:hover h3{color:var(--accent)}
+@media (max-width:900px){.film-lead .im,.film-lead .txt{grid-column:1/-1}.film-lead .txt{margin-top:16px}.film-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* IV. Research: three themes */
+.theme{padding:28px 0 32px;border-top:1px solid var(--rule)}
+.theme:first-child{border-top:0;padding-top:4px}
+.theme .plate{grid-column:1/3;height:120px;background:var(--accent);opacity:.8;-webkit-mask:var(--src) left top/contain no-repeat;mask:var(--src) left top/contain no-repeat}
+.theme .txt{grid-column:3/10}
+.theme h3{font-size:23px;line-height:1.2}
+.theme .lede{font-size:16px;color:var(--ink-2);margin-top:6px;max-width:34rem}
+.theme ul{margin-top:16px}
+.theme li a{display:block;padding:6px 0}
+.theme li .t{font-size:17px;line-height:1.35;transition:color .2s}
+.theme li .meta{display:block;font-size:14px}
+.theme li a:hover .t{color:var(--accent)}
+@media (max-width:640px){.theme .plate{grid-column:1/-1;height:72px;margin-bottom:16px}.theme .txt{grid-column:1/-1}}
+
+/* V. Index: a book's index, with leaders */
+.index{columns:2;column-gap:clamp(24px,4vw,56px)}
+.index a{display:flex;align-items:baseline;gap:8px;padding:6px 0;break-inside:avoid;font-size:17px}
+.index .name{transition:color .2s}
+.index .dots{flex:1;border-bottom:1px dotted var(--rule-2);transform:translateY(-4px);min-width:16px}
+.index .c{font-size:15px;color:var(--ink-3);font-variant-numeric:lining-nums tabular-nums}
+.index a:hover .name{color:var(--accent)}
+@media (max-width:640px){.index{columns:1}}
+
+/* colophon */
+footer{margin-top:clamp(120px,13vw,176px);padding-bottom:120px}
+footer .grid{border-top:1px solid var(--ink);padding-top:28px;row-gap:16px}
+footer .name{grid-column:1/4;font-size:17px;font-weight:500}
+footer p{grid-column:4/10;max-width:34rem;color:var(--ink-3);font-size:16px}
+footer ul{grid-column:10/13;display:flex;flex-direction:column;gap:2px;font-size:16px;color:var(--ink-2)}
+footer a:hover{color:var(--accent)}
+@media (max-width:900px){footer .name,footer p,footer ul{grid-column:1/-1}footer ul{flex-direction:row;flex-wrap:wrap;gap:4px 20px}}
+
+/* reading page: one column, centred */
+.progress{position:fixed;left:0;top:0;height:2px;width:100%;background:var(--accent);transform-origin:left;transform:scaleX(0);z-index:40}
+.col{max-width:38rem;margin:0 auto}
+.r-head{padding-block:clamp(48px,9vh,104px) 0}
+.r-head .kick{font-style:italic;font-size:16px;color:var(--ink-3)}
+.r-head .kick a{color:var(--accent)}
+.r-head h1{font-size:clamp(2.4rem,5.6vw,3.5rem);line-height:1.06;font-weight:350;letter-spacing:-.028em;font-variation-settings:"opsz" 72;margin-top:14px;text-wrap:balance}
+.r-head .dek{margin-top:20px;font-size:clamp(19px,1.8vw,22px);line-height:1.45;color:var(--ink-2);font-style:italic}
+.byline{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:32px;padding-block:14px;border-block:1px solid var(--rule);font-size:15px;color:var(--ink-3)}
+.byline b{font-weight:500;color:var(--ink)}
+.byline span+span::before{content:"·";margin-right:10px;color:var(--rule-2)}
+.prose{margin-top:40px;font-size:20px;line-height:1.62}
+.prose p+p{margin-top:1em}
+@supports (initial-letter:2){.prose>p:first-child::first-letter{initial-letter:2;font-weight:500;margin-right:.1em;color:var(--ink)}}
+.end{margin-top:56px;padding-top:24px;border-top:1px solid var(--rule)}
+.end dl{display:grid;grid-template-columns:7.5rem 1fr;gap:10px 20px;font-size:16px}
+.end dt{font-style:italic;color:var(--ink-3)}
+.end dd a{color:var(--accent)}
+.end .next{margin-top:64px}
+.end .next h2{font-size:28px;font-weight:350;letter-spacing:-.015em;margin-bottom:12px}
+.end .next a{display:block;padding:10px 0;border-top:1px solid var(--rule)}
+.end .next .t{font-size:19px;line-height:1.3;transition:color .2s}
+.end .next .meta{display:block}
+.end .next a:hover .t{color:var(--accent)}
+@media (max-width:640px){.end dl{grid-template-columns:1fr;gap:2px}.end dd{margin-bottom:10px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"></div>
+<header class="mast"><div class="page grid">
+  <a class="name" href="index.html">Sashi Sivramkrishna</a>
+  <nav aria-label="Sections"><a href="index.html#writing" aria-current=page>Writing</a><a href="index.html#lectures">Lectures</a><a href="index.html#films">Films</a><a href="index.html#research">Research</a></nav>
+  <div class="tools"><a class="icon" href="#" aria-label="Search (press /)" title="Search (press /)"><svg viewBox="0 0 20 20" width="19" height="19" aria-hidden="true"><circle cx="8.75" cy="8.75" r="5.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a><button class="icon" type="button" data-theme-toggle><svg viewBox="0 0 20 20" width="19" height="19" aria-hidden="true"><path class="moon" d="M15.5 12.6A6.5 6.5 0 0 1 7.4 4.5a6.5 6.5 0 1 0 8.1 8.1z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><g class="sun" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="10" cy="10" r="3.4"/><path d="M10 2.5v1.6M10 15.9v1.6M2.5 10h1.6M15.9 10h1.6M4.7 4.7l1.1 1.1M14.2 14.2l1.1 1.1M4.7 15.3l1.1-1.1M14.2 5.8l1.1-1.1"/></g></svg></button></div>
+</div></header>
+<main class="page"><div class="col">
+<header class="r-head">
+  <p class="kick"><a href="index.html#writing">Column</a> in <i>Moneycontrol</i></p>
+  <h1>All debt is not the same</h1>
+  <p class="dek">As the Budget announcement for 2021-22 draws closer, fear-filled discussions in the Indian media over deficits and debt numbers will be heard</p>
+  <p class="byline"><span><b>Sashi Sivramkrishna</b></span><span class="lining">23 December 2020</span><span>4 minute read</span></p>
+</header>
+<article class="prose"><p> A couple of weeks ago, S&amp;P Global made a dire announcement: global debt is set to reach $200 trillion, or 265 percent of the world’s annual economic output, by the end of the year, although it doesn’t foresee a crisis any time soon.  In spite of the reassurance, such revelations do shape the popular psyche and contribute to escalating fears over the macroeconomic impact of debt and deficits.  The bigger danger, however, is that public opinion could be exerting adverse pressure on governments, thereby distorting appropriate fiscal and monetary policy responses to alleviate a crisis.  It is imperative that economists dispel rather than obfuscate unwarranted fears over such numbers.</p>
+<p> Discussions over debt confound and combine all debt into the same basket.  Instead, debt should be separated into two baskets.  Included in the first are domestic private sector (household and corporate) debt, external debt of the domestic private sector (usually corporate) and sovereign (external) debt.  The dangers of ‘excessive’ debt in this basket are well-delineated and go by standard principles of sound finance.  Generally speaking, as long as loans are used productively and generate adequate income to pay back interest and principal there is no problem in debt financing <em>per se</em>. Cycles in domestic private debt accumulation and paring down are often the root cause of macroeconomic crises.  Examples include the US dotcom and subprime crisis.  From the early 1990s the US private sector began a phase of leveraging or accumulating debt until 2000. The dotcom burst led to sharp deleveraging that entailed a decline in investment and increase in savings, triggering the 2001 recession.  Similarly, the housing boom and bust induced the domestic private sector to leverage until 2007 and then deleverage strongly, resulting in the global financial crisis of 2008.</p>
+<p>Turkey is a striking example of external leveraging by its domestic corporate sector, which had a debt to GDP ratio of almost 50 percent of GDP even before the pandemic.  The danger of external private debt manifested itself when the Turkish lira fell almost 40 percent in 2018, making interest payments and repayments in foreign currency exorbitantly expensive and consequently triggering the threat of widespread corporate bankruptcies as well as a crisis among European banks with large exposure to Turkish borrowers.  A similar crisis engulfs Turkey presently.</p>
+<p>Finally, the consequence of excessive sovereign (external) debt has no dearth of unfortunate examples: Mexico, Argentina and Zambia, to name a few.  To these may be added the member-states of the European Union including Greece, Spain and Italy that faced a crisis post-2010 given that their deficits had to be funded with sovereign debt, i.e. denominated in euros externally issued by the European Central Bank.</p>
+<p>Globally, debt in this first basket stands at about 188 percent of GDP.  While rise in corporate debt is noteworthy, it is the jump in corporate defaults that are a cause for concern.  In reference to this basket, India’s overall private sector debt in Q1-2020 is about 70 percent of GDP  (external component being about 17 percent of GDP), while sovereign debt is at just 4 percent of GDP. The second basket consists of national (internal) public debt.  Surprisingly, even post-pandemic, this component for most countries across the world, which issue their own sovereign currencies, is below or around 100 percent of GDP, Japan being the exception with a ratio at about 250 percent.  India presently has a general government debt to GDP ratio of around 85-90 percent.  In spite of this, it is national internal debt which bears the brunt of allegations over profligacy.</p>
+<p> As Modern Money Theory (MMT) elucidates, more than the quantum, it is the fundamental difference in the nature of national and private (and sovereign) debt that is critical.   Most governments in the world (EU member-states excluded) issue modern money; fiat currency that is legal tender.  The private sector, on the other hand, is the user of currency.  Modern money is spent into existence by the government and accepted by the private sector since it must be used to settle tax and other obligations due to the state.  It also used within the private sector as a medium of exchange. The quantum of money spent into existence but not taxed accumulates over time into national debt or outstanding financial liabilities of the government, which in turn are financial assets of the private sector.</p>
+<p>Government ‘borrowing’ or bond sales are a monetary policy tool to swap excess reserves in the banking system that arise from government spending and drive down money market interest rates below the level targeted by the central bank as well as a swap of more liquid liabilities (deposit accounts of the private sector in commercial banks) for a less liquid one (bond) that could otherwise be spent, thereby resulting in inflationary pressures and a depreciating exchange rate from higher imports.</p>
+<p>The notion of ‘repayment’ of national debt is problematic.  The government can roll over its debt across an infinite time horizon by issuing its own liabilities to settle its existing liabilities. It is no wonder that government budgets do not set apart any money for repayment of debt.  This also makes it obvious why a government can never go bankrupt in its own currency, except by choice.</p>
+<p>Accumulation of internal debt or government liabilities is a policy response to prevailing economic conditions, often to alleviate a crisis emanating from a private sector deleveraging cycle by accommodating its desire to accumulate net financial assets.  As the budget announcement for 2021-22 draws closer, fear-filled discussions in the Indian media over deficits and debt numbers will be heard.  Not only can such misapprehensions be allayed when we understand the nature of public debt from an MMT perspective but more importantly, it could nudge the government to turn away from the path of fiscal austerity which arises from a misperception of the scarcity of money or from the pressure to counter accusations of profligacy.</p></article>
+<div class="end">
+  <dl>
+    <dt>First published</dt><dd><i>Moneycontrol</i>, 23 December 2020</dd>
+    <dt>Filed under</dt><dd><a href="#">Modern Money Theory</a>, <a href="#">Fiscal policy and deficits</a>, <a href="#">India’s economy and budgets</a></dd>
+    <dt>Cite as</dt><dd>Sashi Sivramkrishna. “All debt is not the same.” <i>Moneycontrol</i>, 23 December 2020. <a href="#">Copy</a></dd>
+  </dl>
+  <div class="next"><h2>Read next</h2><a href="#"><span class="t">Trump’s diktats are undermining the dollar as international currency</span><span class="meta">Moneycontrol, 17 April 2025</span></a><a href="#"><span class="t">The Mar-a-Lago Accord: An imminent proposal to restructure the global financial order</span><span class="meta">Moneycontrol, 2 April 2025</span></a><a href="#"><span class="t">Trump’s tariff gambit sparks dollar dominance debate</span><span class="meta">Moneycontrol, 21 March 2025</span></a></div>
+</div>
+</div></main>
+<footer class="page"><div class="grid"><span class="name">Sashi Sivramkrishna</span>
+<p>Economist and historian. MA in economics, University of Bombay; PhD, Cornell. Every piece here links to where it first appeared and is reproduced with his permission. Engravings from Francis Buchanan’s <i>Journey</i> (1807). Set in Newsreader.</p>
+<ul><li><a href="#">YouTube</a></li><li><a href="#">Academia.edu</a></li><li><a href="#">Udemy course</a></li><li><a href="#">Feed</a></li><li><a href="#">Full text for machines</a></li></ul></div></footer>
+<aside class="proto-switch" aria-label="Prototype switcher"><a href="../d/essay.html" aria-current=page>D · Quiet + Index</a><a href="../a/essay.html">A</a><a href="../b/essay.html">B</a><a href="../c/essay.html">C</a><a href="index.html">Home page →</a></aside>
+<style>
+.proto-switch{position:fixed;z-index:50;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:2px;padding:4px;border-radius:999px;
+  background:rgba(20,20,28,.88);backdrop-filter:blur(8px);font:500 12px/1 system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.18);white-space:nowrap}
+.proto-switch a{color:#c9cbd6;padding:8px 12px;border-radius:999px;text-decoration:none}
+.proto-switch a:hover{color:#fff}
+.proto-switch a[aria-current]{background:#fff;color:#111}
+@media (max-width:520px){.proto-switch a{padding:8px 8px}}
+@media print{.proto-switch{display:none}}
+</style>
+<script>
+const root=document.documentElement;
+const isDark=()=>(root.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))==="dark";
+for(const b of document.querySelectorAll("[data-theme-toggle]")){
+  const label=()=>b.setAttribute("aria-label",isDark()?"Switch to light theme":"Switch to dark theme");
+  b.addEventListener("click",()=>{const n=isDark()?"light":"dark";root.dataset.theme=n;try{localStorage.setItem("theme",n)}catch(e){}label()});label();
+}
+</script>
+<script>
+const mast=document.querySelector(".mast");
+addEventListener("scroll",()=>mast.classList.toggle("scrolled",scrollY>8),{passive:true});
+addEventListener("keydown",ev=>{if(ev.key==="/"&&!/^(INPUT|TEXTAREA)$/.test(ev.target.tagName)){ev.preventDefault()}});
+</script><script>const pr=document.querySelector(".progress"),art=document.querySelector(".prose");
+addEventListener("scroll",()=>{const r=art.getBoundingClientRect(),k=Math.max(0,Math.min(1,-r.top/(r.height-innerHeight*.6)));pr.style.transform="scaleX("+k+")"},{passive:true})</script>
+</body>
+</html>

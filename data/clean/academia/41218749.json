@@ -1,0 +1,309 @@
+{
+ "meta": {
+  "work_id": 41218749,
+  "title": "Andy Mukherjee’s quantitative easing (QE) proposal: a critique",
+  "title_printed": "Andy Mukherjee’s Quantitative Easing (QE) Proposal: A Critique",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2019",
+  "venue": "MAPS Working Paper",
+  "kind": "working_paper",
+  "standfirst": null,
+  "source_url": "https://www.academia.edu/41218749/Andy_Mukherjees_Quantitative_Easing_Proposal_A_Critique",
+  "academia": {
+   "work_id": 41218749,
+   "title": "Andy Mukherjee's Quantitative Easing Proposal: A Critique",
+   "url": "https://www.academia.edu/41218749/Andy_Mukherjees_Quantitative_Easing_Proposal_A_Critique",
+   "venue": "MAPS Working Paper",
+   "year": 2019,
+   "abstract": "MAPS Working Paper,  2019We examine Andy Mukherejee's QE proposal using a stock-flow consistent methodology.",
+   "attachment_id": 61453343,
+   "download_url": "https://www.academia.edu/attachments/61453343/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/61453343/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-text#0",
+    "kind": "text",
+    "text": "1 ",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#2",
+    "kind": "section_header",
+    "text": "RBI",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#9",
+    "kind": "section_header",
+    "text": "RBI",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#3",
+    "kind": "section_header",
+    "text": "RBI",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#10",
+    "kind": "section_header",
+    "text": "RBI",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#0",
+    "kind": "text",
+    "text": "4 ",
+    "why": "clutter"
+   },
+   {
+    "page": 5,
+    "region": "p4-text#0",
+    "kind": "text",
+    "text": "5 ",
+    "why": "clutter"
+   },
+   {
+    "page": 5,
+    "region": "p4-text#1",
+    "kind": "text",
+    "text": "References: Andy Mukherjee, The Case for QE in India Is Getting Stronger, Bloombery Quint, December 4, 2019, https://www.bloombergquint.com/gadfly/india-needs-qe-as-economy-slows-rate-cuts-lose-power -----,   https://www.livemint.com/opinion/columns/the-case-for-quantitative-easing-is-getting-strong",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": [
+    {
+     "id": 7,
+     "kind": "text",
+     "text": "2 terms of T-accounts which maintain stock-flow consistency (TA-1), something which orthodox economists are not used to doing and therefore are unable to evaluate the repercussions of QE. "
+    }
+   ]
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-text#3",
+   "kind": "text",
+   "text": " I recently came across an article by the award-winning business and economic journalist, Andy Mukherjee published in Bloomberg Quint and in Livemint where he suggests that India needs QE or quantitative easing as a way to “save the day”.  This is no doubt an interesting and important recommendation; after all, it has been implemented in the US, Europe, Japan and now expected to be tried out in Australia.   Unfortunately, QE is rarely discussed by mainstream economists in India and the recommendation has not been assessed critically.  I therefore decided to carry out a critical analysis of the piece, line-by-line, using a post Keynesian stock-flow consistent methodology to understand the usefulness and implications of Mukherjee’s recommendations.",
+   "id": 3
+  },
+  {
+   "page": 1,
+   "region": "p0-text#4",
+   "kind": "text",
+   "text": " Mukherjee begins with the limitations of conventional monetary policy adopted by the Reserve Bank of India (RBI), which is to cut interest rates.  Another rate cut was expected (it did not happen) but this would most likely have not been effective because banks are not passing on the reduction in repo rates to borrowers.  This is evident from the increasing spread between banks’ lending rate and the RBI’s policy rate.  Mukherjee’s abrupt conclusion follows: the only medicine that will work is QE.  It may not cure the patient but trigger the cure for the problem (my interpretation).",
+   "id": 4
+  },
+  {
+   "page": 1,
+   "region": "p0-text#5",
+   "kind": "text",
+   "text": " The next paragraph opens with Mukherjee’s remark, “to see why the quantity of money is a bigger problem than its price, consider M4.”  Mukherjee now draws upon exogenous money theory (EMT) to state, “new loans automatically create new deposits in the banking system” but without demand for credit, deposits are unlikely to grow.  Though his argument is rather cryptic here, my understanding is that Mukherjee’s primary concern seems to be the lack of growth in money supply.  What is not clear is whether he identifies this as the cause of the problem or the effect (arising from a lack of demand for credit).",
+   "id": 5
+  },
+  {
+   "page": 1,
+   "region": "p0-text#6",
+   "kind": "text",
+   "text": " The solution then is QE (unconventional asset purchase), but which type of QE?  One option is the Japanese (vanilla) variety where the central bank buys government bonds from banks.  Let me put this in",
+   "id": 6
+  },
+  {
+   "page": 2,
+   "region": "p1-text#0",
+   "kind": "text",
+   "text": "2 terms of T-accounts which maintain stock-flow consistency (TA-1), something which orthodox economists are not used to doing and therefore are unable to evaluate the repercussions of QE. ",
+   "id": 7
+  },
+  {
+   "page": 2,
+   "region": "p1-text#1",
+   "kind": "section_header",
+   "text": "TA-1",
+   "id": 8
+  },
+  {
+   "page": 2,
+   "region": "p1-text#3",
+   "kind": "text",
+   "text": " *Assets Liabilities* ",
+   "id": 10
+  },
+  {
+   "page": 2,
+   "region": "p1-text#4",
+   "kind": "section_header",
+   "text": "Commercial Bank (CB)",
+   "id": 11
+  },
+  {
+   "page": 2,
+   "region": "p1-text#5",
+   "kind": "text",
+   "text": " This measure is therefore nothing but a swap of assets for banks.  Instead of government bonds they end up with reserve balances at the central bank.  How does this help?  The increase in demand for bonds drives up their price and subsequently drives down the yield on bonds.  Since, yields on government bonds are the benchmark for risk free financial assets this could induce lenders to look for higher returns elsewhere (hopefully in private sector investments although there is a possibility that it triggers speculative asset bubbles).  Also, with banks being flush with reserve balances they may be “impatient to lend”.  However, as Mukherjee rightly argues, this need not mean that businesses and/or households automatically end up borrowing more.  If they do not then there are no increases in deposits and consequently no changes in M1 (money supply).",
+   "id": 12
+  },
+  {
+   "page": 2,
+   "region": "p1-text#6",
+   "kind": "text",
+   "text": " This is an important point that needs further elaboration.  First, it refutes the money multiplier theory that M0 triggers growth in M1.  This is one reason why QE largely fails and heterodox economists, particularly modern money theorists – MMTers – were always skeptical of QE’s efficacy. Today, there is general consensus that endogenous money theory (EMT) holds good, that M1 determines M0, and to increase money supply there must be growth in credit demand.",
+   "id": 13
+  },
+  {
+   "page": 2,
+   "region": "p1-text#7",
+   "kind": "text",
+   "text": " Getting back to the article, Mukherjee therefore suggests that India follows the US type QE model where the central bank buys government bonds from non-bank financial institutions (NBFI) like hedge funds, broker-dealers and insurance companies to the extent of some US$365 billion (INR 1.8 trillion).  With this operation, deposit accounts in banks will be flush with “cash” so that money supply increases (by some 10%) without loans being made.  Let us work through this exercise using T-accounts (TA-2). ",
+   "id": 14
+  },
+  {
+   "page": 2,
+   "region": "p1-text#8",
+   "kind": "section_header",
+   "text": "TA-2",
+   "id": 15
+  },
+  {
+   "page": 2,
+   "region": "p1-text#10",
+   "kind": "section_header",
+   "text": "Commercial Bank (CB)",
+   "id": 17
+  },
+  {
+   "page": 2,
+   "region": "p1-text#11",
+   "kind": "section_header",
+   "text": "Non-Bank Financial Institutions (NBFI)",
+   "id": 18
+  },
+  {
+   "page": 2,
+   "region": "p1-text#12",
+   "kind": "text",
+   "text": " Govt. Bonds                  + 100 Reserves (CB)           + 100 Govt. Bonds                  - 100 Reserves (RBI)             + 100 Govt. Bonds                      + 100 Reserves (CB)                 + 100 Reserves (RBI)                   + 100 Deposit (NBFI)               + 100 Govt. Bonds                      - 100 Deposits (CB)                   + 100 ",
+   "id": 19
+  },
+  {
+   "page": 3,
+   "region": "p2-text#0",
+   "kind": "text",
+   "text": "3 But why is this useful (or necessary) since there is no change taking place in the real economy?  Here comes Mukherjee’s key argument: the government does not have money to spend simply because it has exhausted its source of funds, i.e. household savings.  This, however, is a reversion to the Loanable Funds (LF) model, which stands in complete contradiction to EMT.  Mukherjee seems to freely draw upon either perspective as per convenience.  In any case, the increased deposits of NBFIs lying in banks can be borrowed by the government against new bonds, which can then be used to fund government expenditure that would then trigger growth (fiscal policy).  The corresponding changes in balance sheets are shown in TA-3.",
+   "id": 20
+  },
+  {
+   "page": 3,
+   "region": "p2-text#1",
+   "kind": "section_header",
+   "text": "TA-3",
+   "id": 21
+  },
+  {
+   "page": 3,
+   "region": "p2-text#2",
+   "kind": "section_header",
+   "text": "Government",
+   "id": 22
+  },
+  {
+   "page": 3,
+   "region": "p2-text#4",
+   "kind": "section_header",
+   "text": "Commercial Bank",
+   "id": 24
+  },
+  {
+   "page": 3,
+   "region": "p2-text#5",
+   "kind": "section_header",
+   "text": "Non-Bank Financial Institutions (NBFI)",
+   "id": 25
+  },
+  {
+   "page": 3,
+   "region": "p2-text#6",
+   "kind": "text",
+   "text": " Mukherjee concludes by saying that decreasing the price of money (repo rate) cannot solve the problem.  QE by raising money supply can because it makes money available for expansionary fiscal policy, i.e. government expenditure on real goods and services.",
+   "id": 26
+  },
+  {
+   "page": 3,
+   "region": "p2-text#7",
+   "kind": "text",
+   "text": " However, if one carefully works out the net effects from TA-2 and TA-3 we get TA-4: ",
+   "id": 27
+  },
+  {
+   "page": 3,
+   "region": "p2-text#8",
+   "kind": "section_header",
+   "text": "TA-4",
+   "id": 28
+  },
+  {
+   "page": 3,
+   "region": "p2-text#9",
+   "kind": "section_header",
+   "text": "Government",
+   "id": 29
+  },
+  {
+   "page": 3,
+   "region": "p2-text#11",
+   "kind": "text",
+   "text": " This is nothing but exactly what would have happened with plain and simple (vanilla) deficit financing. There is essentially no difference between Mukherjee’s QE proposal and vanilla deficit financing.  So why does he suggest QE?",
+   "id": 31
+  },
+  {
+   "page": 3,
+   "region": "p2-text#12",
+   "kind": "text",
+   "text": " I see several reasons for this.",
+   "id": 32
+  },
+  {
+   "page": 3,
+   "region": "p2-text#13",
+   "kind": "text",
+   "text": " Deposit (RBI)                   + 100 Bonds                            + 100 Deposits (Govt.)           + 100 Reserves (CB)                - 100 Reserves (RBI)                  - 100 Deposit (NBFI)               - 100 Govt. Bonds                     + 100 Deposit (CB)                     - 100 Deposit (RBI)                    + 100 Govt. Bonds                  + 100 Govt. Bonds                     + 100 Deposit (Govt.)             + 100",
+   "id": 33
+  },
+  {
+   "page": 4,
+   "region": "p3-text#1",
+   "kind": "text",
+   "text": "First, Mukherjee uses the LF model when it comes to the government’s sources of funds.  In the LF model, the government must borrow household savings (which are kept in deposit accounts in banks) to spend.  Since these have been exhausted in India, Mukherjee proposes that money supply (deposits) accounts are recharged in banks by QE and then the government borrows this money.  By doing so, there is no pressure for the price of money to rise (interest rates) and “crowd out” private investment spending (this can be inferred although it is not explicitly mentioned by the author). Second, Mukherjee seems unaware of MMT research.  In a context where the government has a self-imposed constraint that it will not “raise” funds by issuing bonds directly to the central bank (TA-4), it can easily bypass this constraint in many ways.  Eric Tymoigne (2014) in his paper discusses central bank and treasury (finance ministry) operations in detail, a significant contribution of the MMT framework. Today, the most common way for the government to bypass the financing constraints is through a fourth artifact. Even though the Federal Reserve is not allowed to increase its holding of treasuries by participating in the primary treasuries market, it is indirectly involved in Treasury funding … it finances the primary dealers that participate in the treasuries auctions, and it does so by accepting treasuries as collateral for repos or by buying treasuries outright … the US special dealer banks always stand ready to purchase treasuries and the Federal Reserve ensures there are sufficient reserves to do so by supplying them through temporary repos (a matched purchase of Treasury debt with a requirement that the seller must repurchase later). While the Federal Reserve is not in that case directly buying the new issue directly from the Treasury, it uses the open market purchase to buy an existing bond in order to provide reserves needed for a private bank to buy the new security. The end result is exactly the same as if the central bank had bought directly from the Treasury (pp. 15-16) Finally, a reading of the Modern Money Theory literature may have helped Mukherjee understand how fiscal and monetary policy operations actually work in modern economies.  Unfortunately, with mainstream macroeconomics completely silent on the monetary policy nuances, Mukherjee seems to have played it safe by limiting his arguments within the mainstream paradigm that government spending is constrained by private sector savings.",
+   "id": 35
+  },
+  {
+   "page": 4,
+   "region": "p3-text#2",
+   "kind": "text",
+   "text": " As explicitly reiterated in MMT, money in a modern economy is created through government spending and bank credit.  The only limits to government spending are inflation and a depreciating foreign exchange rate that are essentially on account of real resource constraints.  Unfortunately, the MMT methodology of stock-flow consistency captured through simple double entry bookkeeping principles and T-accounts are completely ignored. Instead, mathematically dense models beginning with dynamic utility maximizing agents are used to draw insights into the working of the macroeconomy.  Such models have little to offer when it comes to possible institutional operations and possibilities offered in a modern money economy.",
+   "id": 36
+  },
+  {
+   "page": 4,
+   "region": "p3-text#3",
+   "kind": "text",
+   "text": " With MMT firmly grounded in actual institutional and operational realities, I would implore economic journalists to research and incorporate an MMT approach in their work since they too are concerned by institutional and political realities.  Mainstream economics propagated by Ivy League universities (that then unfortunately become the norm of what economics is and should be across the world) by simply disregarding (and perhaps on account of ignorance too) of the political context and macroeconomic institutions and operational realities is the root cause of economists becoming defunct in contemporary issues, debates and even in policy making.",
+   "id": 37
+  }
+ ]
+}

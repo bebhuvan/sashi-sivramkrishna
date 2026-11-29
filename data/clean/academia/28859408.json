@@ -1,0 +1,1444 @@
+{
+ "meta": {
+  "work_id": 28859408,
+  "title": "Can a country really go broke? Deconstructing Saudi Arabia’s macroeconomic crisis",
+  "title_printed": "Can a country really go broke?Deconstructing Saudi Arabia’s macroeconomic crisis",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2016-09-30",
+  "venue": "real-world economics review",
+  "kind": "journal_article",
+  "standfirst": null,
+  "source_url": "https://www.academia.edu/28859408/Can_a_country_really_go_broke_Deconstructing_Saudi_Arabias_macroeconomic_crisis",
+  "academia": {
+   "work_id": 28859408,
+   "title": "Can a country really go broke?Deconstructing Saudi Arabia's macroeconomic crisis",
+   "url": "https://www.academia.edu/28859408/Can_a_country_really_go_broke_Deconstructing_Saudi_Arabias_macroeconomic_crisis",
+   "venue": "more",
+   "year": null,
+   "abstract": "It would be no exaggeration to say that the Kingdom of Saudi Arabia is reeling from a macroeconomic crisis, triggered by a collapse in oil prices since June 2014. After a period of approximately twenty months, the popular media began predicting something even more cataclysmic; bankruptcy. But can a country actually go broke? In this paper we attempt to answer this seemingly simple question by deconstructing the essence of the Saudi Arabian economy and its dependence on US$s to fund its budgeted expenditures. We do so from a heterodox macroeconomic perspective. Specifically, a T-account analysis and stock-consistent accounting approach. The Saudi Arabian economy is relatively unique. Our analysis reveals the limitations Saudi Arabia confronts in terms of the scope for conventional macroeconomic fiscal, monetary and trade policies. Its situation is precarious, not only economically but politically. A heavy dependency on oil prices within the context of current institutions and commitment to maintaining a monetary standard are creating problems that may require profound changes. Saudi Arabia is not a 'modern money' economy. Under its current configuration it is possible for Saudi Arabia to become 'bankrupt' in US$ terms, particularly if oil prices do not recover significantly. The looming uncertainty over future oil prices constitute challenging times for a country like Saudi Arabia that is witnessing turmoil on multiple fronts.",
+   "attachment_id": 49282007,
+   "download_url": "https://www.academia.edu/attachments/49282007/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/49282007/thumbnails/1.jpg"
+  },
+  "flags": [
+   "model marked footnotes or references as clutter; kept them"
+  ],
+  "dropped": [
+   {
+    "page": 7,
+    "region": "p6-text#chart",
+    "kind": "text",
+    "text": "  SAMA  Foreign exchange $ 700                             SR  2625  ($1000 -$300)   invested in SWF  Government Deposits                                  SR 750  (SR 3745 – SR 3500)    Reserves of banks with SAMA                  SR 1875  (SR 3000 – SR 1125)   ",
+    "why": "text_inside_vector_chart"
+   },
+   {
+    "page": 9,
+    "region": "p8-text#chart",
+    "kind": "text",
+    "text": "SAMA  Foreign exchange $ 500                             SR  1875  ($700 + $ 100 – $300)   invested in SWF  Government Deposits                             – SR 1875  (SR 750 + SR 375 – SR 3000)    Reserves of banks with SAMA                  SR 3750  (SR 1875 + SR 3000 – SR 1125)   ",
+    "why": "text_inside_vector_chart"
+   },
+   {
+    "page": 9,
+    "region": "p8-text#chart",
+    "kind": "text",
+    "text": "SAMA  Foreign exchange – $ 200                        – SR  750  (+ $ 100 – $ 300)  Drawn from SWF  Government Deposits                             – SR 2625  (+ SR 375 – SR 3000)    Reserves of banks with SAMA                  SR 1875  (SR 3000 – SR 1125)   ",
+    "why": "text_inside_vector_chart"
+   },
+   {
+    "page": 10,
+    "region": "p9-text#chart",
+    "kind": "text",
+    "text": "  Item  description  2012  2013  2014  2015  Increase in  deposits at  SAMA  SR 329  SR 125  -SR 81  -SR 354#  Increase in  total assets  of the  government  SR 330  SR 162  -SR 96  x  Current  account  balance   $ 165  $ 136  $ 81  -SR 155  Portfolio  Investments  (outflow)  $ 3.2  $ 7  $ 28  x  Other  investments  (outflow)  $ 11  $ 54  $ 33  x  SAMA’s  total net  foreign  assets   $ 648  $ 717  $ 724  $ 661*   ",
+    "why": "text_inside_vector_chart"
+   },
+   {
+    "page": 1,
+    "region": "p0-text#0",
+    "kind": "text",
+    "text": "*real-world economics review,* issue no. 76 subscribe for free",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-text#1",
+    "kind": "text",
+    "text": " 75 ",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-text#5",
+    "kind": "text",
+    "text": " Copyright: Sashi Sivramkrishna, 2016 You may post comments on this paper at https://rwer.wordpress.com/comments-on-rwer-issue-no-76/ ",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#0",
+    "kind": "text",
+    "text": "*real-world economics review,* issue no. 76 subscribe for free",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#1",
+    "kind": "text",
+    "text": " 76 ",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#0",
+    "kind": "text",
+    "text": "*real-world economics review,* issue no. 76 subscribe for free",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#1",
+    "kind": "text",
+    "text": " 77 ",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#0",
+    "kind": "text",
+    "text": "*real-world economics review,* issue no. 76 subscribe for free",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#1",
+    "kind": "text",
+    "text": " 78 ",
+    "why": "clutter"
+   },
+   {
+    "page": 5,
+    "region": "p4-text#0",
+    "kind": "text",
+    "text": "*real-world economics review,* issue no. 76 subscribe for free",
+    "why": "clutter"
+   },
+   {
+    "page": 5,
+    "region": "p4-text#1",
+    "kind": "text",
+    "text": " 79 ",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-text#3",
+    "kind": "section_header",
+    "text": "Saudi Government",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-text#8",
+    "kind": "section_header",
+    "text": "HH/B",
+    "why": "clutter"
+   },
+   {
+    "page": 9,
+    "region": "p8-text#3",
+    "kind": "section_header",
+    "text": "Saudi Government",
+    "why": "clutter"
+   },
+   {
+    "page": 9,
+    "region": "p8-text#8",
+    "kind": "section_header",
+    "text": "HH/B",
+    "why": "clutter"
+   },
+   {
+    "page": 9,
+    "region": "p8-text#12",
+    "kind": "section_header",
+    "text": "Saudi Government",
+    "why": "clutter"
+   },
+   {
+    "page": 9,
+    "region": "p8-text#17",
+    "kind": "section_header",
+    "text": "HH/B",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [
+    {
+     "id": 193,
+     "kind": "text",
+     "text": " Author contact:[email address withheld]"
+    },
+    {
+     "id": 195,
+     "kind": "text",
+     "text": "http://www.paecon.net/PAEReview/issue76/Sivramkrishna76.pdf You may post and read comments on this paper at https://rwer.wordpress.com/comments-on-rwer-issue-no-7"
+    }
+   ],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-text#6",
+   "kind": "text",
+   "text": "“The Stone Age came to an end not for a lack of stones and the oil age will end, but not for a lack of oil” (Sheik Ahmed Zaki Yamani, former Saudi oil minister).1 ",
+   "id": 6
+  },
+  {
+   "page": 1,
+   "region": "p0-text#7",
+   "kind": "section_header",
+   "text": "Abstract",
+   "id": 7
+  },
+  {
+   "page": 1,
+   "region": "p0-text#8",
+   "kind": "text",
+   "text": "It would be no exaggeration to say that the Kingdom of Saudi Arabia is reeling from a macroeconomic crisis, triggered by a collapse in oil prices since June 2014.  After a period of approximately twenty months, the popular media began predicting something even more cataclysmic; bankruptcy.  But can a country actually go broke? In this paper we attempt to answer this seemingly simple question by deconstructing the essence of the Saudi Arabian economy and its dependence on US$s to fund its budgeted expenditures. We do so from a heterodox macroeconomic perspective. Specifically, a T-account analysis and stock-consistent accounting approach. The Saudi Arabian economy is relatively unique. Our analysis reveals the limitations Saudi Arabia confronts in terms of the scope for conventional macroeconomic fiscal, monetary and trade policies. Its situation is precarious, not only economically but politically. A heavy dependency on oil prices within the context of current institutions and commitment to maintaining a monetary standard are creating problems that may require profound changes. Saudi Arabia is not a ‘modern money’ economy. Under its current  configuration it is possible for Saudi Arabia to become ‘bankrupt’ in US$ terms, particularly if oil prices do not recover significantly. The looming uncertainty over future oil prices constitute challenging times for a country like Saudi Arabia that is witnessing turmoil on multiple fronts.",
+   "id": 8
+  },
+  {
+   "page": 1,
+   "region": "p0-text#9",
+   "kind": "text",
+   "text": " Key words: fiscal policy, monetary policy, oil shock, Saudi Arabia, sectoral financial balances JEL classification: E52, E62, H62 ",
+   "id": 9
+  },
+  {
+   "page": 1,
+   "region": "p0-text#10",
+   "kind": "section_header",
+   "text": "1. Introduction",
+   "id": 10
+  },
+  {
+   "page": 1,
+   "region": "p0-text#11",
+   "kind": "text",
+   "text": " “Saudi Arabia *may go broke*2 before the US oil industry buckles”(Pritchard, 2015).",
+   "id": 11
+  },
+  {
+   "page": 1,
+   "region": "p0-text#12",
+   "kind": "text",
+   "text": " An economy plunging into economic crisis with high inflation or declining GDP is something economists have grown accustomed to grapple with.  But a country going broke?  Is that really possible?  When oil prices tumbled by over 70 percent between June 2014 and the beginning of the 2016, the popular media argued vociferously that Saudi Arabia, a major oil exporter, and monoexporter in particular, might indeed become insolvent.  Here are a few headlines (emphasis added) that followed in quick succession after an International Monetary Fund (IMF) report was released in October 2015; “IMF: Saudi Arabia *running on empty* in five years” (Ali, 2015).",
+   "id": 12
+  },
+  {
+   "page": 1,
+   "region": "p0-text#13",
+   "kind": "text",
+   "text": " 1 Quoted in Frankel (2012).",
+   "id": 13
+  },
+  {
+   "page": 1,
+   "region": "p0-text#14",
+   "kind": "text",
+   "text": "2 Italics my own for emphasis.",
+   "id": 14
+  },
+  {
+   "page": 2,
+   "region": "p1-text#2",
+   "kind": "text",
+   "text": "“IMF: Saudi Arabia is in danger of *running out of money* within five year” (Goldhill, 2015).",
+   "id": 17
+  },
+  {
+   "page": 2,
+   "region": "p1-text#3",
+   "kind": "text",
+   "text": " “IMF predicts Saudi Arabia will *become bankrupt* shortly”(Matsangu, 2015).",
+   "id": 18
+  },
+  {
+   "page": 2,
+   "region": "p1-text#4",
+   "kind": "text",
+   "text": " These sensational predictions appeared towards the end of 2015; over the next few months oil prices would fall by more than 20 percent from around US$ 50/barrel to sub-30 levels in January 2016.  And the fears only got even more definitive; “Welcome to AUSTERITY Saudi Arabia: Crashing oil prices sends economy into meltdown”(Clements, 2016).",
+   "id": 19
+  },
+  {
+   "page": 2,
+   "region": "p1-text#5",
+   "kind": "text",
+   "text": " While oil prices saw a mild recovery by June 2016, it plummeted by about 25 per cent (Carlson 2016) in a short period of just over a month, followed by a sharp recovery by over 6% in a single day (The Week 2016). This volatility indicates uncertainty for future scenarios for oil exporting countries, particularly oil monoexporters (The Week 2016b).  In this paper we study the dismal state of affairs from a heterodox macroeconomics perspective to deconstruct the predicament of Saudi Arabia in the context of the recent oil shock. At the same time, we provide a sharper picture of the policy options open to it if the crisis of low oil prices were to continue.",
+   "id": 20
+  },
+  {
+   "page": 2,
+   "region": "p1-text#6",
+   "kind": "text",
+   "text": " This is an important exercise.  Being at the epicentre of a sensitive region, the oil crisis in Saudi Arabia could have grave repercussions economically, politically and socially not just in the Middle East but globally.  Unlike other more conventional macroeconomic stability crises such as those experienced in Japan or Greece, the Saudi Arabian crisis when seen in the context of the ongoing civil wars in the region as well as the simmering Iran-Saudi conflict, could turn out to be cataclysmic.  In such a situation, sensationalism does not help – a more dispassionate macroeconomic analysis of the Saudi Arabian economy is critical.  This is not to say that there is no imminent crisis; to the contrary, the situation may be more precarious than we may apprehend from newspaper headlines.  And this is simply because Saudi Arabia does not have the fiscal and monetary policy instruments one typcially observes applied in recent crises: austerity, negative interest rates, quantitative easing etc.  In a race against time, perhaps the best hope for Saudi Arabia lies in a reversal of the oil price trend, and soon. ",
+   "id": 21
+  },
+  {
+   "page": 2,
+   "region": "p1-text#7",
+   "kind": "section_header",
+   "text": "2. Archetype of the Saudi Arabian economy",
+   "id": 22
+  },
+  {
+   "page": 2,
+   "region": "p1-text#8",
+   "kind": "text",
+   "text": " Saudi Arabia is a high income country with a GDP per capita in PPP terms of more than US$ 50,000 while being ranked 39th on the Human Development Index (HDI) with an absolute score of 0.837.  The total population of Saudi Arabia is about 28 million of which some 30 percent are expatriates.  Although expatriate workers are rewarded with high wages and allowances, as well as a tax-free income, they receive no unemployment benefits, which are available only to Saudi citizens.  Apart from a direct unemployment benefit of Euro 370/month, citizens are also provided education allowances, health benefits and housing (Kukemelk, 2011).   The Saudi Arabian economy is driven by oil; while oil exports constitute 90% of total exports3, the petroleum sector accounts for almost half of Saudi Arabia’s GDP and contributes to 80% of the government’s budget from where benefits and allowances to",
+   "id": 23
+  },
+  {
+   "page": 2,
+   "region": "p1-text#9",
+   "kind": "text",
+   "text": " 3 In years when oil prices are high, like in 2012 and 2013, the ratio of oil to total exports increase, and vice-versa.",
+   "id": 24
+  },
+  {
+   "page": 3,
+   "region": "p2-text#2",
+   "kind": "text",
+   "text": "citizens are doled out.  With such a massive dependence on oil exports, it is obvious why the oil-price crash which began in June 2014 and continues unrelentingly ever since can destabilize the Saudi Arabian economy from its very core; the word “meltdown” therefore being quite appropriate.",
+   "id": 27
+  },
+  {
+   "page": 3,
+   "region": "p2-text#3",
+   "kind": "text",
+   "text": " What makes monoexporters like Saudi Arabia quite unique in terms of macroeconomic theory is the fact that foreign exchange earnings from oil exports actually “fund” the government’s budget.  While this may seem rather intuitive, it will not so be so obvious to some economists. The argument being put forth here can be understood by posing a couple of questions; how do countries which have no major current account surpluses fund their domestic budgets? Are government budgets usually funded by dollars? Do governments even need revenues, let alone dollars, before they spend?  Answers to these questions provide clues in identifying the predicament of (oil) monoexporters and the options open to them if the present crisis of low oil prices were to continue over a longer period of time.",
+   "id": 28
+  },
+  {
+   "page": 3,
+   "region": "p2-text#4",
+   "kind": "text",
+   "text": " Figure 1 illustrates the flow of US dollars ($) and Saudi riyals (SR) through the economy.  The figure being schematic, only major components in the sequence are included.  The process begins with export of oil by Saudi Aramco, Saudi Arabia’s national petroleum and natural gas producer.  A portion of its $-revenues is transferred to the Saudi Arabian Monetary Agency (SAMA), the country’s central bank.  The SR equivalent of the $-amount is then transferred by SAMA into the Government’s account (Ministry of Finance or the Treasury) held at the central bank, which can be used for its budgetary expenditures.  This step actually describes the funding process, i.e. how $s enter the government’s budget as “revenues”.   Limiting SR spending to $ revenues is equivalent to state (or reserve) money being backed fully (100 percent) by foreign exchange reserves.4  Although this condition may be relaxed in economic downturns when $-revenues plummet, it ensures that excessive spending does not take place when $-revenues are abundant.  Moreover, since SAMA allows full convertibility of $s to SR (Al-Jasser and Banafe, nd, p. 260) at a fixed exchange rate of 3.75 SR per $5 it is important to ensure balance between issue of SR and $-reserves.",
+   "id": 29
+  },
+  {
+   "page": 3,
+   "region": "p2-text#5",
+   "kind": "text",
+   "text": " Continuing with Figure 1, when the government spends, SR in its account flows to households and businesses (HH/B) through commercial banks (CB).  Through these transactions, SR reserve money or reserves will be transferred from SAMA to commercial banks.  However, a significant portion of household consumption and business investment are for imported goods.  When imports are made by the domestic private sector, SR reserves will flow back from commercial banks back to SAMA in exchange for $s while at the same time reducing deposits held by HH/B.  In other words, the reserves injected into commercial banks on account of spending by the government are now returned to SAMA to procure $s for imports.  Tax collections being low in Saudi Arabia, these reserves remain in the banking system.  We will return to the implications of this feature later in the paper.  The difference between (1) and (2) as marked in Figure 1 is the current account $-surplus on the balance of payments – which is then used for investments in a Sovereign Wealth Fund (SWF).  The difference between (3) and (4) in the figure are SR balances (usually surplus) of the government held at SAMA as “Government Deposits”.",
+   "id": 30
+  },
+  {
+   "page": 3,
+   "region": "p2-text#6",
+   "kind": "text",
+   "text": " 4 Currency (notes and coins) in Saudi Arabia are backed fully by gold reserves.",
+   "id": 31
+  },
+  {
+   "page": 3,
+   "region": "p2-text#7",
+   "kind": "text",
+   "text": "5 The Saudi Arabian monetary system can be categorized as a $-exchange standard.",
+   "id": 32
+  },
+  {
+   "page": 4,
+   "region": "p3-text#2",
+   "kind": "text",
+   "text": "Figure 1: Flow of $ and SR through the Saudi Arabian economy ",
+   "id": 35
+  },
+  {
+   "page": 4,
+   "region": "p3-text#3",
+   "kind": "text",
+   "text": " Two specific comments are worth mentioning here; first, unlike Saudi Arabia, domestic currencies of (economically speaking) “sovereign” nations of the world are neither backed by precious metals and/or a foreign currency.  A sovereign government does not need to deposit $ in its account with the central bank for procuring funds (currency and/or reserve money) to spend – it can “borrow” money from the central bank against issue of government securities. The danger, however, for Saudi Arabia is its high marginal propensity to import at almost 20 percent of GDP and 50 percent of oil revenues.  Unrestrained government expenditure could put pressure on the SR to depreciate.  To maintain its currency peg, the SAMA would have to deplete its $ reserves; an unsustainable option in the longer term.  Hence, by restricting the overall size of the government budget, the possibility of excessive imports is avoided.  In this way, a “shortage” of $s cannot arise in Saudi Arabia since issue of SR is constrained by $s received by the government primarily from oil revenues. This brings us to the second point; the possibility of an excess supply that can put pressure on SR to appreciate is also circumvented by SAMA’s willingness to hold $ at the going exchange rate and invest it in foreign assets through a sovereign wealth fund (SWF).  Obviously, if an SWF did not exist, the forex market would be flooded with excess $ that could have caused the SR to appreciate.  Through the SWF, Saudi Arabia, like many other major oil exporters, also believed that it had effectively circumvented the Dutch Disease.  Overall, a fixed exchange rate system and capital account convertibility have ensured confidence and stability of SR. ",
+   "id": 36
+  },
+  {
+   "page": 4,
+   "region": "p3-text#4",
+   "kind": "section_header",
+   "text": "3. T-accounts analysis of the oil crisis",
+   "id": 37
+  },
+  {
+   "page": 4,
+   "region": "p3-text#5",
+   "kind": "text",
+   "text": " Macroeconomists are usually averse to accounting, preferring models that establish causality to the simple logic of debit and credit.  The implications of macroeconomic policies are also often put to empirical tests using sophisticated econometric methods while no attempt is made to analyse the repercussions on various agents in the economy from an accounting standpoint.  Not only does the accounting approach help the economist to track financial flows through the economy but they reveal the financial position of each agent (sector) at the end of a transaction sequence in terms of changes in their assets and liabilities.  This has important implications for financial stability as well as in revealing the sequential impact of shocks through: “explicit modelling of the financial sector as distinct from the real economy, so allowing for independent growth and contraction effects from finance on the",
+   "id": 38
+  },
+  {
+   "page": 5,
+   "region": "p4-text#2",
+   "kind": "text",
+   "text": "economy  … [and] accounting identities (not the equilibrium concept) as determinants of model outcomes in response to shocks in the environment or in policy” (Bezemer, 2010).",
+   "id": 41
+  },
+  {
+   "page": 5,
+   "region": "p4-text#3",
+   "kind": "text",
+   "text": " Table 1 presents T-accounts of monetary flows of $s and SR through the (hypothetical) Saudi Arabian economy.  Once again we are considering only the major components of overall flows for illustrative purposes, namely primarily oil revenues, government spending out of these revenues and imports by HH/B.  The values chosen are arbitrary too and not based on actual data.  Credit money created by the banking system is also ignored and so too are indigenous production and consumption transactions.",
+   "id": 42
+  },
+  {
+   "page": 5,
+   "region": "p4-text#4",
+   "kind": "text",
+   "text": " The inflow of money into the economy begins with a receipt of $s 1000 as foreign exchange (FE) from export of oil by Saudi Aramco.  The company’s bank receives cash of $1000 from the bank of Saudi Aramco’s customer, while at the same time it carries the company’s deposit account on its books.  The sequence of transactions (with hypothetical values) that follow have been described in Table 1 along with corresponding entries in the book of accounts. The “flow” of money from transactions yields a final “stock” position in assets and liabilities as shown in Table 2.  The initial inflow of $1000 from Saudi Aramco to the Saudi government ultimately results in an increase in HH/B net worth of SR 1875 and government deposit of SR 750 while at the same time allowing SAMA to increase its asset accumulation in an SWF to the tune of $ 700 (= SR 2625).",
+   "id": 43
+  },
+  {
+   "page": 5,
+   "region": "p4-text#5",
+   "kind": "text",
+   "text": " A careful examination of the hypothetical T-accounts yields some interesting insights into the nature of the Saudi macroeconomy.  For all practical purposes Saudi Arabia’s currency could have been $s, which flow through the economy, and with the excess mopped up into a SWF. But there is one option which opens up from the flow of SR; HH/B accumulate6 net financial assets in riyals (in our example, SR 1875) while the $-SWF is actually controlled by the government/SAMA.  Moreover, the massive inflow of $s from oil revenues could have caused the riyal to appreciate, which is now maintained at a fixed rate by adjusting $-inflow and outflow via the budget.  One additional comment is warranted here; as can be seen from Table 2, it is (theoretically) possible with full convertibility for HH/B to convert all their SR financial assets into $s.  However, in this single-period example, even if this extreme possibility were to occur the government would be able to honour its commitment of converting SR into $s at a fixed exchange rate, although it would result in a lesser amount leftover for investment in SWF.",
+   "id": 44
+  },
+  {
+   "page": 5,
+   "region": "p4-text#6",
+   "kind": "text",
+   "text": " 6 In reality, financial assets are held not just by HH/B but by the entire domestic private sector including commercial banks and financial institutions.",
+   "id": 45
+  },
+  {
+   "page": 6,
+   "region": "p5-text#0",
+   "kind": "text",
+   "text": "*real-world economics review,* issue no. 76 subscribe for free",
+   "id": 46
+  },
+  {
+   "page": 6,
+   "region": "p5-text#1",
+   "kind": "text",
+   "text": " 80 ",
+   "id": 47
+  },
+  {
+   "page": 6,
+   "region": "p5-text#2",
+   "kind": "text",
+   "text": "Table 1: Economy-wide transaction sequence using hypothetical values, pre-oil shock [Note: for each entity, assets are on the left-hand and liabilities on the right-hand column.] ",
+   "id": 48
+  },
+  {
+   "page": 7,
+   "region": "p6-text#0",
+   "kind": "text",
+   "text": "*real-world economics review,* issue no. 76 subscribe for free",
+   "id": 49
+  },
+  {
+   "page": 7,
+   "region": "p6-text#1",
+   "kind": "text",
+   "text": " 81 ",
+   "id": 50
+  },
+  {
+   "page": 7,
+   "region": "p6-text#2",
+   "kind": "text",
+   "text": " Table 2:  “Stock” position using hypothetical values of individual entities, pre-oil shock",
+   "id": 51
+  },
+  {
+   "page": 7,
+   "region": "vector-p6-0",
+   "kind": "figure",
+   "src": "data/clean/figures/28859408/vector-p6-0.webp",
+   "alt": "A T-account diagram illustrating the financial relationship between SAMA and the Saudi Government.",
+   "caption": null,
+   "figure_kind": "diagram",
+   "text": "",
+   "image_text": "",
+   "id": 52
+  },
+  {
+   "page": 7,
+   "region": "p6-text#4",
+   "kind": "text",
+   "text": "Deposits with SAMA                                    SR 750",
+   "id": 54
+  },
+  {
+   "page": 7,
+   "region": "p6-text#5",
+   "kind": "section_header",
+   "text": "CB",
+   "id": 55
+  },
+  {
+   "page": 7,
+   "region": "p6-text#6",
+   "kind": "text",
+   "text": "Reserves with SAMA                                  SR 1875",
+   "id": 56
+  },
+  {
+   "page": 7,
+   "region": "p6-text#7",
+   "kind": "text",
+   "text": "HH/B Deposit accounts                              SR 1875 ",
+   "id": 57
+  },
+  {
+   "page": 7,
+   "region": "p6-text#9",
+   "kind": "text",
+   "text": "Deposits at banks                                        SR 1875",
+   "id": 59
+  },
+  {
+   "page": 7,
+   "region": "p6-text#10",
+   "kind": "text",
+   "text": "NW                                                                 SR 1875 ",
+   "id": 60
+  },
+  {
+   "page": 7,
+   "region": "p6-text#11",
+   "kind": "section_header",
+   "text": "4. The impact of the oil crisis on Saudi Arabia",
+   "id": 61
+  },
+  {
+   "page": 7,
+   "region": "p6-text#12",
+   "kind": "text",
+   "text": " The oil price crash has contagious repercussions on balance sheets; beginning with Saudi Aramco and eventually moving through to HH/B.  Table 3 explains the consequence of such an exogenous shock on the (hypothetical) Saudi Arabian economy constructed in Table 1 and 2.   A not-so-unimaginable fall in oil price first reduces the oil revenues of Saudi Aramco from $1000 to just $100.  On transfer of SR 375 (= $ 100) to SAMA, it gets credited to account of the government, which now has total deposits of SR 1125 (= SR 750 from pre-crisis period + SR 375).  However, if it chooses not to cut expenses of SR 3000, then the consequent impact on balance sheets can be seen in Table 4 and 5 for both periods together and independently for the post-crisis period respectively.",
+   "id": 62
+  },
+  {
+   "page": 7,
+   "region": "p6-text#13",
+   "kind": "text",
+   "text": " In this illustrative example the fall in oil revenues is accompanied by a fiscal deficit of SR 2625 (SR 375 – SR 3000) and a current account deficit of $ 200 ($ 100 – $ 300).  Obviously in this case SAMA has abrogated its commitment to back the issue of SR with $ revenues.  The danger of this is seen in Table 4; not only can imports exhaust $-reserves if the situation continues over a longer period of time but more perilous is the fact that if HH/B decide to convert their total financial assets into $s it would leave $-reserves at zero.  Saudi Arabia would then be at the verge of “bankruptcy” as it would have no $s left.  Fortunately, this is not the real picture.  Over the years, Saudi Arabia has accumulated $ reserves and this cannot be exhausted by a fiscal deficit and current account deficit of just one year.  Nonetheless, one thing is clear – a fiscal deficit and current account deficit cannot be sustained indefinitely either.  From what seemed a comfortable position in Table 2, the current account deficit along with a fiscal deficit has turned the situation into a precarious one.  At some point of time, Saudi Arabia could reach the predicament illustrated in Table 4.",
+   "id": 63
+  },
+  {
+   "page": 8,
+   "region": "p7-text#0",
+   "kind": "text",
+   "text": "*real-world economics review,* issue no. 76 subscribe for free",
+   "id": 64
+  },
+  {
+   "page": 8,
+   "region": "p7-text#1",
+   "kind": "text",
+   "text": " 82 ",
+   "id": 65
+  },
+  {
+   "page": 8,
+   "region": "p7-text#2",
+   "kind": "text",
+   "text": "Table 3:  Economy-wide transaction sequence using hypothetical values, post-oil shock [Note: for each entity, assets are on the left-hand and liabilities on the right-hand column.] ",
+   "id": 66
+  },
+  {
+   "page": 9,
+   "region": "p8-text#0",
+   "kind": "text",
+   "text": "*real-world economics review,* issue no. 76 subscribe for free",
+   "id": 67
+  },
+  {
+   "page": 9,
+   "region": "p8-text#1",
+   "kind": "text",
+   "text": " 83 ",
+   "id": 68
+  },
+  {
+   "page": 9,
+   "region": "p8-text#2",
+   "kind": "text",
+   "text": " Table 4:  Consolidated “stock” position using hypothetical values of individual entities, preand post-oil shock ",
+   "id": 69
+  },
+  {
+   "page": 9,
+   "region": "vector-p8-0",
+   "kind": "figure",
+   "src": "data/clean/figures/28859408/vector-p8-0.webp",
+   "alt": "A T-account diagram representing the balance sheet of SAMA, showing foreign exchange assets and government deposits and bank reserves as liabilities.",
+   "caption": null,
+   "figure_kind": "diagram",
+   "text": "",
+   "image_text": "",
+   "id": 70
+  },
+  {
+   "page": 9,
+   "region": "p8-text#4",
+   "kind": "text",
+   "text": "Deposits with SAMA                               – SR 1875",
+   "id": 72
+  },
+  {
+   "page": 9,
+   "region": "p8-text#5",
+   "kind": "section_header",
+   "text": "CB",
+   "id": 73
+  },
+  {
+   "page": 9,
+   "region": "p8-text#6",
+   "kind": "text",
+   "text": "Reserves with SAMA                                  SR 3750",
+   "id": 74
+  },
+  {
+   "page": 9,
+   "region": "p8-text#7",
+   "kind": "text",
+   "text": "HH/B Deposit accounts                             SR 3750",
+   "id": 75
+  },
+  {
+   "page": 9,
+   "region": "p8-text#9",
+   "kind": "text",
+   "text": "Deposits at banks                                       SR 3750",
+   "id": 77
+  },
+  {
+   "page": 9,
+   "region": "p8-text#10",
+   "kind": "text",
+   "text": "NW                                                                SR 3750 Do the changes ascertained above correspond to the actual situation developing in Saudi Arabia over the last few years, in particular, post-crisis?  Table 6 presents facts and figures pertaining to the Saudi Arabian economy drawn from a recent IMF Report (IMF, 2015, pp. 39- 42).  There is both a decline in SAMA’s foreign assets as well government deposits with the latter turning negative as discerned in Table 3 and 4.  The $s available in the SWF fell considerably in 2015 by about 8%, to a point currently sufficient to cover just about 3 years of imports (IMF, 2015, p. 42).",
+   "id": 78
+  },
+  {
+   "page": 9,
+   "region": "p8-text#11",
+   "kind": "text",
+   "text": " Table 5: “Stock” position of individual entities using hypothetical values, post-oil shock period only ",
+   "id": 79
+  },
+  {
+   "page": 9,
+   "region": "vector-p8-1",
+   "kind": "figure",
+   "src": "data/clean/figures/28859408/vector-p8-1.webp",
+   "alt": "A T-account diagram illustrating the financial transactions between SAMA and the Saudi Government.",
+   "caption": null,
+   "figure_kind": "diagram",
+   "text": "",
+   "image_text": "",
+   "id": 80
+  },
+  {
+   "page": 9,
+   "region": "p8-text#13",
+   "kind": "text",
+   "text": "Deposits with SAMA                              –  SR 2625",
+   "id": 82
+  },
+  {
+   "page": 9,
+   "region": "p8-text#14",
+   "kind": "section_header",
+   "text": "HH/B Banks",
+   "id": 83
+  },
+  {
+   "page": 9,
+   "region": "p8-text#15",
+   "kind": "text",
+   "text": "Reserves with SAMA                                  SR 1875",
+   "id": 84
+  },
+  {
+   "page": 9,
+   "region": "p8-text#16",
+   "kind": "text",
+   "text": "HH/B Deposit accounts                              SR 1875 ",
+   "id": 85
+  },
+  {
+   "page": 9,
+   "region": "p8-text#18",
+   "kind": "text",
+   "text": "Deposits at banks                                        SR 1875",
+   "id": 87
+  },
+  {
+   "page": 9,
+   "region": "p8-text#19",
+   "kind": "text",
+   "text": "NW                                                                SR 1875 ",
+   "id": 88
+  },
+  {
+   "page": 10,
+   "region": "p9-text#0",
+   "kind": "text",
+   "text": "*real-world economics review,* issue no. 76 subscribe for free",
+   "id": 89
+  },
+  {
+   "page": 10,
+   "region": "p9-text#1",
+   "kind": "text",
+   "text": " 84 ",
+   "id": 90
+  },
+  {
+   "page": 10,
+   "region": "p9-text#2",
+   "kind": "text",
+   "text": "What is however most critical, but not captured by the IMF (2015) data, is the stock of financial asset accumulation by the domestic private sector (BB/H) in SR.  What if domestic private sector consisting of households and businesses as well as commercial banks and financial institutions choose to convert their financial assets held in riyals into dollars?  We have already mentioned the dire consequence of this possibility in our hypothetical example and Table 6 does show some increase in $ outflows on the capital account although it has not reached alarming proportions so far.  As elaborated later in the paper, such an event would require a fundamental change in the present rules of the game; either the Saudi government suspends full convertibility on the capital account and/or the fixed exchange rate peg of $ 1 = SR 3.75 would have to be revoked.  But can Saudi Arabia afford such an adjustment in a politically charged landscape?",
+   "id": 91
+  },
+  {
+   "page": 10,
+   "region": "p9-text#3",
+   "kind": "text",
+   "text": " Once the intricacies of stock-flow consistency are recognized from T-accounts it can put into the more holistic sectoral financial balances (SFB) model that presents a vivid picture of the possible direction in which the economy could move.  Most importantly, these options maintain the stock-flow consistency that we have highlighted in the previous sections. Table 6: Changes in key parameters for the Saudi Arabian economy from actual data (in billions)",
+   "id": 92
+  },
+  {
+   "page": 10,
+   "region": "vector-p9-0",
+   "kind": "figure",
+   "src": "data/clean/figures/28859408/vector-p9-0.webp",
+   "alt": "A table displaying financial data for various items from 2012 to 2015.",
+   "caption": null,
+   "figure_kind": "table_image",
+   "text": "",
+   "image_text": "",
+   "id": 93
+  },
+  {
+   "page": 10,
+   "region": "p9-text#4",
+   "kind": "text",
+   "text": "Source: IMF (2015) Tables 2 (p. 40) and Table 4(p. 42) # https://www.mof.gov.sa/English/DownloadsCenter/Budget/Ministry's%20of%20 Finance%20 statment%20about%20the%20national%20budget%20for%202016.pdf *http://www.sovereignwealthcenter.com/fund/39/Saudi-Arabian-Monetary-AgencyInvestment- Portfolio.html#.VrQyj7J97md ",
+   "id": 94
+  },
+  {
+   "page": 11,
+   "region": "p10-text#0",
+   "kind": "text",
+   "text": "*real-world economics review,* issue no. 76 subscribe for free",
+   "id": 95
+  },
+  {
+   "page": 11,
+   "region": "p10-text#1",
+   "kind": "text",
+   "text": " 85 ",
+   "id": 96
+  },
+  {
+   "page": 11,
+   "region": "p10-text#2",
+   "kind": "section_header",
+   "text": "5. From T-accounts to Sectoral Financial Balances (SFB)",
+   "id": 97
+  },
+  {
+   "page": 11,
+   "region": "p10-text#3",
+   "kind": "text",
+   "text": " The SFB model developed by the post-Keynesian economist, Wynne Godley, builds on the double entry accounting axiom that every debit has a corresponding credit or for every asset there must be a corresponding liability. These fundamental accounting axioms must hold true – an identity or a truism.  If we divide an economy into three sectors namely the private domestic sector, the domestic government sector and external (consisting of both private and government) sector then net financial asset accumulation across these sectors must sum to zero.  Therefore, (T – G) + (S – I) + (M – X) = 0 (1) where G = government expenditure, T = tax revenues, S = private sector savings, I = private sector investment, M = imports and X = exports7.  Note that a current account surplus (deficit) where X – M > 0 (X – M < 0) implies outflow (inflow) of capital from (into) the domestic economy and accumulation of liabilities (assets) by foreigners.  Rewriting (1) we get: (S – I) = (G – T) + (X – M) (2) Equation (2) establishes that net asset accumulation of the private sector must entail a corresponding accumulation of liabilities by at least one of the two sectors; the government and/or the foreign sector.",
+   "id": 98
+  },
+  {
+   "page": 11,
+   "region": "p10-text#4",
+   "kind": "text",
+   "text": " This equation can be mapped on to a 4-quadrant (Q-1 to Q-4) graph as in Figure 2.  The line SI0 drawn at an angle of 45o through the origin is a set of points where (S – I) = 0.  Consider point A on the SI line; if (S – I) = 0 then from (2), (X – M) = – (G – T) = (T – G) or a fiscal surplus.  If (S – I) = 0, a positive current account balance must then be equal to a fiscal surplus; given that the domestic private sector is neither accumulating assets not liabilities, if foreigners are accumulating net financial liabilities then the domestic government must be accumulating an equal amount of financial assets.",
+   "id": 99
+  },
+  {
+   "page": 11,
+   "region": "p10-text#5",
+   "kind": "text",
+   "text": " Now consider a point such as B where in absolute terms (X – M) > – (G – T).  Therefore, (X – M) – [– (G – T)] > 0 or (X – M) + (G – T) > 0 From (2) we therefore have (S – I) > 0 at point B.  In general all points to the right (left) of the SI line are points where S – I > 0 (S – I < 0), i.e. the domestic private sector is accumulating a positive quantity of net financial assets (liabilities).  Each of the dashed lines parallel to the SI line are possible combinations of fiscal and current account balances that yield a certain level of net financial asset accumulation by the domestic private sector; for example SI1 yields one percent net financial asset accumulation, while points on SI–1 imply a one percent net financial accumulation of liabilities by the domestic private sector.",
+   "id": 100
+  },
+  {
+   "page": 11,
+   "region": "p10-text#6",
+   "kind": "text",
+   "text": " 7 Though we usually speak of imports and exports, these include goods, services as well as nontradable items on the current account.",
+   "id": 101
+  },
+  {
+   "page": 12,
+   "region": "p11-text#0",
+   "kind": "text",
+   "text": "*real-world economics review,* issue no. 76 subscribe for free 86 Figure 2:The SFB template The (hypothetical) Saudi Arabian example illustrates how T-accounts are linked to the SFB model.  From Tables 2 and 5, i.e. for each period independently, we have: (S – I) = (G – T) + (X – M) Pre-crisis: + SR 1875 = – SR 750 + + $ 700 (= SR 2625) Post-crisis: + SR 1875 = + SR 2625 +         – $ 200 (= – SR 750) A limitation of the SFB equation is that it does not establish cause and effect.  However, since it is an identity that must hold true, desired or exogenously induced changes in a sector's financial balances will have cyclical repercussions on the economy; the feedback to the equation working through changes in income.",
+   "id": 102
+  },
+  {
+   "page": 12,
+   "region": "p11-text#1",
+   "kind": "text",
+   "text": " Table 7: SFB equation values as percentage of GDP for Saudi Arabia from actual data Year (S – I) (G – T) (X – M) GDP growth rate Sources: IMF (2015), Table 1 & 3. *Data for 2015 is from Kingdom of Saudi Arabia Ministry (2016).",
+   "id": 103
+  },
+  {
+   "page": 12,
+   "region": "p11-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><td>2012</td><td>10.4</td><td>-12</td><td>22.4</td><td>9.6</td></tr><tr><td>2013</td><td>12.4</td><td>-5.8</td><td>18.2</td><td>1.4</td></tr><tr><td>2014</td><td>7.5</td><td>3.4</td><td>10.9</td><td>0.2</td></tr><tr><td>2015*</td><td>6.7</td><td>13</td><td>-6.3</td><td>-13.35</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 104
+  },
+  {
+   "page": 13,
+   "region": "p12-text#0",
+   "kind": "text",
+   "text": "*real-world economics review,* issue no. 76 subscribe for free",
+   "id": 105
+  },
+  {
+   "page": 13,
+   "region": "p12-text#1",
+   "kind": "text",
+   "text": " 87 ",
+   "id": 106
+  },
+  {
+   "page": 13,
+   "region": "p12-text#2",
+   "kind": "text",
+   "text": "In Table 7 the components of the SFB equation are listed along with GDP growth rate from the IMF (2015) study for Saudi Arabia and the Saudi government’s budget report (Kingdom of Saudi Arabia, 2016).  Here, based on the T-account analysis and (2) above, we can deduce the value of net financial accumulation of the domestic private sector (S – I) from the values of (G – T) and (X – M).  The trend in SFB from Figure 3 is disconcerting; the domestic private sector net financial asset accumulation is on the decline and is being sustained only through increase in fiscal deficits. As the current account balance turns negative and grows as a direct consequence of the oil shock, for the domestic private sector to have net financial asset accumulation, the government must run a larger fiscal deficit. There is no option. If fiscal surpluses are maintained the private sector will end up accumulating net financial liabilities, which are claims (assets) either of the foreign sector and/or the domestic government on the domestic private sector.  Although such accumulation of debt may be possible for a limited period of time, a linear build-up is unsustainable as it would have to settle claims of a sector external to itself within a finite time horizon.",
+   "id": 107
+  },
+  {
+   "page": 13,
+   "region": "p12-text#3",
+   "kind": "text",
+   "text": " Figure 3: Saudi Arabia’s changing SFB",
+   "id": 108
+  },
+  {
+   "page": 13,
+   "region": "p12-text#4",
+   "kind": "text",
+   "text": " While the government has been able to maintain positive net financial accumulation in the private sector with an increase in the fiscal deficit there are extraordinary challenges in using fiscal policy in the Saudi Arabian context.",
+   "id": 109
+  },
+  {
+   "page": 13,
+   "region": "p12-text#5",
+   "kind": "section_header",
+   "text": "6. Fiscal policy constraints in Saudi Arabia",
+   "id": 110
+  },
+  {
+   "page": 13,
+   "region": "p12-text#6",
+   "kind": "text",
+   "text": " The speed and intensity of the oil crash has forced the Saudi Arabian government to run a massive fiscal deficit of some 13 percent of GDP in 2015 (Table 7) after a series of budget surpluses in oil prices in the first half the decade. Although it is often claimed that “fiscal policy",
+   "id": 111
+  },
+  {
+   "page": 14,
+   "region": "p13-text#0",
+   "kind": "text",
+   "text": "*real-world economics review,* issue no. 76 subscribe for free",
+   "id": 112
+  },
+  {
+   "page": 14,
+   "region": "p13-text#1",
+   "kind": "text",
+   "text": " 88 ",
+   "id": 113
+  },
+  {
+   "page": 14,
+   "region": "p13-text#2",
+   "kind": "text",
+   "text": "is the primary macroeconomic management tool” (Al-Darwish *et al*, 2015, p. 2) for Saudi Arabia, it is important to understand that its fiscal policy is inextricably linked to the current account on the balance of payments (BoP), capital account convertibility and fixed exchange rate system – the trilemma, which is usually related to the lack of independence in monetary policy in such contexts, also confines fiscal policy.  Saudi Arabia is not a “modern money” economy and does not have the same fiscal space as (or economically speaking), a sovereign economy has.",
+   "id": 114
+  },
+  {
+   "page": 14,
+   "region": "p13-text#3",
+   "kind": "text",
+   "text": " Given that SR are fully backed by $s, all else constant, a reduction in the current account surplus should translate into lower injections of SR into the economy.  However, as seen in Table 3 and 5, the government could actually abrogate on this condition and decide to run a fiscal deficit by running up its liabilities with SAMA while at the same time running down its $ balances in the SWF to fund imports. If this policy is pursued over a longer period of time without a revival of oil prices and/or other exports, the economy would eventually run out of $s.  The only other possibility is to constrain imports; unfortunately, given fixed exchange rates, imports would decline only through a lower fiscal deficits and contraction of GDP.  We can only conjecture on the disquieting ramifications of this wilting of the Saudi Arabian economy.",
+   "id": 115
+  },
+  {
+   "page": 14,
+   "region": "p13-text#4",
+   "kind": "text",
+   "text": " The T-account analysis presented above also reveals another precarious possibility that Saudi Arabia has to contend with – convertibility of SR assets into $s.  The domestic private sector can claim that their accumulated stock of financial assets (of SR 3750 as in Table 4) be converted into $s.",
+   "id": 116
+  },
+  {
+   "page": 14,
+   "region": "p13-text#5",
+   "kind": "text",
+   "text": " Both the above situations point towards a solution; repealing capital account convertibility and/or the fixed exchange rate standard.  Instead of GDP contractions forcing a reduction in imports, the SR could go into free fall and depreciation of SR could do the job.  But at what cost?  A devaluation of SR would impact the cost of imports and with 80 percent of food imported, inflation could have serious repercussions on the standard of living.   Moreover, devaluation or the possibility of depreciation of SR could induce capital flight, making it necessary to impose restrictions on capital account convertibility.  With these measures, Saudi Arabia would be in a position to reclaim its fiscal space.  However, more than economics, it is the political consequences of such a drastic step that makes it an unlikely choice for the government.  Still there are ominous signs that Saudi Arabia may have to ultimately revoke the peg: “Will Saudi Arabia now abandon its dollar peg?” (Ellyatt, 2015).",
+   "id": 117
+  },
+  {
+   "page": 14,
+   "region": "p13-text#6",
+   "kind": "text",
+   "text": " “Pressure Grows on Saudi Arabia to Ditch Dollar Peg” (Stubbington and Lohade, 2016).",
+   "id": 118
+  },
+  {
+   "page": 14,
+   "region": "p13-text#7",
+   "kind": "text",
+   "text": " “Will Oil Slump Force Saudi Arabia to Abandon Riyal's Dollar Peg?” (Nereim, 2016).",
+   "id": 119
+  },
+  {
+   "page": 14,
+   "region": "p13-text#8",
+   "kind": "text",
+   "text": " The possible revocation of the dollar peg is already impacting the SR-$ forward market;  one report in late December 2015 claimed that “12-month forward contracts on the Saudi Riyal reached 730 basis points over recent days. This is the highest level reached since the worst days of last oil crisis witnessed in February 1999” (FX Street, 2016).  The Wall Street Journal also reported early this year that “forward contracts surge to 16-year high this week seen as",
+   "id": 120
+  },
+  {
+   "page": 15,
+   "region": "p14-text#0",
+   "kind": "text",
+   "text": "*real-world economics review,* issue no. 76 subscribe for free",
+   "id": 121
+  },
+  {
+   "page": 15,
+   "region": "p14-text#1",
+   "kind": "text",
+   "text": " 89 ",
+   "id": 122
+  },
+  {
+   "page": 15,
+   "region": "p14-text#2",
+   "kind": "text",
+   "text": "sign of increasing strain on the peg” (Stubbington and Lohade, 2016).  The threat of capital flight is also looming over Saudi Arabia.  Net capital outflows are presently at 8 percent of GDP but there is a clear and present danger that “capital flight will accelerate” (Evans- Pritchard, 2015).",
+   "id": 123
+  },
+  {
+   "page": 15,
+   "region": "p14-text#3",
+   "kind": "text",
+   "text": " With these emerging pressures, rather than increasing fiscal deficits, the Saudi Arabian government has been coerced to turn to “austerity” and “fiscal consolidation” instead. Although there may be several variants on how to reign in the fiscal deficit, austerity essentially comes to either raising revenues and/or cutting expenditures.  Ideally for Saudi Arabia the increased revenues should come from larger current account surpluses but when this is not possible then, as can be seen in Table 1 and 3 above, a reduced fiscal deficit (lower net expenditure) would decrease the quantum of net financial asset accumulation of HH/B (more generally, the domestic private sector) for any given level of domestic consumption expenditure and imports.  This can also be understood from (2) and Figure 3 where given that Saudi Arabia is currently facing a current account deficit and fiscal deficit, i.e. (X – M) < 0 and (G – T) > 0 respectively, then (G – T) < ǀ(X- M)ǀ implies (S – I) < 0, where ǀ(X- M)ǀ is the absolute value of the current account balance.",
+   "id": 124
+  },
+  {
+   "page": 15,
+   "region": "p14-text#4",
+   "kind": "text",
+   "text": " Net accumulation of financial liabilities by the domestic private sector is economically unsustainable over a longer period of time.  At some time it is likely to result in deleveraging and a balance sheet recession.  Nonetheless, in the shorter run, such austerity measures would not only dampen demand for imports but moreover the reduction in accumulated financial assets of the private sector might help in reducing available funds that could take to capital flight.  In spite of these benefits, the formidable challenge for the Saudi Arabian government both in raising domestic revenues and in cutting expenditures is political, not economic.",
+   "id": 125
+  },
+  {
+   "page": 15,
+   "region": "p14-text#5",
+   "kind": "text",
+   "text": " Recommendations of a typical neoliberal model of austerity – balanced budgets with structural reforms – are pouring in from all quarters, notably the IMF, reiterated in the popular media.   Revenues could be increased through taxes on property, corporate sector profits and even personal income taxes.  Privatization of state-owned companies could be another way of bringing in cash (and some $ too); there is a buzz that the government “is even considering listing shares in its ginormous state-owned oil company, Saudi Aramco, in a bid to raise funds” (Barnato, 2016).  But more than raising revenues for the government, taxes act as a useful drain of reserves from the system.  In the case of Saudi Arabia such a drain could check imports8 and ease the pressure on the burgeoning current account deficit. On the expenditure front, the budget document for 2016 (Kingdom of Saudi Arabia, 2016) lists out several spheres in which drastic cuts, rationalization and optimization measures are proposed so that the fiscal deficit does not go out of control.  However, as seen in so many countries across the world, austerity would leave less disposable income in the hands of the private sector, causing a contraction in GDP and employment.  At a point of time when youth employment is at a threatening 30 percent and some 3 million jobs will need to be created by 2020 (Huileng, 2016), the warnings of an Arab Spring revolt in Saudi Arabia cannot be taken lightly. As heterodox economists have argued, austerity and mass employment creation are",
+   "id": 126
+  },
+  {
+   "page": 15,
+   "region": "p14-text#6",
+   "kind": "text",
+   "text": " 8 Especially imports of luxury goods.",
+   "id": 127
+  },
+  {
+   "page": 16,
+   "region": "p15-text#0",
+   "kind": "text",
+   "text": "*real-world economics review,* issue no. 76 subscribe for free",
+   "id": 128
+  },
+  {
+   "page": 16,
+   "region": "p15-text#1",
+   "kind": "text",
+   "text": " 90 ",
+   "id": 129
+  },
+  {
+   "page": 16,
+   "region": "p15-text#2",
+   "kind": "text",
+   "text": "not complementary and the exigency of the situation in the Middle East makes matters even worse.",
+   "id": 130
+  },
+  {
+   "page": 16,
+   "region": "p15-text#3",
+   "kind": "text",
+   "text": " To add to Saudi Arabia’s predicament are regional conflicts, which likely make it impossible for the government to slash major expenditures.",
+   "id": 131
+  },
+  {
+   "page": 16,
+   "region": "p15-text#4",
+   "kind": "text",
+   "text": " “The increase in spending has mainly resulted from the additional salaries for civil and military Saudi employees, beneficiaries of social security and retirees – as per the supreme Royal Decrees issued during the current fiscal year – which amounted to SR 88 billion, representing 77 percent of the increase in total expenditure in addition to what has been spent on military and security projects which amounted to SR 20 billion, which is equivalent to 17 percent of the increase, and SR 7 billion spent on various other projects” (Kingdom of Saudi Arabia, 2016, p. 2).",
+   "id": 132
+  },
+  {
+   "page": 16,
+   "region": "p15-text#5",
+   "kind": "text",
+   "text": " We can only wait and watch to see the fiscal response of the government in the days to come.  But as put by one commentator, “time is a luxury that Saudi Arabia can no longer take for granted” (Al-Khatteeb, 2015).",
+   "id": 133
+  },
+  {
+   "page": 16,
+   "region": "p15-text#6",
+   "kind": "section_header",
+   "text": "7. Saudi Arabia’s trade policy challenges",
+   "id": 134
+  },
+  {
+   "page": 16,
+   "region": "p15-text#7",
+   "kind": "text",
+   "text": " Given its political realties perhaps the “best” option for Saudi Arabia is to raise non-oil exports and curb imports.   But here the larger global economic environment will make it harder for Saudi Arabia to do so.  Although a recent report by McKinsey (2015) proposes that with some $ 4 trillion investments, Saudi exports could pull it out of its present predicament, the hypothesis seems over optimistic.  Almost 62 percent of non-oil exports in 2014 were from petrochemical exports.  To make matters worse; “Saudi Arabia has lost twice. It lost the support provided to these products for the purpose of export (there is no published data from a reliable source regarding the size of that support), and it lost 17.16% of the revenue because of the lower prices of petrochemical exports” (Ben Rubien, 2015).",
+   "id": 135
+  },
+  {
+   "page": 16,
+   "region": "p15-text#8",
+   "kind": "text",
+   "text": " Moreover, the reliance on the non-oil domestic private sector to accommodate the growing numbers of unemployed seems tenuous given that in the last 18 months, the manufacturing PMI9 has fallen from almost 62 in June 2014 to less than 54 in January 2016;  “the lowest reading in survey history, due to slower expansions in output, new orders.”10 The continuing decline in oil prices and overall commodity price slump on account of China’s slowdown has resulted in low levels of capacity utilization; for instance, in the chemical industry it is presently around 80 percent (ICIS Chemical Business).",
+   "id": 136
+  },
+  {
+   "page": 16,
+   "region": "p15-text#9",
+   "kind": "text",
+   "text": " On the import front, a slowdown in government expenditure and GDP growth will reduce the demand for foreign goods.  Amongst its major imports are vehicles, machines, engines and pumps as well as electronic equipment.  While these are likely to show a downward trend, defence imports are rising.  Saudi Arabia is now the world’s largest importer of arms, reflecting on its security concerns.  While food does not account for a major portion of its",
+   "id": 137
+  },
+  {
+   "page": 16,
+   "region": "p15-text#10",
+   "kind": "text",
+   "text": " 9 PMI refers to Purchasing Managers’ Index 10http://www.tradingeconomics.com/saudi-arabia/manufacturing-pmi",
+   "id": 138
+  },
+  {
+   "page": 17,
+   "region": "p16-text#0",
+   "kind": "text",
+   "text": "*real-world economics review,* issue no. 76 subscribe for free",
+   "id": 139
+  },
+  {
+   "page": 17,
+   "region": "p16-text#1",
+   "kind": "text",
+   "text": " 91 ",
+   "id": 140
+  },
+  {
+   "page": 17,
+   "region": "p16-text#2",
+   "kind": "text",
+   "text": "overall imports, Saudi Arabia still imports about 80 percent of its food requirements (Sharif, 2014).  What is worrisome for Saudi Arabia is that a fall in imports will be induced not by a depreciation of exchange rates but by a contraction in GDP; a vicious circle of falling exports, GDP and imports.",
+   "id": 141
+  },
+  {
+   "page": 17,
+   "region": "p16-text#3",
+   "kind": "section_header",
+   "text": "8. Limitations of monetary policy in Saudi Arabia",
+   "id": 142
+  },
+  {
+   "page": 17,
+   "region": "p16-text#4",
+   "kind": "text",
+   "text": " Before we delve into monetary policy in Saudi Arabia, a brief note on money is necessary. Endogenous money theory has long argued that central banks are not in a position to control money supply (McLeay *et al*, 2014).  Instead, by setting an interest rate target and maintaining it through sale and purchase of bills and bonds, they influence the level of aggregate consumption and investment demand in the economy so as to keep inflation in check.  State money or reserves are created by government expenditure thereby increasing the quantum of reserves in the banking system.  Given a certain level of demand for reserves, this additional infusion of liquidity would usually lead to a fall in overnight interest rates in interbank money markets.  To raise interest rates back to the target rate, central banks engage in the sale of bills and bonds that suck out excessive liquidity in money markets.  The sale of bonds is therefore seen as a monetary policy instrument and not a tool of fiscal policy to raise funds for the government.",
+   "id": 143
+  },
+  {
+   "page": 17,
+   "region": "p16-text#5",
+   "kind": "text",
+   "text": " In the case of Saudi Arabia, it is obvious that given a fixed exchange rate system along with full convertibility, Saudi Arabia has acceded to the well-known “trilemma” or “impossible trinity” in economics.  The option that it has chosen to relinquish is “independent” or “sovereign” monetary policy.  What this specifically implies is that SAMA’s target interest rate is set not with the objective of maintaining low and stable inflation and/or full employment in Saudi Arabia but instead to ensure that there is no build-up of pressure on the SR-$ exchange rate.  To do so, the interest rates in Saudi Arabia must track the Feds Fund rate or else given full capital account convertibility of SR, capital flows would disrupt economic stability.",
+   "id": 144
+  },
+  {
+   "page": 17,
+   "region": "p16-text#6",
+   "kind": "text",
+   "text": " The challenge, however, arises from the fact that “large external surpluses and fiscal spending fuel a liquidity surplus in the banking system” (Al-Darwish *et al*, 2015, p. 41).  Tables 1 and 2 clearly reveal the process by which this happens; government spending infusing reserves into the system.  With low taxes these reserves remain within the banking system which by itself would drive interbank rates down to zero, thereby incentivizing borrowing and capital outflows from Saudi Arabia.  To prevent these outflows, SAMA’s monetary policy is essentially “liquidity management” which effectively “curbed excessive money supply growth, drained liquidity from the system and made it more difficult for speculators to acquire the riyals they wanted.” (Al-Hamidy and Banafe, nd, p. 304).",
+   "id": 145
+  },
+  {
+   "page": 17,
+   "region": "p16-text#7",
+   "kind": "text",
+   "text": " The primary tool for such liquidity management is now short-term treasury bills called SAMA Bills.  Reverse repo rates have also been consistently set above the Feds Fund rate.  From time-to-time, SAMA also used minimum reserve requirements to reduce surplus reserves with banks. The issue of longer term public debt has been kept to a minimum in Saudi Arabia, making it seem as if government spending is “funded” by oil revenues rather than public debt. In 2014 public debt stood at just 1.6 percent of GDP.11   With the drastic fall in $ revenues along with a large fiscal deficit in 2015 the concern over excess reserves within the banking",
+   "id": 146
+  },
+  {
+   "page": 17,
+   "region": "p16-text#8",
+   "kind": "text",
+   "text": " 11http://www.tradingeconomics.com/saudi-arabia/government-debt-to-gdp",
+   "id": 147
+  },
+  {
+   "page": 18,
+   "region": "p17-text#0",
+   "kind": "text",
+   "text": "*real-world economics review,* issue no. 76 subscribe for free",
+   "id": 148
+  },
+  {
+   "page": 18,
+   "region": "p17-text#1",
+   "kind": "text",
+   "text": " 92 ",
+   "id": 149
+  },
+  {
+   "page": 18,
+   "region": "p17-text#2",
+   "kind": "text",
+   "text": "system is now a major cause of concern, which is exacerbated by pressure on SR to depreciate and the threat of capital flight. It is therefore not surprising that immediately after the Fed increased interest rates, SAMA increased reverse repo rates (and not repo rates) by 25 basis points to 0.75 percent so that capital outflows are prevented.  In this way, rather than responding to the slow growth and high unemployment domestically, Saudi Arabia’s monetary policy is subservient to its goal of exchange rate stability.  Bond sales have also increased; public debt currently stands at 5.8 percent of GDP and a significant increase since 2014 levels.  More than “funding” of its expenditure, it is actually imperative that SAMA drains excess reserves with banks and curbs speculation given the declining $-reserves available with the country.",
+   "id": 150
+  },
+  {
+   "page": 18,
+   "region": "p17-text#3",
+   "kind": "text",
+   "text": " It is important to highlight the critical role that independent monetary policy could play in tackling the oil crisis.  Norway, another major oil exporter has lowered interest rates significantly over the last year so as to depreciate the Norwegian krone and bring about an adjustment in its current account.  This option is closed to Saudi Arabia.  But even if it were to be opened up, the question is whether it would suffice in raising Saudi Arabia’s rather limited range of exports and more problematically, whether contraction in imports and inflation (due to depreciation of SR) triggers off an unmanageable social and political fallout. ",
+   "id": 151
+  },
+  {
+   "page": 18,
+   "region": "p17-text#4",
+   "kind": "section_header",
+   "text": "9. Conclusion",
+   "id": 152
+  },
+  {
+   "page": 18,
+   "region": "p17-text#5",
+   "kind": "text",
+   "text": " The paper concludes on a note of predictive ambiguity as well as cautionary pessimism on what lies ahead for the Kingdom of Saudi Arabia.  A lot depends on its power to influence global oil prices and strategy to do so.   It is becoming increasingly clear that Saudi Arabia is turning away from OPEC and the historical approach of propping up oil prices by restricting output.  Instead, Saudi is producing at record high levels with the hope that lower oil prices will drive U.S. shale oil producers out of the industry (Manners, 2016).  While Saudi can sustain these low prices given its low costs of extraction and massive $-reserves, bankrupt shale oil producers will be forced out of existence (Cunningham, 2016).  This strategy has already paid dividends; oil prices have seen a rise since early 2016 partly due to demand growth but also partly due to decreased supply (Bomey, 2016).  But will this trend continue? Will U.S. shale oil producers return?  Will the buoyant demand endure?  There are no definitive answers.",
+   "id": 153
+  },
+  {
+   "page": 18,
+   "region": "p17-text#6",
+   "kind": "text",
+   "text": " We can draw one unequivocal conclusion from our analysis – if the oil price recovery is weak over the next few years, something will have to give way in Saudi Arabia.  Perhaps the most likely will be the present fixed exchange rate system and full convertibility of the riyal.  But with the low complexity and low elasticity of Saudi Arabian exports, it is unlikely that a lower value of the SR will suffice to ensure a current account surplus.  On the other hand, import contraction is more likely but this will have implications on security, long term investment and growth as well as inflation (particularly food inflation).   If Saudi Arabia chooses not to tamper with its monetary standard, then the only option for it would be severe austerity.  But once again the political fallout of such a measure could be grave, perhaps even forcing Saudi Arabia to turn to the World Bank and IMF for structural adjustment support.",
+   "id": 154
+  },
+  {
+   "page": 18,
+   "region": "p17-text#7",
+   "kind": "text",
+   "text": " Finally, to answer the question raised in the title of the paper – it is possible that Saudi Arabia could go broke in terms of dollars.  Although it could never go broke in terms of riyals, without a strong indigenous economy, Saudi Arabia may find its present predicament undermining the very core of its existence.",
+   "id": 155
+  },
+  {
+   "page": 19,
+   "region": "p18-text#0",
+   "kind": "text",
+   "text": "*real-world economics review,* issue no. 76 subscribe for free",
+   "id": 156
+  },
+  {
+   "page": 19,
+   "region": "p18-text#1",
+   "kind": "text",
+   "text": " 93 ",
+   "id": 157
+  },
+  {
+   "page": 19,
+   "region": "p18-text#2",
+   "kind": "section_header",
+   "text": "References",
+   "id": 158
+  },
+  {
+   "page": 19,
+   "region": "p18-text#3",
+   "kind": "text",
+   "text": " Ali, A. 2015, ‘IMF: Saudi Arabia running on empty in five years’, *Al Jazeera English*, 22 October, accessed 19 December 2015, http://www.aljazeera.com/news/2015/10/imf-saudi-arabia- 151022110536518.html.",
+   "id": 159
+  },
+  {
+   "page": 19,
+   "region": "p18-text#4",
+   "kind": "text",
+   "text": "Al-Darwish, A., Alghaith, N., Behar A., Callen, T., Deb, P., Hegazy, A., Khandelwal, P., Pant, M., and Qu, H. (2015), *Saudi Arabia: Tackling Emerging Economic Challenges to Sustain Growth*, International Monetary Fund, Washington D.C.",
+   "id": 160
+  },
+  {
+   "page": 19,
+   "region": "p18-text#5",
+   "kind": "text",
+   "text": "Al-Hamidy, A. and Banafe, A. (2015), Foreign exchange intervention in Saudi Arabia, *Bank for International Settlements (BIS),* Working Paper No. 73.",
+   "id": 161
+  },
+  {
+   "page": 19,
+   "region": "p18-text#6",
+   "kind": "text",
+   "text": "Al-Jasser, M. and Banafe, A. (nd), Globalisation, financial markets and the operation of monetary policy: the experience of Saudi Arabia, *Bank for International Settlements (BIS),* Papers No. 23, https://core.ac.uk/download/files/153/7354018.pdf.",
+   "id": 162
+  },
+  {
+   "page": 19,
+   "region": "p18-text#7",
+   "kind": "text",
+   "text": "Al-Khatteeb, L. 2015, ‘Saudi Arabia’s economic time-bomb’, *Brookings – Huffington Post*, 30 December, accessed 22 January 2016, http://www.huffingtonpost.com/entry/saudi-arabias-economic-ti_b_8894100.html?section=india.",
+   "id": 163
+  },
+  {
+   "page": 19,
+   "region": "p18-text#8",
+   "kind": "text",
+   "text": "Barnato, K. 2016, ‘Could Saudi Arabia’s austerity spark social turmoil?’ 13 January, *CNBC*, accessed 2 February 2016, http://www.cnbc.com/2016/01/13/could-saudi-arabias-austerity-spark-social-turmoil.html",
+   "id": 164
+  },
+  {
+   "page": 19,
+   "region": "p18-text#9",
+   "kind": "text",
+   "text": "Ben Rubeian, A. 2015, ‘Saudi Arabia's falling oil revenues’, *Al-Monitor*, 2 March, accessed 30 December 2015, http://www.al-monitor.com/pulse/business/2015/03/saudi-arabia-oil-revenues-government-petrochemicals.html#.",
+   "id": 165
+  },
+  {
+   "page": 19,
+   "region": "p18-text#10",
+   "kind": "text",
+   "text": "Bezemer, Dirk J. 2010, Understanding financial crisis through accounting models. *Accounting Organizations and Society*, 35 (7): 676–688.",
+   "id": 166
+  },
+  {
+   "page": 19,
+   "region": "p18-text#11",
+   "kind": "text",
+   "text": "Bomey, Nathan. 2016, ‘How OPEC lost its iron grip on oil prices’, *USA Today*, 12 June, accessed on 8 September 2016, http://www.usatoday.com/story/money/2016/06/12/opec-oil-influence-organization-of-the-petroleum-exporting-countries/85547398/",
+   "id": 167
+  },
+  {
+   "page": 19,
+   "region": "p18-text#12",
+   "kind": "text",
+   "text": "Carlson, Debbie. 2016, ‘Oil prices plummet amid continued oversupply, with no end in sight’, 6 August, *The Guardian*, accessed on 7 August 2016, https://www.theguardian.com/business/2016/aug/06/oilprices-plummet-oversupply-global-markets",
+   "id": 168
+  },
+  {
+   "page": 19,
+   "region": "p18-text#13",
+   "kind": "text",
+   "text": "Clements, Lara. 2016, *Express*, 2 February, accessed on 1 January 2016, http://www.express.co.uk/finance/city/640077/Saudi-Arabia-set-for-years-of-brutal-austerity-as-oilprices-sends-economy-crashing.",
+   "id": 169
+  },
+  {
+   "page": 19,
+   "region": "p18-text#14",
+   "kind": "text",
+   "text": "Cunningham, Nick. 2016, ‘Why did Saudi Arabia kill OPEC’, 25 May, *Oilprice.com*, accessed on 8 September 2016, http://oilprice.com/Energy/Crude-Oil/Why-Did-Saudi-Arabia-Kill-OPEC.html.",
+   "id": 170
+  },
+  {
+   "page": 19,
+   "region": "p18-text#15",
+   "kind": "text",
+   "text": "Ellyatt, H. 2015, ‘Will saudia Arabia now abandon its dollar peg?’, *CNBC*, 29 December, accessed 5 January 2016, http://www.cnbc.com/2015/12/29/will-saudi-arabia-now-abandon-its-dollar-peg.html.",
+   "id": 171
+  },
+  {
+   "page": 19,
+   "region": "p18-text#16",
+   "kind": "text",
+   "text": "Evans-Pritchard, A. 2015, ‘Saudi Arabia may go broke before the US oil industry buckles’, *The Telegraph*, 5 August, accessed 21 December 2015, http://www.telegraph.co.uk/finance/oilprices/11768136/Saudi-Arabia-may-go-broke-before-the-US-oil-industry-buckles.html.",
+   "id": 172
+  },
+  {
+   "page": 19,
+   "region": "p18-text#17",
+   "kind": "text",
+   "text": "Frankel, J. A. 2012, ‘The Natural Resource Curse: A Survey of Diagnoses and Some Prescriptions’, *Harvard Kennedy School*, Faculty Research Working Paper Series, http://wcfia.harvard.edu/files/wcfia/files/jfrankel_natural_resource_curse.pdf.",
+   "id": 173
+  },
+  {
+   "page": 19,
+   "region": "p18-text#18",
+   "kind": "text",
+   "text": "*FX Street* (2016), ‘Oil slump may cause Saudi Arabia to abandon its dollar peg’, 29 December, http://www.fxstreet.com/news/forex-news/article.aspx?storyid=684af767-075d-4952-bbdd-0b3dd1bfea07",
+   "id": 174
+  },
+  {
+   "page": 19,
+   "region": "p18-text#19",
+   "kind": "text",
+   "text": "Goldhill, O. 2015, ‘IMF: Saudi Arabia is in danger of running out of money in five years’, *Quartz*, 26 October, accessed 21 December 2015, http://qz.com/533141/imf-saudi-arabia-is-in-danger-of-running-out-of-money-within-five-years/.",
+   "id": 175
+  },
+  {
+   "page": 20,
+   "region": "p19-text#0",
+   "kind": "text",
+   "text": "*real-world economics review,* issue no. 76 subscribe for free",
+   "id": 176
+  },
+  {
+   "page": 20,
+   "region": "p19-text#1",
+   "kind": "text",
+   "text": " 94 ",
+   "id": 177
+  },
+  {
+   "page": 20,
+   "region": "p19-text#2",
+   "kind": "text",
+   "text": "ICIS Chemical Business 2015, Market outlook: Commodity bubble pops as China model changes, 19 October, accessed 26 December 2015, http://www.icis.com/resources/news/2015/10/19/9933665/market-outlook-commodity-bubble-pops-as-china-model-changes/.",
+   "id": 178
+  },
+  {
+   "page": 20,
+   "region": "p19-text#3",
+   "kind": "text",
+   "text": "IMF - International Monetary Fund (2015), IMF Country Report No. 15/251, Washington D.C.",
+   "id": 179
+  },
+  {
+   "page": 20,
+   "region": "p19-text#4",
+   "kind": "text",
+   "text": "Kingdom of Saudi Arabia, Ministry of Finance (2016), *Recent Economic Developments and Highlights of Fiscal Years 1436/1437 (2015) & 1437/1438 (2016)*, https://www.mof.gov.sa/English/DownloadsCenter/Budget/Ministry's%20of%20Finance%20statment%2 0about%20the%20national%20budget%20for%202016.pdf",
+   "id": 180
+  },
+  {
+   "page": 20,
+   "region": "p19-text#5",
+   "kind": "text",
+   "text": "Kukemelk, J. 2011, ‘Saudi Arabia distributes $130 billion’, *LHV Persian Gulf Fund*, accessed 19 December 2015, http://persiangulffund.com/saudi-arabia-distributes-130-billion/.",
+   "id": 181
+  },
+  {
+   "page": 20,
+   "region": "p19-text#6",
+   "kind": "text",
+   "text": "Manners, Andrew. 2016, ‘3 reasons why Saudi Arabia will keep oil prices low’, *Global Risks Insights*, 27 February, accessed on 7 September 2016, http://globalriskinsights.com/2016/02/3 -reasons-why-saudi-arabia-will-keep-oil-prices-low/",
+   "id": 182
+  },
+  {
+   "page": 20,
+   "region": "p19-text#7",
+   "kind": "text",
+   "text": "Matsangou, E. 2015, ‘IMF predicts that Saudi Arabia will become bankrupt shortly’, *World Finance*, 27 October, accessed 21 December 2015, http://www.worldfinance.com/inward-investment/ imf-predicts-saudi-arabia-will-become-bankrupt-shortly.",
+   "id": 183
+  },
+  {
+   "page": 20,
+   "region": "p19-text#8",
+   "kind": "text",
+   "text": "McKinsey Global Institute 2015, ‘Saudi Arabia beyond oil: the investment and productivity transformation’,",
+   "id": 184
+  },
+  {
+   "page": 20,
+   "region": "p19-text#9",
+   "kind": "text",
+   "text": "file:///C:/Users/sashi.sivramkrishna/Downloads/MGI%20Saudi%20Arabia Full%20report_December%202015.pdf.",
+   "id": 185
+  },
+  {
+   "page": 20,
+   "region": "p19-text#10",
+   "kind": "text",
+   "text": "McLeay, M., A. Radia and R. Thomas 2014, Money Creation in the Modern Economy, *Bank of England, Quarterly Bulletin 2014/Q1*, http://www.monetary.org/wp-content/uploads/2016/03/money-creation-in-the-modern-economy.pdf",
+   "id": 186
+  },
+  {
+   "page": 20,
+   "region": "p19-text#11",
+   "kind": "text",
+   "text": "Nereim, V. 2016, 21 January, ‘Will oil slump force Saudi Arabia to abandon riyal-dollar peg?’, *Bloomberg Business*, accessed 3 February 2016, http://www.bloomberg.com/news/articles/2016-01-21/will-oil-slump-force-saudi-arabia-to-abandon-riyal-s-dollar-peg-.",
+   "id": 187
+  },
+  {
+   "page": 20,
+   "region": "p19-text#12",
+   "kind": "text",
+   "text": "Stubbington, T. and Nikhil, L. 2016, ‘Pressure grows on Saudi Arabia to ditch dollar peg’, January 5, accessed 10 January 2016, *The Wall Street Journal*, http://www.wsj.com/articles/pressure-grows-on-saudi-arabia-to-ditch-dollar-peg-1452015549.",
+   "id": 188
+  },
+  {
+   "page": 20,
+   "region": "p19-text#13",
+   "kind": "text",
+   "text": "Tan, H. 2016, ‘Compass CEO Andrew Su says risk of Arab Spring may force Saudi Arabia, OPEC to cut oil output’, 19 January, *CNBC*, accessed 31 January 2016, http://www.cnbc.com/2016/01/19/compass-ceo-andrew-su-says-risk-of-arab-spring-may-force-saudi-arabia-opec-to-cut-oil-output.html.",
+   "id": 189
+  },
+  {
+   "page": 20,
+   "region": "p19-text#14",
+   "kind": "text",
+   "text": "Taha, Sharif 2014, ‘Kingdom imports 80% of food products’, *Arab News*, 20 April, accessed 24 December 2015, http://www.arabnews.com/news/558271.",
+   "id": 190
+  },
+  {
+   "page": 20,
+   "region": "p19-text#15",
+   "kind": "text",
+   "text": "The *Week* (2016a), ‘Is the oil price set for a ‘violent reversal’ higher?’, 5 August, accessed on 7 August 2016, http://www.theweek.co.uk/oil-price/60838/oil-price-rally-on-petrol-stocks-draw-proves-short-lived",
+   "id": 191
+  },
+  {
+   "page": 20,
+   "region": "p19-text#16",
+   "kind": "text",
+   "text": "The *Week* (2016b), ‘Oil price: heading down to $10 – or up to $70?, 30 June, accessed 30 June 2016, www.theweek.co.uk./brexit/60838/oil-price-heading-down-to-10-or-up-to-70",
+   "id": 192
+  },
+  {
+   "page": 20,
+   "region": "p19-text#17",
+   "kind": "text",
+   "text": " Author contact:[email address withheld]",
+   "id": 193
+  },
+  {
+   "page": 20,
+   "region": "p19-text#19",
+   "kind": "text",
+   "text": "http://www.paecon.net/PAEReview/issue76/Sivramkrishna76.pdf You may post and read comments on this paper at https://rwer.wordpress.com/comments-on-rwer-issue-no-7",
+   "id": 195
+  }
+ ]
+}

@@ -1,0 +1,1222 @@
+{
+ "meta": {
+  "work_id": 37031434,
+  "title": "The ornithology of macroeconomic policy: India's new monetary policy framework",
+  "title_printed": "The ornithology of macroeconomic policy: India's new monetary policy framework",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2016-10",
+  "venue": "NMIMS JOURNAL OF ECONOMICS AND PUBLIC POLICY",
+  "kind": "journal_article",
+  "standfirst": null,
+  "source_url": "https://www.academia.edu/37031434/The_ornithology_of_macroeconomic_policy_Indias_new_monetary_policy_framework",
+  "academia": {
+   "work_id": 37031434,
+   "title": "The ornithology of macroeconomic policy: India's new monetary policy framework",
+   "url": "https://www.academia.edu/37031434/The_ornithology_of_macroeconomic_policy_Indias_new_monetary_policy_framework",
+   "venue": "more",
+   "year": null,
+   "abstract": "More than discussions on instruments and target numbers, India needs to refocus greater attention on the larger goals of macroeconomics policy and in particular, employment rather than inflation alone.",
+   "attachment_id": 56981875,
+   "download_url": "https://www.academia.edu/attachments/56981875/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/56981875/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 2,
+    "region": "p1-r0",
+    "kind": "page_header",
+    "text": "NMIMS JOURNAL OF ECONOMICS AND PUBLIC POLICY Volume I | Issue 1 • OCTOBER - NOVEMBER 2016",
+    "why": "page_header"
+   },
+   {
+    "page": 2,
+    "region": "p1-r8",
+    "kind": "page_number",
+    "text": "46",
+    "why": "page_number"
+   },
+   {
+    "page": 3,
+    "region": "p2-r0",
+    "kind": "page_header",
+    "text": "NMIMS JOURNAL OF ECONOMICS AND PUBLIC POLICY Volume I | Issue 1 • OCTOBER - NOVEMBER 2016",
+    "why": "page_header"
+   },
+   {
+    "page": 3,
+    "region": "p2-r6",
+    "kind": "caption",
+    "text": "Figure 1: Macroeconomic instruments and targets",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 3,
+    "region": "p2-r9",
+    "kind": "caption",
+    "text": "Figure 2: Neoliberal macroeconomic instruments and targets",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 3,
+    "region": "p2-r10",
+    "kind": "page_number",
+    "text": "47",
+    "why": "page_number"
+   },
+   {
+    "page": 4,
+    "region": "p3-r0",
+    "kind": "page_header",
+    "text": "NMIMS JOURNAL OF ECONOMICS AND PUBLIC POLICY Volume I | Issue 1 • OCTOBER - NOVEMBER 2016",
+    "why": "page_header"
+   },
+   {
+    "page": 4,
+    "region": "p3-r11",
+    "kind": "page_number",
+    "text": "48",
+    "why": "page_number"
+   },
+   {
+    "page": 5,
+    "region": "p4-r0",
+    "kind": "page_header",
+    "text": "NMIMS JOURNAL OF ECONOMICS AND PUBLIC POLICY Volume I | Issue 1 | OCTOBER - NOVEMBER 2016",
+    "why": "page_header"
+   },
+   {
+    "page": 5,
+    "region": "p4-r5",
+    "kind": "figure",
+    "text": "Low inflation Low interest rates Greater fiscal space Figure 3: An internal trilemma",
+    "why": "figure_drop:other"
+   },
+   {
+    "page": 5,
+    "region": "p4-r12",
+    "kind": "page_number",
+    "text": "49",
+    "why": "page_number"
+   },
+   {
+    "page": 1,
+    "region": "p0-text#12",
+    "kind": "text",
+    "text": "45",
+    "why": "clutter"
+   },
+   {
+    "page": 11,
+    "region": "p10-text#11",
+    "kind": "text",
+    "text": "NMIMS JOURNAL OF ECONOMICS AND PUBLIC POLICY Volume I  |  Issue 1  •  OCTOBER - NOVEMBER 2016",
+    "why": "clutter"
+   },
+   {
+    "page": 11,
+    "region": "p10-text#12",
+    "kind": "text",
+    "text": "55",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": [
+    {
+     "id": 159,
+     "kind": "text",
+     "text": "*Sashi Sivramkrishna is Professor of Economics at the School of Business Management, Narsee Monjee Institute for Management Studies, Bengaluru, India. His research interests are contemporary macroecon"
+    }
+   ]
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-text#4",
+   "kind": "text",
+   "text": "*No one is free, even the birds are chained to the sky. – Bob Dylan*",
+   "id": 4
+  },
+  {
+   "page": 1,
+   "region": "p0-text#5",
+   "kind": "section_header",
+   "text": "The hawks have landed",
+   "id": 5
+  },
+  {
+   "page": 1,
+   "region": "p0-text#6",
+   "kind": "text",
+   "text": "Hawks, doves and owls – some even speak of seagulls – but what have birds got to do with macroeconomics?  At first, such ornithological labels seem an apt way of describing personalities of individuals.  Indeed, to an extent, they are. But there is something more significant in these ornithological tags that may often be overlooked; a discerning categorization of the diverse schools of macroeconomic thought that individuals in key positions subscribe to, with far reaching consequences.",
+   "id": 6
+  },
+  {
+   "page": 1,
+   "region": "p0-text#7",
+   "kind": "text",
+   "text": "In the Indian context, Governors of the Reserve Bank of India (RBI) have often been subject to ornithological labelling for their stand on inflation. Going back to the not-so-distant past, Y. V. Reddy, in spite of having raised interest rates sharply during the boom prior to the Great Recession of 2008, was never unequivocally labelled an “inflation hawk”; in fact, to describe him as one was 1 considered “unfair” .  His successor D. Subbarao was more definitely “hawkish” although *not always* categorically considered a “hawk” since there were times when it seemed he had not raised rates 2 sufficiently to tame inflation and other times when it seemed he was willing to compromise, albeit just a 3 little .  It was, however, Raghuram Rajan, who earned the title of a true “inflation hawk”.  Not only was he able to propound his views on",
+   "id": 7
+  },
+  {
+   "page": 1,
+   "region": "p0-text#8",
+   "kind": "text",
+   "text": "inflation as an economist but was able to utilize his overwhelming personal aura to win support of the popular media and, at the same time, exert pressure on the government to pay heed to his strong views.",
+   "id": 8
+  },
+  {
+   "page": 1,
+   "region": "p0-text#9",
+   "kind": "text",
+   "text": "Institutionally speaking, success came 4 close to the very end of his tenure , in August this year, when the government notified the Lok Sabha of the retail inflation target of 4% (+2%) as the anchor for monetary policy until 2021.  Being able to implement parts of the Urjit Patel committee report – that made inflation targeting the primary objective of monetary policy – was no small victory for Rajan.  The hawk may have lost the battle with Subramanian Swamy, but had won the monetary policy war.",
+   "id": 9
+  },
+  {
+   "page": 1,
+   "region": "p0-text#10",
+   "kind": "text",
+   "text": "A new framework for monetary policy is now clearly emerging in India; an inflation target approved by the government along with a Monetary Policy Committee (MPC) that will set interest rates.  Based on the recommendations of the Urjit Patel Committee, the MPC will consist of six persons, three from the Reserve Bank including the Governor and three appointees of the government, with a decisive vote granted to the Governor in case of a tie. But why would a central bank want to limit its powers in favour of an MPC?  When the announcement first appeared, many economic commentators reacted adversely, especially on the strength and composition of the MPC, arguing that the RBI’s autonomy was being compromised",
+   "id": 10
+  },
+  {
+   "page": 1,
+   "region": "p0-text#11",
+   "kind": "text",
+   "text": "5 by the government.  However, once the dust settled, a more balanced 6 picture emerged ; in fact, Rajan himself considered the formation of the MPC as one of his unfinished 7 tasks at the RBI.  But why would a hawk want to propose and accept any dilution in autonomy over the setting of interest rates?  The answer is not obvious.  The inflation target along with an MPC that decides on interest rates makes monetary rule-based rather than discretionary, which, as we will see, ultimately constrains fiscal policy.  An inflation hawk is essentially also a (fiscal) deficit hawk and is aware that binding the central bank to rules will shift the burden of inflation control to the Ministry of Finance and the Union budget.  In his last public speech as the Governor of the RBI, Rajan made a very candid remark that went unnoticed in most newspaper reports;",
+   "id": 11
+  },
+  {
+   "page": 1,
+   "region": "p0-text#13",
+   "kind": "text",
+   "text": "The *inflation objectives recently set for the RBI* by the government are an example of what is needed. Critics can lambast the RBI if it fails continuously to meet the objectives, but if they want it to lower interest rates even when the RBI barely meets its objectives, they should instead petition the government to change the objectives … For example, with *an inflation focused framework*, the RBI’s ability to be accommodative depends on fiscal prudence from 8 the centre and states.",
+   "id": 13
+  },
+  {
+   "page": 2,
+   "region": "p1-r1#0",
+   "kind": "text",
+   "text": "In spite of these strategic successes in institutionalizing a new monetary policy framework, or perhaps because of them, Rajan’s term at the helm of the RBI was not renewed. But even in his exit, he scored a victory over his opponents when the government appointed Urjit Patel as the new Governor of the RBI. With this decision, the government had indicated its desire to maintain continuity in Rajan’s policy initiatives. Unlike many of his predecessors, Patel leaves little room for doubt; he is both an inflation9 as well as deficit hawk. This is evident from the fact that he is not only the architect of inflation targeting in India but also the one who paved the way for the Fiscal Responsibility and Budget Management (FRBM) Act of 2003 with a 3% of GDP deficit target.10",
+   "id": 14
+  },
+  {
+   "page": 2,
+   "region": "p1-r2",
+   "kind": "title",
+   "text": "When doves dare",
+   "id": 15
+  },
+  {
+   "page": 2,
+   "region": "p1-r3#0",
+   "kind": "text",
+   "text": "Let us change course from individuals to the underlying macroeconomics of these ornithological descriptions. Inflation and deficit hawks have a clear agenda; low and stable inflation that brings down inflation expectations as a precondition for low interest rates, which would, in turn, kick-start private sector investment and consequently, strong and sustainable economic growth. An expanding government sector cannot bring about long lasting economic progress. To the contrary, unsustainable budget deficits are the root cause of inflation that necessitates high interest rates to curb private sector consumption and investment spending, or what is commonly referred to as the “crowding out effect”. Years before becoming the Governor of the RBI, Rajan as Chief Economist of the International Monetary Fund (IMF), had expressed the position of deficit hawks; India’s huge fiscal deficit, according to Rajan, is a “big problem” and it is probably “crowding out private sector credit”.11",
+   "id": 16
+  },
+  {
+   "page": 2,
+   "region": "p1-r4#0",
+   "kind": "text",
+   "text": "Even in recent times, Rajan clearly articulated the views of an inflation and deficit hawk; Ahead of the Budget, RBI Governor Raghuram Rajan today warned against generating economic growth through additional debt [fiscal deficits] saying that any deviation from the fiscal consolidation path will hurt the stability of the economy.12 RBI Governor Raghuram Rajan had said that the Budget would be a key determinant of monetary policy.13",
+   "id": 17
+  },
+  {
+   "page": 2,
+   "region": "p1-r5#0",
+   "kind": "text",
+   "text": "Unlike the natural world, hawks in economics can be attacked by doves; the latter includes those who give primacy to growth and unemployment – through lower interest rates – over inflation. In recent months, we have watched this spectacle unfold in India. Subramanian Swamy, an inflation dove (although this ornithological characterization may not fit his personal disposition), systematically undermined the arguments of the inflation hawks, referring to their theories of controlling inflation through interest rates as “outdated”14. He unconditionally insisted that, Rajan “was harming the Indian economy by raising interest rates and making it impossible for small and medium industries to take loans from the banks.”15 Nirmala Sitharaman, Union Minister of State for Commerce and Industry, also exemplified the position of a typical inflation dove when she recently called for a drastic cut in interest rates by 2% to boost SMEs and create jobs.16 Although Sitharaman faced an immediate and adverse reaction from households who fear lower rates on savings, there is a more difficult issue for the doves to resolve given the new monetary policy framework already put in place.",
+   "id": 18
+  },
+  {
+   "page": 2,
+   "region": "p1-r5#1",
+   "kind": "text",
+   "text": "“Inflation doves” should actually be",
+   "id": 19
+  },
+  {
+   "page": 2,
+   "region": "p1-r6#0",
+   "kind": "text",
+   "text": "called “interest rate doves” because they take a firm stand on interest rates rather than on inflation per se. A popular definition of (inflation) doves is provided by Investopedia: Dove refers to an economic policy advisor who promotes monetary policies that involve low interest rates, based on the belief that low interest rates increase employment.17",
+   "id": 20
+  },
+  {
+   "page": 2,
+   "region": "p1-r7#0",
+   "kind": "text",
+   "text": "While interest rate doves (we continue calling them inflation doves) believe that increased aggregate demand from lower interest rates will be matched by increased aggregate supply so that inflation need not accelerate18, there remains some gaps in their arguments. What if, for argument sake, a cut in interest rate augments demand but supply (especially food products) lags and the economy experiences accelerating inflation? Can the Governor of the RBI then be held answerable for the failure to meet the inflation target? There are two ways for these doves to overcome this dilemma; either (i) abrogate the inflation target19 or (ii) pass on the responsibility for inflation to fiscal policy by constraining the government to leverage its fiscal space that may otherwise be utilized to achieve broader growth and developmental objectives. With the second option, a fundamental corollary emerges; interest rate doves could end up as deficit hawks when monetary policy is rule-based and where the government actually adheres to the ‘low and stable’ inflation target it has set for itself.",
+   "id": 21
+  },
+  {
+   "page": 2,
+   "region": "p1-r7#1",
+   "kind": "text",
+   "text": "When interest rate doves are not in favour of constraining the fiscal deficit, they must realize that more than the interest rate (a number), it is the inflation target that needs to be debated first. But calls for relaxation in the inflation target will be stonewalled by the edifice of neoliberal economics and aggression of inflation hawks. Inflation is the",
+   "id": 22
+  },
+  {
+   "page": 3,
+   "region": "p2-r1#0",
+   "kind": "text",
+   "text": "dreaded bogey in the free market capitalist narrative, distorting the functioning of the price mechanism in many ways including uncertainty over exchange rates that adversely affects international capital flows, difficulty for firms to distinguish changes in relative prices from changes in the general price level so that use of lower priced inputs may not take place, rising interest rates as lenders incur losses on capital lent and need for risk premium, aggravating distortionary effects of the tax system, leading people to hold more cash, and eroding purchasing power of fixed income earners especially in the informal sector (European Central Bank, nd). It is considered the “duty” of the central bank to intervene and confine inflation to low and stable (predictable) levels using interest rate as the instrument. With inflation and inflation expectations suppressed, an efficient market system would propel an economy on to a path of long-term growth in an environment of competition and innovation.",
+   "id": 23
+  },
+  {
+   "page": 3,
+   "region": "p2-r2#0",
+   "kind": "text",
+   "text": "Rajan embodied this inflation-centric view when he told the media and analysts, “Our [RBI’s] job is to give people confidence in the value of the rupee, in prospects of inflation and having established that confidence, create longer-term framework to take good decisions …”20 Another remark made by him was even more definitive; “We must take advantage of the circumstances [including low global commodity prices] to bring inflation down once and for all21 and it is at a mild cost to output.”22",
+   "id": 24
+  },
+  {
+   "page": 3,
+   "region": "p2-r3",
+   "kind": "section_header",
+   "text": "A transposition of macroeconomic goals and instruments",
+   "id": 25
+  },
+  {
+   "page": 3,
+   "region": "p2-r4#0",
+   "kind": "text",
+   "text": "Inflation hawks have slowly and subtly changed macroeconomic policy discourse through a transposition of goals and instruments. From elementary Keynesian theory, we know that the state has two key macroeconomic goals - high output (growth) and a low and stable inflation.23 Fiscal policy consisting of government expenditures and taxes, targets output, while monetary policy through the instrument of interest rate,24 targets inflation. Figure 1 below presents a schematic representation of the assignment of targets to goals. What must also be specifically highlighted here is that while there is a specific inflation target (say, 4% +2%), no such specific target exists for output, growth or unemployment. This is essentially what gives the government a “degree of freedom”; the inflation target can be met even without recourse to high interest rates by instead curbing the fiscal deficit and dampening aggregate demand. At the same time, low interest rates would enhance growth in real output by kick-starting or augmenting private sector investment and consumption demand.",
+   "id": 26
+  },
+  {
+   "page": 3,
+   "region": "p2-r5",
+   "kind": "figure",
+   "src": "data/clean/figures/37031434/p2-r5.webp",
+   "alt": "A diagram illustrating the relationship between macroeconomic instruments, specifically monetary and fiscal policy, and their respective economic targets.",
+   "caption": "Figure 1: Macroeconomic instruments and targets",
+   "figure_kind": "diagram",
+   "text": "",
+   "image_text": "High Interest rates, dampen private sector demand Monetary policy ------------------------------------------------------> Low & stable inflation Higher Fiscal deficit, higher public sector expenditure Fiscal policy ------------------------------------------------------> Output & employment",
+   "id": 27
+  },
+  {
+   "page": 3,
+   "region": "p2-r7#0",
+   "kind": "text",
+   "text": "The reversal in the role of instruments to achieve the goals of policy depicted in Figure 2 succinctly captures the trap into which interest rate doves are lured (inadvertently perhaps) unless they are willing to question a specific (low) inflation target. It is therefore imperative for them to make their position on the inflation target and the fiscal deficit explicit.",
+   "id": 28
+  },
+  {
+   "page": 3,
+   "region": "p2-r8",
+   "kind": "figure",
+   "src": "data/clean/figures/37031434/p2-r8.webp",
+   "alt": "A diagram illustrating neoliberal macroeconomic instruments and targets, showing how fiscal and monetary policies lead to specific economic outcomes.",
+   "caption": "Figure 2: Neoliberal macroeconomic instruments and targets",
+   "figure_kind": "diagram",
+   "text": "",
+   "image_text": "Low fiscal deficit, low public sector demand Fiscal policy ------------------------------------------------------> Low & stable inflation Low Interest rates, higher private sector investment Monetary policy ------------------------------------------------------> Output & employment",
+   "id": 29
+  },
+  {
+   "page": 4,
+   "region": "p3-r1#0",
+   "kind": "text",
+   "text": "To a large extent, the history of macroeconomics is the shift in focus of macroeconomic policy from stabilization of output at full employment levels to stabilization of price level and inflation.  Ever since the stagflation crisis of the 1970s, a new wave of economists began scripting a full return to free market capitalism.  Keynesian state intervention in active management of the economy was seen as more of a hindrance to sustainable growth and development than a necessity. The new macroeconomics effectively altered not only the goal of macroeconomic policy but also the role of the state in managing the economy.  First, fiscal policy was “proven” incapable of affecting output and employment not just in the longer-term but even in the short-term and second, attempts to use fiscal policy to achieve full employment only led to inflation.",
+   "id": 30
+  },
+  {
+   "page": 4,
+   "region": "p3-r2#0",
+   "kind": "text",
+   "text": "countries, not the developing world. Nonetheless, the preference for inflation control over unemployment across different income classes cannot be taken for granted.",
+   "id": 31
+  },
+  {
+   "page": 4,
+   "region": "p3-r3#0",
+   "kind": "text",
+   "text": "But is the fear over inflation really justified, especially for a developing country like India?  It wouldn’t be out of place to mention, though not as proof of replicability, that during the two decades beginning in the 1960s, South Korea sustained close to double digit annual growth rates with annual inflation rates between 15% and 20%. The results of more recent empirical studies are at best tentative; while some show a threshold of up to 17% before GDP growth in developing countries turns negative (Epstein, 2007), others claim that low inflation enhances growth rates (Mohaddes and Raissi, 2014). While there can be no doubt that inflation hurts the poor and fixed income earners severely and quickly, there still remains a larger concern which cannot be ignored; what is the “acceptable” inflation rate?  Is it 2%, 4% or 9%? Arjun Jayadev (2007), for instance, found that the working class is more likely to prioritize combating unemployment rather than inflation. These results were, however, for OECD and eastern European",
+   "id": 32
+  },
+  {
+   "page": 4,
+   "region": "p3-r4#0",
+   "kind": "text",
+   "text": "The acceptable inflation rate, just as the “acceptable” unemployment rate or growth rate, is ultimately a political question, a challenge that must be confronted by political parties; are people willing to settle for higher growth of output and employment opportunities with more flexibility on inflation?  Political parties in a democracy are sensitive to perceptions of people to inflation and will be extremely cautious in taking chances with a higher inflation rate, let alone an accelerating one.  At the same time, elected representatives are also in a better position to judge the aspirations or perhaps desperation of people at the grassroots for jobs and economic opportunities.  The decision on the extent of sacrifice that people are willing to make or can be convinced to make, must be taken by elected representatives, which will ultimately depend on whether majority of the population perceive their standards of living or real wages as improving or deteriorating.  While it is true that under the new monetary policy framework the inflation target is now approved by the government, it is being decided in a context where the fiscal deficit is increasingly being held responsible as the root cause of inflation and has come under intense scrutiny of global pro-market forces. Any failure to live up to its deficit commitments can unleash the wrath of international rating agencies as one report categorically declared:",
+   "id": 33
+  },
+  {
+   "page": 4,
+   "region": "p3-r5#0",
+   "kind": "text",
+   "text": "International credit rating agency Standard & Poor’s (S&P) on Friday failed to enhance the credit rating on India’s sovereign debt, currently just one level above ‘junk’ bond’ status … What’s more, S&P once again warned of a possible ratings downgrade … the",
+   "id": 34
+  },
+  {
+   "page": 4,
+   "region": "p3-r6#0",
+   "kind": "text",
+   "text": "agency said the main drag on India’s rating is a high fiscal deficit and heavy Government borrowing.25",
+   "id": 35
+  },
+  {
+   "page": 4,
+   "region": "p3-r7#0",
+   "kind": "text",
+   "text": "The headline below is an open display of the pressure that rating agencies apply over macroeconomic policy: Fitch warns India on weak fiscal, says may cut credit rating if deficit target not met: Last fiscal, govt massively cut expenditure to meet deficit target on warnings by rating agencies.26",
+   "id": 36
+  },
+  {
+   "page": 4,
+   "region": "p3-r8#0",
+   "kind": "text",
+   "text": "This global trend has also taken firm roots in India too, which has bought into the neoliberal view of inflation targeting and with it, the clamour for less government and low fiscal deficits. Soon after this year’s central budget, Jayant Sinha, who was Minister of State for Finance at that time, declared: If we don’t provide that monetary policy space by generally a tighter fiscal policy, we cannot expect monetary policy to loosen up ... that is the kind of environment we have tried to create on the macro side [in the Budget].27",
+   "id": 37
+  },
+  {
+   "page": 4,
+   "region": "p3-r9#0",
+   "kind": "text",
+   "text": "The previous government was not necessarily different. A remark by the ex-Finance Minister, P.",
+   "id": 38
+  },
+  {
+   "page": 4,
+   "region": "p3-r9#1",
+   "kind": "text",
+   "text": "Chidambaram, after presenting the 2013 Union Budget, makes this clear: The main message to give out is that India is following a path of fiscal prudence.28",
+   "id": 39
+  },
+  {
+   "page": 4,
+   "region": "p3-r10#0",
+   "kind": "text",
+   "text": "Given this macroeconomic perspective, the new monetary policy framework that has bound the government to a specific inflation target, will further push it to compromise its fiscal space. By implementing a range of supply-side structural reforms, especially of the legislative kind like the land bill, labour reforms, the goods and services tax (GST) reform and",
+   "id": 40
+  },
+  {
+   "page": 5,
+   "region": "p4-r1#0",
+   "kind": "text",
+   "text": "relaxation of environmental norms, the government is hoping to let the private sector fuel economic growth. At the same time, it would prioritize spending by focusing on the supply-side while cutting back social sector spending29 to keep inflation in check. The Finance Minister, Arun Jaitley, summarized this in an interview;",
+   "id": 41
+  },
+  {
+   "page": 5,
+   "region": "p4-r2#0",
+   "kind": "text",
+   "text": "Now there will be a lot of public spending which is going to be scaled down. The revenue indications seem to be fair, so we are going to spend a lot more on infrastructure, we are going to spend a lot more on irrigation, we are going to have a lot more stalled projects takeoff and these are sectors that we are going to support.30",
+   "id": 42
+  },
+  {
+   "page": 5,
+   "region": "p4-r3",
+   "kind": "section_header",
+   "text": "An internal trilemma of macroeconomic policy",
+   "id": 43
+  },
+  {
+   "page": 5,
+   "region": "p4-r4#0",
+   "kind": "text",
+   "text": "With inflation targeting in place, any move to dilute the deficit target will result in a (internal) trilemma for the government (see Figure 3). In other words, it cannot achieve all three parameters that it would ideally hope for, all together - low inflation, low interest rates and greater fiscal space (higher deficits). As seen earlier, it is the interest rate doves that are especially prone to encounter this trilemma and must explicitly state which objective they are willing to relinquish. If private sector investment were to remain sluggish along with consumption slack due to a fall in nominal incomes of households (due to lower interest incomes), would it be acceptable for the government to give up on fiscal consolidation? But the government’s adherence to austerity could result in a significant impact on an already sluggish economy.",
+   "id": 44
+  },
+  {
+   "page": 5,
+   "region": "p4-r6#0",
+   "kind": "text",
+   "text": "Inflation hawks do not face this trilemma. Low fiscal deficits, low interest rates and low inflation are what every hawk thinks the government must strive for so that the private sector can do the job of boosting growth. The first point on the list of ten policy prescriptions in the Washington Consensus (Williamson, 2004) was fiscal discipline and adhering to it was seen as the key to both, low inflation and avoiding a balance of payments crisis. The European Commission (2015) has also articulated the three pillars of social and economic policy as fiscal responsibility, structural reforms and investment, which together act as a virtuous cycle that can ensure growth and jobs. In his 2015 budget presentation, despite postponement, India’s Finance Minister underscored the government’s commitment to reaching the fiscal target of 3% of GDP by 2017-18 as per the FRBM Act.31 The number itself, like the inflation target, is ultimately arbitrary and non-discretionary, and is not derived from economic theory (Sivramkrishna, 2015). In fact, the origin of the 3% deficit target (and 60% of GDP for public debt) can be traced to the European Union.",
+   "id": 45
+  },
+  {
+   "page": 5,
+   "region": "p4-r7",
+   "kind": "section_header",
+   "text": "Not all birds of a feather flock together",
+   "id": 46
+  },
+  {
+   "page": 5,
+   "region": "p4-r8#0",
+   "kind": "text",
+   "text": "Our ornithological analysis of macroeconomic policy has brought to the fore the interrelationship between inflation targets and deficit targets. While inflation hawks are usually unequivocally deficit hawks, the position of interest rate doves remain ambiguous. Are interest rate doves always easy on inflation and deficit targets? Or do they think that growth and employment can be left to the private sector if interest rates are kept low, which would, at the same time, keep inflation low due to increased supply of goods and services. In this way, tight deficit targets could still be maintained or, in other words, inflation doves could still be deficit hawks.",
+   "id": 47
+  },
+  {
+   "page": 5,
+   "region": "p4-r9#0",
+   "kind": "text",
+   "text": "Now if there are deficit hawks, there must be “deficit doves”. But why haven’t we used the term so far? The term actually became prominent in the aftermath of the Great Recession of 2008; it refers to those economists like Paul Krugman and Joseph Stiglitz who believe that an expansionary fiscal policy and deficits are necessary to smooth the business cycle, but not after economic recovery. The signatories of the “Stimulus Now” petition submitted to the U.S.",
+   "id": 48
+  },
+  {
+   "page": 5,
+   "region": "p4-r9#1",
+   "kind": "text",
+   "text": "Government unequivocally stated the position of deficit doves.",
+   "id": 49
+  },
+  {
+   "page": 5,
+   "region": "p4-r10#0",
+   "kind": "text",
+   "text": "We recognize the necessity of a program to cut the mid- and long-term federal deficit but the imperative requirement now, and the surest course to balance the budget over time, is to restore a full measure of economic activity.32",
+   "id": 50
+  },
+  {
+   "page": 5,
+   "region": "p4-r11#0",
+   "kind": "text",
+   "text": "The deficit doves believe that deficits funded through borrowings are sustainable as long as yield on government debt is low; this is taken to mean that the private sector is willing to lend to the government on easy terms. This would, however, change at some point of time when the government debt needs to be reined in. In pure economic terms, the difference between deficit hawks and doves is that for the latter, fiscal policy is effective during crisis while for the former, it is ineffective in stimulating sustainable growth. When the concern is more about long-term growth than short-term stabilization, the position of deficit doves would be subsumed by the inflation/deficit hawks.",
+   "id": 51
+  },
+  {
+   "page": 6,
+   "region": "p5-text#0",
+   "kind": "section_header",
+   "text": "The worldview of the",
+   "id": 52
+  },
+  {
+   "page": 6,
+   "region": "p5-text#1",
+   "kind": "section_header",
+   "text": "owls",
+   "id": 53
+  },
+  {
+   "page": 6,
+   "region": "p5-text#2",
+   "kind": "text",
+   "text": "Owls are known for their capability to rotate their heads to get an almost 360 degree view; macroeconomic owls are no different.  First, let me dispense with the term “inflation owl” that gained traction in India when Rajan remarked that “we are neither doves nor hawks … but owls.” Using owls as a symbol of",
+   "id": 54
+  },
+  {
+   "page": 6,
+   "region": "p5-text#3",
+   "kind": "text",
+   "text": "33 wisdom, Rajan was not comfortable with the labelling of his stand as hawkish.  The term “owl” was, however, used long before Rajan by Richard Fisher of the Federal Reserve Bank of Dallas in a speech delivered in early 2008.",
+   "id": 55
+  },
+  {
+   "page": 6,
+   "region": "p5-text#4",
+   "kind": "text",
+   "text": "… I like neither the term “hawk” nor “dove.” I like to think that all FOMC members are best metaphorically described in ornithological terms as “owls”—wise women and men seeking to achieve the right balance in carrying out our dual [inflation and employment] mandate.",
+   "id": 56
+  },
+  {
+   "page": 6,
+   "region": "p5-text#5",
+   "kind": "text",
+   "text": "34",
+   "id": 57
+  },
+  {
+   "page": 6,
+   "region": "p5-text#6",
+   "kind": "text",
+   "text": "Going by Fisher’s definition, inflation targeting contradicts what owls stand for. Let me, therefore, define an inflation owl as one who leaves it to elected representatives to decide on an appropriate inflation rate and make a choice between inflation and growth (or employment) rates based on ground realities.",
+   "id": 58
+  },
+  {
+   "page": 6,
+   "region": "p5-text#7",
+   "kind": "text",
+   "text": "Coming to fiscal deficits, the “opposite” ends of the deficit spectrum do not belong to hawks and doves, but to hawks and doves on one side and the “deficit owls” on the other.  The term “deficit owl” must be attributed to Stephanie Kelton of the University of Missouri at Kansas City (UMKC) from where a relatively new but provoking post-Keynesian macroeconomics has emerged - Modern Money Theory (MMT). Although specifically relevant to the context of recessions and",
+   "id": 59
+  },
+  {
+   "page": 6,
+   "region": "p5-text#8",
+   "kind": "text",
+   "text": "depressions, MMT does raise important questions on macroeconomics as disseminated by textbooks and in particular, the financial space available to the state.",
+   "id": 60
+  },
+  {
+   "page": 6,
+   "region": "p5-text#9",
+   "kind": "text",
+   "text": "An exploration of MMT is beyond the scope of this paper; however, we briefly discuss some of its important tenets to introduce the reader to the fundamental differences in the perspective of “deficit owls”.  Drawing upon Abba P. Lerner’s theory of functional finance, the objective of the fiscal policy must be full employment.  The government must, therefore, spend adequately to reach full employment, especially when the economy is operating at levels with significant surplus capacity. With inadequate government spending due to fiscal discipline, the economy could experience an immediate slowdown resulting in weak tax revenues.  The inability to meet fiscal targets would set the vicious circle of austerity policy in motion; cuts in expenditure, slow growth, lower tax revenues and inability to meet deficit targets.  It is, therefore, not surprising that the world has begun questioning the logic of austerity. In India too,",
+   "id": 61
+  },
+  {
+   "page": 6,
+   "region": "p5-text#10",
+   "kind": "text",
+   "text": "35 prior to the central budget earlier this year, industry had in fact asked the government to stop fixating on the deficit and spend more to kick start the investment cycle. There are",
+   "id": 62
+  },
+  {
+   "page": 6,
+   "region": "p5-text#11",
+   "kind": "text",
+   "text": "36 growing calls for fiscal stimulus now given the slow progress in structural reforms.",
+   "id": 63
+  },
+  {
+   "page": 6,
+   "region": "p5-text#12",
+   "kind": "text",
+   "text": "37",
+   "id": 64
+  },
+  {
+   "page": 6,
+   "region": "p5-text#13",
+   "kind": "text",
+   "text": "At the core of MMT is the way we look at the state and its financial constraints; as a monopoly issuer of state money, the government does",
+   "id": 65
+  },
+  {
+   "page": 6,
+   "region": "p5-text#14",
+   "kind": "section_header",
+   "text": "not face a budget constraint like",
+   "id": 66
+  },
+  {
+   "page": 6,
+   "region": "p5-text#15",
+   "kind": "section_header",
+   "text": "households or firms as is often",
+   "id": 67
+  },
+  {
+   "page": 6,
+   "region": "p5-text#16",
+   "kind": "text",
+   "text": "assumed.  Many economic commentators wrongly make this assumption and then go out to draw prescriptions from their study.",
+   "id": 68
+  },
+  {
+   "page": 6,
+   "region": "p5-text#17",
+   "kind": "text",
+   "text": "For families, a budget is a statement of income and expenditure. Even though many",
+   "id": 69
+  },
+  {
+   "page": 6,
+   "region": "p5-text#18",
+   "kind": "text",
+   "text": "do not draw up a budget, when they do it, it is just about tallying up income and expenditure items. There are not too many sources of the former and there are too many claims on the latter side. Hence, for families, it is mostly about prioritisation, postponement and discipline.",
+   "id": 70
+  },
+  {
+   "page": 6,
+   "region": "p5-text#19",
+   "kind": "text",
+   "text": "Most of these considerations apply to institutions, corporations and to sovereigns. The first two, in most cases, have the ability to borrow more than individuals have. A sovereign state has the ability to levy taxes and hence, has more leeway on expenditure than households, corporations or institutions have (Asher ,",
+   "id": 71
+  },
+  {
+   "page": 6,
+   "region": "p5-text#20",
+   "kind": "text",
+   "text": "*et al* 2014).",
+   "id": 72
+  },
+  {
+   "page": 6,
+   "region": "p5-text#21",
+   "kind": "text",
+   "text": "Such a flawed understanding of how the macro economy works actually finds wide publicity in the media. Commentators and even experts begin to repeat the same argument without ever questioning where these ideas come from.  The proposition that the government needs our money to spend is incorrect, at the very core.  This is true even of mainstream economics where a government budget constraint (GBC) is incorporated into DSGE (dynamic stochastic general equilibrium) models.  As Wray puts it,",
+   "id": 73
+  },
+  {
+   "page": 6,
+   "region": "p5-text#22",
+   "kind": "text",
+   "text": "…so long as state liabilities are demanded, they can be supplied by the state (central bank plus treasury) in its spending (and lending). There is no limited supply of either private or state",
+   "id": 74
+  },
+  {
+   "page": 6,
+   "region": "p5-text#23",
+   "kind": "text",
+   "text": "38 IOUs—so long as either is willing to issue IOUs, they can be supplied. The problem, as Minsky said, is to get them accepted. In other words, the limit is on the demand side.” (Wray, 2014, p. 28).",
+   "id": 75
+  },
+  {
+   "page": 6,
+   "region": "p5-text#24",
+   "kind": "text",
+   "text": "Deficit owls do not think deficit numbers are a problem , in the",
+   "id": 76
+  },
+  {
+   "page": 6,
+   "region": "p5-text#25",
+   "kind": "text",
+   "text": "*per se* short or in the long-term.  Moreover, government deficits are a liability of",
+   "id": 77
+  },
+  {
+   "page": 6,
+   "region": "p5-text#26",
+   "kind": "text",
+   "text": "NMIMS JOURNAL OF ECONOMICS AND PUBLIC POLICY Volume I  |  Issue 1  •  OCTOBER - NOVEMBER 2016",
+   "id": 78
+  },
+  {
+   "page": 6,
+   "region": "p5-text#27",
+   "kind": "text",
+   "text": "50",
+   "id": 79
+  },
+  {
+   "page": 7,
+   "region": "p6-text#0",
+   "kind": "text",
+   "text": "the state but at the same time, financial assets of the private sector. If we begin with the fundamental macroeconomic accounting identity:",
+   "id": 80
+  },
+  {
+   "page": 7,
+   "region": "p6-text#1",
+   "kind": "text",
+   "text": "S + T + M = I + G + X or (S – I) = (G – T) + (X – M)",
+   "id": 81
+  },
+  {
+   "page": 7,
+   "region": "p6-text#2",
+   "kind": "text",
+   "text": "then for a country with current account deficits (i.e. X – M < 0), for private net savings (S – I > 0), we must have G – T > 0, i.e. budget deficits.  It is important to understand that although net private sector savings may be negative in the short-run, they cannot be sustained indefinitely.  Only the state can sustain liabilities indefinitely.  It should be of no surprise that India has never had a budget surplus since Independence.  Even the US has run surpluses rarely, and not for an extended period of time.",
+   "id": 82
+  },
+  {
+   "page": 7,
+   "region": "p6-text#3",
+   "kind": "text",
+   "text": "We must be careful in understanding the MMT argument; while it postulates that there are no budgetary constraints on a government, it does not mean that an unlimited supply will not have adverse effects on an economy. Inflation and depreciation of the domestic currency vis-à-vis foreign currencies could indeed be the outcomes of issuing state money, especially when the economy is already operating at full employment levels.  Nonetheless, these aspects should not be conflated into GBC.",
+   "id": 83
+  },
+  {
+   "page": 7,
+   "region": "p6-text#4",
+   "kind": "text",
+   "text": "MMT also recognizes that money is hierarchical and its total supply is endogenous (McLeay , 2014).  A",
+   "id": 84
+  },
+  {
+   "page": 7,
+   "region": "p6-text#5",
+   "kind": "text",
+   "text": "*et al* significant portion of money creation happens by commercial banks; reserve money (created by the central bank) is however required for inter-bank settlements.  While the central bank is obliged to provide adequate reserve money to the commercial banks, the former can control the price at which this is made available through the repo rate. Government spending puts state money (reserve money) into circulation while taxes and the sale of bonds by the central bank drain reserves from the system.  In other words, when the government spends (injects reserve money into the banking system) to achieve its growth objectives, the central bank drains excess liquidity (the injected reserves) from the system through open market operations and by providing liquidity (reserve money) to the commercial banking system at the stipulated repo rate.",
+   "id": 85
+  },
+  {
+   "page": 7,
+   "region": "p6-text#6",
+   "kind": "text",
+   "text": "Furthermore, the reverse repo rate, i.e. the rate at which commercial banks can park excess liquidity with the central bank, effectively increases the opportunity cost of lending against excess reserves held by commercial banks.  This, in turn, dampens private sector credit demand for investment and consumption, thereby suppressing imminent inflationary pressures.  If interest rates are not set at",
+   "id": 86
+  },
+  {
+   "page": 7,
+   "region": "p6-text#7",
+   "kind": "text",
+   "text": "sufficiently high levels, excessive credit demand may lead to a breach in the inflation target or else, fiscal policy will have to reverse course.  It is true that tax revenues act as an automatic stabilizer so that as government spending and incomes rise, so will tax revenues (for any given tax rate).  This will partially drain out reserve money from the system.  The question, however, is whether this will be adequate to contain inflation.  If not, monetary policy can do the job.",
+   "id": 87
+  },
+  {
+   "page": 7,
+   "region": "p6-text#8",
+   "kind": "text",
+   "text": "In the context of growth and development, from an MMT perspective, economists must not only question the need for strict numerical fiscal deficit targets but also debate the inflation target number, politically.  This is the fundamental attribute of deficit and inflation owls.",
+   "id": 88
+  },
+  {
+   "page": 7,
+   "region": "p6-text#9",
+   "kind": "section_header",
+   "text": "Free birds?",
+   "id": 89
+  },
+  {
+   "page": 7,
+   "region": "p6-text#10",
+   "kind": "text",
+   "text": "An ornithological overview of macroeconomic discourse is presented in Figure 4. While there is clarity emerging in the position of the owls and hawks, this cannot be said about the interest rate doves; more importantly, the latter is where most politicians and political commentators find themselves and therefore, need to articulate their choice on inflation and deficits.",
+   "id": 90
+  },
+  {
+   "page": 7,
+   "region": "p6-text#11",
+   "kind": "text",
+   "text": "NMIMS JOURNAL OF ECONOMICS AND PUBLIC POLICY Volume I  |  Issue 1  •  OCTOBER - NOVEMBER 2016",
+   "id": 91
+  },
+  {
+   "page": 7,
+   "region": "p6-text#12",
+   "kind": "text",
+   "text": "51",
+   "id": 92
+  },
+  {
+   "page": 8,
+   "region": "p7-text#0",
+   "kind": "text",
+   "text": "Economists, however, need to understand that India, unlike Greece or Spain, is an economically sovereign country issuing its own fiat currency. The Indian government must realize that it is not constrained by the want of revenues.  Compromising on critical issues like education, health, food security and employment generation in order to achieve fiscal deficit target numbers may prove to be an unjustifiable obsession.  While the Indian state cannot face a threat of bankruptcy, it could face the danger of inflation and a depreciating rupee; it is therefore imperative that any increased government expenditure comes with greater",
+   "id": 93
+  },
+  {
+   "page": 8,
+   "region": "p7-text#1",
+   "kind": "text",
+   "text": "attention on governance and raising output and productive capacity of the nation so that the long-term objectives of macroeconomic policy are realized.  But some acceleration in inflation rates – in particular, food inflation – at least in the short-run, is an imminent possibility; will the government be willing to relax the inflation and deficit targets in favour of growth?  Or will they stick to a neoliberal stand that once inflation is under control, the market system and private sector will do the job?  The appointment of Urjit Patel seems to suggest that neoliberal policies have taken root in India but we must wait and watch the composition and",
+   "id": 94
+  },
+  {
+   "page": 8,
+   "region": "p7-text#2",
+   "kind": "text",
+   "text": "functioning of the MPC.  Meanwhile, more than discussions on instruments and target numbers, we need to refocus greater attention on the larger goals of macroeconomics policy and in particular, employment rather than inflation alone.",
+   "id": 95
+  },
+  {
+   "page": 8,
+   "region": "p7-text#3",
+   "kind": "text",
+   "text": "Economic birds are not free.  They are chained to specific viewpoints about how the macro economy works.  To set themselves free, economists must open up debate with other paradigms and question their “beliefs” of how the market system works and how to set it right.",
+   "id": 96
+  },
+  {
+   "page": 8,
+   "region": "p7-text#4",
+   "kind": "text",
+   "text": "NMIMS JOURNAL OF ECONOMICS AND PUBLIC POLICY Volume I  |  Issue 1  •  OCTOBER - NOVEMBER 2016",
+   "id": 97
+  },
+  {
+   "page": 8,
+   "region": "p7-text#5",
+   "kind": "text",
+   "text": "52",
+   "id": 98
+  },
+  {
+   "page": 9,
+   "region": "p8-text#0",
+   "kind": "section_header",
+   "text": "References",
+   "id": 99
+  },
+  {
+   "page": 9,
+   "region": "p8-text#1",
+   "kind": "text",
+   "text": "• Asher, M., V. Anantha Nageswaran and Narayan Ramachandran (2014), Grasping the Nettle: Fiscal Consolidation is the Key to Economic Growth, , Takshashila Institution, http://takshashila.org.in/syndicated-",
+   "id": 100
+  },
+  {
+   "page": 9,
+   "region": "p8-text#2",
+   "kind": "text",
+   "text": "*Discussion Document* general/discussion-document-fiscal-consolidation-is-the-key-to-economic-growth/ (accessed on 25 July 2016).",
+   "id": 101
+  },
+  {
+   "page": 9,
+   "region": "p8-text#3",
+   "kind": "text",
+   "text": "• Epstein, Gerald (2007), Central Banks, Inflation Targeting and Employment Creation, International Labor Organization, 2007, http://www.ilo.org/public/english/employment/download/elm/elm07-2.pdf (accessed on September 1, 2016).",
+   "id": 102
+  },
+  {
+   "page": 9,
+   "region": "p8-text#4",
+   "kind": "text",
+   "text": "• European Central Bank (nd), Price Stability: Why is it Important for you? https://www.ecb.europa.eu/ pub/pdf/other/whypricestabilityen.pdf (accessed on August 23, 2016)",
+   "id": 103
+  },
+  {
+   "page": 9,
+   "region": "p8-text#5",
+   "kind": "text",
+   "text": "• European Commission (2015), EU Annual Growth Survey 2015: A new Momentum for Jobs, Growth and Investment, http://europa.eu/rapid/press-release_IP-14-2235_en.htm (accessed on August 31, 2016).",
+   "id": 104
+  },
+  {
+   "page": 9,
+   "region": "p8-text#6",
+   "kind": "text",
+   "text": "• Jayadev, Arjun (2007), The Class Content of Preferences towards Anti-Inflation and Anti-Unemployment Policies, University of Massachusetts Boston, ,",
+   "id": 105
+  },
+  {
+   "page": 9,
+   "region": "p8-text#7",
+   "kind": "text",
+   "text": "*Economics Faculty Publication Series* http://scholarworks.umb.edu/cgi/viewcontent.cgi?article=1004&context=econ_faculty_pubs (accessed on July 30, 2016)",
+   "id": 106
+  },
+  {
+   "page": 9,
+   "region": "p8-text#8",
+   "kind": "text",
+   "text": "• McLeay, Michael, Amar Radia and Ryland Thomas (2014), Money Creation in a Modern Economy, Bank of England, *Quarterly Bulletin 2014 Q1*, http://www.bankofengland.co.uk/publications/Documents/ quarterlybulletin/2014/qb14q1prereleasemoneycreation.pdf (accessed on 13 May 2016).",
+   "id": 107
+  },
+  {
+   "page": 9,
+   "region": "p8-text#9",
+   "kind": "text",
+   "text": "• Mohaddes, Kamiar and Mehdi Raissi (2014), Does Inflation Slow Long-Run Growth in India?  International Monetary Fund, , https://www.imf.org/external/pubs/ft/ wp/2014/wp14222.pdf (accessed on August",
+   "id": 108
+  },
+  {
+   "page": 9,
+   "region": "p8-text#10",
+   "kind": "text",
+   "text": "*Working Paper WP/14/222* 11, 2016).",
+   "id": 109
+  },
+  {
+   "page": 9,
+   "region": "p8-text#11",
+   "kind": "text",
+   "text": "• Sivramkrishna, Sashi (2015), Decentring Fiscal Deficit Target Numbers, , 50(19), May.",
+   "id": 110
+  },
+  {
+   "page": 9,
+   "region": "p8-text#12",
+   "kind": "text",
+   "text": "*Economic & Political Weekly*",
+   "id": 111
+  },
+  {
+   "page": 9,
+   "region": "p8-text#13",
+   "kind": "text",
+   "text": "• Williamson, John (2004), The Washington Consensus as Policy Prescription for Development, http://www.iie.com/publications/papers/williamson0204.pdf (accessed on August 8, 2016).",
+   "id": 112
+  },
+  {
+   "page": 9,
+   "region": "p8-text#14",
+   "kind": "text",
+   "text": "• Wray, Randall L (2014), From the State Theory of Money to Modern Money Theory: An Alternative to Economic Orthodoxy, , Levy Economics Institute of Bard College,",
+   "id": 113
+  },
+  {
+   "page": 9,
+   "region": "p8-text#15",
+   "kind": "text",
+   "text": "*Working Paper No. 792* http://www.levyinstitute.org/pubs/wp_792.pdf (accessed on 20 June 2016).",
+   "id": 114
+  },
+  {
+   "page": 9,
+   "region": "p8-text#16",
+   "kind": "text",
+   "text": "1 Reddy Reckoner, Hindustan Times, July 28, 2006 (accessed on August 30, 2016), http://www.hindustantimes.com/india/reddy-reckoner/story-SYhsaZsfrWsogZY7RDDmNM.html",
+   "id": 115
+  },
+  {
+   "page": 9,
+   "region": "p8-text#17",
+   "kind": "text",
+   "text": "2 Kalyan Ram and Aabhas Pandya, Baby steps to half steps leaves doves fuming, hawks craving, DNA, July 28, 2010 (accessed on August 31, 2016), http://www.dnaindia.com/money/report-baby-steps-to-half-step-leaves-doves-fuming-hawks-craving-1415624",
+   "id": 116
+  },
+  {
+   "page": 9,
+   "region": "p8-text#18",
+   "kind": "text",
+   "text": "3 Tamal Bandyopadhyay, Subbarao takes the middle path, Livemint, September 17, 2012 (accessed on August 31, 2016), http://www.livemint.com/Opinion/3qM0MxAJhH2lCBfhzZwCLJ/Bankers-Trust-Path-of-moderation.html",
+   "id": 117
+  },
+  {
+   "page": 9,
+   "region": "p8-text#19",
+   "kind": "text",
+   "text": "4 Govt sets inflation target of 4%, a victory for Raghuram Rajan, Huffington Post, August 5, 2016 (accessed on September 3, 0216), http://www.huffingtonpost.in/2016/08/05/govt-sets-inflation-target-of-4-a-victory-for-raghuram-rajan/",
+   "id": 118
+  },
+  {
+   "page": 9,
+   "region": "p8-text#20",
+   "kind": "text",
+   "text": "5 Tamal Bandyopadhyay, RBI at risk of losing autonomy, Livemint, July 25, 2015 (accessed on August 9, 2016), http://www.livemint.com/Opinion/XqI2cp1RYLVjeXlWssjpvJ/RBI-at-risk-of-losingautonomy.html",
+   "id": 119
+  },
+  {
+   "page": 9,
+   "region": "p8-text#21",
+   "kind": "text",
+   "text": "6 See for instance,Vivek Dehejia and Rajeswari Sengupta, In defence of the financial code, Livemint, July 28, 2015 (accessed on August 8, 2016), http://www.livemint.com/Opinion/VF8XjPZiGeIXimelsBSsTL/In-defence-of-the-financial-code.html Sanhita Sapatnekar and Mohit Desai, MPC: Many is better than one, Livemint, August 5, 2015 (accessed on August 3, 2016), http://www.livemint.com/Opinion/hvuNoWua1ZmMeJE9GOAKpK/MPC-Many-is-better-than-one.html Vishwanath Nair, Govt, RBI on the same page on monetary policy panel issue, says Rajan, August 5, 2015 (accessed on August 1, 2016), http://www.livemint.com/Politics/rmzV3n2t3062dRa2wXF6HI/Rajan-says-RBI-govt-in-broad-agreement-on-monetary-policy-c.html",
+   "id": 120
+  },
+  {
+   "page": 9,
+   "region": "p8-text#22",
+   "kind": "text",
+   "text": "NMIMS JOURNAL OF ECONOMICS AND PUBLIC POLICY Volume I  |  Issue 1  •  OCTOBER - NOVEMBER 2016",
+   "id": 121
+  },
+  {
+   "page": 9,
+   "region": "p8-text#23",
+   "kind": "text",
+   "text": "53",
+   "id": 122
+  },
+  {
+   "page": 10,
+   "region": "p9-text#0",
+   "kind": "text",
+   "text": "7 Ami Shah and Ira Dugla, Raghuram Rajan leaves unfinished business at RBI, Livemint, June 20, 2016 (accessed on August 14, 2016), http://www.livemint.com/Politics/Uw5AMLZ8sY5BtDdGbC63LN/Banks-cleanup-MPC-top-Rajans-unfinished-tasks.html",
+   "id": 123
+  },
+  {
+   "page": 10,
+   "region": "p9-text#1",
+   "kind": "text",
+   "text": "8 The Reserve Bank’s ability to say “No!” has to be protected: Raghuram Rajan, Scroll.in, September 3, 2016 (accessed on September 14, 2016), http://scroll.in/article/815619/the-reserve-banks-ability-to-say-no-has-to-be-protected-raghuramrajan (emphasis in italics is my own).",
+   "id": 124
+  },
+  {
+   "page": 10,
+   "region": "p9-text#2",
+   "kind": "text",
+   "text": "9 The recent interest rate cut on October 4, 2016, by the Reserve Bank of India has, however, led many economists and experts to believe that Urjit Patel is turning dovish on inflation.",
+   "id": 125
+  },
+  {
+   "page": 10,
+   "region": "p9-text#3",
+   "kind": "text",
+   "text": "10 Mayur Shetty and Surojit Gupta, Man with a target: inflation and the fisc, Times of India, August 26, 2016 (accessed on August 30, 2016), http://timesofindia.indiatimes.com/business/india-business/Man-with-a-target-Inflation-and-thefisc/articleshow/53802014.cms",
+   "id": 126
+  },
+  {
+   "page": 10,
+   "region": "p9-text#4",
+   "kind": "text",
+   "text": "11 Manas Chakraborty and Tamal Bandyopadhyay, Speed up reforms: Raghuram Rajan, Business Standard, September 6, 2003 (accessed on September 7, 2016), http://www.business-standard.com/article/finance/speed-up-reforms-rajan- 103090601072_1.html",
+   "id": 127
+  },
+  {
+   "page": 10,
+   "region": "p9-text#5",
+   "kind": "text",
+   "text": "12 Raghuram Rajan warns against fiscal deficit driven growth, DNA, January 30, 2016 (accessed on September 7, 2016), http://www.dnaindia.com/money/report-raghuram-rajan-warns-against-fiscal-deficit-driven-growth-2171864",
+   "id": 128
+  },
+  {
+   "page": 10,
+   "region": "p9-text#6",
+   "kind": "text",
+   "text": "13 Budget 2016, Economic Times, March 4, 2016 (accessed on September 7, 2016), http://economictimes.indiatimes.com/news/economy/policy/budget-2016-fiscal-policy-puts-ball-in-raghuram-rajanscourt-now-says-jayant-sinha/articleshow/51247568.cms",
+   "id": 129
+  },
+  {
+   "page": 10,
+   "region": "p9-text#7",
+   "kind": "text",
+   "text": "14 Vrishti Beniwal, Subramanian Swamy hails Rajan exit as liberation for India economy, Livemint, June 21, 2016 (accessed on August 31, 2016), http://www.livemint.com/Politics/ilbOrN2src4XgOGeqkfPqK/Subramanian-Swamy-sees-India-growth-unchained-now-that-Raghu.html",
+   "id": 130
+  },
+  {
+   "page": 10,
+   "region": "p9-text#8",
+   "kind": "text",
+   "text": "15 ‘Rajan was harming the economy’: Swamy fires fresh salvo at RBI chief, The Hindustan Times, August 7, 2016 (accessed on September 3, 2016), http://www.hindustantimes.com/india-news/markets-not-collapsing-but-to-go-up-as-rajanexits-swamy-hits-out-at-rbi-chief/story-16mQ2HQBtm2ki8Q9T7av5H.html",
+   "id": 131
+  },
+  {
+   "page": 10,
+   "region": "p9-text#9",
+   "kind": "text",
+   "text": "16 2% rate cut necessary to boost SMEs, create jobs: Nirmala Sitharaman, Times of India, August 27, 2016 (accessed on August 31, 2016), http://timesofindia.indiatimes.com/business/india-business/2-rate-cut-necessary-to-boost-SMEscreate-jobs-Nirmala-Sitharaman/articleshow/53887610.cms",
+   "id": 132
+  },
+  {
+   "page": 10,
+   "region": "p9-text#10",
+   "kind": "text",
+   "text": "17 http://www.investopedia.com/terms/d/dove.asp",
+   "id": 133
+  },
+  {
+   "page": 10,
+   "region": "p9-text#11",
+   "kind": "text",
+   "text": "18 Prem Shankar Jha, Raghuram Rajan has got it wrong on inflation and interest rates, The Wire, June 13, 2016 (accessed on September 9, 2016), http://thewire.in/42392/raghuram-rajan-has-got-it-wrong-on-inflation-and-interest-rates/",
+   "id": 134
+  },
+  {
+   "page": 10,
+   "region": "p9-text#12",
+   "kind": "text",
+   "text": "19 Such a position could be seen as that of an “inflation owl” (Figure 4).  We will discuss the view of owls later in the paper.",
+   "id": 135
+  },
+  {
+   "page": 10,
+   "region": "p9-text#13",
+   "kind": "text",
+   "text": "20 https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=3018",
+   "id": 136
+  },
+  {
+   "page": 10,
+   "region": "p9-text#14",
+   "kind": "section_header",
+   "text": "21 Italics mine for emphasis",
+   "id": 137
+  },
+  {
+   "page": 10,
+   "region": "p9-text#15",
+   "kind": "text",
+   "text": "22 Anup Roy & Vishwanath Nair, RBI keeps the door open on rate cuts, Livemint, August 5, 2015 (accessed on July 31, 2016) http://www.livemint.com/Politics/d5AZXiJPoR6h90NoDPQyBO/RBI-keeps-the-door-open-on-rate-cuts.html",
+   "id": 138
+  },
+  {
+   "page": 10,
+   "region": "p9-text#16",
+   "kind": "text",
+   "text": "23 I have kept out the external sector and the objective of stable exchange rates in this discussion.",
+   "id": 139
+  },
+  {
+   "page": 10,
+   "region": "p9-text#17",
+   "kind": "text",
+   "text": "24 The control of money supply as an instrument of monetary policy has now been rejected.",
+   "id": 140
+  },
+  {
+   "page": 10,
+   "region": "p9-text#18",
+   "kind": "text",
+   "text": "25 High fiscal deficit forces S&P to affirm negative outlook on India, Business Line, May 17, 2015 (accessed on August 5, 2016), http://www.thehindubusinessline.com/economy/high-fiscal-deficit-forces-sp-to-affirm-negative- outlook-on-india/article4724855.ece.  Italics are my own for emphasis.",
+   "id": 141
+  },
+  {
+   "page": 10,
+   "region": "p9-text#19",
+   "kind": "text",
+   "text": "26 The Indian Express, August 26, 2013 (accessed on September 7, 2016), http://indianexpress.com/article/business/economy/fitch-warns-india-on-weak-fiscal-says-may-cut-credit-rating-if-deficit-target-not-met/",
+   "id": 142
+  },
+  {
+   "page": 10,
+   "region": "p9-text#20",
+   "kind": "text",
+   "text": "27 Budget 2016, Economic Times, March 4, 2016 (accessed on September 7, 2016), http://economictimes.indiatimes.com/news/economy/policy/budget-2016-fiscal-policy-puts-ball-in-raghuram-rajanscourt-now-says-jayant-sinha/articleshow/51247568.cms",
+   "id": 143
+  },
+  {
+   "page": 10,
+   "region": "p9-text#21",
+   "kind": "text",
+   "text": "NMIMS JOURNAL OF ECONOMICS AND PUBLIC POLICY Volume I  |  Issue 1  •  OCTOBER - NOVEMBER 2016",
+   "id": 144
+  },
+  {
+   "page": 10,
+   "region": "p9-text#22",
+   "kind": "text",
+   "text": "54",
+   "id": 145
+  },
+  {
+   "page": 11,
+   "region": "p10-text#0",
+   "kind": "text",
+   "text": "28 As it happened: Chidambaram focuses on fiscal deficit, Firstpost, February 28, 2013 (accessed on September 9, 0216), http://www.firstpost.com/investing/budget-2013-as-it-happened-chidambaram-focuses-on-fiscal-deficit-642856.html",
+   "id": 146
+  },
+  {
+   "page": 11,
+   "region": "p10-text#1",
+   "kind": "text",
+   "text": "29 See for instance,  Manas Chakravarty, Government spending: numbers don’t lie, Livemint, June 1, 2015 (accessed on August 4, 2016), http://www.livemint.com/Opinion/VpODtln8lv3dEF9C8bYdUP/Government-spending-Numbers-dontlie.html. After uproar, India ups budget for some social welfare sectors, Reuters, July 31, 2015 (accessed on August 4, 2016), http://in.reuters.com/article/2015/07/31/india-budget-idINKCN0Q51DY20150731. Aditya Kalra and Andrew Macaskill, Roads before welfare: Modi faces dissent over spending shakeup, Reuters, May 19, 2015 (accessed on August 3, 2016), http://in.reuters.com/article/2015/05/19/india-modi-insight-idINKBN0O328W20150519",
+   "id": 147
+  },
+  {
+   "page": 11,
+   "region": "p10-text#2",
+   "kind": "text",
+   "text": "30 Nayantara Rai, Jaitley hopes to meet GST deadline, expects Congress would ‘return to the table’, F. Business, August 7, 2015 (accessed on September 4, 2016), http://www.firstpost.com/business/jaitley-hopes-to-gst-deadline-expects-congress-would-return-to-the-table-2381980.html",
+   "id": 148
+  },
+  {
+   "page": 11,
+   "region": "p10-text#3",
+   "kind": "text",
+   "text": "31 Union Budget 2015-16: Fiscal deficit pegged at 3.9%, to reach 3% by FY’18, Business Today, February 28, 2015 (accessed on September 13, 2016), http://www.businesstoday.in/union-budget-2015-16/key-announcements/ union-budget- 2015-16-modi-govt-fiscal-deficit-target/story/216285.html",
+   "id": 149
+  },
+  {
+   "page": 11,
+   "region": "p10-text#4",
+   "kind": "text",
+   "text": "32 Reboot America, The Daily Beast, July 19, 2010 (accessed on September 10, 2016), http://www.thedailybeast.com/articles/2010/07/19/save-the-economy-a-manifesto-by-harry-evans-joseph-stiglitz-alan-blinder-and-other-leaders.html",
+   "id": 150
+  },
+  {
+   "page": 11,
+   "region": "p10-text#5",
+   "kind": "text",
+   "text": "33 RBI a vigilant owl, not a dove or a hawk: Raghuram Rajan, Economic Times, January 28, 2014 (accessed on August 31, 2016), http://articles.economictimes.indiatimes.com/2014-01-28/news/46735215_1_governor-raghuram-rajan-doves-vigilant",
+   "id": 151
+  },
+  {
+   "page": 11,
+   "region": "p10-text#6",
+   "kind": "text",
+   "text": "34 http://www.dallasfed.org/news/speeches/fisher/2008/fs080117.cfm",
+   "id": 152
+  },
+  {
+   "page": 11,
+   "region": "p10-text#7",
+   "kind": "text",
+   "text": "35 See for instance, Mariana Mazzucato, Austerity is the cause of our economic woes. It’s nothing to do with EU, The Guardian, June 27, 2016 (accessed on August 31, 2016), https://www.theguardian.com/commentisfree/2016/jun/27/austerity-economic-woes-eu-referendum-brexit",
+   "id": 153
+  },
+  {
+   "page": 11,
+   "region": "p10-text#8",
+   "kind": "text",
+   "text": "36 Ashok Malik, Measures by Narendra Modi can beget proper economic reforms, Economic Times, April 21, 2015, http://articles.economictimes.indiatimes.com/2015-04-21/news/61378928_1_modi-government-government-spending-narendra-modi",
+   "id": 154
+  },
+  {
+   "page": 11,
+   "region": "p10-text#9",
+   "kind": "text",
+   "text": "37 The case for a fiscal push in India, Livemint, 7.08.2015, http://www.livemint.com/Opinion/ ZrWN81EPC1GWLL7SPoLAmO/The-case-for-a-fiscal-push-in-India.html",
+   "id": 155
+  },
+  {
+   "page": 11,
+   "region": "p10-text#10",
+   "kind": "text",
+   "text": "38 Commercial bank money or private sector IOUs.",
+   "id": 156
+  },
+  {
+   "page": 11,
+   "region": "p10-text#13",
+   "kind": "text",
+   "text": "*Sashi Sivramkrishna is Professor of Economics at the School of Business Management, Narsee Monjee Institute for Management Studies, Bengaluru, India. His research interests are contemporary macroeconomics from a Post- Keynesian perspective as well as business, economic and environmental history. Publications include contributions to Environment and History, the Journal of the Economic and Social History of the Orient, Global Environment, Business History, Real-World Economics Review and Economic & Political Weekly. Sashi is also an ardent documentary filmmaker; his film, A Looming Past, was screened at Forumdoc (Brazil), the Royal Anthropological Institute’s Film Festival (UK), Days of Ethnographical Cinema (Russia) and the Association for Asian Studies Annual Conference (USA). Sashi can be reached at [email address withheld]*",
+   "id": 159
+  }
+ ]
+}

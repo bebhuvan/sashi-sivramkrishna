@@ -1,0 +1,654 @@
+{
+ "meta": {
+  "work_id": 40843242,
+  "title": "Amalgam of geology and history",
+  "title_printed": "Amalgam of geology and history",
+  "authors": [
+   "Sashi Sivramkrishna",
+   "Lingaraj G. Jayaprakash"
+  ],
+  "date": "2019-05-18",
+  "venue": "Deccan Herald",
+  "kind": "column",
+  "standfirst": null,
+  "source_url": "https://www.academia.edu/40843242/Amalgam_of_geology_and_history",
+  "academia": {
+   "work_id": 40843242,
+   "title": "Amalgam of geology and history",
+   "url": "https://www.academia.edu/40843242/Amalgam_of_geology_and_history",
+   "venue": "Deccan Herald",
+   "year": 2019,
+   "abstract": "We retrace Buchanan's Journey - this time we visit Halguru, a nondescript village to discover some interesting facts on iron and steel smelting.",
+   "attachment_id": 61128765,
+   "download_url": "https://www.academia.edu/attachments/61128765/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/61128765/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-r0",
+    "kind": "page_header",
+    "text": "11/5/2019",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r1",
+    "kind": "page_header",
+    "text": "Amalgam of geology and history | Deccan Herald",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r5",
+    "kind": "page_footer",
+    "text": "https://www.deccanherald.com/spectrum/amalgam-of-geology-and-history-734383.html",
+    "why": "page_footer"
+   },
+   {
+    "page": 1,
+    "region": "p0-r6",
+    "kind": "page_number",
+    "text": "1/29",
+    "why": "page_number"
+   },
+   {
+    "page": 2,
+    "region": "p1-r0",
+    "kind": "page_header",
+    "text": "11/5/2019",
+    "why": "page_header"
+   },
+   {
+    "page": 2,
+    "region": "p1-r1",
+    "kind": "page_header",
+    "text": "Amalgam of geology and history | Deccan Herald",
+    "why": "page_header"
+   },
+   {
+    "page": 2,
+    "region": "p1-r4",
+    "kind": "page_footer",
+    "text": "https://www.deccanherald.com/spectrum/amalgam-of-geology-and-history-734383.html",
+    "why": "page_footer"
+   },
+   {
+    "page": 2,
+    "region": "p1-r5",
+    "kind": "page_number",
+    "text": "2/29",
+    "why": "page_number"
+   },
+   {
+    "page": 3,
+    "region": "p2-r0",
+    "kind": "page_header",
+    "text": "11/5/2019",
+    "why": "page_header"
+   },
+   {
+    "page": 3,
+    "region": "p2-r1",
+    "kind": "page_header",
+    "text": "Amalgam of geology and history | Deccan Herald",
+    "why": "page_header"
+   },
+   {
+    "page": 3,
+    "region": "p2-r2",
+    "kind": "figure",
+    "text": "Cromlech or dolmen near Halaguru",
+    "why": "figure_check_rights:photo"
+   },
+   {
+    "page": 3,
+    "region": "p2-r3",
+    "kind": "caption",
+    "text": "Cromlech or dolmen near Halaguru",
+    "why": "caption_of_unpublished_figure"
+   },
+   {
+    "page": 3,
+    "region": "p2-r4",
+    "kind": "page_footer",
+    "text": "r",
+    "why": "page_footer"
+   },
+   {
+    "page": 3,
+    "region": "p2-r5",
+    "kind": "page_footer",
+    "text": ")",
+    "why": "page_footer"
+   },
+   {
+    "page": 4,
+    "region": "p3-r0",
+    "kind": "page_header",
+    "text": "11/5/2019",
+    "why": "page_header"
+   },
+   {
+    "page": 4,
+    "region": "p3-r1",
+    "kind": "page_header",
+    "text": "Amalgam of geology and history | Deccan Herald",
+    "why": "page_header"
+   },
+   {
+    "page": 4,
+    "region": "p3-r2",
+    "kind": "figure",
+    "text": "The slopes along the ridge at Karalkatte",
+    "why": "figure_check_rights:photo"
+   },
+   {
+    "page": 4,
+    "region": "p3-r3",
+    "kind": "caption",
+    "text": "The slopes along the ridge at Karalkatte",
+    "why": "caption_of_unpublished_figure"
+   },
+   {
+    "page": 4,
+    "region": "p3-r4",
+    "kind": "page_footer",
+    "text": "r",
+    "why": "page_footer"
+   },
+   {
+    "page": 4,
+    "region": "p3-r5",
+    "kind": "page_footer",
+    "text": ")",
+    "why": "page_footer"
+   },
+   {
+    "page": 5,
+    "region": "p4-r0",
+    "kind": "page_header",
+    "text": "11/5/2019",
+    "why": "page_header"
+   },
+   {
+    "page": 5,
+    "region": "p4-r1",
+    "kind": "page_header",
+    "text": "Amalgam of geology and history | Deccan Herald",
+    "why": "page_header"
+   },
+   {
+    "page": 5,
+    "region": "p4-r2",
+    "kind": "figure",
+    "text": "Magnet with ore excavated at borewell site Magnet with ore excavated at borewell site",
+    "why": "figure_check_rights:photo"
+   },
+   {
+    "page": 5,
+    "region": "p4-r3",
+    "kind": "caption",
+    "text": "Magnet with ore excavated at borewell site",
+    "why": "caption_of_unpublished_figure"
+   },
+   {
+    "page": 5,
+    "region": "p4-r4",
+    "kind": "page_footer",
+    "text": "r",
+    "why": "page_footer"
+   },
+   {
+    "page": 5,
+    "region": "p4-r5",
+    "kind": "page_footer",
+    "text": ")",
+    "why": "page_footer"
+   },
+   {
+    "page": 6,
+    "region": "p5-r0",
+    "kind": "page_header",
+    "text": "11/5/2019",
+    "why": "page_header"
+   },
+   {
+    "page": 6,
+    "region": "p5-r1",
+    "kind": "page_header",
+    "text": "Amalgam of geology and history | Deccan Herald",
+    "why": "page_header"
+   },
+   {
+    "page": 6,
+    "region": "p5-r2",
+    "kind": "figure",
+    "text": "The iron beam and ring at temple, Halaguru The iron beam and ring at temple, Halaguru",
+    "why": "figure_check_rights:photo"
+   },
+   {
+    "page": 6,
+    "region": "p5-r3",
+    "kind": "caption",
+    "text": "The iron beam and ring at temple, Halaguru",
+    "why": "caption_of_unpublished_figure"
+   },
+   {
+    "page": 6,
+    "region": "p5-r4",
+    "kind": "page_footer",
+    "text": "1",
+    "why": "page_footer"
+   },
+   {
+    "page": 6,
+    "region": "p5-r5",
+    "kind": "page_footer",
+    "text": ")",
+    "why": "page_footer"
+   },
+   {
+    "page": 7,
+    "region": "p6-r0",
+    "kind": "page_header",
+    "text": "11/5/2019",
+    "why": "page_header"
+   },
+   {
+    "page": 7,
+    "region": "p6-r1",
+    "kind": "page_header",
+    "text": "Amalgam of geology and history | Deccan Herald",
+    "why": "page_header"
+   },
+   {
+    "page": 7,
+    "region": "p6-r2",
+    "kind": "figure",
+    "text": "Cassia auriculata, Mimosa tuggula and gold plant.png Cassia auriculata, Mimosa tuggula and gold plant.png",
+    "why": "figure_check_rights:photo"
+   },
+   {
+    "page": 7,
+    "region": "p6-r3",
+    "kind": "caption",
+    "text": "Cassia auriculata, Mimosa tuggula and gold plant.png",
+    "why": "caption_of_unpublished_figure"
+   },
+   {
+    "page": 8,
+    "region": "p7-r0",
+    "kind": "page_header",
+    "text": "11/5/2019",
+    "why": "page_header"
+   },
+   {
+    "page": 8,
+    "region": "p7-r1",
+    "kind": "page_header",
+    "text": "Amalgam of geology and history | Deccan Herald",
+    "why": "page_header"
+   },
+   {
+    "page": 8,
+    "region": "p7-r8",
+    "kind": "page_footer",
+    "text": "https://www.deccanherald.com/spectrum/amalgam-of-geology-and-history-734383.html",
+    "why": "page_footer"
+   },
+   {
+    "page": 8,
+    "region": "p7-r9",
+    "kind": "page_number",
+    "text": "8/29",
+    "why": "page_number"
+   },
+   {
+    "page": 9,
+    "region": "p8-r0",
+    "kind": "page_header",
+    "text": "11/5/2019",
+    "why": "page_header"
+   },
+   {
+    "page": 9,
+    "region": "p8-r1",
+    "kind": "page_header",
+    "text": "Amalgam of geology and history | Deccan Herald",
+    "why": "page_header"
+   },
+   {
+    "page": 9,
+    "region": "p8-r8",
+    "kind": "page_footer",
+    "text": "https://www.deccanherald.com/spectrum/amalgam-of-geology-and-history-734383.html",
+    "why": "page_footer"
+   },
+   {
+    "page": 9,
+    "region": "p8-r9",
+    "kind": "page_number",
+    "text": "9/29",
+    "why": "page_number"
+   },
+   {
+    "page": 10,
+    "region": "p9-r0",
+    "kind": "page_header",
+    "text": "11/5/2019",
+    "why": "page_header"
+   },
+   {
+    "page": 10,
+    "region": "p9-r1",
+    "kind": "page_header",
+    "text": "Amalgam of geology and history | Deccan Herald",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r2#0",
+    "kind": "text",
+    "text": "Home / Spectrum / Amalgam of geology and history",
+    "why": "clutter"
+   },
+   {
+    "page": 10,
+    "region": "p9-r21#0",
+    "kind": "text",
+    "text": "Assembly elections 2019 | Get the latest news, views and analysis on elections in Haryana and",
+    "why": "clutter"
+   },
+   {
+    "page": 10,
+    "region": "p9-r22#0",
+    "kind": "text",
+    "text": "Maharashtra on DeccanHerald.com",
+    "why": "clutter"
+   },
+   {
+    "page": 10,
+    "region": "p9-r23#0",
+    "kind": "text",
+    "text": "For election-related news in Maharashtra, click here",
+    "why": "clutter"
+   },
+   {
+    "page": 10,
+    "region": "p9-r24#0",
+    "kind": "text",
+    "text": "For election-related news in Haryana, click here",
+    "why": "clutter"
+   },
+   {
+    "page": 10,
+    "region": "p9-r25#0",
+    "kind": "text",
+    "text": "history",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 2,
+   "region": "p1-r2",
+   "kind": "caption",
+   "text": "undermined tales: Magnet with ore excavated at borewell site; The iron beam and ring at temple, Halaguru; Cassia auriculata, Mimosa tuggula",
+   "id": 3
+  },
+  {
+   "page": 2,
+   "region": "p1-r3",
+   "kind": "caption",
+   "text": "and gold plant; Vishwakarma blacksmith at Halaguru. Photos by Authors",
+   "id": 4
+  },
+  {
+   "page": 7,
+   "region": "p6-r4#0",
+   "kind": "text",
+   "text": "Over the past several years, we have been retracing Francis Buchanan’s A Journey From Madras Through the Countries of Mysore, Canara and Malabar, a report of a survey conducted by him under the instructions of the East India Company in 1800-01. In addition to a detailed examination of various aspects of economic and social life in erstwhile Mysore and other parts of southern India, Buchanan also investigated iron smelting, a critical and widespread proto-industry of that period, often overlooked by political and environmental historians.",
+   "id": 5
+  },
+  {
+   "page": 7,
+   "region": "p6-r5#0",
+   "kind": "text",
+   "text": "After reading our recent article on the Journey in which we mentioned Gattipura, an iron smelting site on Buchanan’s route near Magadi, we received a message from Chandrasekhar Math, a geologist, asking whether we would like to visit a similar place, Halaguru (Hulluguru in the Journey). It was an offer we couldn’t refuse. Throughout his Journey, Buchanan’s engagement with the landscape was primarily through revenue considerations.",
+   "id": 6
+  },
+  {
+   "page": 7,
+   "region": "p6-r6",
+   "kind": "section_header",
+   "text": "History unfolded",
+   "id": 7
+  },
+  {
+   "page": 8,
+   "region": "p7-r2#0",
+   "kind": "text",
+   "text": "Rarely was he overwhelmed by their natural beauty; instead, he described aspects that are simply irrelevant to most — the types and composition of rocks, the minerals to be found in them, understanding geological processes and finally, the utility of these resources. Accompanying a geologist would hopefully give us a fresh perspective on viewing the stark landscapes of the Deccan Plateau and how important they may be in understanding the unfolding of history.",
+   "id": 8
+  },
+  {
+   "page": 8,
+   "region": "p7-r3#0",
+   "kind": "text",
+   "text": "As we drove into Halaguru, Math asked us to drive off the main road, along a ridge that ran parallel to the northern bank of the Shimsha river. Basing his research on the records of Buchanan and of H K Slater, a principal officer at the Geological Department of Mysore, Math had literally (re)discovered these magnetite rich iron mines. From biomarkers of minerals, including varieties of grass and bacteria, to topographical rise, pinch and swell, he explained how and where rich deposits of iron ore can be found with utmost precision. But this was not a new science; people thousands of years ago, since the coming of the Iron Age had realised not just the importance of iron but how and where to find it.",
+   "id": 9
+  },
+  {
+   "page": 8,
+   "region": "p7-r4#0",
+   "kind": "text",
+   "text": "A couple of kilometres into our detour, we stopped our vehicle and began climbing the ridge laden with black stones of magnetite iron ore. On reaching the top, Math revealed something that came as a surprise; cromlechs! Black rocks of similar size and shape arranged without any mortar to hold it in place in a circle around a tree with a granite slab now buried in the ground was enough evidence that this was indeed a megalithic site.",
+   "id": 10
+  },
+  {
+   "page": 8,
+   "region": "p7-r5#0",
+   "kind": "text",
+   "text": "The existence of such cromlechs was also reported by Slater during his geological explorations. But to Math there were some important differentiators about this site; first, the circular arrangement of stones that isn’t common to this region and second, cromlechs – he used this term in preference to the more contemporary one, dolmens — found within an iron mining area. Could these have been made thousands of years ago by the early smelters of the Iron Age? Math was convinced this was so; cromlechs within an iron mining area indicated that people here mined iron during the Iron Age, which could well go back in time by some 3000 years.",
+   "id": 11
+  },
+  {
+   "page": 8,
+   "region": "p7-r6#0",
+   "kind": "text",
+   "text": "As we walked along the sections of the ridge that traversed several kilometres, Math described how cross sections of these ridges clearly show the transformation of natural landscapes over time due to human activity. With the abundance of iron ore, the widespread availability of other resources and timber (later bamboo) for charcoal in the nearby hills, the region thrived as a centre for iron ore mining and processing.",
+   "id": 12
+  },
+  {
+   "page": 8,
+   "region": "p7-r7#0",
+   "kind": "text",
+   "text": "During a discussion with an old villager some years ago, Math learnt that in ancient times mining and smelting communities inhabited the gentle slope of a ridge at Karalkatte, not far from Halaguru. Math was confident that an archaeological excavation if ever undertaken would reveal this.",
+   "id": 13
+  },
+  {
+   "page": 9,
+   "region": "p8-r2#0",
+   "kind": "text",
+   "text": "The mining activity in the region would have increased significantly in the medieval period when wars became common, necessitating armies to manufacture large amounts of weaponry from swords to cannons. The scale of operations was huge. The region has not only been known for iron smelting and processing but also where the world-famous Wootz steel was produced. This hard but malleable steel was ideal for manufacturing swords and interestingly, the steel for Damascus swords was sourced from here.",
+   "id": 14
+  },
+  {
+   "page": 9,
+   "region": "p8-r3#0",
+   "kind": "text",
+   "text": "To Math, more than the process of manufacturing steel, it was the quality and polymetallic composition of the ores that resulted in a superior product. Pointing out to a small plant — what he referred to as “gold plant” — Math explained that its presence was a definite indication of gold content in the rocks. And the alloying elements — the stems and leaves of Mimosa tuggula (Sujala) and Cassia auriculata (Kakke) — that were used to produce specialty carbon steel are still found here in abundance, resonating with Buchanan’s comment that the area was “over-run with low Mimosas”.",
+   "id": 15
+  },
+  {
+   "page": 9,
+   "region": "p8-r4#0",
+   "kind": "text",
+   "text": "High concentrations of iron can no doubt be extracted from magnetite ore through industrial processes. In those days, however, the smelters collected the ore when it washed down the slopes during the monsoons. Buchanan refers to this as “the black sand of ore”. This is one of the reasons why smelting was probably carried out along rivulets at the base of ridges and hillocks — as we had seen at Gattipura — rather than on top.",
+   "id": 16
+  },
+  {
+   "page": 9,
+   "region": "p8-r5#0",
+   "kind": "text",
+   "text": "While we were consumed by the scenic landscape, Math was busy with more prosaic observations. Standing over the debris from a failed borewell excavation that apparently went as deep as 300 metres, he demonstrated the stony dust was essentially iron filings clinging pointedly on to a magnet. He reiterated why this vindicated his research that the ridges in this region could be as rich as the Kiruna mines of Sweden.",
+   "id": 17
+  },
+  {
+   "page": 9,
+   "region": "p8-r6#0",
+   "kind": "text",
+   "text": "A few hours of walk had given us a lesson not just in geology but in history, from the Iron Age to medieval times and perhaps the future when high-technology deep mining may transform — for the better or the worse — not just these landscape but also economic and social life of the people who have lived here for millennia.",
+   "id": 18
+  },
+  {
+   "page": 9,
+   "region": "p8-r7#0",
+   "kind": "text",
+   "text": "There was one small detail in Buchanan’s Journey that still perturbed us. In search of iron forges, Buchanan arrived at Halaguru on June 9, 1801, but all he could find were a few blacksmiths manufacturing “iron boilers for sugar works.” Iron smelting units were not to be found; this possibly was because the town itself was burned down twice before his survey — the first time by Lord Cornwallis and subsequently by General Harris after their battles with Tipu Sultan. Destruction of smelting furnaces was after all an important strategy employed by the Company to dismantle the weapon manufacturing capabilities of local rulers.",
+   "id": 19
+  },
+  {
+   "page": 10,
+   "region": "p9-r2#0",
+   "kind": "text",
+   "text": "On our return, we decided to stop at Halaguru, a town with over 2,500 houses, which today is known",
+   "id": 20
+  },
+  {
+   "page": 10,
+   "region": "p9-r3#0",
+   "kind": "text",
+   "text": "for a large concentration of the Vishwakarma, an artisanal community. We easily located a blacksmith",
+   "id": 21
+  },
+  {
+   "page": 10,
+   "region": "p9-r4#0",
+   "kind": "text",
+   "text": "working with a traditional furnace and tools, craxing a sickle.",
+   "id": 22
+  },
+  {
+   "page": 10,
+   "region": "p9-r5",
+   "kind": "section_header",
+   "text": "Unanswered questions",
+   "id": 23
+  },
+  {
+   "page": 10,
+   "region": "p9-r6#0",
+   "kind": "text",
+   "text": "Unlike Gattipura, the blacksmiths in this town were unaware of any evidence of smelting having taken",
+   "id": 24
+  },
+  {
+   "page": 10,
+   "region": "p9-r7#0",
+   "kind": "text",
+   "text": "place at Halaguru in late medieval or early modern times. This was in sync with what Buchanan too",
+   "id": 25
+  },
+  {
+   "page": 10,
+   "region": "p9-r8#0",
+   "kind": "text",
+   "text": "had reported. Interestingly, there are also a large number of Vishwakarma goldsmiths (aacharis) at",
+   "id": 26
+  },
+  {
+   "page": 10,
+   "region": "p9-r9#0",
+   "kind": "text",
+   "text": "Halaguru. Could this be linked in any way to the gold content in the ore that Math had pointed to?",
+   "id": 27
+  },
+  {
+   "page": 10,
+   "region": "p9-r10#0",
+   "kind": "text",
+   "text": "There was no easy answer to this question.",
+   "id": 28
+  },
+  {
+   "page": 10,
+   "region": "p9-r11#0",
+   "kind": "text",
+   "text": "Meanwhile, one blacksmith claimed that although remnants of smelting were not found here, the",
+   "id": 29
+  },
+  {
+   "page": 10,
+   "region": "p9-r12#0",
+   "kind": "text",
+   "text": "history of Halaguru is inextricably entwined with blacksmithery.",
+   "id": 30
+  },
+  {
+   "page": 10,
+   "region": "p9-r13#0",
+   "kind": "text",
+   "text": "In the courtyard of a temple dedicated to the folk saint Siddappaji, he showed us a beam made of iron",
+   "id": 31
+  },
+  {
+   "page": 10,
+   "region": "p9-r14#0",
+   "kind": "text",
+   "text": "with a semi-circular ring at its base, which the Vishwakarma believe is thousands of years old. There",
+   "id": 32
+  },
+  {
+   "page": 10,
+   "region": "p9-r15#0",
+   "kind": "text",
+   "text": "are many more stories of the Vishwakarma — written and oral — that unravel the long history of",
+   "id": 33
+  },
+  {
+   "page": 10,
+   "region": "p9-r16#0",
+   "kind": "text",
+   "text": "blacksmiths, and of iron and steel. But for that he insisted we should come back another day,",
+   "id": 34
+  },
+  {
+   "page": 10,
+   "region": "p9-r17#0",
+   "kind": "text",
+   "text": "reserving nothing less than a full day with him.",
+   "id": 35
+  },
+  {
+   "page": 10,
+   "region": "p9-r18#0",
+   "kind": "text",
+   "text": "We lex Halaguru with an ower we couldn’t refuse.",
+   "id": 36
+  },
+  {
+   "page": 10,
+   "region": "p9-r19#0",
+   "kind": "text",
+   "text": "(The writers are researchers with the project, “200 Years Later: Retracing Francis Buchanan’s Journey",
+   "id": 37
+  },
+  {
+   "page": 10,
+   "region": "p9-r20#0",
+   "kind": "text",
+   "text": "of 1800-1801 through Southern India.”)",
+   "id": 38
+  }
+ ]
+}

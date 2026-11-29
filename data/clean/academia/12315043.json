@@ -1,0 +1,481 @@
+{
+ "meta": {
+  "work_id": 12315043,
+  "title": "Decentring the fiscal deficit target numbers",
+  "title_printed": "Decentring the Fiscal Deﬁ cit\nTarget Numbers",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2015-05-09",
+  "venue": "Economic & Political Weekly",
+  "kind": "column",
+  "standfirst": "Nations, unlike households, do not face budget constraints. Fiscal deﬁ cit targets therefore cannot be the objective of macroeconomic policy. Instead, budget discussions must focus on governance, supply-side bottlenecks and on policies to raise aggregate demand.",
+  "source_url": "https://www.academia.edu/12315043/Decentring_Fiscal_Deficit_Target_Numbers",
+  "academia": {
+   "work_id": 12315043,
+   "title": "Decentring Fiscal Deficit  Target Numbers",
+   "url": "https://www.academia.edu/12315043/Decentring_Fiscal_Deficit_Target_Numbers",
+   "venue": "more",
+   "year": null,
+   "abstract": "Nations, unlike households, do not face budget constraints. Fiscal deficit targets therefore cannot be the objective of macroeconomic policy. Instead, budget discussions must focus on governance, supply-side bottlenecks and on policies to raise aggregate demand.",
+   "attachment_id": 37592562,
+   "download_url": "https://www.academia.edu/attachments/37592562/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/37592562/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 2,
+    "region": "p1-text#chart",
+    "kind": "text",
+    "text": "10,000 -8,000 -6,000 -4,000 -2,000 0 2,000 4,000 6,000 8,000 10,000 1980-81 1985-86 1990-91 1995-96 2000-01 2005-06 2010-11 Figure 1: India’s Sectoral Financial Balances (Rs billions) S–1 (S–1) + (M–X) M–X G–T",
+    "why": "text_inside_vector_chart"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#chart",
+    "kind": "text",
+    "text": "0 2 4 6 8 10 12 1992-93 1995-96 1998-99 2001-02 2004-05 2007-08 2010-11 2013-14",
+    "why": "text_inside_vector_chart"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#chart",
+    "kind": "text",
+    "text": "Fiscal Deficit GDP Growth Rate",
+    "why": "text_inside_vector_chart"
+   },
+   {
+    "page": 1,
+    "region": "p0-text#0",
+    "kind": "section_header",
+    "text": "COMMENTARY",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-text#2",
+    "kind": "text",
+    "text": "15",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#0",
+    "kind": "section_header",
+    "text": "COMMENTARY",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#1",
+    "kind": "text",
+    "text": "MAY 9, 2015 vol l no 19",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#2",
+    "kind": "section_header",
+    "text": "EPW",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#3",
+    "kind": "text",
+    "text": "Economic & Political Weekly",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#4",
+    "kind": "text",
+    "text": "16",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#0",
+    "kind": "section_header",
+    "text": "COMMENTARY",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#1",
+    "kind": "text",
+    "text": "Economic & Political Weekly EPW MAY 9, 2015 vol l no 19",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#2",
+    "kind": "text",
+    "text": "17",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#0",
+    "kind": "section_header",
+    "text": "COMMENTARY",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#1",
+    "kind": "text",
+    "text": "MAY 9, 2015 vol l no 19",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#2",
+    "kind": "section_header",
+    "text": "EPW",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#3",
+    "kind": "text",
+    "text": "Economic & Political Weekly",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#4",
+    "kind": "text",
+    "text": "18",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-text#3",
+   "kind": "text",
+   "text": "The comments and suggestions of the anonymous referee were invaluable in developing the ﬁ nal version of this article. The author, however, remains solely responsible for its contents. Sashi Sivramkrishna (*sashi.sivramkrishna@ gmail.com*) teaches Economics at the School of Business Management, Narsee Monjee Institute for Management Studies, Bengaluru.",
+   "id": 3
+  },
+  {
+   "page": 1,
+   "region": "p0-text#8",
+   "kind": "text",
+   "text": "F rom popular newspapers to business dailies and television channels, the one economic issue that hits us hard and repeatedly, 24/7, is the dire need to contain the government’s ﬁ scal deﬁ cit. Every year, as the day of the government’s budget announcement draws near, concerns over India’s ﬁ scal deﬁ cit only intensify. For instance, prior to this year’s budget presentation the ﬁ rst page of a leading business daily (Hirschler and Kumar 2015) unequivocally declared:",
+   "id": 8
+  },
+  {
+   "page": 1,
+   "region": "p0-text#9",
+   "kind": "text",
+   "text": "“Current ﬁ scal deﬁ cit level *unacceptable*: Jaitley”1",
+   "id": 9
+  },
+  {
+   "page": 1,
+   "region": "p0-text#10",
+   "kind": "text",
+   "text": "Let me quote a few lines from the front-page article (Hirschler and Kumar 2015) because it succinctly captures the growing urgency and fear, desperation perhaps, over the ﬁ scal deﬁ cit that takes the form of deﬁ nitive",
+   "id": 10
+  },
+  {
+   "page": 1,
+   "region": "p0-text#11",
+   "kind": "text",
+   "text": "numbers like 4.1%, 3.6%, or 3% of gross domestic product (GDP).",
+   "id": 11
+  },
+  {
+   "page": 1,
+   "region": "p0-text#12",
+   "kind": "text",
+   "text": "Government *will not stray* from plan *to slash* ﬁ scal deﬁ cit to 3% of gross domestic product, ﬁ nance minister says.",
+   "id": 12
+  },
+  {
+   "page": 1,
+   "region": "p0-text#13",
+   "kind": "text",
+   "text": "The Government *is scrambling to contain* the ﬁ scal deﬁ cit at 4.1% of GDP in the ﬁ scal year ending March, after *a sharp downfall* in revenue that forced it to *rein in* spending. The ﬁ scal deﬁ cit *touched* Rs 5.25 trillion, or 99% of the full year’s deﬁ cit *target*, in November (Hirschler and Kumar 2015, emphasis added). But below such decisive posturing, it seemed that the government was struggling to ﬁ nd some space for manoeuvre—to increase spending without recourse to excessive cuts in expenditures.",
+   "id": 13
+  },
+  {
+   "page": 1,
+   "region": "p0-text#14",
+   "kind": "text",
+   "text": "The government’s top two economic advisers, Arvind Panagariya and Arvind Subramanian, have both advocated *loosening* deﬁ cit targets *to allow* public spending on infrastructure to jumpstart economic growth. Prime Minister Narendra Modi and Jaitley seem determined to spend more on roads and railways but, despite the views of their advisers, *without breaking deﬁ cit commitments*. The three top credit ratings agencies place India on *the lowest rung* of investment grade for its debt (Hirschler and Kumar 2015, emphasis added).",
+   "id": 14
+  },
+  {
+   "page": 1,
+   "region": "p0-text#15",
+   "kind": "text",
+   "text": "In response, one of India’s leading economic commentators forewarned the",
+   "id": 15
+  },
+  {
+   "page": 2,
+   "region": "p1-text#5",
+   "kind": "text",
+   "text": "government of harbouring any such hopes.",
+   "id": 21
+  },
+  {
+   "page": 2,
+   "region": "p1-text#6",
+   "kind": "text",
+   "text": "Jaitley *must stick* to the path of consolidation ... reducing the ﬁ scal deﬁ cit to 3.6% and 3% of GDP in the *next two years* ... Arvind Panagariya ... made the case for *living with* higher ﬁ scal deﬁ cits to ﬁ nance urgently needed infrastructure. *Sorry*, but that would *seriously dent* Jaitley’s ﬁ scal *credibility*. To establish a *tall reputation*, he *absolutely must stick* to his ﬁ scal reduction *schedule* (Aiyar 2015, emphasis added).",
+   "id": 22
+  },
+  {
+   "page": 2,
+   "region": "p1-text#7",
+   "kind": "text",
+   "text": "With such strong views constantly bombarding us, there seems to be little room for debate over this ﬁ xation with a ﬁ scal deﬁ cit target. Numbers like 4.1% or 3.6% do not arise from macroeconomic theory. In fact, one wonders where they come from. For example, Bimal Jalan, former Governor of the Reserve Bank of India (RBI), who heads the Expenditure Management Commission, recommended that the ﬁ scal deﬁ cit be cut to 3.6% in 2015–16 (Press Trust of India 2015), while Arvind Panagariya, well-known liberal economist and adviser to the government, stated rather casually after the budget of 2014–15 was presented in July 2014 that, “in an economy where you are trying to push up the growth rate, a ﬁ scal deﬁ cit of 4.5% (of GDP) *is ﬁ ne*” (Bose 2014).",
+   "id": 23
+  },
+  {
+   "page": 2,
+   "region": "p1-text#8",
+   "kind": "text",
+   "text": "In popular economic discourse, across the world, the government’s ﬁ scal deﬁ cit is often equated to a household spending beyond its means, living off the private sector’s hard-earned money. The likely outcomes of such irresponsible behaviour are: (i) the government accumulates debt and in the process also “crowds out” private sector investment. Moreover, this debt burdens future generations who have to service and repay this debt; (ii) the government “prints” money and when this money is not spent “productively” it causes inﬂ ation, which is really nothing more than a tax borne by the private sector. Such a narrative obviously elicits an adverse response to ﬁ scal deﬁ cits.",
+   "id": 24
+  },
+  {
+   "page": 2,
+   "region": "p1-text#9",
+   "kind": "text",
+   "text": "The Post-Keynesian Approach The sectoral ﬁ nancial balance (SFB) approach provides an alternative perspective of the macroeconomy and the ﬁ scal deﬁ cit, which opens up critical policy space for the government. Unfortunately,",
+   "id": 25
+  },
+  {
+   "page": 2,
+   "region": "p1-text#10",
+   "kind": "text",
+   "text": "it still remains outside mainstream economic thinking in the West, while there is relatively little reference to it in India, both within academia as well as in popular economic discourse. This brief commentary takes a peek into the SFB equation, which counters popular paranoia over the ﬁ scal deﬁ cit.",
+   "id": 26
+  },
+  {
+   "page": 2,
+   "region": "p1-text#11",
+   "kind": "text",
+   "text": "Derived from the basic principles of double-entry bookkeeping, the SFB equation states that: (G0 – T) = (S – I0) + (M – X0) ...(1) where *G0*, *I0* and *X0* are exogenous and *S, T,* and M are endogenous (function of the level of income, *Y*).2 For a country with a trade deﬁ cit3— for instance India—equation (1) requires that for a positive net domestic private sector ﬁ nancial savings (*S > I*), the government *must* run a ﬁ scal deﬁ cit (*G > T*). The SFB equation highlights the fact that there cannot be *net* positive ﬁ nancial savings exclusively within the private sector as a whole; if households borrow money from a bank, households (the bank) have (has) a liability (an asset). If households lend money to a ﬁ rm, households (the ﬁ rm) have (has) an asset (a l iability). Assets cancel out liabilities so that there cannot be net ﬁ nancial savings in the private sector alone. For net positive savings in the domestic private sector (i e, for *S > I*) we need a deﬁ cit in the government sector (*G > T*), assuming (*M – X*) > 0.4",
+   "id": 27
+  },
+  {
+   "page": 2,
+   "region": "p1-text#12",
+   "kind": "text",
+   "text": "Implications of Deﬁ cits To understand the implications of government deﬁ cits, consider a situation where *M = X = I = 0*. The SFB equation then implies that at an equilibrium level of income, we must have *G0 – T = S*.",
+   "id": 28
+  },
+  {
+   "page": 2,
+   "region": "p1-text#13",
+   "kind": "text",
+   "text": "When the government spends or makes injections more than it taxes (a ﬁ scal deﬁ cit), the domestic private sector is left with surplus state money or net ﬁ nancial assets (liabilities of the government) that is equal to the government deﬁ cit. If the government instead spends less than it collects through taxes (a ﬁ scal surplus) then the only way for the domestic private sector to pay their t axes in state money is to dip into their earlier stock of net savings (wealth) so that they end up as net dis-savers or net debtors.5 The domestic private sector, unlike a government, cannot sustain perpetual ﬁ nancial dissaving (or accumulate debt)—in order to achieve their targeted net positive ﬁ - nancial savings level it is likely that the private sector will at some point increase its marginal propensity to save (or reduce their marginal propensity to consume), triggering an economic recession. The level of GDP would then fall, forcing tax collections to decline so that the government ends up with a deficit or at least a balanced budget. Only then will the private sector have net ﬁ - nancial savings which are also *> 0*.6 I t is therefore useful to ponder over the possible consequen ces of *slashing* the budget deﬁ cit, or undertaking austerity measures, on private sector ﬁ nancial savings.",
+   "id": 29
+  },
+  {
+   "page": 2,
+   "region": "p1-text#14",
+   "kind": "text",
+   "text": "In Figure 1, I have attempted to construct sectoral ﬁ nancial balances for the Indian economy.7 It exempliﬁ es the fact that ﬁ nancial balances of the three sectors of the economy must balance although it does not establish the direction of causality, i e, which sector *causes* the other to align itself to meet equation (1).",
+   "id": 30
+  },
+  {
+   "page": 2,
+   "region": "p1-text#15",
+   "kind": "text",
+   "text": "Consider a situation where the government runs a deﬁ - cit with the non-government sector (domestic private + foreign) running a surplus as in equation 2 (along with some hypothetical numbers that might be considered as percentages of GDP).",
+   "id": 31
+  },
+  {
+   "page": 2,
+   "region": "vector-p1-0",
+   "kind": "figure",
+   "src": "data/clean/figures/12315043/vector-p1-0.webp",
+   "alt": "A line chart titled India's Sectoral Financial Balances showing trends in financial variables from 1980-81 to 2010-11.",
+   "caption": null,
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "",
+   "id": 32
+  },
+  {
+   "page": 3,
+   "region": "p2-text#3",
+   "kind": "text",
+   "text": "(G0 – T) = (S – I0) + (M – X0) .....(2) 3 =  2    1 >0  >0   >0 What happens if the government changes its objective and cuts spending to *G1* attempting to force a ﬁ scal surplus? All else constant, this could result in something like equation (3): (G1 – T) = (S – I0) + (M – X0) ...(3) –3   –2    –1 <0   <0    <0",
+   "id": 36
+  },
+  {
+   "page": 3,
+   "region": "p2-text#4",
+   "kind": "text",
+   "text": "It is also possible, however, to have an outcome as in equation (4), (G1 – T) = (S – I0) + (M – X0) ... (4) –3   +1   –4 <0   <0    <0 Equation (4) may, however, be less feasible because such a drastic fall in imports may come about only with a massive contraction in GDP. Moreover, under a ﬂ exible exchange rate mechanism, the trade surplus would induce an appreciation of the domestic currency, causing exports to fall.8 If we instead remain with equation (3), the government’s budget surplus implies domestic private sector dissaving or rising private sector debt, which is unsustainable over a longer period. As mentioned above, if the domestic private sector wants to reverse dissaving into net positive savings, it has to increase its marginal propensity to save thereby slowing down the economy. This would in turn have adverse repercussions on tax collections—the country would reach equilibrium but at the cost of a contraction in GDP.",
+   "id": 37
+  },
+  {
+   "page": 3,
+   "region": "p2-text#5",
+   "kind": "text",
+   "text": "This simple logic of the SFB equation is evident when we observe that historically, governments almost always end up with budget deﬁ cits, not surpluses.9 Figure 1 shows this to be true for India; a ﬁ scal surplus having never being",
+   "id": 38
+  },
+  {
+   "page": 3,
+   "region": "p2-text#6",
+   "kind": "text",
+   "text": "r ealised in the last 35 years. In spite of this simple tenet of modern money, the “ﬁ scal deﬁ cit” and “public debt” (net private sector wealth) are derided. Moreover, while there is heated debate on whether a ﬁ scal deﬁ cit of 4.1% or 3.6% of GDP is acceptable or not for I ndia, what is missed is that this is only a target; the outcome is ultimately non-discretionary. Figure 2 clearly illustrates this fact for the Indian economy. The government can only set the level of its expenditures and tax rates. Actual tax collections will depend on the level of income (or proﬁ ts) of economic agents—this cannot be set by the government. When an economy experiences a boom (recession), then for any given level of expenditure, tax collections will be buoyant (depressed) so that the ﬁ scal outcome will be a higher surplus or lower deﬁ cit (higher deﬁ cit or lower surplus). The ﬁ scal outcome, therefore, acts as an automatic stabiliser during booms and recessions.10 Given the non-discretionary nature of the ﬁ scal deﬁ cit, it is futile to make arbitrary numerical targets the primary focus of ﬁ scal policy per se.",
+   "id": 39
+  },
+  {
+   "page": 3,
+   "region": "p2-text#7",
+   "kind": "text",
+   "text": "Conclusions Post-Keynesians categorically assert that sovereign nations11 that issue ﬁ at currencies operating under a ﬂ exible exchange rate regime do not face a solvency issue. The state is not like a household—it is the issuer and not the user of state money and therefore does not face a budget constraint. Fiscal deﬁ cit targets cannot be the objective of macroeconomic policy—the actual ﬁ scal deﬁ cit is non-discretionary. The constraint to government spending is the productive capacity of the economy; excessive spending will result in inﬂ ation and a depreciating exchange rate. It is imperative then that discussion around the “budget” focuses on issues pertaining to governance in order to alleviate supply-side bottlenecks or on",
+   "id": 40
+  },
+  {
+   "page": 3,
+   "region": "p2-text#8",
+   "kind": "text",
+   "text": "policies that seek to raise aggregate demand in an economy rather than a ﬁ scal deﬁ cit target number. It is time that the Indian government recognises the immense policy space available to it as a sovereign nation and does not succumb to unnecessary constraints imposed on it by rating agencies and media hype.",
+   "id": 41
+  },
+  {
+   "page": 3,
+   "region": "p2-text#9",
+   "kind": "text",
+   "text": "So why are myths about the need to balance budgets propagated by the econ omics community? One possible answer is what Samuelson once mentioned to Mark Blaug: I think there is an element of truth in the view that the superstition that the budget must be balanced at all times [is necessary]. Once it is debunked [that] takes away one of the bulwarks that every society must have against expenditure out of control. There must be discipline in the allocation of resources or you will have anarchistic chaos and inefﬁ ciency. And one of the functions of old fashioned religion was to scare people by sometimes what might be regarded as myths into behaving in a way that the long-run civilised life requires (qtd in Wray 2010).",
+   "id": 42
+  },
+  {
+   "page": 3,
+   "region": "p2-text#10",
+   "kind": "text",
+   "text": "But should we therefore throw the baby out with the bathwater?",
+   "id": 43
+  },
+  {
+   "page": 3,
+   "region": "p2-text#11",
+   "kind": "text",
+   "text": "Notes 1 Italics used throughout the Introduction are mine for emphasis.",
+   "id": 44
+  },
+  {
+   "page": 3,
+   "region": "p2-text#12",
+   "kind": "text",
+   "text": "2 This is akin to the Keynesian income-expenditure model where at equilibrium level of income we must have I + G + X = S + T + M. 3 M > X implies net inﬂ ow of foreign capital or net foreign savings in the domestic economy. 4 Capital inﬂ ows resulting in foreign sector net ﬁ nancial asset accumulation.",
+   "id": 45
+  },
+  {
+   "page": 3,
+   "region": "p2-text#13",
+   "kind": "text",
+   "text": "5 While deﬁ cits and savings are ﬂ ow concepts; their stock equivalents are debt and ﬁ nancial wealth respectively.",
+   "id": 46
+  },
+  {
+   "page": 3,
+   "region": "p2-text#14",
+   "kind": "text",
+   "text": "6 This can be illustrated with a simple example: Let C = 100 + 0.75Y, G0 = 50 and T = 0.2Y. For G0 – T = S we must have Y = 375, T = 75 and S = – 25 with a marginal propensity to save at 0.25.  If the private sector savings are not satisﬁ ed with their dissaving (running down its  ﬁ nancial assets) and aim at (at least) zero savings it would have to increase mps to 0.5.  However, with this change equilibrium level of income would fall to 250, tax collections fall to 50 and (G0 – T) = S = 0.",
+   "id": 47
+  },
+  {
+   "page": 3,
+   "region": "p2-text#15",
+   "kind": "text",
+   "text": "7 India does not publish sectoral ﬁ nancial balances as per the classiﬁ cation we need to use here.  This is available only for the advanced countries in which case the ﬁ nancial balance of the government is an exact mirror image of the non-government (domestic + foreign) sector ﬁ nancial balances.  The data we have used for our construction are from different sources and for more recent years we ﬁ nd only estimates (not realised). Nonetheless, we can observe a strong inverse pattern between the ﬁ nancial balance of the government and non-government sectors.",
+   "id": 48
+  },
+  {
+   "page": 3,
+   "region": "p2-text#16",
+   "kind": "section_header",
+   "text": "Figure 2: Comparing GDP Growth and Fiscal Deficit",
+   "id": 49
+  },
+  {
+   "page": 3,
+   "region": "vector-p2-0",
+   "kind": "figure",
+   "src": "data/clean/figures/12315043/vector-p2-0.webp",
+   "alt": "A line chart comparing the GDP growth rate and fiscal deficit as a percentage of GDP from 1992-93 to 2013-14.",
+   "caption": null,
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "",
+   "id": 50
+  },
+  {
+   "page": 3,
+   "region": "p2-text#17",
+   "kind": "text",
+   "text": "GDP growth (%) and Fiscal Deficit (% of GDP)",
+   "id": 51
+  },
+  {
+   "page": 4,
+   "region": "p3-text#5",
+   "kind": "text",
+   "text": "8 Some countries like Norway are able to meet equation (4) with large trade surpluses so that they run budget surpluses along with positive net domestic private sector savings.",
+   "id": 57
+  },
+  {
+   "page": 4,
+   "region": "p3-text#6",
+   "kind": "text",
+   "text": "9 This is true of almost all major economies in the world including the United States of America, the United Kingdom, Japan, Australia, and even Germany. The former US President Bill Clinton managed to realise a budget surplus, which was, however, followed by what Wray calls a “perfect ﬁ scal storm” (Wray 2011). 10 Austerity measures during recessions are supposed to revive an economy in recession. However, when the government spends less than it collects as revenues the private sector ends up with a deﬁ cit, consumption falls and with it GDP. This leads to low tax collections and a ﬁ scal deﬁ cit outcome setting off a new round of austerity measures. Not surprisingly on the opposite page of Aiyar’s (2015) article there were reports on how the anti-austerity movement is gathering support in Spain",
+   "id": 58
+  },
+  {
+   "page": 4,
+   "region": "p3-text#7",
+   "kind": "text",
+   "text": "following the victory of Alexis Tsipras in Greece.",
+   "id": 59
+  },
+  {
+   "page": 4,
+   "region": "p3-text#8",
+   "kind": "text",
+   "text": "11  Members of the European Union are not sovereign in this sense; they cannot issue ﬁ at currencies and are in fact budget constrained. They are more like state governments or municipal corporations.",
+   "id": 60
+  },
+  {
+   "page": 4,
+   "region": "p3-text#9",
+   "kind": "section_header",
+   "text": "References",
+   "id": 61
+  },
+  {
+   "page": 4,
+   "region": "p3-text#10",
+   "kind": "text",
+   "text": "Aiyar, S A (2015): “Ideas for a Dream Budget from Jaitley,” *Swaminomics, Times of India*, 1 February, viewed on 29 January 2015, http://blogs. timesoﬁ ndia.indiatimes.com/Swaminomics/ ideas-for-a-dream-budget-from-jaitley/ Bose, Rajanya (2014): “#Budget2014: What Is  Fiscal Deﬁ cit and Why Should a Common Man be Concerned,” *DNA*, 2 July, viewed on 29 January 2015, http://www.dnaindia.com/money/report-budget2014-what-is-ﬁ scal-deﬁ cit-and-why-should-a-common-man-be-concerned- 1999064 Hirschler, Ben and Manoj Kumar (2015): “Current",
+   "id": 62
+  },
+  {
+   "page": 4,
+   "region": "p3-text#11",
+   "kind": "text",
+   "text": "Level of Fiscal Deﬁ cit Is Unacceptable, Says Jaitley,” *Livemint*, 23 January, viewed on 29 January 2015, http://www.livemint.com/Politics/hVTwZgs5n5j8nJSoSRQGXM/Current-level-of-ﬁ scal-deﬁ cit-is-unacceptable-says- Jaitle.html Press Trust of India (2015): “Jalan Panel for Cut in Fiscal Deﬁ cit to 3.6% in 2015–16,” *Livemint*, 22 January, viewed on 29 January 2015, http:// www.livemint.com/Politics/Jth6ljQ1m3hvc9Lz7QFazL/Jalan-panel-for-cut-in-ﬁ scal-deﬁ - cit-to-36-in-201516.html Wray, Randall L (2010): “Paul Samuelson on Deﬁ cit Myths: Time to Drop that Old-Time Religion,” *New Economic Perspectives,* http://neweconomicperspectives.org/2010/04/paul-samuelson-on-deﬁ cit-myths.html — (2011): “The Perfect Fiscal Storm,” *EPIC: A Coa- lition of Economic Policy Institutions*, http:// www.epicoalition.org/docs/perfect_ﬁ scal_ storm.htm",
+   "id": 63
+  }
+ ]
+}

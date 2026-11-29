@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% set section = 'films' %}
+{% block title %}Films | Sashi Sivramkrishna{% endblock %}
+{% block og_title %}Films by Sashi Sivramkrishna{% endblock %}
+{% block description %}Documentaries and a docufiction by Sashi Sivramkrishna: {{ films | map(attribute='title') | join(', ') }}. Watch them here in full.{% endblock %}
+{% block preload %}<link rel="preload" as="image" imagesrcset="{{ stills[films[0].key].srcset_avif }}" imagesizes="{{ stills[films[0].key].sizes }}" type="image/avif" fetchpriority="high">{% endblock %}
+{% block main %}
+<header class="pagehead">
+  <h1>Films</h1>
+  <p class="dateline"><span>Documentaries and a docufiction on the history and people of southern India.</span><span>{{ films | length }} films</span></p>
+</header>
+
+<div data-pagefind-body>
+<div hidden data-pagefind-ignore><span data-pagefind-filter="section">Films</span><span data-pagefind-meta="kicker">{{ films | length }} films</span></div>
+{% for f in films %}
+<article class="film grid" id="{{ f.key }}" aria-labelledby="t-{{ f.key }}">
+  <div class="film-meta" data-pagefind-ignore>
+  <p class="numeral" aria-hidden="true">{{ ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'][loop.index0] }}</p>
+  <dl>
+    <dt>Kind</dt><dd>{{ f.kind }}{% if f.year %}, {{ f.year }}{% endif %}</dd>
+    <dt>{{ f.video_label or 'Length' }}</dt><dd>{{ (f.duration or 0) | hm }}</dd>
+    <dt>Watch</dt><dd><a href="{{ f.watch_url }}" rel="noopener">On {{ 'Vimeo' if f.platform == 'vimeo' else 'YouTube' }}</a>{% if f.site %}<br><a href="{{ f.site }}" rel="noopener">The film’s website</a>{% endif %}</dd>
+    {% for p in f.press or [] %}<dt>Press</dt><dd><i>{{ p.outlet }}</i>, {{ p.date }}</dd>{% endfor %}
+  </dl>
+  </div>
+  <div class="film-body">
+    <div class="video film-player" data-pagefind-ignore>
+      <button type="button" data-embed="{{ f.embed }}" data-title="{{ f.title }}">
+        <picture>
+          <source type="image/avif" srcset="{{ stills[f.key].srcset_avif }}" sizes="{{ stills[f.key].sizes }}">
+          <source type="image/webp" srcset="{{ stills[f.key].srcset_webp }}" sizes="{{ stills[f.key].sizes }}">
+          <img src="{{ stills[f.key].jpg }}" width="{{ stills[f.key].w }}" height="{{ stills[f.key].h }}" alt="A still from {{ f.title }}"{% if not loop.first %} loading="lazy"{% else %} fetchpriority="high"{% endif %} decoding="async">
+        </picture>
+        <span>Play the {{ 'trailer' if f.video_label == 'Trailer' else 'film' }}</span>
+      </button>
+    </div>
+    <h2 id="t-{{ f.key }}">{{ f.title }}</h2>
+    <p class="synopsis">{{ f.synopsis }}</p>
+    {% if f.screenings %}<p class="screenings">{{ f.screenings }}</p>{% endif %}
+    {% if f.press %}{% for p in f.press %}<p class="screenings">“{{ p.title }}.” <i>{{ p.outlet }}</i>, {{ p.date }}.</p>{% endfor %}{% endif %}
+    {% if f.credit %}<p class="credit">{{ f.credit }}</p>{% endif %}
+  </div>
+</article>
+{% endfor %}
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+document.querySelectorAll(".film-player button").forEach(b=>b.addEventListener("click",()=>{
+  const f=document.createElement("iframe");f.src=b.dataset.embed;f.title=b.dataset.title;
+  f.allow="autoplay; fullscreen; picture-in-picture; encrypted-media";f.allowFullscreen=true;b.replaceWith(f);
+}));
+</script>
+{% endblock %}

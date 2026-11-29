@@ -1,0 +1,1621 @@
+{
+ "meta": {
+  "work_id": 33135401,
+  "title": "Characterization of gold mining institutions in the Nilgiri-Wayanad region of India: A historical-institutional perspective",
+  "title_printed": "Characterization of Gold Mining Institutions in the Nilgiri-Wayanad Region of India: A Historical-Institutional Perspective",
+  "authors": [
+   "Amalendu Jyotishi",
+   "Sashi Sivramkrishna",
+   "Kuntala Lahiri-Dutt"
+  ],
+  "date": "2017-04",
+  "venue": "South Asian Network for Development and Environmental Economics (SANDEE)",
+  "kind": "working_paper",
+  "standfirst": null,
+  "source_url": "https://www.academia.edu/33135401/Characterization_of_Gold_Mining_Institutions_in_the_Nilgiri_Wayanad_Region_of_India_A_Historical_Institutional_Perspective",
+  "academia": {
+   "work_id": 33135401,
+   "title": "Characterization of Gold Mining Institutions in the Nilgiri-Wayanad Region of India: A Historical-Institutional Perspective",
+   "url": "https://www.academia.edu/33135401/Characterization_of_Gold_Mining_Institutions_in_the_Nilgiri_Wayanad_Region_of_India_A_Historical_Institutional_Perspective",
+   "venue": "more",
+   "year": null,
+   "abstract": "This paper explores the complex development of gold mining in the Nilgiri-Wayanad region ofSouthern India, demonstrating how entwined histories disrupt simple taxonomic structuresof ‘formality’ and ‘informality.’ Drawing on the long history of gold mining in the region thatdates back to the 1830’s, this paper presents a counter-example to the conventional view thatinstitutions develop in a trajectory of informality to formality. To do this, the article identifiesthree distinct phases of development in the gold mining industry of this region that markand encompass shifts in governance of the area, global economic trends and commercialinvestment, property rights, government funding, influx of repatriate communities, and othersocial issues in the local economy. We conclude based on this analysis that institutions in theregion have evolved from formal–artisanal to formal-industrial and then to informal small-scale.",
+   "attachment_id": 53226481,
+   "download_url": "https://www.academia.edu/attachments/53226481/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/53226481/thumbnails/1.jpg"
+  },
+  "flags": [
+   "model marked footnotes or references as clutter; kept them",
+   "indica review: row_total_mismatch",
+   "indica review: row_total_mismatch",
+   "indica review: row_total_mismatch",
+   "indica review: row_total_mismatch",
+   "indica review: row_total_mismatch",
+   "indica review: row_total_mismatch",
+   "indica review: row_total_mismatch",
+   "indica review: row_total_mismatch",
+   "indica review: row_total_mismatch"
+  ],
+  "dropped": [
+   {
+    "page": 21,
+    "region": "p20-r1",
+    "kind": "page_footer",
+    "text": "SANDEE",
+    "why": "page_footer"
+   },
+   {
+    "page": 21,
+    "region": "p20-r2",
+    "kind": "page_footer",
+    "text": "P.O. Box 8975, E.P.C 1056, Lalitpur, Nepal",
+    "why": "page_footer"
+   },
+   {
+    "page": 21,
+    "region": "p20-r3",
+    "kind": "page_footer",
+    "text": "Street address: c/o ICIMOD, Khumaltar, Lalitpur, Nepal",
+    "why": "page_footer"
+   },
+   {
+    "page": 21,
+    "region": "p20-r4",
+    "kind": "page_footer",
+    "text": "Tel: 977 1 5003222, Fax: 977 1 5003299, Email: [email address withheld], Web: www.sandeeonline.org",
+    "why": "page_footer"
+   },
+   {
+    "page": 21,
+    "region": "p20-r5",
+    "kind": "page_footer",
+    "text": "SANDEE Sponsors",
+    "why": "page_footer"
+   },
+   {
+    "page": 1,
+    "region": "p0-text#2",
+    "kind": "section_header",
+    "text": "Working Paper No. 118–17",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#0",
+    "kind": "text",
+    "text": "Published by the South Asian Network for Development and Environmental Economics (SANDEE) PO Box 8975, EPC 1056, Kathmandu, Nepal.",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#1",
+    "kind": "text",
+    "text": "Tel: 977-1-5003222 Fax: 977-1-5003299",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#3",
+    "kind": "text",
+    "text": "National Library of Nepal Catalogue Service:",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#4",
+    "kind": "text",
+    "text": "Amalendu Jyotishi, Sashi Sivramkrishna, Kuntala Lahiri-Dutt",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#7",
+    "kind": "text",
+    "text": "(SANDEE Working Papers, ISSN 1893-1891; WP 118–17)",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#10",
+    "kind": "text",
+    "text": "SANDEE Working Paper No. 118–17",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#0",
+    "kind": "text",
+    "text": "Characterization of Gold Mining Institutions",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#3",
+    "kind": "section_header",
+    "text": "Amalendu Jyotishi",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#5",
+    "kind": "section_header",
+    "text": "Sashi Sivramkrishna",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#7",
+    "kind": "section_header",
+    "text": "Kuntala Lahiri-Dutt",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#10",
+    "kind": "text",
+    "text": "SANDEE Working Paper No. 118–17",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#0",
+    "kind": "section_header",
+    "text": "The South Asian Network for Development and",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#1",
+    "kind": "section_header",
+    "text": "Environmental Economics",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#2",
+    "kind": "text",
+    "text": "The South Asian Network for Development and Environmental Economics (SANDEE) is a regional network that brings together analysts from diﬀerent countries in South Asia to address environment-development problems. SANDEE’s activities include research support, training, and information dissemination. P",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#4",
+    "kind": "text",
+    "text": "The Working Paper series is based on research funded by SANDEE and supported with technical assistance from network members, SANDEE staﬀ and advisors.",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#5",
+    "kind": "section_header",
+    "text": "Advisor",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#6",
+    "kind": "text",
+    "text": "Jean Marie Baland",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#7",
+    "kind": "section_header",
+    "text": "Technical Editor",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#8",
+    "kind": "text",
+    "text": "Mani Nepal",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#9",
+    "kind": "section_header",
+    "text": "Comments should be sent to",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#10",
+    "kind": "text",
+    "text": "Amalendu Jyotishi Email: [email address withheld]",
+    "why": "clutter"
+   },
+   {
+    "page": 5,
+    "region": "p4-text#0",
+    "kind": "section_header",
+    "text": "Contents",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-text#0",
+    "kind": "text",
+    "text": "Characterization of Gold Mining Institutions in the Nilgiri-Wayanad Region of India: A Historical-Institutional Perspective",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-text#2",
+    "kind": "text",
+    "text": "Characterization of Gold Mining Institutions",
+    "why": "clutter"
+   },
+   {
+    "page": 9,
+    "region": "p8-text#0",
+    "kind": "text",
+    "text": "Characterization of Gold Mining Institutions in the Nilgiri-Wayanad Region of India: A Historical-Institutional Perspective",
+    "why": "clutter"
+   },
+   {
+    "page": 11,
+    "region": "p10-text#0",
+    "kind": "text",
+    "text": "Characterization of Gold Mining Institutions in the Nilgiri-Wayanad Region of India: A Historical-Institutional Perspective",
+    "why": "clutter"
+   },
+   {
+    "page": 13,
+    "region": "p12-text#0",
+    "kind": "text",
+    "text": "Characterization of Gold Mining Institutions in the Nilgiri-Wayanad Region of India: A Historical-Institutional Perspective",
+    "why": "clutter"
+   },
+   {
+    "page": 17,
+    "region": "p16-text#0",
+    "kind": "text",
+    "text": "Characterization of Gold Mining Institutions in the Nilgiri-Wayanad Region of India: A Historical-Institutional Perspective",
+    "why": "clutter"
+   },
+   {
+    "page": 19,
+    "region": "p18-text#0",
+    "kind": "text",
+    "text": "Characterization of Gold Mining Institutions in the Nilgiri-Wayanad Region of India: A Historical-Institutional Perspective",
+    "why": "clutter"
+   },
+   {
+    "page": 21,
+    "region": "p20-r0",
+    "kind": "title",
+    "text": "Characterization of Gold Mining Institutions in the Nilgiri-Wayanad Region of India: A Historical-Institutional Perspective",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [
+    {
+     "id": 211,
+     "kind": "text",
+     "text": "South Asian Network for Development and Environmental Economics 14"
+    }
+   ],
+   "over_cap": [],
+   "refused": [
+    {
+     "id": 5,
+     "kind": "text",
+     "text": "SANDEE research reports are the output of research projects supported by the South Asian Network for Development and Environmental Economics. The papers are circulated for discussion and comments. A s"
+    },
+    {
+     "id": 28,
+     "kind": "text",
+     "text": "SANDEE is ﬁnancially supported by the International Development Research Center (IDRC), The Swedish International Development Cooperation Agency (SIDA), the World Bank and the Norwegian Agency for Dev"
+    }
+   ]
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 2,
+   "region": "p1-text#2",
+   "kind": "text",
+   "text": "SANDEE research reports are the output of research projects supported by the South Asian Network for Development and Environmental Economics. The papers are circulated for discussion and comments. A summary of the ﬁndings of SANDEE reports are also available as SANDEE Policy Briefs.",
+   "id": 5
+  },
+  {
+   "page": 2,
+   "region": "p1-text#5",
+   "kind": "section_header",
+   "text": "Characterization of Gold Mining Institutions in the Nilgiri-Wayanad Region of India:",
+   "id": 8
+  },
+  {
+   "page": 2,
+   "region": "p1-text#6",
+   "kind": "section_header",
+   "text": "A Historical-Institutional Perspective",
+   "id": 9
+  },
+  {
+   "page": 2,
+   "region": "p1-text#8",
+   "kind": "section_header",
+   "text": "Keywords",
+   "id": 11
+  },
+  {
+   "page": 2,
+   "region": "p1-text#9",
+   "kind": "text",
+   "text": "Institutions Historical Governance Property rights Gold mining Nilgiri-Wayanad India",
+   "id": 12
+  },
+  {
+   "page": 3,
+   "region": "p2-text#1",
+   "kind": "text",
+   "text": "in the Nilgiri-Wayanad Region of India: A",
+   "id": 15
+  },
+  {
+   "page": 3,
+   "region": "p2-text#2",
+   "kind": "text",
+   "text": "Historical-Institutional Perspective",
+   "id": 16
+  },
+  {
+   "page": 3,
+   "region": "p2-text#4",
+   "kind": "text",
+   "text": "Professor, Department of Management, Amrita Vishwa Vidaypeetham (University), Kasavanahalli (of Sarjapur Road), Carmelram (PO), Bengaluru - 560 035.",
+   "id": 18
+  },
+  {
+   "page": 3,
+   "region": "p2-text#6",
+   "kind": "text",
+   "text": "Professor of Economics, NMIMS, Bengaluru, India.",
+   "id": 20
+  },
+  {
+   "page": 3,
+   "region": "p2-text#8",
+   "kind": "text",
+   "text": "Senior Fellow, Resource Environment and Development Program, Crawford School of Public Policy, ANU College of Asia and the Paciic, Australian National University, ACT 0200, Australia.",
+   "id": 22
+  },
+  {
+   "page": 4,
+   "region": "p3-text#3",
+   "kind": "text",
+   "text": "SANDEE is ﬁnancially supported by the International Development Research Center (IDRC), The Swedish International Development Cooperation Agency (SIDA), the World Bank and the Norwegian Agency for Development Cooperation (NORAD). The opinions expressed in this paper are the authors' and do not necessarily represent those of SANDEE’s donors.",
+   "id": 28
+  },
+  {
+   "page": 5,
+   "region": "p4-text#1",
+   "kind": "section_header",
+   "text": "Abstract",
+   "id": 37
+  },
+  {
+   "page": 5,
+   "region": "p4-text#2",
+   "kind": "section_header",
+   "text": "1.  Introduction",
+   "id": 38
+  },
+  {
+   "page": 5,
+   "region": "p4-text#3",
+   "kind": "text",
+   "text": "1",
+   "id": 39
+  },
+  {
+   "page": 5,
+   "region": "p4-text#4",
+   "kind": "section_header",
+   "text": "2.   Informal, Artisanal or Small-scale: Making a Case for Property Rights in",
+   "id": 40
+  },
+  {
+   "page": 5,
+   "region": "p4-text#5",
+   "kind": "section_header",
+   "text": "Understanding Institutional Change in Gold Mining",
+   "id": 41
+  },
+  {
+   "page": 5,
+   "region": "p4-text#6",
+   "kind": "text",
+   "text": "1",
+   "id": 42
+  },
+  {
+   "page": 5,
+   "region": "p4-text#7",
+   "kind": "section_header",
+   "text": "3.   Phases in Gold Mining in Nilgiri-Wayanad",
+   "id": 43
+  },
+  {
+   "page": 5,
+   "region": "p4-text#8",
+   "kind": "text",
+   "text": "4",
+   "id": 44
+  },
+  {
+   "page": 5,
+   "region": "p4-text#9",
+   "kind": "section_header",
+   "text": "4.   Institutional Changes Over Two Centuries of Gold Mining in the",
+   "id": 45
+  },
+  {
+   "page": 5,
+   "region": "p4-text#10",
+   "kind": "section_header",
+   "text": "Nilgiri- Wayanad Region",
+   "id": 46
+  },
+  {
+   "page": 5,
+   "region": "p4-text#11",
+   "kind": "text",
+   "text": "5",
+   "id": 47
+  },
+  {
+   "page": 5,
+   "region": "p4-text#12",
+   "kind": "text",
+   "text": "4.1 Phase I: Up to 1860s 5 4.2 Phase II: From 1870s to 1890s 6 4.3 Phase III: From the 1980s onward 7",
+   "id": 48
+  },
+  {
+   "page": 5,
+   "region": "p4-text#13",
+   "kind": "section_header",
+   "text": "5.  Dependency on Mining for Livelihood",
+   "id": 49
+  },
+  {
+   "page": 5,
+   "region": "p4-text#14",
+   "kind": "text",
+   "text": "8",
+   "id": 50
+  },
+  {
+   "page": 5,
+   "region": "p4-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><th>6. Artisanal</th><th>to Informal Transition</th><th>8</th></tr><tr><th>7. Disputed</th><th>Land as Open Access Mining Ground</th><th>9</th></tr><tr><th>8. Synthesizing</th><th>the Phases: The Governance Structure Over the Centuries</th><th>10</th></tr><tr><th>9. Conclusion</th><th>11</th></tr><tr><th>Acknowledgements</th><th>12</th></tr><tr><th>References</th><th>13</th></tr><tr><td>Table</td><td>1. Heterogeneous characteristics of deﬁning &#x27;Formal&#x27; and &#x27;Informal&#x27; mining</td><td>2</td></tr><tr><td>Table</td><td>2. Cross-tabulation of descriptive statistics of miners vs. non-miners</td><td>7</td></tr><tr><td>Table</td><td>3. Nature of dependency on mining among gold miners and average income</td><td>8</td></tr><tr><td>Table</td><td>4. Marital and wife&#x27;s wage earning status among the miners and non-miners</td><td>8</td></tr><tr><td>Table</td><td>5. Father&#x27;s and grandfather&#x27;s occupation of miners</td><td>9</td></tr><tr><td>Table</td><td>6. Type of land and nature of mining among the gold miners</td><td>10</td></tr><tr><td>Table</td><td>7. Institutions of gold mining over the past two centuries</td><td>11</td></tr><tr><td>Figure</td><td>1. Excludability and rivalry principles of property rights</td><td>3</td></tr><tr><td>Figure</td><td>2. Map of the study site</td><td>4</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 51
+  },
+  {
+   "page": 6,
+   "region": "p5-text#0",
+   "kind": "text",
+   "text": "South Asian Network for Development and Environmental Economics 6",
+   "id": 52
+  },
+  {
+   "page": 6,
+   "region": "p5-text#1",
+   "kind": "section_header",
+   "text": "Abstract",
+   "id": 53
+  },
+  {
+   "page": 6,
+   "region": "p5-text#2",
+   "kind": "text",
+   "text": "This paper explores the complex development of gold mining in the Nilgiri-Wayanad region of Southern India, demonstrating how entwined histories disrupt simple taxonomic structures of ‘formality’ and ‘informality.’ Drawing on the long history of gold mining in the region that dates back to the 1830’s, this paper presents a counter-example to the conventional view that institutions develop in a trajectory of informality to formality. To do this, the article identiies three distinct phases of development in the gold mining industry of this region that mark and encompass shifts in governance of the area, global economic trends and commercial investment, property rights, government funding, inlux of repatriate communities, and other social issues in the local economy. We conclude based on this analysis that institutions in the region have evolved from formal–artisanal to formal-industrial and then to informal small-scale.",
+   "id": 54
+  },
+  {
+   "page": 6,
+   "region": "p5-text#3",
+   "kind": "section_header",
+   "text": "Keywords",
+   "id": 55
+  },
+  {
+   "page": 6,
+   "region": "p5-text#4",
+   "kind": "text",
+   "text": "Institutions, Historical, Governance, Property rights, Gold mining, Nilgiri-Wayanad, India.",
+   "id": 56
+  },
+  {
+   "page": 7,
+   "region": "p6-text#1",
+   "kind": "text",
+   "text": "1",
+   "id": 58
+  },
+  {
+   "page": 7,
+   "region": "p6-text#3",
+   "kind": "text",
+   "text": "in the Nilgiri-Wayanad Region of India: A",
+   "id": 60
+  },
+  {
+   "page": 7,
+   "region": "p6-text#4",
+   "kind": "text",
+   "text": "Historical-Institutional Perspective",
+   "id": 61
+  },
+  {
+   "page": 7,
+   "region": "p6-text#5",
+   "kind": "section_header",
+   "text": "1. Introduction",
+   "id": 62
+  },
+  {
+   "page": 7,
+   "region": "p6-text#6",
+   "kind": "text",
+   "text": "This paper explores categories of ‘formal’ and ‘informal’ as they are applied to gold mining, both historically and in the contemporary era. Such a temporal perspective conceals the many diiculties and ambiguities that could arise with a simplistic application of notions of formality to diverse forms and institutions of gold mining through time. We, therefore, propose that the selected deinition must be context-speciic and subjective depending on the speciic concerns that are being raised about gold mining. This deinitional complexity has important implications for policy, which sees formalization as a solution to informal (gold) mining.",
+   "id": 63
+  },
+  {
+   "page": 7,
+   "region": "p6-text#7",
+   "kind": "text",
+   "text": "We draw these conclusions from an in-depth study of gold mining in the Nilgiri-Wayanad region of southern India between the early nineteenth century and the present. Using data from a single place, we build a case that challenges conventional expectations that institutions evolve from informal to formal and emphasize, additionally, the role of external rather than internal factors in precipitating such institutional changes. Given the particular institutional evolutionary path traced by gold mining in the Nilgiri-Wayanad, it is pertinent to relect on these changes in order to elicit implications for the future of these institutions and the livelihoods of miners who work within this realm.",
+   "id": 64
+  },
+  {
+   "page": 7,
+   "region": "p6-text#8",
+   "kind": "section_header",
+   "text": "2. Informal, Artisanal or Small-scale: Making a Case for Property Rights",
+   "id": 65
+  },
+  {
+   "page": 7,
+   "region": "p6-text#9",
+   "kind": "section_header",
+   "text": "in Understanding Institutional Change in Gold Mining",
+   "id": 66
+  },
+  {
+   "page": 7,
+   "region": "p6-text#10",
+   "kind": "text",
+   "text": "Debates about the formality and informality of mining institutions are important because of the politics that lie behind these taxonomic assumptions (Lahiri-Dutt, 2004). Yet, mining that is often small in scale, bordering on illegal, using artisanal technology along with entrepreneurial labour, which is often an expansion of peasantry, is diicult to slot into the category of either formal or informal. The term widely used for this kind of mining is “artisanal or small-scale mining\" (ASM), a category created by the Mines, Minerals and Sustainable Development report (IIED/WBCSD, 2000) by combining two pre-existing terms: 'artisanal' (United Nations, 1999) and ‘smallscale’, popularised by the International Labour Organisation (ILO, 1999). ASM, like other attempts to categorize mining as either ‘formal’ or ‘informal,’ loses explanatory potential by focusing on a single aspect at the expense of others. By emphasizing one aspect of the mining activity such as artisanal (traditional, non-mechanised technology) *or* small-scale (economies of scale) *or* informal (focusing on the rules and norms governing the mining activity), these deinitions neglect the ways these features not only co-exist but also change their relation to each other over time.",
+   "id": 67
+  },
+  {
+   "page": 7,
+   "region": "p6-text#11",
+   "kind": "text",
+   "text": "When considering mining in a single region from a historical perspective, it becomes important to allow for greater lexibility in these deinitions to incorporate changes in the nature of mining activities as well as the institutions governing them. One of the major shortcomings of categorical deinitional practices is the assumption of 'staticness' of operations or practice of mining. However, adopting a historical view, one can detect considerable changes in the form and the institutions governing mining activities even in a single region.",
+   "id": 68
+  },
+  {
+   "page": 7,
+   "region": "p6-text#12",
+   "kind": "text",
+   "text": "Table 1 constructs a deinition of formal and informal based on multiple characteristics. In a strict sense, perhaps the most critical distinguishing feature between formal and informal mining is the non-legal nature of the latter, i.e.,",
+   "id": 69
+  },
+  {
+   "page": 8,
+   "region": "p7-text#0",
+   "kind": "text",
+   "text": "South Asian Network for Development and Environmental Economics 2 an activity based on customary law where the statutory law inds it illegal, or there is a legal void. This highlights the role of governance in the classiications of formality and informality. The other important diferences between formal and informal likewise occur at the level of governance. Not only are records not kept and monitoring not undertaken of informal activities by the state but also tax collection is not possible.",
+   "id": 70
+  },
+  {
+   "page": 8,
+   "region": "p7-text#1",
+   "kind": "text",
+   "text": "Columns 1 to 4 of Table 1 clearly show the complexity entailed in categorically deining formal or informal activities based on size, technology, economic rationale and/or economic structure. While it is possible on some occasions to categorize a small-scale or artisanal unit as formal, on another occasion, a similar unit could easily be categorized as “informal”. Nonetheless, it would be more likely fora large-scale, capital-intensive and technologically modern mining enterprise to be categorized as “formal” rather than “informal”.",
+   "id": 71
+  },
+  {
+   "page": 8,
+   "region": "p7-text#2",
+   "kind": "section_header",
+   "text": "Table 1: Heterogeneous characteristics of deﬁning 'Formal' and 'Informal' mining",
+   "id": 72
+  },
+  {
+   "page": 8,
+   "region": "p7-text#3",
+   "kind": "section_header",
+   "text": "Size",
+   "id": 73
+  },
+  {
+   "page": 8,
+   "region": "p7-text#4",
+   "kind": "section_header",
+   "text": "Technology",
+   "id": 74
+  },
+  {
+   "page": 8,
+   "region": "p7-text#5",
+   "kind": "section_header",
+   "text": "Economic",
+   "id": 75
+  },
+  {
+   "page": 8,
+   "region": "p7-text#6",
+   "kind": "section_header",
+   "text": "rationale",
+   "id": 76
+  },
+  {
+   "page": 8,
+   "region": "p7-text#7",
+   "kind": "section_header",
+   "text": "Economic",
+   "id": 77
+  },
+  {
+   "page": 8,
+   "region": "p7-text#8",
+   "kind": "section_header",
+   "text": "structure",
+   "id": 78
+  },
+  {
+   "page": 8,
+   "region": "p7-text#9",
+   "kind": "section_header",
+   "text": "Legality/",
+   "id": 79
+  },
+  {
+   "page": 8,
+   "region": "p7-text#10",
+   "kind": "section_header",
+   "text": "Institutional",
+   "id": 80
+  },
+  {
+   "page": 8,
+   "region": "p7-text#11",
+   "kind": "section_header",
+   "text": "structure",
+   "id": 81
+  },
+  {
+   "page": 8,
+   "region": "p7-text#12",
+   "kind": "section_header",
+   "text": "Tax",
+   "id": 82
+  },
+  {
+   "page": 8,
+   "region": "p7-text#13",
+   "kind": "section_header",
+   "text": "State",
+   "id": 83
+  },
+  {
+   "page": 8,
+   "region": "p7-text#14",
+   "kind": "section_header",
+   "text": "monitoring/",
+   "id": 84
+  },
+  {
+   "page": 8,
+   "region": "p7-text#15",
+   "kind": "section_header",
+   "text": "records",
+   "id": 85
+  },
+  {
+   "page": 8,
+   "region": "p7-text#16",
+   "kind": "text",
+   "text": "Formal Large/ medium/ small Mechanised/ modern/ capital-intensive/ traditional/ artisanal/ labour-intensive Proﬁt Corporate /family/ cooperative Licensed/ statutory Yes Yes Informal Medium/ small Rudimentary/ traditional/ artisanal/ labour-intensive/ low level of mechanization Proﬁt/ livelihood/ Windfall Individual/ family/ cooperative Licensed/ non-legal/ customary/ illegal No No While Table 1 allows for a static categorization or characterization of mining at a given point in time, it does not adequately explain transitions in institutional change from one category to another, i.e. from formal to informal or (perhaps) vice-versa.",
+   "id": 86
+  },
+  {
+   "page": 8,
+   "region": "p7-text#17",
+   "kind": "text",
+   "text": "In the context of mining, the establishment (and protection) of property rights through formal or informal means is important because of its crucial economic function: i.e., presiding over, and arbitrating among, competing claims of “ownership” regarding both the mine from which the gold is extracted as well as the gold that is extracted from it. Property rights over mines can be accorded formally through state agencies and/or through informal regulating agencies that include local customs and local political authorities. Historical property rights can be identiied from range of forms from documents to oral histories. While property rights can be relatively easy to identify at speciic points of time, it is more diicult to understand how and why these institutions evolve and change over time, speciically over long periods. This empirical study of gold mining in the Nilgiri-Wayanad region helps us address several of the questions that arise when considering institutional transitions over the 'longue durée'. Moreover, the addition of the property rights dimension compliments ASM as well as informal mining literature in both spatial and temporal terms.",
+   "id": 87
+  },
+  {
+   "page": 8,
+   "region": "p7-text#18",
+   "kind": "text",
+   "text": "Institutions are “the rules of the games in a society or, more formally, the humanly devised constraints that shape human interaction” (North, 1990, p.3).The conventional view on the emergence and evolution of institutions in economics is from informal to formal, which happens through repeated interaction between individuals, groups and",
+   "id": 88
+  },
+  {
+   "page": 9,
+   "region": "p8-text#1",
+   "kind": "text",
+   "text": "3",
+   "id": 90
+  },
+  {
+   "page": 9,
+   "region": "p8-text#2",
+   "kind": "text",
+   "text": "organizations. In due course, norms and behaviors are established through various processes such as collective action (Ostrom, 2005) in response to uncertainty, risk and other transaction costs (Williamson, 1981, 2000) or through clearly deined property rights (Coase, 1937, 1959; Libecap, 1978, 1989; Barzel, 1997; Demsetz, 1967).",
+   "id": 91
+  },
+  {
+   "page": 9,
+   "region": "p8-text#3",
+   "kind": "text",
+   "text": "The literature on institutional economics also implicitly argues that internal factors play a more critical role than external factors in the evolution of institutions. The resistance to change, or what is identiied as ‘path dependency’1, is an internal factor, which shapes institutional continuity. Another implicit contention of this literature is that institutions become more eicient over time through repeated interactions by minimizing transaction costs or setting the rules of the game through well-deined property rights (North 1993, Pp.11-23), which consists of rights to use, earning income, and/or transfer of rights over a good or resource. Well-deined or enforceable property rights then play an important role in the eicient allocation of resources. The more widely property rights are recognized, the more eicient will be its functioning although full recognition comes when the norm is endorsed by the state as legally binding.2",
+   "id": 92
+  },
+  {
+   "page": 9,
+   "region": "p8-text#4",
+   "kind": "text",
+   "text": "Using the standard classiication of economic goods based on the property rights attributes of ‘rivalry’ and ‘excludability’ and by delineating the relative strengths of these attributes, four major types of institutional structures can be identiied: private, commons, club, and open access (see Figure 1).",
+   "id": 93
+  },
+  {
+   "page": 9,
+   "region": "p8-text#5",
+   "kind": "section_header",
+   "text": "Figure 1: Excludability and rivalry principles of property rights",
+   "id": 94
+  },
+  {
+   "page": 9,
+   "region": "p8-text#6",
+   "kind": "text",
+   "text": "This simple classiication, though it provides an understanding of the diferent types of institutions based on diferent combinations of these attributes, does not explicitly separate formal and informal institutions. However, as institutions with high excludability are often based on formal structures whereas institutions operating with low excludability are guided by informal norms, we can argue that a movement from a low to a high degree of rivalry",
+   "id": 95
+  },
+  {
+   "page": 9,
+   "region": "p8-text#7",
+   "kind": "text",
+   "text": "1 'Path dependency' can be deﬁned as a decision-making process that not only is dependent on present but also on past circumstances and hence acting as a constraint on the eﬃcient allocation of resources (Liebowitz and Margolis,2000).",
+   "id": 96
+  },
+  {
+   "page": 9,
+   "region": "p8-text#8",
+   "kind": "text",
+   "text": "2 'Property rights' should be distinguished from ‘rights’ since the latter has a broader connotation explored variedly across disciplines. Although the notion of property rights may be subjectively and diﬀerentially understood across disciplines, we choose an economic deﬁnition of property rights as a means to understand institutions and institutional change.",
+   "id": 97
+  },
+  {
+   "page": 10,
+   "region": "p9-text#0",
+   "kind": "text",
+   "text": "South Asian Network for Development and Environmental Economics 4",
+   "id": 98
+  },
+  {
+   "page": 10,
+   "region": "p9-text#1",
+   "kind": "text",
+   "text": "and excludability will entail a transition of the institutional process to more formal and structured institutions. Thus, low rivalry and excludability often lead to informal arrangements with regard to institutions. Furthermore, while ‘eiciency’ in the resource use parameter is paramount with regard to the degree of excludability, ‘equity’ in the resource distribution parameter is paramount in relation to the degree of rivalry.",
+   "id": 99
+  },
+  {
+   "page": 10,
+   "region": "p9-text#2",
+   "kind": "text",
+   "text": "With respect to institutional transitions, another key challenge has been not only to ind an appropriate setting but also to locate a single site where multiple phases have played out over time. This enables one to delineate empirically any resulting hypothesis, not just quantitatively but qualitatively. It is here that gold mining in the Nilgiri-Wayanad region of southern India provides an interesting context for the study of institutional evolution for two reasons. Firstly, the fundamental nature and purpose of the activity has remained unchanged over centuries. Secondly, though there have been technological changes from manual to mechanical, it has had no major impact on the inal product per se. Despite the unchanging nature of the operation and inal product, the institutions involved in the practices and their relationship to structures of governance have undergone extensive changes over the last two centuries.",
+   "id": 100
+  },
+  {
+   "page": 10,
+   "region": "p9-text#3",
+   "kind": "section_header",
+   "text": "3. Phases in Gold Mining in Nilgiri-Wayanad",
+   "id": 101
+  },
+  {
+   "page": 10,
+   "region": "p9-text#4",
+   "kind": "text",
+   "text": "The Nilgiri-Wayanad (see Figure 2) region lies at the southern end of the Western Ghats, in the western part of Tamil Nadu bordering the states of Karnataka and Kerala. During the 19th and 20th centuries, this area was governed by a complex network of actors that included the East India Company, local princes and *zamindars*, the British colonial administration and, from 1947, the state of India. For a large part of history, the Rajah *(zamindar*) of Nilambur (which was a vassal state of the Calicut princely state) was the ruler of the region. Therefore, all land transactions in the region for agriculture, mining and plantations were conducted by the *zamindar* of Nilambur. Between the early 1800 sand early 1900s, the Nilambur *zamindars* leased land to private entities for cofee and tea plantations and for gold mining.",
+   "id": 102
+  },
+  {
+   "page": 10,
+   "region": "p9-text#5",
+   "kind": "section_header",
+   "text": "Figure 2: Map of the study site",
+   "id": 103
+  },
+  {
+   "page": 10,
+   "region": "p9-text#6",
+   "kind": "text",
+   "text": "Source: GIS Lab, MSSRF, Chennai, Note: Map is not to scale",
+   "id": 104
+  },
+  {
+   "page": 11,
+   "region": "p10-text#1",
+   "kind": "text",
+   "text": "5",
+   "id": 106
+  },
+  {
+   "page": 11,
+   "region": "p10-text#2",
+   "kind": "text",
+   "text": "Despite the dearth of sources on the extent and magnitude of informal gold mining, we have collected sources on informal gold mining from a combination of historical documents (Jennings, 1881; Francis, 1908), contemporary studies (Deb *et al*., 2008) and data sets as well as through extensive discussions with a local historian in order to build a narrative of gold mining in the Nilgiri-Wayanad region over the last two hundred years. In the following section, we divide this history into three phases and ofer an analysis of these phases, the division determined by the predominant institutional structure that governed gold mining activities in the region during the particular period.",
+   "id": 107
+  },
+  {
+   "page": 11,
+   "region": "p10-text#3",
+   "kind": "section_header",
+   "text": "4. Institutional Changes Over Two Centuries of Gold Mining in the",
+   "id": 108
+  },
+  {
+   "page": 11,
+   "region": "p10-text#4",
+   "kind": "section_header",
+   "text": "Nilgiri-Wayanad Region",
+   "id": 109
+  },
+  {
+   "page": 11,
+   "region": "p10-text#5",
+   "kind": "section_header",
+   "text": "4.1 Phase I: Up to 1860s",
+   "id": 110
+  },
+  {
+   "page": 11,
+   "region": "p10-text#6",
+   "kind": "text",
+   "text": "In the *Journal of a Route of the Neelghurries from Calicut* (1830), one of the earliest colonial records on the region, Thomas Barber, an oicial in the East India Company, noted the low returns on gold mining and the payment of a tax by miners in this region:",
+   "id": 111
+  },
+  {
+   "page": 11,
+   "region": "p10-text#7",
+   "kind": "text",
+   "text": "*Each patty pays a tax to government of 3 rupees per month, which my informers added, absorbed about two-thirds of the net proﬁts; and from the wretched appearance of the person employed in working the patties, it is evident they are miserably paid. (p. 314)*",
+   "id": 112
+  },
+  {
+   "page": 11,
+   "region": "p10-text#8",
+   "kind": "text",
+   "text": "This remark shows that although artisanal in technology, gold mining in this period was formal in the sense that reasonably good records of the activity were being maintained while taxes were being collected. As far as the institutional framework is concerned, what particularly interests us here is the presence of a formal tax structure implemented by the Rajah (*zamindar*) of Nilamburbuilt on the ‘excludability’ principle applicable to those who do not pay the tax.",
+   "id": 113
+  },
+  {
+   "page": 11,
+   "region": "p10-text#9",
+   "kind": "text",
+   "text": "In 1875, Dr. W. King of the Geological Survey was appointed by the British colonial administration to survey the ‘country'. He reported that gold mining in this region was carried out by two communities, the *paniya*3 and the *kuruba*4 (referred to as *Pannirs* and *Korumbars* by King) each possessing their own speciic domain of labour in gold mining. “*The Pannirs wash for it in the alluvium, surface soils, and river sands. The Korumbars dug down to and excavated the quartz leaders” (King, 1875)*. This lends credence to our hypothesis of “excludability”, given that speciic communities, namely, *paniya* and *kuruba*, were involved in the mining of gold.",
+   "id": 114
+  },
+  {
+   "page": 11,
+   "region": "p10-text#10",
+   "kind": "text",
+   "text": "Apart from a tax payable to the “owner” of the land, there is no evidence of there being any rivalry between the two communities, or members within the communities, pertaining to gold mining. However, there are indications that one community (*paniya*) was employed as labour, not as independent miners. They earned no more than a quarter of a rupee per day, thereby engaging in mining only during the lean season when employment was sparse in the cofee gardens. There is also mention in Val. Ball (1869: 33) that the *paniya* were “*driven by land-owners to search for gold, the land not being so well adapted for agricultural work*”. In comparison, the *kuruba* seem to be more independent although they may have been forced to share their proits with the Rajahs. While there is mention of the *kuruba* sometimes inding large amounts of gold, it is possible that they had given up this work by 1875 because,as King (1875) records, the pits “*would be too deep for their style of work, water being the great obstacle likely to be met with*” (p. 42).",
+   "id": 115
+  },
+  {
+   "page": 11,
+   "region": "p10-text#11",
+   "kind": "text",
+   "text": "3 The paniya, also known as paniyar and paniyan, are an ethnic group primarily inhabiting the Wayanad region. The paniya have historically worked as serfs in the agricultural sector.",
+   "id": 116
+  },
+  {
+   "page": 11,
+   "region": "p10-text#12",
+   "kind": "text",
+   "text": "4 Traditionally, the kurumba or kuruba, largely resident in the Nilgiri region of Tamil Nadu, have subsisted as hunters and gatherers. There are diﬀerent groups within this tribe known as alu-kurumba, betta-kurumba, jenu-kurumba, kuruba, muduga, mulla-kurumba, palu-kurumba, andurali-kurumba.",
+   "id": 117
+  },
+  {
+   "page": 12,
+   "region": "p11-text#0",
+   "kind": "text",
+   "text": "South Asian Network for Development and Environmental Economics 6",
+   "id": 118
+  },
+  {
+   "page": 12,
+   "region": "p11-text#1",
+   "kind": "text",
+   "text": "These historical sources enable us to conclude that there was formal recognition of artisanal forms of mining as well as select castes and tribes engaged in gold mining activities. Based on this assessment of archival records, we could categorize gold mining in Phase I as formal although the technology was artisanal and caste/tribe-based, thus supporting our argument that features like entrepreneurial labour and rudimentary technology are not suicient conditions to make an activity informal.",
+   "id": 119
+  },
+  {
+   "page": 12,
+   "region": "p11-text#2",
+   "kind": "section_header",
+   "text": "4.2 Phase II: From 1870s to 1890s",
+   "id": 120
+  },
+  {
+   "page": 12,
+   "region": "p11-text#3",
+   "kind": "text",
+   "text": "In his study of the relevance of the gold standard to India, Sivramkrishna (2015) posits that the International Monetary Conference of 1867 was the irst forum to propagate a move towards a common international currency. Gold, which had become relatively abundant by then because of its discoveries and consequently, gold rushes in America and Australia, was to be the basis of this international currency. An increase in the supply of gold was the way to counter the danger of a shortage in gold raising its price and leading to delation. This, in turn, led to intensiication in the search for gold across the world. India and, more speciically, the Nilgiri-Wayanad region came to be drawn into an international rush for gold in the context of these changes in the global monetary system. The desperation of this search for gold proved a suicient trigger to induce the British colonial administration to explore the possibility of setting up industrial-scale gold-mining operations in the Wayanad region in the 1870s. In order to do that, it was important that they get access to land. The extract below from King’s 1875 *Preliminary Notes on the Gold Fields of South East Wayanad* clearly exempliies this important concern:",
+   "id": 121
+  },
+  {
+   "page": 12,
+   "region": "p11-text#4",
+   "kind": "text",
+   "text": "*Now that gold mining is likely to become an industry, a new set of land interests are being developed. The Rajahs, of course, retain their right to all minerals and can sell these as they like. The Government of Madras has not yet, I believe, decided as to how they are to act in the matter, except that applications for land for gold-mining and for agricultural purposes on which quartz reefs are supposed to exist, are being reserved for consideration until the question of mining is settled.*",
+   "id": 122
+  },
+  {
+   "page": 12,
+   "region": "p11-text#5",
+   "kind": "text",
+   "text": "*In the meantime, the Rajah of Nellamborhas (according to their prospectus) leased a block of 15 acres of land near Dayvallah to the projectors of the Alpha Gold Company for twelve years at an annual rent of Rs.225. Since then it is reported that the Rajah in recent applications demands 10 per cent on the out turn of any gold mining which may be carried on; and it is very probable that he may change this rate. Nearly all the land in the Nambaly code Amsham is owned by the Rajah of Nellambor. Equally, as with the revenue derived from estates on Rajah’s lands, it may be found advisable that the gold from these reefs should pay a royalty to Government. (King 1875: 45)*",
+   "id": 123
+  },
+  {
+   "page": 12,
+   "region": "p11-text#6",
+   "kind": "text",
+   "text": "This rather lengthy quote makes several points clear: the growing concern of industrialists regarding the ownership of land by local feudatories; the extraction of high lease rents; and the role played by the British Government in Madras in settling these issues.",
+   "id": 124
+  },
+  {
+   "page": 12,
+   "region": "p11-text#7",
+   "kind": "text",
+   "text": "During this period, the investment that lowed into Wayanad was enormous. Forty-one companies with a paid-up capital of more than £5 million were set up while domestic companies invested some £250,000 and similarly began mining operations in Wayanad. Writing in the *Nilgiri District Gazetteer of Madras Presidency* in 1908, Francis relects on this period and suggests that the mood was upbeat and the message was that “*the whole mountain is worth putting through the stamps*” (Francis 1908: 17). Most of the capital invested went into procuring land through mining leases where land prices varied between £70 and £2500 per acre. However, by the early 1880s, the ediice of gold mining in the region collapsed since the concentration of gold was too low to make large-scale mining feasible. Consequently, most of the companies had to shut down with investors losing large sums of money. Tremors from the bust even rattled the London stock market.",
+   "id": 125
+  },
+  {
+   "page": 12,
+   "region": "p11-text#8",
+   "kind": "text",
+   "text": "Despite the total collapse outlined above, Phase II can be characterised as one marked by intense capital investment, employment of wage labour, and the setting up of modern public limited companies listed on the stock markets (Francis 1908). This short-lived formal corporatization phase seemed to be merely speculation-driven although gold mining remained formal while the technology employed had changed from artisanal to modern, which included a higher degree of capital-intensive mechanization as well as the use of wage labour.",
+   "id": 126
+  },
+  {
+   "page": 13,
+   "region": "p12-text#1",
+   "kind": "text",
+   "text": "7",
+   "id": 128
+  },
+  {
+   "page": 13,
+   "region": "p12-text#2",
+   "kind": "section_header",
+   "text": "4.3 Phase III: From the 1980s onward",
+   "id": 129
+  },
+  {
+   "page": 13,
+   "region": "p12-text#3",
+   "kind": "text",
+   "text": "The contemporary phase of gold mining in this region coincides with the resettlement of Tamil repatriates from Sri Lankan plantations because of a pact, known as the Shastri–Bandaranaike pact, between the Indian Prime Minister Lal Bahadur Shastri and his Sri Lankan counterpart, Sirimavo Bandaranaike (Pillai, 2012).",
+   "id": 130
+  },
+  {
+   "page": 13,
+   "region": "p12-text#4",
+   "kind": "text",
+   "text": "Our observations during recent ield visits show that a large number of informal gold miners belongs to this Sri Lankan repatriate community. To provide employment to the settlers, the Government of Tamil Nadu created TANTEA, a tea plantation company to absorb the repatriates who were used to a similar work environment in Sri Lanka. TANTEA plantations established between 1968 and 1980 comprised roughly 2,500 ha, created by the clear felling of forests (Menon 2014). The state also provided inancial incentives to private estates to absorb repatriates (ibid). However, the time lag between the arrival of repatriates and their absorption into plantations was one of the prime causes of the spill over into informal mining activities by members of this community. In addition to the time lag in absorbing the workforce, the downfall in the tea market also played a critical role in the proliferation of ‘informal gold mining’ where, too, no formal records have been kept and no taxes collected. The technology employed in these mines is rudimentary while the economic structure is more cooperative and family-based. Apart from Sri Lankan repatriates, the *paniya* form the majority of gold miners in the Gudalur taluka. Few members from the *kuruba* tribe now mine for gold.",
+   "id": 131
+  },
+  {
+   "page": 13,
+   "region": "p12-text#5",
+   "kind": "text",
+   "text": "The interaction with miners, crushers and others during the time of our ield visits between 2014 and 2016 provided us with some insights into the current practice of gold mining. Though the study is largely explorative and qualitative, we used a formal survey schedule to collect information on various issues pertaining to the gold mining process, livelihood, conlicts and group activities. However, given the illegality associated with gold mining, not every miner was open to discussions on the issue. We also collected data from non-miners as a control group in order to understand whether any diferences exist between the miners and non-miners with regard to socioeconomic indicators. In all, we collected data from 124 miners and 60 non-miners. Table 2 provides the basic characteristics of the respondents.",
+   "id": 132
+  },
+  {
+   "page": 13,
+   "region": "p12-text#6",
+   "kind": "section_header",
+   "text": "Table2: Cross-tabulation of descriptive statistics of miners vs. non-miners",
+   "id": 133
+  },
+  {
+   "page": 13,
+   "region": "p12-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><th>Variables</th><th>Respondents</th><th>Total</th></tr><tr><th>Non-miners</th><th>Miners</th></tr><tr><td>• Devala</td><td>18</td><td>(9.8)</td><td>105</td><td>(57.1)</td><td>123</td><td>(66.8)</td></tr><tr><td>• Pandalur</td><td>29</td><td>(15.8)</td><td>3</td><td>(1.6)</td><td>32</td><td>(17.4)</td></tr><tr><td>• Others</td><td>13</td><td>(7.1)</td><td>16</td><td>(8.7)</td><td>29</td><td>(15.8)</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 134
+  },
+  {
+   "page": 13,
+   "region": "p12-pdf-table1",
+   "kind": "table",
+   "html": "<table><tr><th>Variables</th><th>Respondents</th><th>Total</th></tr><tr><th>Non-miners</th><th>Miners</th></tr><tr><th>•</th><th>Devala</th><th>18</th><th>(9.8)</th><th>105</th><th>(57.1)</th><th>123</th><th>(66.8)</th></tr><tr><th>•</th><th>Pandalur</th><th>29</th><th>(15.8)</th><th>3</th><th>(1.6)</th><th>32</th><th>(17.4)</th></tr><tr><th>•</th><th>Others</th><th>13</th><th>(7.1)</th><th>16</th><th>(8.7)</th><th>29</th><th>(15.8)</th></tr><tr><th>Age</th><th>Group</th></tr><tr><td>•</td><td>15 –</td><td>24</td><td>2</td><td>(1.1)</td><td>2</td><td>(1.1)</td><td>4</td><td>(2.2)</td></tr><tr><td>•</td><td>25 –</td><td>34</td><td>8</td><td>(4.3)</td><td>29</td><td>(15.8)</td><td>37</td><td>(20.1)</td></tr><tr><td>•</td><td>35 –</td><td>44</td><td>10</td><td>(5.4)</td><td>51</td><td>(27.7)</td><td>61</td><td>(33.1)</td></tr><tr><td>•</td><td>45 –</td><td>54</td><td>21</td><td>(11.4)</td><td>25</td><td>(13.6)</td><td>46</td><td>(25)</td></tr><tr><td>•</td><td>55 –</td><td>64</td><td>15</td><td>(8.1)</td><td>13</td><td>(7.1)</td><td>28</td><td>(15.2)</td></tr><tr><td>•</td><td>65 &amp;</td><td>Above</td><td>4</td><td>(2.2)</td><td>4</td><td>(2.2)</td><td>8</td><td>(4.3)</td></tr></table>",
+   "caption": null,
+   "notes": [
+    "Note: Figures in parentheses are percentages of the total."
+   ],
+   "id": 135
+  },
+  {
+   "page": 13,
+   "region": "p12-pdf-table2",
+   "kind": "table",
+   "html": "<table><tr><th>• 25 – 34</th><th>8</th><th>(4.3)</th><th>29</th><th>(15.8)</th><th>37</th><th>(20.1)</th></tr><tr><th>• 35 – 44</th><th>10</th><th>(5.4)</th><th>51</th><th>(27.7)</th><th>61</th><th>(33.1)</th></tr><tr><th>• 45 – 54</th><th>21</th><th>(11.4)</th><th>25</th><th>(13.6)</th><th>46</th><th>(25)</th></tr><tr><th>• 55 – 64</th><th>15</th><th>(8.1)</th><th>13</th><th>(7.1)</th><th>28</th><th>(15.2)</th></tr><tr><th>• 65 &amp; Above</th><th>4</th><th>(2.2)</th><th>4</th><th>(2.2)</th><th>8</th><th>(4.3)</th></tr><tr><th>• Illiterate</th><th>28</th><th>(15.2)</th><th>29</th><th>(15.8)</th><th>57</th><th>(31)</th></tr><tr><td>• Barely literate</td><td>19</td><td>(10.3)</td><td>36</td><td>(19.6)</td><td>55</td><td>(29.9)</td></tr><tr><td>• Primary school</td><td>10</td><td>(5.4)</td><td>42</td><td>(22.8)</td><td>52</td><td>(28.3)</td></tr><tr><td>• Secondary school &amp;above</td><td>3</td><td>(1.6)</td><td>17</td><td>(9.2)</td><td>20</td><td>(10.9)</td></tr></table>",
+   "caption": null,
+   "notes": [
+    "Note: Figures in parentheses are percentages of the total."
+   ],
+   "id": 136
+  },
+  {
+   "page": 14,
+   "region": "p13-text#0",
+   "kind": "text",
+   "text": "South Asian Network for Development and Environmental Economics 8 Our analysis of contemporary gold mining is three-fold, viz., i) dependency on mining for livelihood, ii) the transition in mining activities historically from an artisanal to a non-artisanal space, and iii) the boom in mining activities on legally disputed land suggesting the open access characteristics of property rights.",
+   "id": 137
+  },
+  {
+   "page": 14,
+   "region": "p13-text#1",
+   "kind": "section_header",
+   "text": "5. Dependency on Mining for Livelihood",
+   "id": 138
+  },
+  {
+   "page": 14,
+   "region": "p13-text#2",
+   "kind": "text",
+   "text": "It is evident that proportionately more local inhabitants (*especially paniya*) take up mining as a seasonal activity in comparison with Sri Lankan repatriates (Table 3). In contrast, the repatriates carry out “mining” even during the rainy season although usually panning as it becomes risky to venture into tunnels for mining during this season. Table 3: Nature of dependency on mining among gold miners and average income",
+   "id": 139
+  },
+  {
+   "page": 14,
+   "region": "p13-text#3",
+   "kind": "section_header",
+   "text": "Seasonality of mining",
+   "id": 140
+  },
+  {
+   "page": 14,
+   "region": "p13-text#4",
+   "kind": "section_header",
+   "text": "Average weekly income from gold mining (INR)",
+   "id": 141
+  },
+  {
+   "page": 14,
+   "region": "p13-text#5",
+   "kind": "text",
+   "text": "Community Seasonal % Throughout the year % Average income (std. dev.)",
+   "id": 142
+  },
+  {
+   "page": 14,
+   "region": "p13-text#6",
+   "kind": "text",
+   "text": "Range Local inhabitants 42 72% 16 28% 1403  (850.82) 250-5000 Sri Lankan repatriates 42 63% 25 37% 4140 (1288.30) 1500-10000 The Sri Lankan repatriates earn substantially higher incomes from mining as compared to the local inhabitants (Table 3). This may be because the spouses of ‘local miners’ too work and earn for the family, which is not the case among the Sri Lankan repatriate miners (Table 4).",
+   "id": 143
+  },
+  {
+   "page": 14,
+   "region": "p13-text#7",
+   "kind": "text",
+   "text": "Table 4: Marital and wife's wage earning status among the miners and non-miners Miners Non-miners In Pandalur, we found mines located within private tea estates while in Devala most of the mines were inside reserved forests. In the case of Nadugani, on the other hand, gold mining was prevalent in a mix of both. We visited several tunnels where mining activity currently occurs which can be from 500m to 3000m in length. We found some tunnels to be horizontal throughout whereas some were vertical over a considerable length before becoming horizontal. The tunnels are laced with several types of quartz stones with tinges of gold mixed with varieties of other materials (especially mica). Miners collect the stones by digging with shovels, chisels and hammers in the tunnel, often accompanied by blasting using low-intensity explosives. In any given day, a miner collects about 10kg of such stones from which they would be able to extract less than a gram of gold. One young miner from the repatriate community stated that their “target was to make 500 rupees in a day”. In terms of today’s values, this translates into a ifth of a gram of gold (excluding other expenses of extracting, crushing and panning).",
+   "id": 144
+  },
+  {
+   "page": 14,
+   "region": "p13-text#8",
+   "kind": "section_header",
+   "text": "6. Artisanal to Informal Transition",
+   "id": 145
+  },
+  {
+   "page": 14,
+   "region": "p13-text#9",
+   "kind": "text",
+   "text": "As discussed earlier, the early documented phase of mining activity in the irst half of the 19th century was formal but artisanal. The tax on panning trays also suggests the artisanal nature of the mining activity until the capital-intensive industrial structure of mining came into place in the last decades of 19th century. However, the current form of mining technology in the region cannot be termed \"purely\" artisanal. The presence of modern technology like crushing mills and improvised tools as well as blasting agents inside the mines indicates the adoption of non-traditional methods of production. Once they crush the stones, the miners pan it using mercury to facilitate the collection of gold particles. They sell these gold particles to jewellers or local inance companies in the region.",
+   "id": 146
+  },
+  {
+   "page": 14,
+   "region": "p13-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><th>Community Mean</th><th>age</th><th>Married</th><th>If wife is a wage earner</th></tr><tr><th>Yes</th><th>%</th><th>Yes</th><th>%</th></tr><tr><td>Local inhabitants</td><td>23</td><td>47</td><td>81%</td><td>32</td><td>55%</td></tr><tr><td>Sri Lankan repatriate</td><td>25</td><td>64</td><td>96%</td><td>0</td><td>0%</td></tr><tr><td>Local inhabitants</td><td>44</td><td>27</td><td>90%</td><td>25</td><td>83%</td></tr><tr><td>Sri Lankan repatriate</td><td>50</td><td>28</td><td>93%</td><td>26</td><td>87%</td></tr></table>",
+   "caption": "Table 4: Marital and wife's wage earning status among the miners and non-miners",
+   "notes": [],
+   "id": 147
+  },
+  {
+   "page": 15,
+   "region": "p14-text#0",
+   "kind": "text",
+   "text": "Characterization of Gold Mining Institutions in the Nilgiri-Wayanad Region of India: A Historical-Institutional Perspective 9 Since the informal miners today have a better knowledge of market prices than before, the price at which the gold is sold moves with changes in market price although the rates are still lower than the prevailing market price. It is possible to consider contemporary mining then as “non-artisanal” in the sense that most of the current miners are not continuing the occupations of their parents or grandparents. Even amongst the local inhabitants, only about 28 percent of the miners reported that their father's occupation had also been mining and, even in their case, it had not been the occupation of their grandfathers (See Table 5).",
+   "id": 148
+  },
+  {
+   "page": 15,
+   "region": "p14-text#1",
+   "kind": "section_header",
+   "text": "Table 5: Father's and grandfather's occupation of miners",
+   "id": 149
+  },
+  {
+   "page": 15,
+   "region": "p14-text#2",
+   "kind": "section_header",
+   "text": "Father's occupation",
+   "id": 150
+  },
+  {
+   "page": 15,
+   "region": "p14-text#3",
+   "kind": "text",
+   "text": "Community Coolie % Estate % Others % Farmer % Mining % Local inhabitants 28 48% 8 14% 6 10% 0 0% 16 28% Sri Lankan repatriate 64 96% 0 0% 0 0% 0 0% 3 4%",
+   "id": 151
+  },
+  {
+   "page": 15,
+   "region": "p14-text#4",
+   "kind": "section_header",
+   "text": "Grandfather's occupation",
+   "id": 152
+  },
+  {
+   "page": 15,
+   "region": "p14-text#5",
+   "kind": "text",
+   "text": "Community Coolie % Estate % Others % Farmer % Mining % Local inhabitants 47 81% 5 9% 6 10% 0 0% 0 0% Sri Lankan repatriate 64 96% 0 0% 0 0% 1 0% 2 3% With regard to its legal status, present-day mining activity is unequivocally illegal in terms of the statutory law of the land. The practice of naming some of the stone crushing mills \"rice mills\" points to the illegality of gold mining. From these indicators, it is possible to characterise transitions in gold mining in the region as a move from artisanal to small scale and formal to informal over the period explored, i.e., circa 1830s to the present. We now turn our attention to the property rights characteristic of the land on which mining is carried on, which is one of the prime factors for the boom in informal gold mining in the region.",
+   "id": 153
+  },
+  {
+   "page": 15,
+   "region": "p14-text#6",
+   "kind": "section_header",
+   "text": "7. Disputed Land as Open Access5 Mining Ground",
+   "id": 154
+  },
+  {
+   "page": 15,
+   "region": "p14-text#7",
+   "kind": "text",
+   "text": "Much of the lands on which the Sri Lankan repatriates mine for gold continue to be disputed territories known as *Janmam* land or Section 17 land (Menon, 2014). These lands were all part of planting ventures initiated by British planters during the mid to late 19th century. Nilambur Kovilagam and Nelliyalam Rajah created the leases for the lands, which were leased to both individual planters and plantation companies. As of 2004, there were 90 leases created through 143 lease documents covering some 50,300 acres of land. Of these, plantations in Cherumulli, Devala, Gudalur, Padanthurai and O'Valley are all under the Nilambur Kovilagam. Due to widespread litigation, these lands sufer from a lack of governance and regulation enforcement by appropriate authorities. Hence, it is not surprising that most Sri Lankan repatriates utilize these lands for gold mining purposes. Thus, the disputed *Janmam* land is the new ‘open-access’ ground for gold mining activity although, in recent years, the Forest Department has been intensifying its attempts to stake a claim to these lands by means of patrolling, fencing and digging elephant trenches. In comparison, a majority of *paniya* continue to mine in traditional forest and estate land. Table 6, which contains information gathered fromour survey, shows diferences between the lands on which mining is carried out by diferent communities of the region.It also shows that Sri Lankan repatriates who were late entrants into gold mining are largely conined to the disputed Section 17 land.",
+   "id": 155
+  },
+  {
+   "page": 15,
+   "region": "p14-text#8",
+   "kind": "text",
+   "text": "5 The usage of the term 'open access' is derived from property rights characteristics based on the economic principles of non-excludability and non-rivalry. However, non-economic agency, power relations and other institutions play a role in accessibility to a resource, which, in our context, is the land on which gold is mined.",
+   "id": 156
+  },
+  {
+   "page": 16,
+   "region": "p15-text#0",
+   "kind": "text",
+   "text": "South Asian Network for Development and Environmental Economics 10 Table 6: Type of land and nature of mining among the gold miners",
+   "id": 157
+  },
+  {
+   "page": 16,
+   "region": "p15-text#1",
+   "kind": "section_header",
+   "text": "Type of land",
+   "id": 158
+  },
+  {
+   "page": 16,
+   "region": "p15-text#2",
+   "kind": "section_header",
+   "text": "Mining in groups/individuals",
+   "id": 159
+  },
+  {
+   "page": 16,
+   "region": "p15-text#3",
+   "kind": "text",
+   "text": "Community Estate land % Forest land % Section 17 % Group % Individual % Local inhabitants 7 12 39 67 12 21 54 93 4 7 Sri Lankan repatriate 0 0 0 0 67 100 45 67 22 33",
+   "id": 160
+  },
+  {
+   "page": 16,
+   "region": "p15-text#4",
+   "kind": "section_header",
+   "text": "8. Synthesizing the Phases: The Governance Structure Over the",
+   "id": 161
+  },
+  {
+   "page": 16,
+   "region": "p15-text#5",
+   "kind": "section_header",
+   "text": "Centuries",
+   "id": 162
+  },
+  {
+   "page": 16,
+   "region": "p15-text#6",
+   "kind": "text",
+   "text": "From the available records and documents for the early colonial period, we identiied a formal tax structure (in the form of a tray tax) which the local Rajahs and *zamindars* used in order to provide rights to the gold miners until the 1860s. This tax structure is a clear form of exclusion since those who did not pay the tax were not given the right to mine gold. Moreover, the imposition of tray taxes meant that the exclusion was also applicable to alluvial panning in riverbeds. In addition, like most other occupations in India, there were speciic castes and tribes that engaged in gold mining. Putting these features of mining together, we interpreted one element in the then existing property rights regime as ‘excludability’.",
+   "id": 163
+  },
+  {
+   "page": 16,
+   "region": "p15-text#7",
+   "kind": "text",
+   "text": "The wide dispersion of rather small quantities of gold across a region, as well as the lack of capital, meant that any individual interested in the occupation could engage in gold mining. Constraints, if any, were not due to scarcity in mining areas but rather driven by the social realities of the period that restricted mobility in occupation among certain caste groups and tribes. We therefore also impute an element of ‘non-rivalry’ amongst the miners as long as they are able to pay the stipulated fee to the feudatory. The characteristics of ‘excludability’ and ‘non-rivalry’ are the essence of ‘club’ goods, which can therefore be considered as the dominant form of property rights in the irst half of the nineteenth century. There are also several instances of large tracts of land directly occupied by feudatories or Rajahs (kings) who mined gold using ‘slave labour’ at very low wage rates. In these cases, it becomes more appropriate to characterize the property rights regime as ‘private goods’. Phase I then carries the hues of both club goods as well as private goods. More importantly, we are able to establish that gold mining in the early colonial period was not an ‘open access/public good’ (non-excludability, non-rivalry) or a ‘common pool’ (non-excludability, rivalry) resource.",
+   "id": 164
+  },
+  {
+   "page": 16,
+   "region": "p15-text#8",
+   "kind": "text",
+   "text": "Gold mining during the Wayanad gold rush (Phase II), in comparison, was clearly a private good exhibiting elements of both excludability and rivalry amongst miners. The period was also marked by intense speculation for short-term gain that stemmed from the geo-political and economic order of the time. Thus, gold mining in this phase witnessed the intensive deployment of capital and wage labour.",
+   "id": 165
+  },
+  {
+   "page": 16,
+   "region": "p15-text#9",
+   "kind": "text",
+   "text": "It would not be wrong to say that Phase III of mining was an “open access” phase due to the expansion of the activities on disputed Janmam or Section 17 land. However, over time, it is slowly acquiring the shape of a commons, as creation of new mining areas is now strictly restricted with the Forest Department *acquiring defacto* claim over forested lands. With mining activity restricted to deined and already opened areas, rivalry in natural resource exploitation is likely. This may be one reason for the decline in the number of *kuruba* involved in mining unlike in the irst two phases when their involvement was heavy.",
+   "id": 166
+  },
+  {
+   "page": 16,
+   "region": "p15-text#10",
+   "kind": "text",
+   "text": "This study spanning a period of two centuries establishes that change cannot be attributed to only internal factors like availability of gold in the region, disruptive changes in technology, or eiciency of the factors of production. Rather, external circumstances can also play a critical role in shaping and reshaping institutions, such as the decline of bimetallism and the rise of a monometallic gold standard in the 1870s. Thus, two critical factors have played a role in the decline and growth of gold mining and the evolution, albeit non-linear, of distinct institutional structures in the region. First, the decline in gold demand as countries moved away from a gold standard in the early part of",
+   "id": 167
+  },
+  {
+   "page": 17,
+   "region": "p16-text#1",
+   "kind": "text",
+   "text": "11",
+   "id": 169
+  },
+  {
+   "page": 17,
+   "region": "p16-text#2",
+   "kind": "text",
+   "text": "the twentieth century. Second, the arrival and settlement of Sri Lankan repatriates in the region in the latter half of the twentieth century, without many alternative avenues for livelihood.",
+   "id": 170
+  },
+  {
+   "page": 17,
+   "region": "p16-text#3",
+   "kind": "text",
+   "text": "Table 7 summarizes the threephases of gold mining in the Nilgiri-Wayanad region by integratingan artisanal and small-scale mining (ASM) and an informal mining-based analysis with a property rights-based analysis, in particular, the principles of ‘excludability’ and ‘rivalry’.",
+   "id": 171
+  },
+  {
+   "page": 17,
+   "region": "p16-text#4",
+   "kind": "section_header",
+   "text": "Table 7: Institutions of gold mining over the past two centuries",
+   "id": 172
+  },
+  {
+   "page": 17,
+   "region": "p16-text#5",
+   "kind": "section_header",
+   "text": "Phase",
+   "id": 173
+  },
+  {
+   "page": 17,
+   "region": "p16-text#6",
+   "kind": "section_header",
+   "text": "Excludability",
+   "id": 174
+  },
+  {
+   "page": 17,
+   "region": "p16-text#7",
+   "kind": "section_header",
+   "text": "Rivalry",
+   "id": 175
+  },
+  {
+   "page": 17,
+   "region": "p16-text#8",
+   "kind": "section_header",
+   "text": "Legal status and scale",
+   "id": 176
+  },
+  {
+   "page": 17,
+   "region": "p16-text#9",
+   "kind": "section_header",
+   "text": "Communities",
+   "id": 177
+  },
+  {
+   "page": 17,
+   "region": "p16-text#10",
+   "kind": "text",
+   "text": "Early colonial phase (up to 1860s)",
+   "id": 178
+  },
+  {
+   "page": 17,
+   "region": "p16-text#11",
+   "kind": "text",
+   "text": "Yes (with tax structure) Minimal Formal-artisanal",
+   "id": 179
+  },
+  {
+   "page": 17,
+   "region": "p16-text#12",
+   "kind": "text",
+   "text": "*kuruba, paniya, mapillah* (engaged as labour), landlords and feudatories Corporatization phase (1870s to 1900)",
+   "id": 180
+  },
+  {
+   "page": 17,
+   "region": "p16-text#13",
+   "kind": "text",
+   "text": "Yes Yes Formal-industrial Privatization of property with corporate mining initiatives Sri Lankan repatriate phase (1980s onward)",
+   "id": 181
+  },
+  {
+   "page": 17,
+   "region": "p16-text#14",
+   "kind": "text",
+   "text": "Minimal Several instances Informal-small scale",
+   "id": 182
+  },
+  {
+   "page": 17,
+   "region": "p16-text#15",
+   "kind": "text",
+   "text": "Interestingly, *kuruba* are not all that much involved in the activity at present while the *paniya* continue to do so.  In addition, Sri Lankan repatriates are engaged in mining in signiﬁcant numbers",
+   "id": 183
+  },
+  {
+   "page": 17,
+   "region": "p16-text#16",
+   "kind": "text",
+   "text": "9.",
+   "id": 184
+  },
+  {
+   "page": 17,
+   "region": "p16-text#17",
+   "kind": "section_header",
+   "text": "Conclusion",
+   "id": 185
+  },
+  {
+   "page": 17,
+   "region": "p16-text#18",
+   "kind": "text",
+   "text": "This paper shows that a number of factors worked together to create a situation in which informal mining came to prevail in the Pandalur, Nadugani, and Devala regions. Mining activity in the region dates back to the 1830s and, according to available documented history, back then, it was formal-artisanal while contemporary mining, which is informal and small-scale, is largely shaped by the unique history of the local context. Hence, currently, a large proportion of informal miners belong to the Sri Lankan repatriate communities though there is a smaller percentage of the native population too involved in this informal-artisanal gold mining activity.",
+   "id": 186
+  },
+  {
+   "page": 17,
+   "region": "p16-text#19",
+   "kind": "text",
+   "text": "The historical, social, legal and economic aspects considered together show the complexity associated with mining that transited from a formal to an informal process. However, a few important aspects that come out clearly from this explorative study are worth noting. One, the prevalence of informal gold mining in India is very much a fact even at present. Second, people who engage in this mining activity are poor and belong to vulnerable social groups, with informal mining contributing substantially to their livelihood. Third, the long history of gold mining shows a transition in the type of institution—a transition shaped not only by forces internal to the economy but by political and economic forces that are external and global, both of which have played a critical role in shaping the institutions.",
+   "id": 187
+  },
+  {
+   "page": 17,
+   "region": "p16-text#20",
+   "kind": "text",
+   "text": "Our analysis based on a property rights framework shows that institutional transition over the centuries has moved from 'excludability' to 'non-excludability' and, at the same time, from a 'well-deined' to an 'ill-deined' property rights structure. Incorporating the existing parlance of ASM and informal mining, we show that the institutions have moved from a formal to an informal structure and, in the case of technology, from artisanal to non-artisanal. The scale of the economy remains small barring the speculative phase of the last two decades of the 19th century. It is the historical-institutional perspective on gold mining in the Nilgiri-Wayanad region that has enabled us to elicit these nuances.",
+   "id": 188
+  },
+  {
+   "page": 18,
+   "region": "p17-text#0",
+   "kind": "text",
+   "text": "South Asian Network for Development and Environmental Economics 12",
+   "id": 189
+  },
+  {
+   "page": 18,
+   "region": "p17-text#1",
+   "kind": "section_header",
+   "text": "Acknowledgements",
+   "id": 190
+  },
+  {
+   "page": 18,
+   "region": "p17-text#2",
+   "kind": "text",
+   "text": "We acknowledge with gratitude the insightful comments of the reviewer of the Economic and Political Weekly that helped us to bring the paper to its current shape. We acknowledge too the inancial and technical support from the South Asian Network for Development and Environmental Economics (SANDEE). In addition, SANDEE provided academic support from experts through regular meetings and interactions. Our special thanks to Professor Jean Marie Baland for reading through the drafts and helping us at diferent stages of this work and Professor Carmen Wickramagamage meticulously copy-editing the draft paper. The study also beneited from inancial support from the Australian Research Council through the Australian National University, Canberra, from its ARC LP ‘Going for Gold’. The ieldwork support, especially, from Ms. Manswini Karthik and the respondents is duly acknowledged.",
+   "id": 191
+  },
+  {
+   "page": 19,
+   "region": "p18-text#1",
+   "kind": "text",
+   "text": "13",
+   "id": 193
+  },
+  {
+   "page": 19,
+   "region": "p18-text#2",
+   "kind": "section_header",
+   "text": "References",
+   "id": 194
+  },
+  {
+   "page": 19,
+   "region": "p18-text#3",
+   "kind": "text",
+   "text": "Baber, T.H. (1830),‘Journal of a route of the Neelghurries from Calicut’, *The Asiatic Journal and Monthly Register of British and Foreign India, China, and Australasia* 3 (New Series, Sept–Dec. 1830): 310–316.",
+   "id": 195
+  },
+  {
+   "page": 19,
+   "region": "p18-text#4",
+   "kind": "text",
+   "text": "Barzel, Yoram (1997), Economic Analysis of Property Rights, 2nd Edition. Cambridge: Cambridge University Press. Bergein, (1834), ‘Gold mines of Malabar’, *The Mechanics’ Magazine, Museum, Register, Journal, and Gazette* 20 (October 5, 1833 – March 29, 1834): 123–124.",
+   "id": 196
+  },
+  {
+   "page": 19,
+   "region": "p18-text#5",
+   "kind": "text",
+   "text": "Available at: https://books.google.co.in/books?id=_A4FAAAAQAAJ[accessed on 22nd January 2017] Coase, R.H. (1937), ‘*The nature of the ﬁrm*’, *Economica* 4(16): 386–405.",
+   "id": 197
+  },
+  {
+   "page": 19,
+   "region": "p18-text#6",
+   "kind": "text",
+   "text": "Coase, R.H. (1959), ‘The Federal Communications Commission’, *Journal of Law and Economics* 2(October): 1–40. Deb, M., G. Tiwari, and K. Lahiri-Dutt (2008), ‘Artisanal and small-scale mining in India: Selected studies and an overview of the issues’, *International Journal of Mining, Reclamation and Environment* 22(3): 194–209.",
+   "id": 198
+  },
+  {
+   "page": 19,
+   "region": "p18-text#7",
+   "kind": "text",
+   "text": "Demsetz, H. (1967), ‘Towards a theory of property rights’, *The American Economic Review* 57 (2):347–359. Francis, W. (1908), *Madras District Gazetteers: The Nilgiris*, Madras: Government Press.",
+   "id": 199
+  },
+  {
+   "page": 19,
+   "region": "p18-text#8",
+   "kind": "text",
+   "text": "International Institute of Environment and Development (IIED) and World Business Council for Sustainable Development (WBCSD) (2002), Breaking New Ground: Mining, Minerals and Sustainable Development, London: Earthscan Publications, Ltd.",
+   "id": 200
+  },
+  {
+   "page": 19,
+   "region": "p18-text#9",
+   "kind": "text",
+   "text": "International Labour Organization (ILO) (1999), Report for discussion at the Tripartite Meeting on Social and Labour Issues in Small-scale Mines, Geneva: International Labour Organisation.",
+   "id": 201
+  },
+  {
+   "page": 19,
+   "region": "p18-text#10",
+   "kind": "text",
+   "text": "Jennings, S. (1881), My Visit to the Goldﬁelds in the South-East Wynaad, London: Chapman and Hall Limited. King, W. (1875), ‘Preliminary notes on the gold ﬁelds of South East Wayanad, Madras Presidency’, *Records of the Geological Survey of India* Vol. VIII, London: Trubner & Co., 29–45.",
+   "id": 202
+  },
+  {
+   "page": 19,
+   "region": "p18-text#11",
+   "kind": "text",
+   "text": "Lahiri-Dutt, Kunatala (2004), ‘Informality in mineral resource management in Asia: Raising questions relating to community economies and sustainable development’, *Natural Resource Forum* 28: 123-132.",
+   "id": 203
+  },
+  {
+   "page": 19,
+   "region": "p18-text#12",
+   "kind": "text",
+   "text": "Libecap, G.D. (1978), ‘Economic variables and the development of the law: The case of Western mineral rights’, *The Journal of Economic History* 38(2): 338–362.",
+   "id": 204
+  },
+  {
+   "page": 19,
+   "region": "p18-text#13",
+   "kind": "text",
+   "text": "Libecap, G.D. (1989), ‘Distributional issues in contracting for property rights’, *Journal of Institutional and Theoretical Economics* 145(1): 6–24.",
+   "id": 205
+  },
+  {
+   "page": 19,
+   "region": "p18-text#14",
+   "kind": "text",
+   "text": "Liebowitz, S. and S. Margolis (September 2000), in Bouckaert, Boudewijn and De Geest, Gerrit (eds.), *Encyclopaedia of Law and Economics, Volume I, The History and Methodology of Law and Economics, Cheltenham, Edward Elgar,* 981–998.",
+   "id": 206
+  },
+  {
+   "page": 19,
+   "region": "p18-text#15",
+   "kind": "text",
+   "text": "Literary World (1881), ‘A visit to the goldﬁelds (Review of the book), Volume XXIV (New Series, From July to December, 1881), London: James Clarke and Co., 186–188.",
+   "id": 207
+  },
+  {
+   "page": 19,
+   "region": "p18-text#16",
+   "kind": "text",
+   "text": "Menon, A. (2014), ‘The Godavarman judgment: Erasing the plurality of land use in Gudalur, Nilagiri’,in M. Bavinck and A. Jyotishi (eds.), Conﬂict, Negotiations and Natural Resource Management: A Legal Pluralism Perspective from India, London: Routledge, 33–50.",
+   "id": 208
+  },
+  {
+   "page": 19,
+   "region": "p18-text#17",
+   "kind": "text",
+   "text": "North, D.C. (1990), Institutions, Institutional Change and Economic Performance, New York: Cambridge University Press. North, D.C. (1993), Institutions and Credible Commitment, *Journal of Institutional* and *Theoretical Economics (JITE)/ Zeitschrift Für Die Gesamte Staatswissenschaft* 149(1): 11-23.",
+   "id": 209
+  },
+  {
+   "page": 19,
+   "region": "p18-text#18",
+   "kind": "text",
+   "text": " Available at: http://www.jstor.org/stable/40751576 [accessed on 22nd January 2017] Ostrom, E. (2005), Understanding Institutional Diversity,Princeton: Princeton University Press.",
+   "id": 210
+  },
+  {
+   "page": 20,
+   "region": "p19-text#0",
+   "kind": "text",
+   "text": "South Asian Network for Development and Environmental Economics 14",
+   "id": 211
+  },
+  {
+   "page": 20,
+   "region": "p19-text#1",
+   "kind": "text",
+   "text": "Pillai, R.S. (2012), ‘Indo–Sri Lankan Pact of 1964 and the problem of statelessness: A critique’, *Afro-Asian Journal of Social Sciences* 3(1): 1–14.",
+   "id": 212
+  },
+  {
+   "page": 20,
+   "region": "p19-text#2",
+   "kind": "text",
+   "text": " Available at: http://www.onlineresearchjournals.com/aajoss/art/82.pdf[accessed on 22nd January 2017] Sivramkrishna, S. (2015), In Search of Stability: Economics of Money, History of the Rupee, New Delhi: Manohar. United Nations Development Programme (UNDP) (1999), Artisanal Mining and Sustainable Livelihoods, New York, NY: United Nations Development Programme (UNDP).",
+   "id": 213
+  },
+  {
+   "page": 20,
+   "region": "p19-text#3",
+   "kind": "text",
+   "text": "Val. Ball (1869), On the occurrence of gold in the District of Singhbhum’, *Records of the Geological Survey of India* 2 (Pt. 1): 11–14.",
+   "id": 214
+  },
+  {
+   "page": 20,
+   "region": "p19-text#4",
+   "kind": "text",
+   "text": "Williamson, O.E. (1981),‘The economics of organization: The transaction cost approach’, *The American Journal of Sociology* 87(3): 548–577.",
+   "id": 215
+  },
+  {
+   "page": 20,
+   "region": "p19-text#5",
+   "kind": "text",
+   "text": "Williamson, O.E. (2000), ‘The new institutional economics: Taking stock, looking ahead’, *Journal of Economic Literature* 38 (3): 595–613.",
+   "id": 216
+  }
+ ]
+}

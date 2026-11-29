@@ -1,0 +1,217 @@
+{
+ "meta": {
+  "work_id": 101972258,
+  "title": "A better alternative to the Congress’s poll promises in Karnataka",
+  "title_printed": "A better alternative to the Congress’s poll promises in Karnataka",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2023-05-18",
+  "venue": "Moneycontrol",
+  "kind": "column",
+  "standfirst": "Most of the schemes being proposed by the Congress will immediately enhance demand without addressing the issues related to the supply-side-this will be inflationary",
+  "source_url": "https://www.academia.edu/101972258/A_better_alternative_to_the_Congress_poll_promises_in_Karnataka",
+  "academia": {
+   "work_id": 101972258,
+   "title": "A better alternative to the Congress' poll promises in Karnataka",
+   "url": "https://www.academia.edu/101972258/A_better_alternative_to_the_Congress_poll_promises_in_Karnataka",
+   "venue": "Moneycontrol",
+   "year": 2023,
+   "abstract": "Most of the schemes being proposed by the Congress will immediately enhance demand without addressing the issues related to the supply-side-this will be inflationary.",
+   "attachment_id": 102363553,
+   "download_url": "https://www.academia.edu/attachments/102363553/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/102363553/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-r4",
+    "kind": "figure",
+    "text": "Congress workers celebrate party's victory in the elections (PTI photo) Congress workers celebrate party's victory in the elections (PTI photo)",
+    "why": "figure_check_rights:photo"
+   },
+   {
+    "page": 1,
+    "region": "p0-r5",
+    "kind": "caption",
+    "text": "Congress workers celebrate party's victory in the elections (PTI photo)",
+    "why": "caption_of_unpublished_figure"
+   },
+   {
+    "page": 1,
+    "region": "p0-r12",
+    "kind": "page_number",
+    "text": "1",
+    "why": "page_number"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#0",
+    "kind": "text",
+    "text": "2 ",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#0",
+    "kind": "text",
+    "text": "3 ",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#3",
+    "kind": "section_header",
+    "text": "Sashi Sivramkrishna studies macroeconomics from a Modern Money Theory (MMT) perspective).",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#4",
+    "kind": "section_header",
+    "text": "Views are personal and do not represent the stand of this publication.",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#5",
+    "kind": "text",
+    "text": "A better alternative to the Congress’s poll promises in Karnataka (moneycontrol.com)",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-r6",
+   "kind": "section_header",
+   "text": "Highlights",
+   "id": 4
+  },
+  {
+   "page": 1,
+   "region": "p0-r7",
+   "kind": "list",
+   "items": [
+    "The Congress’s promises will amount to additional state expenditure of roughly 3.3 percent",
+    "of Karnataka’s Gross State Domestic Product"
+   ],
+   "id": 5
+  },
+  {
+   "page": 1,
+   "region": "p0-r8",
+   "kind": "list",
+   "items": [
+    "Giving people the purchasing power to buy goods and services is no doubt necessary, but if",
+    "there isn’t adequate supply of these goods and services, inflationary pressures will build up"
+   ],
+   "id": 6
+  },
+  {
+   "page": 1,
+   "region": "p0-r9",
+   "kind": "list",
+   "items": [
+    "A universal job guarantee (UJG) scheme as the most effective and sustainable scheme to",
+    "target unemployment and poverty"
+   ],
+   "id": 7
+  },
+  {
+   "page": 1,
+   "region": "p0-r10",
+   "kind": "list",
+   "items": [
+    "Integrating MNREGA with a wage goods strategy and progressively expanding its reach",
+    "could be a superior strategy"
+   ],
+   "id": 8
+  },
+  {
+   "page": 1,
+   "region": "p0-r11#0",
+   "kind": "text",
+   "text": "Soon after the Congress victory in the Karnataka elections, there are concerns being raised as to the impact of implementation of their poll promises on the state’s exchequer. Reports suggest that their five major poll promises – free bus rides to women, Rs 2,000 per month to women head of families, Rs 3,000 unemployment allowance to graduates and Rs 1,500 allowance to diploma holders, 10 kg of rice to BPL families and 200 units of free power to every household every month along with other schemes to fishers and promises to purchase cow dung – will amount to additional state expenditure of some Rs 62,000 crore or roughly 3.3 percent of Karnataka’s Gross State Domestic Product.",
+   "id": 9
+  },
+  {
+   "page": 2,
+   "region": "p1-text#1",
+   "kind": "text",
+   "text": "Given that the Congress will make any success in prompt implementation of these promises its major plank in forthcoming elections in other states, as well as in the general elections in 2024, it reopens a larger debate on ‘freebies’.",
+   "id": 11
+  },
+  {
+   "page": 2,
+   "region": "p1-text#2",
+   "kind": "text",
+   "text": "Instead of getting mired with data on sources of funds for state government expenditures it is useful to look at the issue from a broader perspective. Modern Money Theory (MMT) can throw light on an issue that is only likely to get bigger given the challenges of widespread youth unemployment, growing economic inequalities and insecurities that people face.",
+   "id": 12
+  },
+  {
+   "page": 2,
+   "region": "p1-text#3",
+   "kind": "text",
+   "text": "From a purely financial angle, MMT has espoused that an economically sovereign government can never go bankrupt in its own currency.  The government is often seen as being in the same position as the private sector including businesses and households. This is untrue – the government is the issuer of currency while the private sector is a user.  Government debt is settled only through (re)issue of its own (new) financial liabilities whereas the private sector must settle debt with government (or commercial bank) liabilities.  MMT, however, argues that it is only the *central* government that is truly in this privileged position. State and local governments as well as municipalities are not issuers of currency and should therefore be relegated to the position of the private sector.",
+   "id": 13
+  },
+  {
+   "page": 2,
+   "region": "p1-text#4",
+   "kind": "text",
+   "text": "While this is perhaps technically correct, state government debt is implicitly backed by the central government. A debt default by a state would throw its economy into recession that will ultimately have to be bailed out by the central government. It is interesting to go back to November 2019 when the RBI allowed retail investors to buy state development loans (SDLs) and note the remarks of the RBI Governor: “On the due date of repayment, RBI automatically debits the state government account and makes the repayment. So, there is an implicit sovereign guarantee... they [SDLs] would not and cannot be considered risky.\"",
+   "id": 14
+  },
+  {
+   "page": 2,
+   "region": "p1-text#5",
+   "kind": "text",
+   "text": "More than money and finances, MMT shifts the debate over freebies to the availability of real resources that are necessary to meet the objectives of such schemes. In other words, is there enough electricity to provide, is there enough rice to distribute and buses or bus seats for women and for all commuters? If there aren’t, problems of shortages will arise when prices as a rationing mechanism are suppressed.",
+   "id": 15
+  },
+  {
+   "page": 2,
+   "region": "p1-text#6",
+   "kind": "text",
+   "text": "Providing cash transfers also faces the same question of real resource availability. Giving people the purchasing power to buy goods and services is no doubt necessary; however, is there adequate supply of these goods and services that they will want to buy in the market? If not, inflationary pressures will build up, ultimately hurting the poor most. On the positive side, cash transfers can be useful in boosting aggregate demand especially when business is sluggish. Moreover, more robust demand could also have a positive effect on investment spending.",
+   "id": 16
+  },
+  {
+   "page": 2,
+   "region": "p1-text#7",
+   "kind": "text",
+   "text": "The problem of moral hazard in the freebie debate must also be addressed – giving free grain to BPL families, many of them possibly marginal farmers, may result in them ceasing to engage in subsistence agriculture and look up to the government for free food instead. This could ultimately have an adverse impact on overall food production and food security in the longer term.",
+   "id": 17
+  },
+  {
+   "page": 2,
+   "region": "p1-text#8",
+   "kind": "text",
+   "text": "It is for these reasons that MMT advocates a universal job guarantee (UJG) scheme as the most effective and sustainable scheme to target unemployment and poverty. Most of the schemes being proposed by the Congress – many being in the nature of a basic income strategy – will immediately enhance demand without addressing the issues related to the supply-side. These will be inherently inflationary and the problem can get progressively worse as people choose to opt out of the labour market thereby negatively impacting supply.",
+   "id": 18
+  },
+  {
+   "page": 3,
+   "region": "p2-text#1",
+   "kind": "text",
+   "text": "Integrating MNREGA with a wage goods strategy and progressively expanding its reach across time (more days of work) and space (urban areas) could be a superior strategy to steps in the direction of universal basic income (UBI) plan. Macroeconomically speaking, a UJG is essentially a countercyclical automatic stabilizer – as was unequivocally seen during the Covid-19 pandemic crisis – while UBI is acyclical and inherently inflationary by adding to aggregate demand and not enhancing aggregate supply or perhaps worse, contracting it.",
+   "id": 20
+  },
+  {
+   "page": 3,
+   "region": "p2-text#2",
+   "kind": "text",
+   "text": "While it may be argued that the poor are in need of immediate measures to alleviate their condition and the schemes proposed by the Congress are politically astute, MMT calls for considering UJG as a superior and sustainable *economic* strategy to alleviate the problems of unemployment and poverty.",
+   "id": 21
+  }
+ ]
+}

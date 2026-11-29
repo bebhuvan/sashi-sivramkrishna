@@ -1,0 +1,10 @@
+// Cloudflare Worker serving dist/ as static assets (no server code). Deploy with site/deploy.sh.
+{
+  "name": "sashi-sivramkrishna",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

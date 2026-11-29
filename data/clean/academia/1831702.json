@@ -1,0 +1,1032 @@
+{
+ "meta": {
+  "work_id": 1831702,
+  "title": "An economic model of self-help groups: policy implications for banks and NGO initiatives",
+  "title_printed": "AN ECONOMIC MODEL OF SELF-HELP GROUPS: POLICY IMPLICATIONS FOR BANKS AND NGO INITIATIVES",
+  "authors": [
+   "Sashi Sivramkrishna",
+   "Ramakrushna Panigrahi"
+  ],
+  "date": null,
+  "venue": "Journal of International  …, Jan 1, 2001",
+  "kind": "journal_article",
+  "standfirst": null,
+  "source_url": "https://www.academia.edu/1831702/An_economic_model_of_self_help_groups_policy_implications_for_banks_and_NGO_initiatives",
+  "academia": {
+   "work_id": 1831702,
+   "title": "An economic model of self‐help groups: policy implications for banks and NGO initiatives",
+   "url": "https://www.academia.edu/1831702/An_economic_model_of_self_help_groups_policy_implications_for_banks_and_NGO_initiatives",
+   "venue": "Journal of International  …, Jan 1, 2001",
+   "year": null,
+   "abstract": "In India, the Self-Help Group (SHG) has emerged as a suitable innovative institution in bringing formal financial sector credit to poor. This article constructs an economic typology of SHGs based on four important economic variables, namely, interest on members' savings paid by the SHG, sharing of SHG surpluses by members, members' claim on exit from the SHG and lending rates charged by the SHG to members. An economic analysis of each type of SHG shows these variables to be important in terms of the members' costs of borrowing and demand for credit. Based on the analysis, some leads for a set of policy guidelines for each type of SHG are presented.",
+   "attachment_id": 26172939,
+   "download_url": "https://www.academia.edu/attachments/26172939/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/26172939/thumbnails/1.jpg"
+  },
+  "flags": [
+   "model marked footnotes or references as clutter; kept them"
+  ],
+  "dropped": [
+   {
+    "page": 2,
+    "region": "p1-r0",
+    "kind": "page_number",
+    "text": "1120",
+    "why": "page_number"
+   },
+   {
+    "page": 2,
+    "region": "p1-r1",
+    "kind": "page_header",
+    "text": "S. Sivramkrishna and R. Panigrahi",
+    "why": "page_header"
+   },
+   {
+    "page": 3,
+    "region": "p2-r0",
+    "kind": "page_header",
+    "text": "An Economic Model of Self-Help Groups 1121",
+    "why": "page_header"
+   },
+   {
+    "page": 4,
+    "region": "p3-r0",
+    "kind": "page_number",
+    "text": "1122",
+    "why": "page_number"
+   },
+   {
+    "page": 5,
+    "region": "p4-r0",
+    "kind": "page_header",
+    "text": "An Economic Model of Self-Help Groups 1123",
+    "why": "page_header"
+   },
+   {
+    "page": 5,
+    "region": "p4-r2",
+    "kind": "caption",
+    "text": "Figure 1. A type I SHG with excess demand for loans.",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 6,
+    "region": "p5-r0",
+    "kind": "page_number",
+    "text": "1124",
+    "why": "page_number"
+   },
+   {
+    "page": 6,
+    "region": "p5-r1",
+    "kind": "page_header",
+    "text": "S. Sivramkrishna and R. Panigrahi",
+    "why": "page_header"
+   },
+   {
+    "page": 7,
+    "region": "p6-r0",
+    "kind": "page_header",
+    "text": "An Economic Model of Self-Help Groups 1125",
+    "why": "page_header"
+   },
+   {
+    "page": 8,
+    "region": "p7-r0",
+    "kind": "page_number",
+    "text": "1126",
+    "why": "page_number"
+   },
+   {
+    "page": 8,
+    "region": "p7-r1",
+    "kind": "page_header",
+    "text": "S. Sivramkrishna and R. Panigrahi",
+    "why": "page_header"
+   },
+   {
+    "page": 9,
+    "region": "p8-r0",
+    "kind": "page_header",
+    "text": "An Economic Model of Self-Help Groups 1127",
+    "why": "page_header"
+   },
+   {
+    "page": 10,
+    "region": "p9-r0",
+    "kind": "page_number",
+    "text": "1128",
+    "why": "page_number"
+   },
+   {
+    "page": 10,
+    "region": "p9-r1",
+    "kind": "page_header",
+    "text": "S. Sivramkrishna and R. Panigrahi",
+    "why": "page_header"
+   },
+   {
+    "page": 11,
+    "region": "p10-r0",
+    "kind": "page_header",
+    "text": "An Economic Model of Self-Help Groups 1129",
+    "why": "page_header"
+   },
+   {
+    "page": 11,
+    "region": "p10-r2",
+    "kind": "caption",
+    "text": "Figure 4. Type III SHG.",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 12,
+    "region": "p11-r0",
+    "kind": "page_header",
+    "text": "1130 S. Sivramkrishna and R. Panigrahi",
+    "why": "page_header"
+   },
+   {
+    "page": 4,
+    "region": "p3-r1#0",
+    "kind": "text",
+    "text": "S. Sivramkrishna and R. Panigrahi",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [
+    {
+     "id": 6,
+     "kind": "footnote",
+     "text": "*Correspondence to: Sashi Sivramkrishna, No. 11, Prime Street, Richmond Town, Bangalore-560025. India. Fax: 91.80.2211417, Tel: 91.80.2240311, email: [email address withheld] 1For a comprehensive"
+    },
+    {
+     "id": 18,
+     "kind": "footnote",
+     "text": "2Self-Help Groups are often involved in a wide range of socio-economic activities with credit being just one of them. In this paper when we refer to an SHG, we do so only to its credit activity. 3For "
+    },
+    {
+     "id": 37,
+     "kind": "footnote",
+     "text": "8In all three types, savings refer to principal saved and do not include interest on savings. 9Though some SHGs charge variable rates, these are usually purpose related, i.e. higher rates for consumpt"
+    },
+    {
+     "id": 107,
+     "kind": "footnote",
+     "text": "27 Once again, as in note 21, we assume that the loan of Rs 1 is not used for productive purposes and therefore we ignore v1 in Figure 4."
+    }
+   ],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-r2#0",
+   "kind": "text",
+   "text": "Abstract: In India, the Self-Help Group (SHG) has emerged as a suitable innovative institution in bringing formal financial sector credit to poor. This article constructs an economic typology of SHGs based on four important economic variables, namely, interest on members' savings paid by the SHG, sharing of SHG surpluses by members, members' claim on exit from the SHG and lending rates charged by the SHG to members. An economic analysis of each type of SHG shows these variables to be important in terms of the members' costs of borrowing and demand for credit. Based on the analysis, some leads for a set of policy guidelines for each type of SHG are presented. Copyright © 2001 John Wiley & Sons, Ltd.",
+   "id": 2
+  },
+  {
+   "page": 1,
+   "region": "p0-r3",
+   "kind": "section_header",
+   "text": "INTRODUCTION",
+   "id": 3
+  },
+  {
+   "page": 1,
+   "region": "p0-r4#0",
+   "kind": "text",
+   "text": "The economics of micro finance views market failure as the primary reason for the inability of formal financial institutions (FFIs) to directly serve the needs of poor individuals. Various innovative schemes have found ways out of this impasse, making credit to the poor a financially viable proposition. These schemes have increased loan recovery rates and reduced the high fixed costs in dealing with small and frequent loans, thereby allowing FFIs to give poor borrowers access to credit at reasonable rates of interest.",
+   "id": 4
+  },
+  {
+   "page": 1,
+   "region": "p0-r5#0",
+   "kind": "text",
+   "text": "Innovative schemes, including intensive loan collection methods and incentives to repay, savings schemes as loan insurance, group lending and other peer monitoring devices, have been widely adopted in many countries and the experiences of institutions like the Grameen Bank in Bangladesh, the BancoSol in Bolivia and KREP in Kenya are well documented.1",
+   "id": 5
+  },
+  {
+   "page": 1,
+   "region": "p0-r6",
+   "kind": "footnote",
+   "text": "*Correspondence to: Sashi Sivramkrishna, No. 11, Prime Street, Richmond Town, Bangalore-560025. India. Fax: 91.80.2211417, Tel: 91.80.2240311, email: [email address withheld] 1For a comprehensive survey on the economics of micro finance and various innovative schemes, see Hulme and Mosley (1996).",
+   "id": 6
+  },
+  {
+   "page": 2,
+   "region": "p1-r2#0",
+   "kind": "text",
+   "text": "In India, the Self-Help Group (SHG)2, has emerged as a suitable innovative institution to link poor borrowers to FFIs. The credit activity of an SHG typically begins with its members' own savings and some supplementary resources in the form of grants or interest-free loans, used as a revolving fund to provide loans to individual members.3 With sufficient experience, the SHG then seeks to enhance its revolving fund by obtaining grants and loans from NGOs and FFIs, including commercial banks and re-finance organizations like the National Bank for Agriculture and Rural Development (NABARD) and Small Industries Development Bank of India (SIDBI).",
+   "id": 7
+  },
+  {
+   "page": 2,
+   "region": "p1-r3#0",
+   "kind": "text",
+   "text": "Though SHG credit remains a small fraction of total refinance to the rural sector in India, it is expected to grow into an important credit delivery system to the rural poor. NABARD (1999) envisages the SHG-bank linkage program to ‘cover at least one third of the rural population by the year 2008 through one million SHGs’. In tune with these expectations, most studies elaborate on the ‘success’ of the SHG in reducing FFI lending costs, increasing loan recovery rates to very high levels4 and giving the rural poor access to formal credit.",
+   "id": 8
+  },
+  {
+   "page": 2,
+   "region": "p1-r4#0",
+   "kind": "text",
+   "text": "This paper does not examine these claims. Instead, it draws attention to four economic",
+   "id": 9
+  },
+  {
+   "page": 2,
+   "region": "p1-r4#1",
+   "kind": "text",
+   "text": "variables, namely:",
+   "id": 10
+  },
+  {
+   "page": 2,
+   "region": "p1-r4#2",
+   "kind": "text",
+   "text": "(i.) Interest on member’s savings paid by the SHG.",
+   "id": 11
+  },
+  {
+   "page": 2,
+   "region": "p1-r4#3",
+   "kind": "text",
+   "text": "(ii.) Sharing of SHG surpluses5 by its members.",
+   "id": 12
+  },
+  {
+   "page": 2,
+   "region": "p1-r4#4",
+   "kind": "text",
+   "text": "(iii.) Member’s claim on exit from the SHG.",
+   "id": 13
+  },
+  {
+   "page": 2,
+   "region": "p1-r4#5",
+   "kind": "text",
+   "text": "(iv.) Lending interest rates charged to members by the SHG.",
+   "id": 14
+  },
+  {
+   "page": 2,
+   "region": "p1-r5#0",
+   "kind": "text",
+   "text": "As we will see, the choice6 of these variables has a significant effect on each member’s cost of borrowing and demand for credit; the outcome not necessarily being in the best interest of the SHG or its members. A set of economic guidelines on the most appropriate choice of these variables, based on an understanding of the economics of SHGs, needs to be developed and passed on to SHGs by FFIs and NGOs involved in such initiatives.",
+   "id": 15
+  },
+  {
+   "page": 2,
+   "region": "p1-r6",
+   "kind": "section_header",
+   "text": "AN ECONOMIC TYPOLOGY OF SHGs",
+   "id": 16
+  },
+  {
+   "page": 2,
+   "region": "p1-r7#0",
+   "kind": "text",
+   "text": "From available studies and reports, supplemented by discussions with NGO co-ordinators, we construct an economic typology of SHGs in Table 1. This typology is not exhaustive. Several permutations and combinations in the economic organisation of SHGs are possible. However, the three types constructed below do reflect what is most commonly found in practice in India.7",
+   "id": 17
+  },
+  {
+   "page": 2,
+   "region": "p1-r8",
+   "kind": "footnote",
+   "text": "2Self-Help Groups are often involved in a wide range of socio-economic activities with credit being just one of them. In this paper when we refer to an SHG, we do so only to its credit activity. 3For a practitioner’s view of SHGs, see Fernandez (1998) 4Fernandez (1998) and Karmakar (1999) report recovery rates of 95 per cent. During discussions with NGO workers, recovery rates reported were as high as 99 per cent, if not 100 per cent. 5Surpluses are income from lending less cost, including any interest payments on loans, members’ savings, etc. 6Choice here means both, qualitative or a matter of policy, as well as quantitative or assigning values to the variable. For example, the SHG will first have to decide whether it would pay members interest on savings and, if yes, the percentage of interest to be paid. 7The common feature of SHG are their membership size of 15–20 and monthly contribution of about Indian Rupees 20 (approximately US $ 0.5). This amount is typical but could vary. Weekly, instead of monthly, contributions are also common depending on how wages are received by members.",
+   "id": 18
+  },
+  {
+   "page": 3,
+   "region": "p2-r1",
+   "kind": "table",
+   "text": "Table 1. Economic typology of SHGs. Type I Type II Type III Interest on member's savings No Yes No Sharing of surpluses No No Yes Member's claim on exit from SHG Savings8 Savings Savings Interest rate on lending9 Fixed & unique Fixed & unique Fixed & unique",
+   "id": 19
+  },
+  {
+   "page": 3,
+   "region": "p2-r2",
+   "kind": "section_header",
+   "text": "ASSUMPTIONS, NOTATIONS AND NUMERICAL VALUES",
+   "id": 20
+  },
+  {
+   "page": 3,
+   "region": "p2-r3#0",
+   "kind": "text",
+   "text": "We make the following assumptions throughout our analysis:",
+   "id": 21
+  },
+  {
+   "page": 3,
+   "region": "p2-r4",
+   "kind": "list",
+   "items": [
+    "No transactions costs in lending and borrowing, like documentation, travel costs, etc.",
+    "The SHG begins with members' savings only. The SHG subsequently decides whether or not to seek external grants and loans.",
+    "The entire Common Fund of the SHG, which consists of members savings, surpluses earned as well as grants and external loans (if taken), is available for lending. No reserves are held by the SHG.",
+    "Loans are used for productive or financial investment only. Loans for consumption and contingencies are not explicitly considered."
+   ],
+   "id": 22
+  },
+  {
+   "page": 3,
+   "region": "p2-r5#0",
+   "kind": "text",
+   "text": "We use the following notations and abbreviations:",
+   "id": 23
+  },
+  {
+   "page": 3,
+   "region": "p2-r5#1",
+   "kind": "text",
+   "text": "m = number of members in the SHG",
+   "id": 24
+  },
+  {
+   "page": 3,
+   "region": "p2-r5#2",
+   "kind": "text",
+   "text": "Mj = an individual member where j = 1, . . . , m",
+   "id": 25
+  },
+  {
+   "page": 3,
+   "region": "p2-r5#3",
+   "kind": "text",
+   "text": "sj = savings of each member j.",
+   "id": 26
+  },
+  {
+   "page": 3,
+   "region": "p2-r5#4",
+   "kind": "text",
+   "text": "d = interest forgone on savings; for example, if a member deposited her savings in a local bank or post office instead of the SHG. Members consider this forgone interest a fixed cost.",
+   "id": 27
+  },
+  {
+   "page": 3,
+   "region": "p2-r5#5",
+   "kind": "text",
+   "text": "e = interest rate paid by the SHG to members on savings as in type II SHG only.",
+   "id": 28
+  },
+  {
+   "page": 3,
+   "region": "p2-r5#6",
+   "kind": "text",
+   "text": "r = the SHG's lending rate to members which is fixed and unique; r is also the marginal cost of borrowing.",
+   "id": 29
+  },
+  {
+   "page": 3,
+   "region": "p2-r5#7",
+   "kind": "text",
+   "text": "Lj = amount borrowed by each member j from the SHG.",
+   "id": 30
+  },
+  {
+   "page": 3,
+   "region": "p2-r5#8",
+   "kind": "text",
+   "text": "Dj = member j's demand curve which is also her marginal return curve.",
+   "id": 31
+  },
+  {
+   "page": 3,
+   "region": "p2-r5#9",
+   "kind": "text",
+   "text": "ARj = member j's average return curve10",
+   "id": 32
+  },
+  {
+   "page": 3,
+   "region": "p2-r5#10",
+   "kind": "text",
+   "text": "X = external loans and grants; X is taken net of any interest payable on these loans.",
+   "id": 33
+  },
+  {
+   "page": 3,
+   "region": "p2-r5#11",
+   "kind": "text",
+   "text": "CF = Common Fund",
+   "id": 34
+  },
+  {
+   "page": 3,
+   "region": "p2-r5#12",
+   "kind": "text",
+   "text": "Rs = Indian Rupees",
+   "id": 35
+  },
+  {
+   "page": 3,
+   "region": "p2-r5#13",
+   "kind": "text",
+   "text": "For sake of graphical illustration, we assume m = 2. Though one needs to be cautious in generalizing arguments from numerical examples, we thought it appropriate to use a few in our analysis. The values chosen for the variables are based on convenience, though close",
+   "id": 36
+  },
+  {
+   "page": 3,
+   "region": "p2-r6",
+   "kind": "footnote",
+   "text": "8In all three types, savings refer to principal saved and do not include interest on savings. 9Though some SHGs charge variable rates, these are usually purpose related, i.e. higher rates for consumption loans, not on the basis of size or duration of loan. Moreover, in spite of close monitoring of loan usage by other group members, the fungibility of credit makes it very difficult to ascertain the actual use of credit. Lending rates of SHGs are typically 2 per cent per month, which is higher than direct borrowing from FFIs and much lower than informal market rates that are usually in the region of 5 per cent per month. 10The slope of the marginal return curve is not twice that of the average return curve since we take these as percentages of loan amount.",
+   "id": 37
+  },
+  {
+   "page": 4,
+   "region": "p3-r2#0",
+   "kind": "text",
+   "text": "to what is found in the ‘real-world’. Unless otherwise specified, we will use the following",
+   "id": 39
+  },
+  {
+   "page": 4,
+   "region": "p3-r3#0",
+   "kind": "text",
+   "text": "values for the variables given below: s1 = s2 = Rs.240 d = 0.10 e = 0.06 r = 0.24",
+   "id": 40
+  },
+  {
+   "page": 4,
+   "region": "p3-r4",
+   "kind": "section_header",
+   "text": "AN ECONOMIC ANALYSIS OF A TYPE I SHG",
+   "id": 41
+  },
+  {
+   "page": 4,
+   "region": "p3-r5#0",
+   "kind": "text",
+   "text": "In a type I SHG, the Average Borrowing Cost11 of each member j is:",
+   "id": 42
+  },
+  {
+   "page": 4,
+   "region": "p3-r6",
+   "kind": "formula",
+   "text": "ABCj = dsj + rLj / Lj for j = 1, . . . , m",
+   "id": 43
+  },
+  {
+   "page": 4,
+   "region": "p3-r7#0",
+   "kind": "text",
+   "text": "or",
+   "id": 44
+  },
+  {
+   "page": 4,
+   "region": "p3-r8",
+   "kind": "formula",
+   "text": "ABCj = dsj / Lj + r (1)",
+   "id": 45
+  },
+  {
+   "page": 4,
+   "region": "p3-r9#0",
+   "kind": "text",
+   "text": "Figure 112 illustrates the economic decisions of the SHG members where the Common Fund OO' > = L1 + L2. Borrowing by L1 (L2) is measured in the direction O–O' (O'–O). At L1 = L2 = 0.5(OO'), ABC1 = ABC2 = d + r. This means that a member can borrow her share of CF at an average cost equal to the foregone interest on savings, d, plus the lending rate, r. If a member can increase her loan share beyond (1/m)(CF), she can reduce her average costs, but only at the expense of other members who will incur an average cost greater than d + r. Where a member borrows the entire CF, ABC = (d/m) + r, since sj = ∑Lj/m and Lj = ∑Lj, summing over j = 1, . . . ,m.",
+   "id": 46
+  },
+  {
+   "page": 4,
+   "region": "p3-r10",
+   "kind": "section_header",
+   "text": "An Ideal Type I SHG",
+   "id": 47
+  },
+  {
+   "page": 4,
+   "region": "p3-r11#0",
+   "kind": "text",
+   "text": "Suppose, in a two member SHG, as in figure 1, we have a situation where the demand for loans of both members exceeds the CF. Given the co-operative nature of an SHG, we can expect each member to obtain a loan of equal size or L1 = L2 = 0.5(CF). With X = 0, each member then, in effect, is borrowing her own savings, at an average borrowing cost of (d + r), which in our numerical example is 34 per cent. The question arises as to what motivates people to borrow their own savings at a cost. We give two possible reasons.",
+   "id": 48
+  },
+  {
+   "page": 4,
+   "region": "p3-r12",
+   "kind": "list",
+   "items": [
+    "(i) Equal loan size does not mean equal loan amounts. Loan size, strictly speaking, is the",
+    "product of loan amount and loan duration. This makes it possible for members to get",
+    "access, at a time, to a loan amount larger than their own accumulated savings which",
+    "otherwise may not be possible."
+   ],
+   "id": 49
+  },
+  {
+   "page": 4,
+   "region": "p3-r13",
+   "kind": "list",
+   "items": [
+    "(ii) Access to external low cost funds including grants and loans from FFIs, would",
+    "increase OO' to OxOx'. With the increased availability of loanable funds, members"
+   ],
+   "id": 50
+  },
+  {
+   "page": 4,
+   "region": "p3-r14",
+   "kind": "footnote",
+   "text": "11Following Ladman (1984), except that we consider the interest foregone by the member on her savings as the fixed cost. See also Hulme and Mosley (1996). 12Figures are not to scale.",
+   "id": 51
+  },
+  {
+   "page": 5,
+   "region": "p4-r1",
+   "kind": "figure",
+   "src": "data/clean/figures/1831702/p4-r1.webp",
+   "alt": "A line chart showing economic variables related to a type I SHG with excess demand for loans, featuring intersecting curves labeled ABC1, AR2, and D2 against axes representing percentages and loan amounts.",
+   "caption": "Figure 1. A type I SHG with excess demand for loans.",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "ABC1 ABC2 AR2 AR1 D2 D1 d+r=0.34 (d/m)+r=0.29 r=0.24 d+r=0.34 (d/m)+r=0.29 r=0.24 OX O L1 = L2 = 0.5 (00') O' O'X Loan Amount",
+   "id": 52
+  },
+  {
+   "page": 5,
+   "region": "p4-r3#0",
+   "kind": "text",
+   "text": "will benefit from larger loan sizes which, even if equally shared, exceed their savings contribution. This increase in loan size lowers the average fixed cost of borrowing (sdj/Lj), so that for sufficiently large Lj, foregone interest on savings becomes insignificant. The inflow of external funds to a SHG can be substantial. For example, a 1:1 grant from an NGO, supplemented by a 1:413 loan from a bank, could raise a Type 1 SHG's Common Fund from about Rs 600014 at the end of year 1, to about Rs 50000. In this SHG, with 20 members and a per capita borrowing of Rs 2500, average fixed borrowing cost reduces to less than 0.00115 so that ABC will (almost) equal r. A rapid growth in CF may also require the SHG to stimulate demand for loans through a decrease in r16 and consequently, ABC, thereby further benefiting members.",
+   "id": 53
+  },
+  {
+   "page": 5,
+   "region": "p4-r4#0",
+   "kind": "text",
+   "text": "Members borrowing their own money at a cost of (d + r), or 34 per cent in our example, then makes economic sense since it forces a rapid growth in the CF, on the basis of which the SHG can leverage a larger amount of X.",
+   "id": 54
+  },
+  {
+   "page": 5,
+   "region": "p4-r5",
+   "kind": "footnote",
+   "text": "13Reserve Bank of India guidelines stipulates a saving to loan ratio of 1:1 to 1:4. See Fernandez (1998). 14(Rs 20 x 12 months x 20 members)(1 + 0.24) = ~Rs 6000. 15Of course, sj and d(sj) will increase over time. Even then, with X, large increases in Lj would reduce average fixed costs significantly. 16For example, Fernandez (1998) reports, from case studies, SHG lending rates declined from 36 per cent in 1991 to 15 per cent in 1993 to 12 per cent in 1995.",
+   "id": 55
+  },
+  {
+   "page": 6,
+   "region": "p5-r2",
+   "kind": "figure",
+   "src": "data/clean/figures/1831702/p5-r2.webp",
+   "alt": "A line chart showing multiple intersecting curves labeled with variables like ABC1, D1, and D2, representing economic relationships with labeled axes and specific data points.",
+   "caption": null,
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Figure 2. Non-ideal type I SHG.",
+   "id": 56
+  },
+  {
+   "page": 6,
+   "region": "p5-r3#0",
+   "kind": "text",
+   "text": "There is a section within the NGO sector that resists the idea of SHGs seeking external loans and grants. This analysis shows why this policy may not be practical one, given that, without X, point (i) above alone, does not seem an adequate raison d'être for a group of people to borrow their own money at such high costs.",
+   "id": 57
+  },
+  {
+   "page": 6,
+   "region": "p5-r4",
+   "kind": "section_header",
+   "text": "A Non-Ideal Type I SHG",
+   "id": 58
+  },
+  {
+   "page": 6,
+   "region": "p5-r5#0",
+   "kind": "text",
+   "text": "It is optimistic to expect a healthy demand for loans from all members at all times in all SHGs. Taking this into account in Figure 2, we consider a member, M1, who is relatively poor17 as compared with M2. In this SHG, given D118, M1s optimal demand for loans is L1. However, at L1, ABC is a1 and AR only v1. M1 is unable to break-even. In such a situation, where borrowing for productive investment is not feasible, the member's demand for loans will reduce to zero, making her incur a fixed cost of ds1, since neither a periodic interest on",
+   "id": 59
+  },
+  {
+   "page": 6,
+   "region": "p5-r6",
+   "kind": "footnote",
+   "text": "17 This analysis will also be useful to understand the problem of SHGs working with the “core poor” or the ‘poorest of the poor’. 18 This limited demand for productive loans could be due to M1’s initial endowments of assets, resources, education, skills or training.",
+   "id": 60
+  },
+  {
+   "page": 7,
+   "region": "p6-r1#0",
+   "kind": "text",
+   "text": "her savings is received from the SHG nor does she have a claim to any interest on exit from the SHG. Continuing in an SHG without borrowing money cannot be the preferred choice of M1 over a longer period of time19 If so, a type I SHG not only fails to make credit available to the poor members like M1, it also inflicts a financial loss on them by not compensating them for their foregone interest on savings while they remain in and even at the time of their exit from the group.",
+   "id": 61
+  },
+  {
+   "page": 7,
+   "region": "p6-r1#1",
+   "kind": "text",
+   "text": "If M1 is determined to stay on in the SHG20, without incurring continued loses, she would have to increase her demand to at least D1' with AR1', where, with a loan amount of L1', she manages to break-even with a1' = v1'. In a rural economy, with limited investments avenues, what are the opportunities for a poor individual like M1 to increase her demand to D1'? One possibility could be lending21 in informal credit markets. M1 could consider borrowing L1' at an ABC of a1', use part of it for productive investments and re-lend the balance, at a rate of interest high enough so as to yield an average return of v1'.",
+   "id": 62
+  },
+  {
+   "page": 7,
+   "region": "p6-r1#2",
+   "kind": "text",
+   "text": "Where such re-lending opportunities exist and is a financially viable option in terms of its returns and risks, it is quite possible that M1 may wish to increase her demand even further so as to yield positive return on her loan.",
+   "id": 63
+  },
+  {
+   "page": 7,
+   "region": "p6-r1#3",
+   "kind": "text",
+   "text": "Meanwhile, the relatively better off member, M2, whose investment opportunities are reflected by D2 and AR2, will borrow an amount of L2 from the SHG. By doing so, her ABC is only a2, compared to the a1 that M1 had to bear at L1. With an AR of v2, M2 earns a profit rate of a2v2 on her loan of L2. The availability of surplus funds in the SHG, could also motivate M2 to re-lend in informal markets to increase her profits from borrowings.",
+   "id": 64
+  },
+  {
+   "page": 7,
+   "region": "p6-r1#4",
+   "kind": "text",
+   "text": "With reference to our numerical example, at L1 = L2 = 0.5 (CF), ABC1 = ABC2 = d + r = 0.34. Given Dj, at L1 = 100, ABC1 = 0.48 which means that M1 would require AR < 0.48 (with L1 = Rs 100) to break-even. Since, this is not possible, as in Figure 2, she will have to increase demand to D1' where, at L1' = Rs.220, a1 = v1' = 0.35. If M1 is unable to increase her demand, she would incur a fixed cost of ds1, which increases over time, ultimately inducing her to exit from the SHG.",
+   "id": 65
+  },
+  {
+   "page": 7,
+   "region": "p6-r1#5",
+   "kind": "text",
+   "text": "On the other hand, M2 will borrow L2 = 250 with AR2 = v2 < a2 = 0.336. This is less than 0.34, i.e. what she pays in an ‘ideal type I SHG’, where her loan would be rationed to half the CF. M2 can do so only because of M1’s weak demand for loans.",
+   "id": 66
+  },
+  {
+   "page": 7,
+   "region": "p6-r1#6",
+   "kind": "text",
+   "text": "In a non-ideal type I SHG, the inflow of X may not have the same positive effects as in the case of an ideal type I SHG, since:",
+   "id": 67
+  },
+  {
+   "page": 7,
+   "region": "p6-r1#7",
+   "kind": "text",
+   "text": "(i) even a reduction in r and ABC may not be sufficient to induce productive investment by M1 if, as in Figure 2, ABC > AR; rather, the increase in spread between average borrowing costs and informal market lending rates may induce M1 to re-lend so that she can remain in the SHG;",
+   "id": 68
+  },
+  {
+   "page": 7,
+   "region": "p6-r1#8",
+   "kind": "text",
+   "text": "(ii) where insufficient demand for loans is pervasive amongst all members, under utilization of the CF could mean that interest on X is being borne through a depletion of capital assets rather than from SHG income.",
+   "id": 69
+  },
+  {
+   "page": 7,
+   "region": "p6-r2",
+   "kind": "footnote",
+   "text": "19 ds1 will increase with increases in s1. Further, we must consider compounding ds1. 20 Over time, a member will want to stay on in a type I SHG because she has no claim to the interest she has paid to the SHG on her borrowings and interest on savings foregone for the entire period. Remaining in the group would at least give her access to her own contributions. This motive to retain access to one’s share of the Common Fund may also induce members to consider re-lending to non-SHG individuals, when adequate productive investment opportunities do not exist. 21 Re-lending does entail risk. However, the sums involved here are small and many non-SHG individuals including friends, relatives, local shopkeepers and traders, could be perceived as relatively low risk borrowers.",
+   "id": 70
+  },
+  {
+   "page": 8,
+   "region": "p7-r2",
+   "kind": "section_header",
+   "text": "A Corrected Non-Ideal Type I SHG",
+   "id": 71
+  },
+  {
+   "page": 8,
+   "region": "p7-r3#0",
+   "kind": "text",
+   "text": "Overcoming the lack of investment opportunities available to poorer members like M1 has no short-term solution. However, some changes in economic variables available to an SHG, could lessen the ‘unfair’ burden on such members who face continuing losses while they remain in, and even if they exit from, such an SHG. A simple corrective measure that an SHG could undertake is to ensure that loans of all sizes entail an equal ABC. The lending rate, r, must then be flexible and increasing with respect to loan size. Equating ABC for all members requires: -",
+   "id": 72
+  },
+  {
+   "page": 8,
+   "region": "p7-r4",
+   "kind": "formula",
+   "text": "(ABC1 = ds1/L1 + r1) = (ABC2 = ds2/L2 + r2) = ... = (ABCm = dsm/Lm + rm) (2)",
+   "id": 73
+  },
+  {
+   "page": 8,
+   "region": "p7-r5#0",
+   "kind": "text",
+   "text": "This is illustrated in Figure 3, where we have equal ABCj and variable r. For loans of small amounts, r is negative and large in absolute terms, implying that these borrowers must be compensated for their foregone interest on savings.",
+   "id": 74
+  },
+  {
+   "page": 8,
+   "region": "p7-r6#0",
+   "kind": "text",
+   "text": "In our numerical example, setting ABC1 = ABC2 = 0.24 with L1 = 100 and L2 = 250, will require r1 = 0% and r2 = 14.4 per cent. In Figure 3, M1 with AR of v1 is still unable to cover ABC. However, unlike the case where r was fixed, M1 could decide not to borrow from the SHG and collect an amount of Rs 2422.",
+   "id": 75
+  },
+  {
+   "page": 8,
+   "region": "p7-r7#0",
+   "kind": "text",
+   "text": "On the other hand, M1 may choose to increase her demand, with re-lending as an option, to give her a net return of more than Rs 23.76 that she could get by reducing her borrowings to the minimum nominal amount of Rs 1. For example, with D1' and AR1', the following condition must be satisfied to induce M1 to borrow: L1'(v1' - a1') Rs 23.7623.",
+   "id": 76
+  },
+  {
+   "page": 8,
+   "region": "p7-r8#0",
+   "kind": "text",
+   "text": "Our analysis, however, makes it clear that in a type I SHG charging a flexible r according to equation (3) above, a member is compensated for the foregone interest on savings in proportion to her borrowings, so that her absolute ‘need’ to exit from the SHG or to increase demand through re-lending, is dampened.",
+   "id": 77
+  },
+  {
+   "page": 8,
+   "region": "p7-r9",
+   "kind": "section_header",
+   "text": "AN ECONOMIC ANALYSIS OF A TYPE II SHG",
+   "id": 78
+  },
+  {
+   "page": 8,
+   "region": "p7-r10#0",
+   "kind": "text",
+   "text": "Unlike a type I SHG, a type II SHG pays members an interest on their savings, e, periodically. Equation (1) is adjusted to:",
+   "id": 79
+  },
+  {
+   "page": 8,
+   "region": "p7-r11",
+   "kind": "formula",
+   "text": "ABCj = (d - e)sj/Lj + r for j = 1...m. (3)",
+   "id": 80
+  },
+  {
+   "page": 8,
+   "region": "p7-r12#0",
+   "kind": "text",
+   "text": "Since e is a constant, our above analysis for a type I SHG holds good for d > e except that the ABCj curve in Figure 1 and 2 will be flatter and lower in a type II SHG. In the case",
+   "id": 81
+  },
+  {
+   "page": 8,
+   "region": "p7-r13",
+   "kind": "footnote",
+   "text": "22If we assuming, for sake of convenience, that M1 must borrow a minimum nominal amount of Rs 1, then r1 = -23.76, where a negative r means a positive return to M1.",
+   "id": 82
+  },
+  {
+   "page": 8,
+   "region": "p7-r14",
+   "kind": "footnote",
+   "text": "23Strictly speaking, we must assume that the loan of Rs 1 is not used for any productive purpose and therefore ignore v1 in figure 3.",
+   "id": 83
+  },
+  {
+   "page": 9,
+   "region": "p8-r1",
+   "kind": "figure",
+   "src": "data/clean/figures/1831702/p8-r1.webp",
+   "alt": "A complex economic line chart showing multiple intersecting curves labeled with variables like D1, D2, AR1, and AR2, representing a corrected type I SHG model.",
+   "caption": null,
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Figure 3. A corrected type I SHG.",
+   "id": 84
+  },
+  {
+   "page": 9,
+   "region": "p8-r2#0",
+   "kind": "text",
+   "text": "where d = e, average fixed borrowing cost reduces to zero and ABC = r. This situation is analogous to a corrected type I SHG.",
+   "id": 85
+  },
+  {
+   "page": 9,
+   "region": "p8-r3#0",
+   "kind": "text",
+   "text": "In spite of these advantages, type I SHGs are commonly found in India. One reason could be that in a type I SHG, the CF will grow at a faster rate through forced savings and thereby its capacity to leverage X. This may dissuade members from implementing a policy of paying interest on savings to members, preferring a type I SHG to a type II SHG, especially in cases where access to grants and external FFI loans are an overriding objective of SHG formation. A solution to this problem could be to increase the savings contribution of members gradually over time.",
+   "id": 86
+  },
+  {
+   "page": 10,
+   "region": "p9-r2",
+   "kind": "section_header",
+   "text": "AN ECONOMIC ANALYSIS OF A TYPE III SHG",
+   "id": 87
+  },
+  {
+   "page": 10,
+   "region": "p9-r3#0",
+   "kind": "text",
+   "text": "In a type III SHG24, members' fixed cost by way of interest foregone on savings is compensated by sharing the surpluses of the SHG. Adjusting ABCj for her share of surplus means:",
+   "id": 88
+  },
+  {
+   "page": 10,
+   "region": "p9-r4",
+   "kind": "formula",
+   "text": "ABCj = rLi + dsi - [r(∑Lj)/m] / Lj j = 1, . . . , m",
+   "id": 89
+  },
+  {
+   "page": 10,
+   "region": "p9-r5#0",
+   "kind": "text",
+   "text": "or",
+   "id": 90
+  },
+  {
+   "page": 10,
+   "region": "p9-r6",
+   "kind": "formula",
+   "text": "ABCj = r + dsj - [r(∑Li)/m] / Lj j = 1, . . . , m.",
+   "id": 91
+  },
+  {
+   "page": 10,
+   "region": "p9-r7#0",
+   "kind": "text",
+   "text": "Assuming equal savings by all members and that the entire Common Fund is borrowed by members gives us:",
+   "id": 92
+  },
+  {
+   "page": 10,
+   "region": "p9-r8",
+   "kind": "formula",
+   "text": "sj = ∑Lj/m",
+   "id": 93
+  },
+  {
+   "page": 10,
+   "region": "p9-r9#0",
+   "kind": "text",
+   "text": "Therefore",
+   "id": 94
+  },
+  {
+   "page": 10,
+   "region": "p9-r10",
+   "kind": "formula",
+   "text": "ABCj = (d - r)s1 / Lj + r (4)",
+   "id": 95
+  },
+  {
+   "page": 10,
+   "region": "p9-r11#0",
+   "kind": "text",
+   "text": "With d < r, we must have",
+   "id": 96
+  },
+  {
+   "page": 10,
+   "region": "p9-r12",
+   "kind": "formula",
+   "text": "ABCj < r.",
+   "id": 97
+  },
+  {
+   "page": 10,
+   "region": "p9-r13#0",
+   "kind": "text",
+   "text": "For a two member type III SHG, ABC1 and ABC2, with fixed , are illustrated in Figure 4. At L1 = L2 = s1 = s2, r = d. Suppose that all members must borrow a minimum nominal amount of Rs 1. Then, L1' = Rs 1 and L2 = Rs 479, gives us ABC1'25 = -33.36 and ABC2 = 0.17 implying that M1 is compensated not only for the fixed cost of interest foregone (as in a corrected type I SHG) but also gets a share of the surplus earned by the SHG from lending Rs 479 to M2. On the other hand, even though r = 0.24, the ABC for M2 is only about 17 per cent since half the SHG's surplus goes back to her.",
+   "id": 98
+  },
+  {
+   "page": 10,
+   "region": "p9-r14#0",
+   "kind": "text",
+   "text": "It is interesting to note that in type I and type II26 SHGs, with fixed lending rates r, ABC decreased with increases in loan amounts, but always remained higher than r, as illustrated in Figures 1, 2 and 3. On the other hand, in the case of a type III SHG, a fixed and unique lending rate, r, yields an increasing ABC curve, which lies below r, for all loan amounts. This has important implications. Any positive demand for loans will be feasible one for M1 since ABC1 is always less than r. Consider D1. M1s demand for loan is Rs 100 with an ABC = a1 = 0.096. However, whether M1 will actually take this loan is dependent on the AR1 and her decision will be based on whether: L1(v1-a1) ≥ L1'(v1'-a1')",
+   "id": 99
+  },
+  {
+   "page": 10,
+   "region": "p9-r15",
+   "kind": "footnote",
+   "text": "24 A Type III SHG bears some resemblance to the literature on external financing of labour-managed firms. See Vanek (1977, ch. 8 and 9).",
+   "id": 100
+  },
+  {
+   "page": 10,
+   "region": "p9-r16",
+   "kind": "footnote",
+   "text": "25 A negative ABC indicates a net average 'return' to the member.",
+   "id": 101
+  },
+  {
+   "page": 10,
+   "region": "p9-r17",
+   "kind": "footnote",
+   "text": "26 Where d > e",
+   "id": 102
+  },
+  {
+   "page": 11,
+   "region": "p10-r1",
+   "kind": "figure",
+   "src": "data/clean/figures/1831702/p10-r1.webp",
+   "alt": "A line chart showing economic curves labeled AR, D, and ABC with various intersection points and axis labels representing loan amounts and percentages.",
+   "caption": "Figure 4. Type III SHG.",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Figure 4. Type III SHG.",
+   "id": 103
+  },
+  {
+   "page": 11,
+   "region": "p10-r3#0",
+   "kind": "text",
+   "text": "i.e. 100[v1 - (-0.096)] ≥ 33.36.27 If this condition is not met, M1 will to settle for the minimum nominal loan of Rs 1 only.",
+   "id": 104
+  },
+  {
+   "page": 11,
+   "region": "p10-r4#0",
+   "kind": "text",
+   "text": "An important assumption made in our analysis is that the entire CF is borrowed by members. M1s strategy to borrow only Rs 1 and earn a higher return than when she borrows Rs 100 will be effective only if M2 borrows the balance CF or Rs 479 at r which we have assumed to be the case in figure 4 where M2s optimal loan demand as Rs 479. If, however, the contraction of loans by members is not matched by a compensating demand from other members, a type III SHG activity could face a demand shortage and consequently where interest on X is payable, capital depletion may become necessary.",
+   "id": 105
+  },
+  {
+   "page": 11,
+   "region": "p10-r5#0",
+   "kind": "text",
+   "text": "In spite of the above possibility, it is apparent from our analysis that a type III SHG is not only more fair to the relatively small or poorer borrowers, it also relieves the pressure off members like M1 to seek opportunities for re-lending in informal markets. However, as in the case of type II SHGs, the rapid growth in CF to leverage X may be used as an argument against a type III SHG. This ignores the point that all members, even the core",
+   "id": 106
+  },
+  {
+   "page": 11,
+   "region": "p10-r6",
+   "kind": "footnote",
+   "text": "27 Once again, as in note 21, we assume that the loan of Rs 1 is not used for productive purposes and therefore we ignore v1 in Figure 4.",
+   "id": 107
+  },
+  {
+   "page": 12,
+   "region": "p11-r1#0",
+   "kind": "text",
+   "text": "poor in the group, can afford and should even be willing to make a higher saving",
+   "id": 108
+  },
+  {
+   "page": 12,
+   "region": "p11-r1#1",
+   "kind": "text",
+   "text": "contribution from their share of the surplus.",
+   "id": 109
+  },
+  {
+   "page": 12,
+   "region": "p11-r2",
+   "kind": "section_header",
+   "text": "CONCLUSION AND POLICY IMPLICATIONS FOR FFI AND NGO INITIATIVES WITH SHGs",
+   "id": 110
+  },
+  {
+   "page": 12,
+   "region": "p11-r3#0",
+   "kind": "text",
+   "text": "Our economic model of the SHG offers some leads on a possible set of guidelines for the SHG sector:",
+   "id": 111
+  },
+  {
+   "page": 12,
+   "region": "p11-r4",
+   "kind": "list",
+   "items": [
+    "Type I SHG: fixed ABC, flexible r according to equation (2)",
+    "Type II SHG (d > e): fixed ABC, flexible r according to equation (3)",
+    "Type II SHG (d = e): ABC = r, increase compulsory savings over time to compensate",
+    "slower growth of CF",
+    "Type III SHG: fixed r, increase compulsory savings over time to compensate slower",
+    "growth of CF."
+   ],
+   "id": 112
+  },
+  {
+   "page": 12,
+   "region": "p11-r5#0",
+   "kind": "text",
+   "text": "The model can also form the basis for a survey-based empirical study of economic typology of SHGs and important issues facing microfinance practitioners, including the problem of retaining the core poor in SHGs, re-lending by SHG members in informal markets, the difficulty for members to sustain interest in a self-financed SHG, the motivation for SHGs to obtain grants and external loans and the implications of weak investment demand of the poor.",
+   "id": 113
+  },
+  {
+   "page": 12,
+   "region": "p11-r6",
+   "kind": "section_header",
+   "text": "REFERENCES",
+   "id": 114
+  },
+  {
+   "page": 12,
+   "region": "p11-r7",
+   "kind": "list",
+   "items": [
+    "Fernandez, A. 1998. The MYRADA Experience: Alternative Management Systems for Savings and",
+    "Credit of the Rural Poor, second edition. MYRADA: Bangalore.",
+    "Hulme D, Mosley P. 1996. Finance Against Poverty, Volume 1 and 2. Routledge: London.",
+    "Karmakar KG. 1999. Rural Credit and Self-Help Groups: Micro-Finance Needs and Concepts in",
+    "India. Sage: New Delhi.",
+    "Ladman JR. 1984. Loan-transactions cost, credit rationing and market structure: the case of Bolivia.",
+    "in Undermining Rural Development with Cheap Credit ed Adams DW. Graham DH. Von Pischke",
+    "JD. Westview Press: Boulder.",
+    "NABARD. 1999. Task Force on Supportive Policy and Regulatory Framework for Micro Finance:",
+    "Summary and Recommendations. National Bank for Agriculture and Rural Development:",
+    "Mumbai.",
+    "Vanek J. 1977. The Labor-Managed Economy Essays by Jaroslav Vanek. Cornell University Press:",
+    "Ithaca."
+   ],
+   "id": 115
+  }
+ ]
+}

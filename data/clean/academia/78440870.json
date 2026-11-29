@@ -1,0 +1,359 @@
+{
+ "meta": {
+  "work_id": 78440870,
+  "title": "Inflation and child marriages: a crisis brewing in India?",
+  "title_printed": "Inflation And Child Marriages: A Crisis Brewing In India?",
+  "authors": [
+   "Abhishek Sharma"
+  ],
+  "date": "2022-05-04",
+  "venue": "Business World",
+  "kind": "column",
+  "standfirst": null,
+  "source_url": "https://www.academia.edu/78440870/Business_World_My_Comments",
+  "academia": {
+   "work_id": 78440870,
+   "title": "Business World - My Comments",
+   "url": "https://www.academia.edu/78440870/Business_World_My_Comments",
+   "venue": "Business World",
+   "year": 2022,
+   "abstract": "Business World,  2022Inflation And Child Marriages",
+   "attachment_id": 85487408,
+   "download_url": "https://www.academia.edu/attachments/85487408/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/85487408/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-r0",
+    "kind": "page_header",
+    "text": "BW BUSINESSWORLD",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r5",
+    "kind": "figure",
+    "text": "INFLATION",
+    "why": "figure_drop:stock_image"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-r3#0",
+   "kind": "text",
+   "text": "India's annual wholesale price-based inflation accelerated to a record 14.55 per cent in March as",
+   "id": 2
+  },
+  {
+   "page": 1,
+   "region": "p0-r4#0",
+   "kind": "text",
+   "text": "compared to earlier month's 13.11 per cent, according to the government data",
+   "id": 3
+  },
+  {
+   "page": 1,
+   "region": "p0-r7#0",
+   "kind": "text",
+   "text": "As inflation continues to rise in India due to the Russian invasion of Ukraine, experts are raising",
+   "id": 5
+  },
+  {
+   "page": 1,
+   "region": "p0-r8#0",
+   "kind": "text",
+   "text": "concerns like child marriage and female infanticide. Even, the chief minister of Jharkhand Hemant",
+   "id": 6
+  },
+  {
+   "page": 1,
+   "region": "p0-r9#0",
+   "kind": "text",
+   "text": "Soren recently said if inflation is not controlled, the cases of female infanticide and child marriages",
+   "id": 7
+  },
+  {
+   "page": 1,
+   "region": "p0-r10#0",
+   "kind": "text",
+   "text": "will soar in the entire country.",
+   "id": 8
+  },
+  {
+   "page": 1,
+   "region": "p0-r11#0",
+   "kind": "text",
+   "text": "Soren expressed his concern and said that campaigns like ‘Beti Bachao Beti Padhao’ will be finished",
+   "id": 9
+  },
+  {
+   "page": 1,
+   "region": "p0-r12#0",
+   "kind": "text",
+   "text": "as people will not have money to provide education to their daughters, he said while addressing the",
+   "id": 10
+  },
+  {
+   "page": 1,
+   "region": "p0-r13#0",
+   "kind": "text",
+   "text": "State Assembly last month.",
+   "id": 11
+  },
+  {
+   "page": 1,
+   "region": "p0-r14#0",
+   "kind": "text",
+   "text": "Notably, India's annual wholesale price-based inflation accelerated to a record 14.55 per cent in",
+   "id": 12
+  },
+  {
+   "page": 1,
+   "region": "p0-r15#0",
+   "kind": "text",
+   "text": "March as compared to earlier month's 13.11 per cent, according to the government data. Also,",
+   "id": 13
+  },
+  {
+   "page": 1,
+   "region": "p0-r16#0",
+   "kind": "text",
+   "text": "India's retail inflation figure for March 2022 came in at 6.95 per cent, a 17-year high.",
+   "id": 14
+  },
+  {
+   "page": 1,
+   "region": "p0-r17#0",
+   "kind": "text",
+   "text": "Child marriage is one of the most common practices in poor countries and is generally focused on",
+   "id": 15
+  },
+  {
+   "page": 1,
+   "region": "p0-r18#0",
+   "kind": "text",
+   "text": "among the poorest households. The major reason for these activities is linked with poverty and low",
+   "id": 16
+  },
+  {
+   "page": 1,
+   "region": "p0-r19#0",
+   "kind": "text",
+   "text": "levels of economic development.",
+   "id": 17
+  },
+  {
+   "page": 1,
+   "region": "p0-r20#0",
+   "kind": "text",
+   "text": "For several families with limited resources, child marriage is seen as an easy way to provide for their",
+   "id": 18
+  },
+  {
+   "page": 1,
+   "region": "p0-r21#0",
+   "kind": "text",
+   "text": "daughter’s future. However, according to several reports, females who marry young are more likely",
+   "id": 19
+  },
+  {
+   "page": 1,
+   "region": "p0-r22#0",
+   "kind": "text",
+   "text": "to be poor and remain poor.",
+   "id": 20
+  },
+  {
+   "page": 1,
+   "region": "p0-r23#0",
+   "kind": "text",
+   "text": "\"The intuition for the relationship between inflation and malnutrition is clear. An increase in food",
+   "id": 21
+  },
+  {
+   "page": 1,
+   "region": "p0-r24#0",
+   "kind": "text",
+   "text": "inflation will result in real incomes going down, which will increase demand for inferior goods or",
+   "id": 22
+  },
+  {
+   "page": 1,
+   "region": "p0-r25#0",
+   "kind": "text",
+   "text": "substitution away from food that provides nutrition,\" said Dr Bornali Bhandari, Senior Fellow,",
+   "id": 23
+  },
+  {
+   "page": 1,
+   "region": "p0-r26#0",
+   "kind": "text",
+   "text": "National Council of Applied Economic Research (NCAER).",
+   "id": 24
+  },
+  {
+   "page": 1,
+   "region": "p0-r27#0",
+   "kind": "text",
+   "text": "Bhandari added that this will result in increases in child malnutrition. A decrease in real incomes and",
+   "id": 25
+  },
+  {
+   "page": 1,
+   "region": "p0-r28#0",
+   "kind": "text",
+   "text": "employment opportunities for adult caregivers may drive child marriages too.",
+   "id": 26
+  },
+  {
+   "page": 1,
+   "region": "p0-r29#0",
+   "kind": "text",
+   "text": "Meanwhile, the rate of inflation based on the wholesale price index (WPI) food index increased from",
+   "id": 27
+  },
+  {
+   "page": 1,
+   "region": "p0-r30#0",
+   "kind": "text",
+   "text": "8.47 per cent in February 2022 to 8.71 per cent in March 2022.",
+   "id": 28
+  },
+  {
+   "page": 1,
+   "region": "p0-r31#0",
+   "kind": "text",
+   "text": "\"Although the specific socio-economic concerns raised by Soren may require empirical support,",
+   "id": 29
+  },
+  {
+   "page": 1,
+   "region": "p0-r32#0",
+   "kind": "text",
+   "text": "there is nonetheless no doubt that inflation does adversely hurt fixed income groups and in",
+   "id": 30
+  },
+  {
+   "page": 1,
+   "region": "p0-r33#0",
+   "kind": "text",
+   "text": "particular, the poorest of the poor even more so,\" said Dr Sashi Sivramkrishna, Adjunct Professor of",
+   "id": 31
+  },
+  {
+   "page": 1,
+   "region": "p0-r34#0",
+   "kind": "text",
+   "text": "Economics, Narsee Monjee Institute of Management Studies, Bangalore.",
+   "id": 32
+  },
+  {
+   "page": 1,
+   "region": "p0-r35#0",
+   "kind": "text",
+   "text": "Sivramkrishna added that in spite of the efforts of successive governments to address the societal",
+   "id": 33
+  },
+  {
+   "page": 1,
+   "region": "p0-r36#0",
+   "kind": "text",
+   "text": "bias against women, the girl child still remains most vulnerable when it comes to absorbing the",
+   "id": 34
+  },
+  {
+   "page": 2,
+   "region": "p1-text#0",
+   "kind": "text",
+   "text": "effect of real income shocks on poor families. Consequently, Soren’s concerns cannot be dismissed as implausible.",
+   "id": 35
+  },
+  {
+   "page": 2,
+   "region": "p1-text#1",
+   "kind": "text",
+   "text": "According to the data, the food index consisting of 'food articles' from the primary articles group and 'food Products' from the manufactured products group has increased from 166.4 in February 2022 to 167.3 in March 2022.",
+   "id": 36
+  },
+  {
+   "page": 2,
+   "region": "p1-text#2",
+   "kind": "text",
+   "text": "\"We're well and truly part of the global economy where finally the common man is impacted by happenings, not just locally but across the world. The economic repercussions play a larger role in how society functions,\" said Akshay D'Souza, Chief of Growth and Insights, Bizom, a retail intelligence platform.",
+   "id": 37
+  },
+  {
+   "page": 2,
+   "region": "p1-text#3",
+   "kind": "text",
+   "text": "D'Souza said that in the first Covid-19 Wave, the common man's livelihood got hit due to sudden and unprecedented lockdowns. Imagine, earning nothing suddenly. There was heavy dependence on government and external support as they couldn't make ends meet.",
+   "id": 38
+  },
+  {
+   "page": 2,
+   "region": "p1-text#4",
+   "kind": "text",
+   "text": "\"However, many urban poor folks who left their villages couldn't get adequate external support. The additional cost of living and no livelihood meant that they had to reduce spending and get back home to their villages.  An almost 50 per cent spike in less than a year on key edible oils didn't help,\" D'Souza added.",
+   "id": 39
+  },
+  {
+   "page": 2,
+   "region": "p1-text#5",
+   "kind": "section_header",
+   "text": "Challenges and solutions:",
+   "id": 40
+  },
+  {
+   "page": 2,
+   "region": "p1-text#6",
+   "kind": "text",
+   "text": "\"To economists, however, Soren's remark actually reveals one of the most difficult dilemmas facing policymakers across the world: the trade-off between inflation and unemployment. The pandemic and more recently, the ongoing Ukraine war has disrupted global supply chains, which not only raise the costs of production in several sectors but also constrain output,\" said Sivramkrishna.",
+   "id": 41
+  },
+  {
+   "page": 2,
+   "region": "p1-text#7",
+   "kind": "text",
+   "text": "With governments having no choice but to increase their spending in order to support the economy and employment, increased aggregate demand has only fueled inflation further. With the increased spending by the government, growth rates in India seem to be stabilizing at around 7 per cent but even so have only recently crossed 2019-20 GDP levels, according to Sivramkrishna.",
+   "id": 42
+  },
+  {
+   "page": 2,
+   "region": "p1-text#8",
+   "kind": "text",
+   "text": "\"On the fiscal front, policies at deficit consolidation would no doubt control aggregate demand but will come at the cost of clipping a nascent recovery and chances of restoring a high growth trajectory. At the same, with a recovery in private sector investment still dependent on higher capex spending by the government, fiscal prudence cannot be a viable option. Moreover, any slowdown in growth rates will only exacerbate the unemployment situation, which ultimately impacts the poor most adversely,\" said Sivramkrishna while talking about solutions.",
+   "id": 43
+  },
+  {
+   "page": 2,
+   "region": "p1-text#9",
+   "kind": "text",
+   "text": "According to the experts, the Reserve Bank of India raising interest rates to control inflation is going to dampen demand across the board thereby affecting India’s growth rate and unemployment situation.",
+   "id": 44
+  },
+  {
+   "page": 2,
+   "region": "p1-text#10",
+   "kind": "text",
+   "text": "\"Perhaps the only immediate and viable option for the government in these challenging times to manage the trade-off between inflation and growth as well as employment is to continue supporting the most vulnerable and worst impacted sections of the population with targeted food distribution and other welfare schemes,\" said Sivramkrishna.",
+   "id": 45
+  },
+  {
+   "page": 2,
+   "region": "p1-text#11",
+   "kind": "text",
+   "text": "Meanwhile, the ministry in a statement said that the high rate of inflation in March 2022 is primarily due to the rise in prices of crude petroleum and natural gas, mineral oils, and basic metals, owing to disruption in the global supply chain caused by the Russia-Ukraine conflict.",
+   "id": 46
+  }
+ ]
+}

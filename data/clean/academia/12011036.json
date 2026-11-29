@@ -1,0 +1,2006 @@
+{
+ "meta": {
+  "work_id": 12011036,
+  "title": "Estimating agricultural productivity in Mysore and South Canara from Buchanan’s Journey (1800–01): Positioning India in the Great Divergence debate",
+  "title_printed": "Estimating Agricultural Productivity in Mysore and South Canara from Buchanan’s Journey (1800–01) Positioning India in the Great Divergence Debate",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2015-04-18",
+  "venue": "Economic & Political Weekly",
+  "kind": "journal_article",
+  "standfirst": "In 1800 and 1801 Francis Buchanan conducted one of the first agricultural surveys in the erstwhile Mysore state and its adjoining regions. By subjecting data contained in his survey to rigorous analytical study, estimates of agricultural productivity in terms of per capita grain output for two regions in Southern India; the erstwhile Mysore state and South Canara district can be obtained. Given that reliable estimates of agricultural productivity for the pre-1800 period outside of North-West Europe are relatively sparse, the present study adds to the archive of known estimates of agricultural productivity so as to enable comparative studies of economic performance. Moreover, since agricultural productivity had a direct bearing on the standard of living in medieval and early modern economies, the findings of this paper have important implications for India’s position in the Great Divergence debate.",
+  "source_url": "https://www.academia.edu/12011036/Estimating_Agricultural_Productivity_1800_01_Positioning_India_in_the_Great_Divergence_Debate",
+  "academia": {
+   "work_id": 12011036,
+   "title": "Estimating Agricultural Productivity 1800-01 - Positioning India in the Great Divergence Debate",
+   "url": "https://www.academia.edu/12011036/Estimating_Agricultural_Productivity_1800_01_Positioning_India_in_the_Great_Divergence_Debate",
+   "venue": "more",
+   "year": null,
+   "abstract": "This paper uses Francis Buchanan's Journey of 1800-01 to estimate agricultural productivity in erstwhile Mysore and Canara.",
+   "attachment_id": 37349474,
+   "download_url": "https://www.academia.edu/attachments/37349474/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/37349474/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-text#0",
+    "kind": "section_header",
+    "text": "SPECIAL ARTICLE",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-text#2",
+    "kind": "section_header",
+    "text": "EPW",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-text#3",
+    "kind": "text",
+    "text": "Economic & Political Weekly",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-text#4",
+    "kind": "text",
+    "text": "66",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#0",
+    "kind": "section_header",
+    "text": "SPECIAL ARTICLE",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#1",
+    "kind": "text",
+    "text": "Economic & Political Weekly EPW april 18, 2015 vol l no 16",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#2",
+    "kind": "text",
+    "text": "67",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#0",
+    "kind": "section_header",
+    "text": "SPECIAL ARTICLE",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#1",
+    "kind": "text",
+    "text": "april 18, 2015 vol l no 16",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#2",
+    "kind": "section_header",
+    "text": "EPW",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#3",
+    "kind": "text",
+    "text": "Economic & Political Weekly",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#4",
+    "kind": "text",
+    "text": "68",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#0",
+    "kind": "section_header",
+    "text": "SPECIAL ARTICLE",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#1",
+    "kind": "text",
+    "text": "Economic & Political Weekly EPW april 18, 2015 vol l no 16",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#2",
+    "kind": "text",
+    "text": "69",
+    "why": "clutter"
+   },
+   {
+    "page": 5,
+    "region": "p4-text#0",
+    "kind": "section_header",
+    "text": "SPECIAL ARTICLE",
+    "why": "clutter"
+   },
+   {
+    "page": 5,
+    "region": "p4-text#2",
+    "kind": "section_header",
+    "text": "EPW",
+    "why": "clutter"
+   },
+   {
+    "page": 6,
+    "region": "p5-text#0",
+    "kind": "section_header",
+    "text": "SPECIAL ARTICLE",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-text#0",
+    "kind": "section_header",
+    "text": "SPECIAL ARTICLE",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-text#2",
+    "kind": "section_header",
+    "text": "EPW",
+    "why": "clutter"
+   },
+   {
+    "page": 8,
+    "region": "p7-text#0",
+    "kind": "section_header",
+    "text": "SPECIAL ARTICLE",
+    "why": "clutter"
+   },
+   {
+    "page": 9,
+    "region": "p8-text#0",
+    "kind": "section_header",
+    "text": "SPECIAL ARTICLE",
+    "why": "clutter"
+   },
+   {
+    "page": 9,
+    "region": "p8-text#2",
+    "kind": "section_header",
+    "text": "EPW",
+    "why": "clutter"
+   },
+   {
+    "page": 10,
+    "region": "p9-text#0",
+    "kind": "section_header",
+    "text": "SPECIAL ARTICLE",
+    "why": "clutter"
+   },
+   {
+    "page": 11,
+    "region": "p10-text#0",
+    "kind": "section_header",
+    "text": "SPECIAL ARTICLE",
+    "why": "clutter"
+   },
+   {
+    "page": 11,
+    "region": "p10-text#2",
+    "kind": "section_header",
+    "text": "EPW",
+    "why": "clutter"
+   },
+   {
+    "page": 11,
+    "region": "p10-text#42",
+    "kind": "text",
+    "text": "Drawn from writings spanning almost four decades in the EPW, the articles in this volume discuss, among other things,",
+    "why": "clutter"
+   },
+   {
+    "page": 11,
+    "region": "p10-text#43",
+    "kind": "text",
+    "text": "issues of inclusiveness, the impact of reservation, problems of mediocrity, shortage of funds, dwindling numbers of",
+    "why": "clutter"
+   },
+   {
+    "page": 11,
+    "region": "p10-text#44",
+    "kind": "text",
+    "text": "faculty, and unemployment of the educated young.",
+    "why": "clutter"
+   },
+   {
+    "page": 11,
+    "region": "p10-text#45",
+    "kind": "text",
+    "text": "Authors: André Béteille • Shiv Visvanathan • Suma Chitnis • Satish Deshpande • K Sundaram • Rakesh Basant, Gitanjali Sen • Jayati Ghosh •",
+    "why": "clutter"
+   },
+   {
+    "page": 11,
+    "region": "p10-text#46",
+    "kind": "text",
+    "text": "Thomas E Weisskopf • Lloyd I Rudolph, Susanne Hoeber Rudolph • A M Shah • Errol D’Souza • G D Sharma, M D Apte • Glynn L Wood •",
+    "why": "clutter"
+   },
+   {
+    "page": 11,
+    "region": "p10-text#47",
+    "kind": "text",
+    "text": "D P Chaudhri, Potluri Rao • R Gopinathan Nair, D Ajit • D T Lakdawala, K R Shah • Chitra Sivakumar • Amrik Singh • Jandhyala B G Tilak • Anindita",
+    "why": "clutter"
+   },
+   {
+    "page": 11,
+    "region": "p10-text#48",
+    "kind": "text",
+    "text": "Chakrabarti, Rama Joglekar • Karuna Chanana • Saumen Chattopadhyay • Samuel Paul • Deepak Nayyar • V M Dandekar • M Anandakrishnan •",
+    "why": "clutter"
+   },
+   {
+    "page": 11,
+    "region": "p10-text#49",
+    "kind": "text",
+    "text": "Thomas Joseph",
+    "why": "clutter"
+   },
+   {
+    "page": 11,
+    "region": "p10-text#50",
+    "kind": "section_header",
+    "text": "Orient Blackswan Pvt Ltd",
+    "why": "clutter"
+   },
+   {
+    "page": 11,
+    "region": "p10-text#51",
+    "kind": "text",
+    "text": "www.orientblackswan.com",
+    "why": "clutter"
+   },
+   {
+    "page": 11,
+    "region": "p10-text#52",
+    "kind": "text",
+    "text": "Mumbai • Chennai • New Delhi • Kolkata • Bangalore • Bhubaneshwar • Ernakulam • Guwahati • Jaipur • Lucknow • Patna • Chandigarh • Hyderabad",
+    "why": "clutter"
+   },
+   {
+    "page": 11,
+    "region": "p10-text#53",
+    "kind": "section_header",
+    "text": "Contact: [email address withheld]",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-text#9",
+   "kind": "text",
+   "text": "I thank the Foundation to Aid Industrial Recovery, New Delhi/ Bengaluru, for supporting this research. A preliminary version of this paper was presented at the Seminar on Scientiﬁ c Knowledge, Cultural Technologies and Colonial Explorations of Peninsular India held at the Department of History, Pondicherry University in February 2011. The comments of and discussion with participants were invaluable in compiling the ﬁ nal version of this paper. I remain, of course, solely responsible for the contents of the paper.",
+   "id": 9
+  },
+  {
+   "page": 1,
+   "region": "p0-text#10",
+   "kind": "text",
+   "text": "Sashi Sivramkrishna (*[email address withheld]*) teaches Economics at the Narsee Monjee Institute of Management Studies, Bengaluru.",
+   "id": 10
+  },
+  {
+   "page": 1,
+   "region": "p0-text#12",
+   "kind": "section_header",
+   "text": "Introduction",
+   "id": 12
+  },
+  {
+   "page": 1,
+   "region": "p0-text#13",
+   "kind": "text",
+   "text": "T he objective of this paper is to estimate agricultural productivity in terms of per capita grain output in the erstwhile Mysore state and South Canara district, Southern India, from the qualitative and quantitative data contained in Francis Buchanan’s *Journey* of 1800–01.1 Estimation of agricultural productivity is not only central to understanding the economic development of a country or region from a historical perspective but can also help ascertain *when* the growth paths of the West and Asia began to diverge. More precise estimates on when the divergence began is critical in validating any hypothesis on the causes of or *why* this divergence. Given the sparsity and nature of Asian data used in initial studies, the conclusions drawn have been contested in what has come to be known as the Great Divergence debate.",
+   "id": 13
+  },
+  {
+   "page": 1,
+   "region": "p0-text#14",
+   "kind": "text",
+   "text": "Early studies of the Great Divergence using backward projections to derive gross domestic product (GDP) per capita estimates claimed that the superiority of Europe and the West began long before the Industrial Revolution (Kuznets 1965; Zimmerman 1962) due to deep structural advantages like race, class and institutions (Landes 1998; Alam 2006). In subsequent studies based on real wage data for European and Asian countries, Allen (2005, 2008); Allen et al (2007) and Broadberry and Gupta (2006) support this claim, categorically asserting that Europe had higher standards of living than Asia anywhere between 50 and 300 years before 1800 (Allen 2008). This dominant view has, however, been challenged by several historians collectively known as the revisionist or California School who locate the timing of the Great Divergence to post-1800.2 Where does India stand in this debate? In one of the ﬁ rst revisionist studies pertaining to India, Parthasarathi (1998) showed that regions or countries with low (silver) wages were able to attain higher standards of living or in other words, higher real wages, from relatively low priced foodgrains. This became a key counterargument to the dominant view which had until then not considered the effect of agricultural productivity on standards of living. Parthasarathi, however, had focused predominantly on weavers in his study. This allowed Allen (2005) and Anne Booth (2006) to dismiss his results as being of limited usefulness in drawing comparisons in overall standards of living between England and India. In an effort to overcome this limitation, Sivramkrishna (2009) constructed",
+   "id": 14
+  },
+  {
+   "page": 2,
+   "region": "p1-text#3",
+   "kind": "text",
+   "text": "an “aggregate welfare ratio” using primary data collected by Buchanan (1807) and concluded that living standards in erstwhile Mysore, may have been close to the most advanced parts of Europe at the turn of the 19th century and on the eve of colonial intervention in this region. In particular, the study threw up a surprising result that on average the real wages in Mysore were as high as 4.7 ragi3 baskets, each basket being deﬁ ned with a grain component of 500 gm, 100 gm of lentils, 10 gm of oil and some cloth. Qualitative data drawn from Buchanan also pointed out that working labourers were supposed to and may have actually consumed signiﬁ cantly higher quantities of foodgrains, perhaps in the region of 1.2 kg to even 2 kg per capita per day.4 While this and other revisionist studies argue that the divergence has to be located in the late 18th or ﬁ rst half of the 19th century and not prior to the industrial revolution and colonisation, concerns still remain over the capability of the region to have such a high grain output available for consumption given the fact that it may not have been a major exporter of any particular commodity (and importer of grain). It is therefore crucial to estimate agricultural productivity at a regional level to strengthen the claims of the revisionists. At the same time, the importance of measuring agricultural productivity goes beyond the Great Divergence debate, providing us with important insights into the process of economic development in general, including: (1) Basic nutrient availability to the population at a point of time using per capita production of foodgrains as a proxy for per capita grain available for consumption.",
+   "id": 18
+  },
+  {
+   "page": 2,
+   "region": "p1-text#4",
+   "kind": "text",
+   "text": "(2) A high level of agricultural productivity, especially output on per capita basis, implies existence of surpluses that could be traded for other consumption goods and therefore a higher standard of living.",
+   "id": 19
+  },
+  {
+   "page": 2,
+   "region": "p1-text#5",
+   "kind": "text",
+   "text": "(3) Given the predominance of agriculture in medieval and early modern economies, agricultural productivity estimates help us know when regions or nations began to generate adequate surpluses for industrial growth and urbanisation, or conversely, descended into economic stagnation or even deterioration.",
+   "id": 20
+  },
+  {
+   "page": 2,
+   "region": "p1-text#6",
+   "kind": "text",
+   "text": "(4) Estimates of agricultural productivity, along with a deeper understanding and appreciation of traditional agrarian practices, could throw light on their efﬁ cacy as compared to “modern” techniques. Preconceived notions of traditional knowledge vis-à-vis colonial “science” can then be debated on the basis of quantitative parameters rather than impressions. (5) Cosgel (2004) in his study of agricultural productivity in the Ottoman Empire between the 15th and 16th centuries emphasised the need to add to the archive of known agricultural productivities so as to enable comparative studies of economic performance and living standards (p 2). Estimating agricultural productivity from unexploited data sources, especially from countries like India where quantitative estimation has been relatively sparse, is a valuable contribution to this small, but growing archive.",
+   "id": 21
+  },
+  {
+   "page": 2,
+   "region": "p1-text#7",
+   "kind": "text",
+   "text": "This list is undoubtedly not exhaustive. However, it adequately exempliﬁ es the importance of estimating agricultural productivity.",
+   "id": 22
+  },
+  {
+   "page": 2,
+   "region": "p1-text#8",
+   "kind": "text",
+   "text": "It is important to mention something about the data source used for this study; Buchanan’s *Journey*. The year 1800 marked the end of pre-colonialism and beginning of colonial intervention in the erstwhile Mysore state.5 The East India Company having acquired an economic interest in Mysore, the then Governor General of India, Richard Crowley (also the Marquis of Wellesley) commissioned Francis Buchanan6 to conduct a comprehensive survey of Southern India. Buchanan travelled through many parts of the region in one continuous stretch of over 14 months, between 23 April 1800 and 5 July 1801, meticulously collecting information on a range of physical, political, cultural, social and economic subjects. His ﬁ ndings were published in 1807 in three volumes totalling more than 1,500 pages. In spite of the enormity of the work accomplished, the published volumes remained more like a diary with exhaustive notes. Buchanan was well aware of this and regretted the incompleteness of his work at the time it went to the publishers. He lamented, I hope ...the Index … will in some measure supply the want of method, in which I am sorry that the Work is so deﬁ cient (Buchanan 1807: 1.viii).7 In some sense this paper is an attempt to “complete” Buchanan’s extensive work by collating and systematically analysing the data relating to agricultural productivity, which otherwise remains scattered bits and pieces of information. Together with earlier research8 based on intensive and rigorous study of the *Journey* this paper endeavours to leverage Buchanan’s survey to the maximum extent possible to further our knowledge of precolonial Southern India at the turn of the 19th century. I begin with a brief review of historical estimates on agricultural productivity that can be found for North-West Europe. Unfortunately, reliable estimates of agricultural productivity for the pre-1800 period outside of this region are relatively sparse (Cosgel 2004: 1). Estimates for India remain even rarer. With this overview in place I move on to the core of the paper; compiling quantitative and qualitative data contained in Buchanan’s *Journey* to estimate an aggregate per capita grain output for both regions in the study. Based on these estimates the conclusion relates my ﬁ ndings to studies on real wages and standard of living in the region and by making some critical observations on the implications of agricultural surpluses, if any, on the domestic economy. I have also attempted to integrate this work with earlier work on standard of living based on consumption baskets for Southern India to reassess India’s position in the Great Divergence debate which has otherwise remained rather tentative. These observations hopefully vindicate the objective of the paper, which is essentially an exercise in measurement.",
+   "id": 23
+  },
+  {
+   "page": 2,
+   "region": "p1-text#9",
+   "kind": "section_header",
+   "text": "Historical Estimates of Agricultural Productivity",
+   "id": 24
+  },
+  {
+   "page": 2,
+   "region": "p1-text#10",
+   "kind": "text",
+   "text": "This section is neither a survey nor a critical review of literature on historical agricultural productivity estimates. No critique of methods employed by researchers to arrive at their estimates is undertaken. However, it will not be out of place to mention that most of the studies have had to make their own set of simplifying, or even oversimplifying assumptions given the one common fact; working with inadequate data sets that",
+   "id": 25
+  },
+  {
+   "page": 3,
+   "region": "p2-text#5",
+   "kind": "text",
+   "text": "do not contain information on all parameters. The only purpose then of this brief review is to obtain order of magnitude points of reference of agricultural yields in terms of output per acre, output per worker or output per capita in the late medieval and early modern period.",
+   "id": 31
+  },
+  {
+   "page": 3,
+   "region": "p2-text#6",
+   "kind": "text",
+   "text": "Allen (2000) draws a comparative picture of agricultural output per capita and per worker across several European countries for the period 1300 to 1800. Setting England’s productivity in 1500 as 1.00 his ﬁ ndings show that while output per worker increased throughout Europe, output per capita declined consistently in all countries. Moreover, England’s productivity remained the highest amongst all countries throughout the period.",
+   "id": 32
+  },
+  {
+   "page": 3,
+   "region": "p2-text#7",
+   "kind": "text",
+   "text": "In another study, Allen (2004) integrates agricultural productivity estimates from the Yangtze Delta in China into the above estimates and ﬁ nds the latter’s productivity levels to be higher than most European regions except England and Belgium. The same study also provides a comparative picture of agricultural productivity in terms of output per acre between England and this region of China in the ﬁ rst quarter of the 19th century. However, rather than physical quantities of output, Allen provides us with output in money terms, using exchange rates adjusted for purchasing power parity. On income comparisons too, the Yangtze Delta does very well with its real income on par with that of England.",
+   "id": 33
+  },
+  {
+   "page": 3,
+   "region": "p2-text#8",
+   "kind": "text",
+   "text": "Brunt (1999) in his study of English agriculture from around 1700 to 1814 found average wheat output to be approximately 1.1 quarters or 1.44 kg per capita per day. This is signiﬁ cantly different from Turner et al’s (2001) estimate of per capita availability of wheat around 1750 at 5.9 bushels per capita per year or less than 500 grams per capita per day. Taking into account only those who consumed wheat (the wheat-eaters) they arrive at a ﬁ gure of approximately nine bushels per capita per year or a per capita daily availability of about 0.71 kg (2001: 216).",
+   "id": 34
+  },
+  {
+   "page": 3,
+   "region": "p2-text#9",
+   "kind": "text",
+   "text": "Cosgel (2004) estimated agricultural productivity in selected regions of the early Ottoman Empire during the 15th and 16th centuries from the original tax registers. The grain output per worker is computed in standardised units of bushels/year across the region and compared to the levels existing around 1850 in the rest of Europe. Setting Britain’s output per worker of 272 bushels of wheat/year in 1851 as the base, productivity levels in the Ottoman Empire around 1450–1550 were about 60% to 70% of Britain’s output per worker but exceeded the 19th century productivity levels of most other European countries.",
+   "id": 35
+  },
+  {
+   "page": 3,
+   "region": "p2-text#10",
+   "kind": "text",
+   "text": "In Portugal, at the turn of the 19th century, the national annual per capita production has been estimated by Payne (1973) to be at 174 kg of wheat and an additional 371 kg of cereals, giving a per capita grain output of almost 1.5 kg per day. Crossing over to North America, Mancall et al (2001) found agricultural land productivity declined in the lower south region of the US from between the mid-18th and early 19th centuries. According to their estimates, land productivity for corn was about 20 bushels/acre (580 kg/acre) in 1740 but declined to around 12 bushels/acre (348 kg/acre) by 1839.",
+   "id": 36
+  },
+  {
+   "page": 3,
+   "region": "p2-text#11",
+   "kind": "text",
+   "text": "Honda (1997), in a study of Japan’s industrialisation, estimated the annual per capita agricultural grain output for the period 1600 to 1872 to be in the range of 180 to 295 ltrs or about 400 gm to 650 gm per day. It is interesting to note that between 1600 and 1730 the per capita grain output steadily declined but thereafter showed consistent improvement, although productivity in 1600 remained highest.",
+   "id": 37
+  },
+  {
+   "page": 3,
+   "region": "p2-text#12",
+   "kind": "text",
+   "text": "Moving down south to the tropics, Boomgaard (2002), in his attempt to estimate agricultural productivity in pre-industrial, pre-plantation Java (Indonesia) between 1815 and 1820, begins by highlighting the scarcity of data, which in many ways also captures the Indian situation: Much less detailed and reliable are the data for the period when the colonial state (Java) was younger, namely the years between 1815 and 1880. Nevertheless, even the data of the years around 1815/20 are good enough to be used for productivity estimates, although they need quite some ‘restoring’ before we can use them for our calculations. Agricultural statistics going back as far as the early nineteenth century are probably unique for an area so near the equator. It is most fortunate that data for these years are available ... (Boomgaard 2002: 1). Boomgaard estimated a yield of 1,650 kg/hectare or 670 kg/ acre of paddy in a single crop. Assuming a paddy: rice ratio of 2:1,9 per capita rice yields would be just about 335 kg/acre. These levels according to him put Java in the early 19th century on par or better (in terms of productivity) than other South East Asian countries including Burma, Indo–China and Vietnam in the early 20th century. In terms of calorie intake, Boomgaard computes a net per capita indirect intake of 1,840 calories per day, which he claims is “not very good, but not very bad either” (Boomgaard: 8).",
+   "id": 38
+  },
+  {
+   "page": 3,
+   "region": "p2-text#13",
+   "kind": "text",
+   "text": "Estimates of agricultural productivity in precolonial and early colonial India are rare. Perhaps the most important study of productivity in early colonial India is by Dharampal (1990), which is based on a survey conducted by a British engineer Thomas Barnard in 1770 across 800 villages over a period of ﬁ ve years in Chingleput District,10 an area ...of no more than moderate fertility in the Indian context and is not comparable to the fertile lands of Thanjavur district,11 or of the Godavari area12 (Dharampal 1990: 2).",
+   "id": 39
+  },
+  {
+   "page": 3,
+   "region": "p2-text#14",
+   "kind": "text",
+   "text": "From Barnard’s data Dharampal computed13 the following average levels of agricultural productivity across some 25,000 households: Paddy: 3.6; 1457 (tons/hectare; kg/acre) Dry grains: 1.6; 648 (tons/hectare; kg/acre) Foodgrains/ household: 5.7; 5700 (tons/household; kg/household) Based on the ﬁ gures stated in Dharampal’s study and converting paddy to rice in the ratio of 2:1, gave an annual rice output of 61,716 tons and dry grain output of 21,789 tons for the region. Assuming that each household had on average ﬁ ve persons,14 we found agricultural productivity in terms of daily per capita grain output to be about 1.78 kg. In terms of output per acre, Dharampal estimated productivity at 3,616 kg/ hectare for paddy or 732 kg/acre for rice and 1,572 kg/hectare or 636 kg/acre for dry grains. Dharampal also mentions Buchanan’s *Journey* but refers to just one ﬁ gure of 3.5 tons/ hectare or 1,417 kg/acre of paddy (708 kg/acre) at Coimbatore.15",
+   "id": 40
+  },
+  {
+   "page": 4,
+   "region": "p3-text#3",
+   "kind": "text",
+   "text": "He further remarks that this yield is substantially lower than the one reported for relatively better lands in the same district by John Hodgson, senior member of the Madras Presidency Board of Revenue in 1807 of 6.0 tons/hectare of paddy or 1,215 kg/acre of rice (Dharampal 1990: 2). Agricultural productivity in South Eastern India, both in terms of per capita grain output and per acre yields, unequivocally exceed estimates presented above for other parts of the world.",
+   "id": 44
+  },
+  {
+   "page": 4,
+   "region": "p3-text#4",
+   "kind": "text",
+   "text": "In his study of standard of living in Southern India in the early 19th century, Parthasarathi’s (1998) estimates are more modest; yields for rice are at approximately 1,500 pounds/acre or 681 kg/acre (Parthasarathi 1998: 97). This is an average ﬁ gure in which he assumes 25% of the land was double-cropped and 20% of the land was good, 50% indifferent and 30% of poor quality (Parthasarathi 1998: 98). Parthasarathi, however, does not estimate grain output on per capita terms. Given the fact that we have just about one major study of per capita grain output at the regional level for Southern India, our proposed exercise to estimate agricultural productivity for two regions, namely, Mysore state and South Canara District will be a valuable addition to the archive. Moreover, given that these regions have distinct agro-climatic proﬁ les, the results are indispensable in making, with any sense of conviction, generalisations about agricultural productivity for a relatively larger region like South India.",
+   "id": 45
+  },
+  {
+   "page": 4,
+   "region": "p3-text#5",
+   "kind": "section_header",
+   "text": "Measurement of Agricultural Productivity",
+   "id": 46
+  },
+  {
+   "page": 4,
+   "region": "p3-text#6",
+   "kind": "section_header",
+   "text": "in Mysore State",
+   "id": 47
+  },
+  {
+   "page": 4,
+   "region": "p3-text#7",
+   "kind": "text",
+   "text": "The erstwhile Mysore state underwent many changes in its political boundary all through the medieval period. At the turn of the 19th century it covered an area of approximately 77,000 square km with the greatest north–south distance being about 230 km and the greatest east–west distance about 290 km. Roughly the size of Scotland, Mysore extended between the parallels of 11° 38’ and 15° 2’ north latitude, and between the meridians of 74° 42’ and 78° 6’ east longitude. To its west, it was bounded by the Malnad or hill country, bordering the Western Ghats. To the east of the Malnad is what is called the maidan or *bayaalu seeme* (open boundary) which encompassed almost the whole of Mysore. B L Rice in the Gazetteer succinctly captured the agricultural landscape of the maidan: The level plains of alluvial black soil, as in the north, growing cotton or millet; the districts irrigated by channels drawn from rivers, as in the south and west, displaying the bright hues of sugar-cane and riceﬁ elds; the lands under tanks, ﬁ lled with gardens of cocoa and *areca*16 palms; the higher-lying undulating tracts of red soil, as in the east, yielding *ragi* and the common associated crops; the stony and wide-spreading pasture grounds, as in the central parts, covered with coarse grass and relieved by shady groves of trees. The aspect changes with the seasons, and what in the dry and cold months, when the ﬁ elds are lying fallow, appears a dreary and monotonous prospect, speedily assumes under the ﬁ rst operations of the plough the grateful hues of tillage; which, under the inﬂ uence of seasonable rains, give place in succession to the bright verdure of the tender blade, the universal green of the growing crops, and the browner tints of the ripening grain (Rice 1897: 3).",
+   "id": 48
+  },
+  {
+   "page": 4,
+   "region": "p3-text#8",
+   "kind": "text",
+   "text": "With this general geographical description of Mysore, we now move on to the task on hand. Estimation of agricultural",
+   "id": 49
+  },
+  {
+   "page": 4,
+   "region": "p3-text#9",
+   "kind": "text",
+   "text": "productivity in the medieval period cannot follow any standard procedure for the one simple reason that almost every study is constrained by data availability. Historians must then engage in a kind of “reverse estimation,” working their way from parameters for which data is available to an estimate of productivity. At times the link between available data and parameters required for estimating productivity breaks. The only way then to bridge these gaps is to make simplifying but, as far as possible reasonable assumptions. We too cannot escape unscathed from this predicament.",
+   "id": 50
+  },
+  {
+   "page": 4,
+   "region": "p3-text#10",
+   "kind": "text",
+   "text": "Given the extreme difﬁ culty, if not impossibility, of ﬁ nding state-level data on area under cultivation in the local archives we are almost fully dependent on the *Journey* for all information. Perhaps this entire exercise would not have been possible if not for an eye ailment that forced Buchanan to break his journey at Srirangapatnam, the then capital of Mysore, for almost two weeks. It was at this time that he procured a copy of the *Caneh Sumareh* of the Mysore raja’s dominions, containing census data from across the state. Although Buchanan did not believe that the statements contained in the *Sumareh* were fully accurate, he decides to retain some of it in the *Journey*. I have ...thrown as much as relates to the population and stock17 into the form of a table; as a nearer approximation to the truth than any that has been yet given (Buchanan: 3.413).",
+   "id": 51
+  },
+  {
+   "page": 4,
+   "region": "p3-text#11",
+   "kind": "text",
+   "text": "From the three variables in his table, two seemed of direct relevance: number of families and ploughs detailed across three districts consisting of some 123 talukas (or sub-districts). The third, i e, number of houses was important too, albeit in a roundabout way as we shall see later. For now it sufﬁ ces to mention that it indicated depopulation in the region, especially *pattana rayada* or the district in which the capital Srirangapatnam was located. It was here that the effects of war had taken the greatest toll. At Maddur, a town just a few kms from the capital, he notes that “the miseries of war are said to have driven away four-tenths of the cultivators” (1.55). For the whole of Mysore we ﬁ nd that the number of houses exceeded the number of families by about 12.5%. Table 1 reproduces the summary of tables at the district level from the *Journey*.",
+   "id": 52
+  },
+  {
+   "page": 4,
+   "region": "p3-text#12",
+   "kind": "text",
+   "text": "The next step was to estimate the land under cultivation from the number of ploughs. This is possible because Buchanan had purposefully recorded the wet or irrigated and dry or unirrigated land18 cultivable by a plough at several places, which is collated in Table 2 (p 70). For instance, at Srirangapatnam, Buchanan records: “With ﬁ ve ploughs, a man cultivates 12½ acres of watered land and19 25 acres of dry ﬁ eld20 (Buchanan: 1.124). Not fully convinced of these numbers, he recorded the information given to him by the then Resident of the East India Company in Mysore, Colonel Barry Close, which the latter had in turn procured from Diwan Purnea himself.21",
+   "id": 53
+  },
+  {
+   "page": 4,
+   "region": "p3-text#13",
+   "kind": "section_header",
+   "text": "Table 1:  Extract from the *Caneh Sumareh*, Mysore",
+   "id": 54
+  },
+  {
+   "page": 4,
+   "region": "p3-text#14",
+   "kind": "text",
+   "text": " Families Houses Ploughs 13 *Talucs in Chatrakal Rayada* 29,289 31,320 19,705½ 19 *Talucs in Nagara Rayada* 72,873 73,948 46,467 91 *Talucs in Pattanan Rayada* 3,31,129 3,90,152 2,28,542 Total for Mysore 4,33,291 4,95,420 2,94,814½ Source: Buchanan (1807: 3.417).",
+   "id": 55
+  },
+  {
+   "page": 5,
+   "region": "p4-text#1",
+   "kind": "text",
+   "text": "april 18, 2015 vol l no 16",
+   "id": 57
+  },
+  {
+   "page": 5,
+   "region": "p4-text#3",
+   "kind": "text",
+   "text": "Economic & Political Weekly",
+   "id": 59
+  },
+  {
+   "page": 5,
+   "region": "p4-text#4",
+   "kind": "text",
+   "text": "70",
+   "id": 60
+  },
+  {
+   "page": 5,
+   "region": "p4-text#5",
+   "kind": "text",
+   "text": "The watered lands amount to 1,369 *Candacas*, or 8,487 acres, and the dry ﬁ eld to 964 *Candacas*, or 22,172 acres. This divided by 3078, which, according to public documents,22 is the number of ploughs in the same district, will give a farm of ﬁ ve ploughs 13.78 acres of  watered land, *and*23 36 acres of dry ﬁ eld24 (Buchanan: 1.124).",
+   "id": 61
+  },
+  {
+   "page": 5,
+   "region": "p4-text#6",
+   "kind": "text",
+   "text": "It is obvious that the ratio of plough to cultivable area would vary throughout the state depending on climate, soil, irrigation and other conditions. Ba sed on Buchanan’s observations we compu ted a simple average of land area cultivable per plough to be as follows: Wet land: 2.578 acres, and Dry land: 7.065 acres In the excerpt cited above, Buchanan has explicitly stated that cultivable area per plough was computed by dividing cultivated land by number of ploughs. If we do the reverse, i e, multiply the number of ploughs (given in the *Caneh Sumareh*) by cultivable area per plough we can arrive at the total land area under wet and dry cultivation in the three districts of Mysore. However, to justify this “leap” from number of ploughs to area under cultivation we need to address three important concerns.",
+   "id": 62
+  },
+  {
+   "page": 5,
+   "region": "p4-text#7",
+   "kind": "text",
+   "text": "(a) How was wet land cultivation possible to this extent across the maidan; a dry region with an average annual rainfall of less than 1,000 mm and no natural lakes? To a person familiar with the landscape of the maidan, this would be an irrelevant question.",
+   "id": 63
+  },
+  {
+   "page": 5,
+   "region": "p4-text#8",
+   "kind": "text",
+   "text": "It is, therefore, pertinent to dispel this belief with a short passage from Rice’s Gazetteer:",
+   "id": 64
+  },
+  {
+   "page": 5,
+   "region": "p4-text#9",
+   "kind": "text",
+   "text": "There are no natural lakes in Mysore, but the streams which gather from the hillsides and fertilise the valleys are, at every favourable point, embanked in such a manner as to form series or chains of reservoirs, called tanks, the outﬂ ow from one at a higher level supplying the next lower, and so on all down the course of the stream at a few miles apart. These tanks, varying in size from small ponds to extensive lakes, are dispersed throughout the country to the number of 38,080; and to such an extent has this principle of storing water been followed that it would now require some ingenuity to discover a site suitable for a new one without interfering with the supply of those already in existence. The largest of these tanks is the Sulekere, 40 miles in circumference (Rice 1897: 7).",
+   "id": 65
+  },
+  {
+   "page": 5,
+   "region": "p4-text#10",
+   "kind": "text",
+   "text": "A well-developed tank irrigation system makes it reasonable to assume that every plough (on average) could have been used for cultivation of wet lands in addition to dry or rain-fed land.",
+   "id": 66
+  },
+  {
+   "page": 5,
+   "region": "p4-text#11",
+   "kind": "text",
+   "text": "A critical assumption in extrapolating wet and dry land under cultivation from the number of ploughs is the “full” utilisation of ploughs. Even if ploughs were central to the cultivation",
+   "id": 67
+  },
+  {
+   "page": 5,
+   "region": "p4-text#12",
+   "kind": "text",
+   "text": "process (as is evident in many of the passages in the *Journey)*25 the computations in Table 3 (p 71) would be meaningless if ploughs were just lying around, unutilised. *We need to, there- fore, justify our stance that ploughs were restricted* in number and actually acted as a constraint to area under cultivation. Only then can we assume that they were indeed fully utilised. First, the very fact that the *Caneh Sumareh* provides a census of ploughs in each taluka stresses its importance in cultivation. Second, Buchanan selected number of ploughs along with two other variables from the *Caneh Sumareh*, ignoring several others, only reinforces the ﬁ rst point. Third, in a few instances Buchanan makes remarks that clearly indicate that ploughs and  accompanying paraphernalia were actually scarce. For instance, at Hiriyur, he mentions:",
+   "id": 68
+  },
+  {
+   "page": 5,
+   "region": "p4-text#13",
+   "kind": "text",
+   "text": "by far the greater part of the farmers have only one (plough); and many … are necessitated to unite their stocks before they can furnish two oxen, and the miserable implements which are necessary to accompany one plough. The extent of land cultivated by one plough is greater than usual in India ...(Buchanan: 3.349).",
+   "id": 69
+  },
+  {
+   "page": 5,
+   "region": "p4-text#14",
+   "kind": "text",
+   "text": "And at Piryapatna farmers reported that a superior method of rice cultivation could not be adopted because,",
+   "id": 70
+  },
+  {
+   "page": 5,
+   "region": "p4-text#15",
+   "kind": "text",
+   "text": "...there is at present a deﬁ ciency of stock26 (Buchanan: 2.99).",
+   "id": 71
+  },
+  {
+   "page": 5,
+   "region": "p4-text#16",
+   "kind": "text",
+   "text": "Finally, throughout the *Journey*, Buchanan categorises the status of farmers in terms of the number of ploughs they own:",
+   "id": 72
+  },
+  {
+   "page": 5,
+   "region": "p4-text#17",
+   "kind": "text",
+   "text": "One plough is a poor stock; the possessor of four or ﬁ ve is a great farmer; and six or seven are reckoned prodigious wealth (Buchanan: 1.124).",
+   "id": 73
+  },
+  {
+   "page": 5,
+   "region": "p4-text#18",
+   "kind": "text",
+   "text": "These arguments go on to show that at a time when land was in abundance, the number of ploughs owned by farmers was in fact a limiting constraint on cultivation. However, as evident from the *Caneh Sumareh* (Table 1), more than 12.5% of the houses in Mysore remained unoccupied. It was, therefore, not only ploughs that were scarce but also cultivators. Therefore, I assume that the same proportion of ploughs were unused, abandoned by the cultivators who had migrated out of the region. If and when they returned, the ploughs would have been put into use; output would have increased but with a proportionate rise in population.",
+   "id": 74
+  },
+  {
+   "page": 5,
+   "region": "p4-text#19",
+   "kind": "text",
+   "text": "(c) Finally, we also need to be wary of any possibility in overestimating area under cultivation. This would happen if cultivable area by a plough had been overrated. Once again speciﬁ c remarks made by Buchanan and the fact that agriculture was taxed at a rate of about 50% negate the possibility of overestimation. We quote his comments from Srirangapatnam and Belur respectively:",
+   "id": 75
+  },
+  {
+   "page": 5,
+   "region": "p4-text#20",
+   "kind": "text",
+   "text": "The account of these persons, concerning the quantity of ground that can be laboured by one plough, is probably under-rated (Buchanan: 1.124). ...farmers greatly over-rate their expenses, or under-rate the produce and extent of land cultivated by one plough; and probably they do both ...(Buchanan: 3.399).",
+   "id": 76
+  },
+  {
+   "page": 5,
+   "region": "p4-text#21",
+   "kind": "text",
+   "text": "Having taken adequate precautions over any possible over-estimation, we extrapolate from number of ploughs to area under cultivation. The results obtained from the computations are summarised in Table 3.",
+   "id": 77
+  },
+  {
+   "page": 5,
+   "region": "p4-text#22",
+   "kind": "section_header",
+   "text": "Table 2:  Ratio of Ploughs to Cultivable Area",
+   "id": 78
+  },
+  {
+   "page": 5,
+   "region": "p4-text#23",
+   "kind": "section_header",
+   "text": "of Wet and Dry Land",
+   "id": 79
+  },
+  {
+   "page": 5,
+   "region": "p4-text#24",
+   "kind": "text",
+   "text": "Place Vol Page No Wet Land Dry Land in the Cultivable Cultivable *Journey* Per Plough Per Plough (Acres) (Acres) Srirangapatnam 1.124 2.5 5 1.124 2.75 7.2 Chandragiri 1.389 3.5 4.5 4.5 6 Harihar 3.321 0 17 Hiriyur 3.348 0 13 3.349 6.7 0 Kankanhalli 3.429 0 9.7 4.58 1.75 Kellamangala 3.455 1.25 6.5 25.78 70.65 Average cultivable land per plough 2.578 7.065 Source:  Buchanan (1807).",
+   "id": 80
+  },
+  {
+   "page": 6,
+   "region": "p5-text#1",
+   "kind": "text",
+   "text": "Economic & Political Weekly EPW april 18, 2015 vol l no 16 71 We now explore the *Journey* to determine the kind of crops grown on the wet and dry lands of Mysore. The one thing that strikes a reader of Buchanan’s survey is the complexity in range and variety of crops grown in Southern India. Any preconceived notion of production being limited to a couple of types of grain soon disappears. On wet lands a wide range of crops from rice to sugarcane to pulses were grown. Furthermore, for each crop we ﬁ nd a large variety of speciﬁ c types. For instance, some eight different varieties of rice have been mentioned by Buchanan, three types of sugar cane, and so on. The range and variety on dry lands is even more daunting with several types of ragi, three types of corn, and so on. We, of course, will not go into the details; rather our task requires us to condense all this into more manageable numbers.",
+   "id": 82
+  },
+  {
+   "page": 6,
+   "region": "p5-text#2",
+   "kind": "text",
+   "text": "Knowledge of the most commonly consumed grains in Mysore as well as a thorough search of the *Journey* helped delineate the choice of grains for estimation; rice and ragi.27 Reproduced here are some of Buchanan’s remarks that validate our choice of grains: The articles which the *ashta gram* farmers cultivate in the *wet grounds* are, rice, sugarcane, *Udu, Hessaru, Wull’ Ellu*, and *Tadaguny*. Of these, rice is the one of by far the greatest importance (Buchanan: 1.83). By far the most common seed used is *Doda Butta*, a coarse grain, like that which, in Bengal, is by the English called *cargo rice* (Buchanan: 1.86).",
+   "id": 83
+  },
+  {
+   "page": 6,
+   "region": "p5-text#3",
+   "kind": "text",
+   "text": "The crop of *Ragy* is by far the most important of any raised on *dry ﬁ eld*, and supplies all the lower ranks of society with their common food (Buchanan: 1.102).",
+   "id": 84
+  },
+  {
+   "page": 6,
+   "region": "p5-text#4",
+   "kind": "text",
+   "text": "We delineate the cropping pattern for our estimations as follows: • Rice on wet land with Doda Butta as the principal type,28 assuming that 60% of wet land was used for rice cultivation.29 • Ragi on dry land, assuming that 75% of dry land was used for ragi cultivation.30 Perhaps the most valuable and systematically recorded information in the *Journey* is the yield per acre of rice and ragi.31 It is interesting to note the caution and care Buchanan took while collecting data. A short passage illustrates that the *Jour- ney* was no mere travelogue; it had crucial elements of a methodologically valid survey.",
+   "id": 85
+  },
+  {
+   "page": 6,
+   "region": "p5-text#5",
+   "kind": "text",
+   "text": "The estimate of seed, and produce of an acre, I obtained by taking three sensible farmers to a small ﬁ eld, and asking them how much seed it would require, and how much it would produce. No revenue ofﬁ cer was present, nor did the ﬁ eld belong to any of the farmers. I then measured the ﬁ eld, and reduced the measures to the English statute acre and the Winchester bushel. Not having been entirely satisﬁ ed with this manner of ascertaining the produce, on my return to Seringapatnam I questioned the same persons on this subject ...(Buchanan: 1.100). Before utilising Buchanan’s data on yield per acre to estimate the total grain output we have to deal with a further complexity: multiple types of soil with varying yields per acre and also what Buchanan sometimes refers to as “in a good” or “in an indifferent” crop (Buchanan: 1.402).",
+   "id": 86
+  },
+  {
+   "page": 6,
+   "region": "p5-text#6",
+   "kind": "text",
+   "text": "Near Srirangapatnam, Buchanan reported four different kinds of soils; black soil or *eray*, red soil or *kempu bumi*, brown soil or *maralu* and ﬁ nally, sandy soil or *daray* (Buchanan: 1.83). In a situation where multiple yields have been reported because of soil type or good/indifferent crops, we will use a simple average of yields per acre for our estimations. Taking this assumption into account, Table 4 summarises the yield per acre for rice and ragi reported by Buchanan from various locations. Unfortunately, no precise estimate can be made of cropping ratio from the *Journey*. We, therefore, resort to making a calculated guess. In the case of dry land, which by deﬁ nition is unirrigated, we take cropping ratio as one. For wet lands, Buchanan’s reports seem to vary between three crops to a single crop of rice per year as reproduced below: The farmers of the *ashta gram* have annually two crops on their wet grounds (Buchanan: 1.83).",
+   "id": 87
+  },
+  {
+   "page": 6,
+   "region": "p5-text#7",
+   "kind": "text",
+   "text": "In many parts, favoured with a supply of water, three crops of rice are every year regularly produced (Buchanan: 1.93).",
+   "id": 88
+  },
+  {
+   "page": 6,
+   "region": "p5-text#8",
+   "kind": "text",
+   "text": "Two crops of rice are never taken from the same ﬁ eld in one year … (Buchanan: 1.139).",
+   "id": 89
+  },
+  {
+   "page": 6,
+   "region": "p5-text#9",
+   "kind": "text",
+   "text": "On the ﬁ rst division of watered lands, rice is the greatest crop; and, when there is plenty of water, the same ground in the course of the year gives two crops … (Buchanan: 1.367).",
+   "id": 90
+  },
+  {
+   "page": 6,
+   "region": "p5-text#10",
+   "kind": "text",
+   "text": "Two crops are never taken from the same ground in the course of the year (Buchanan: 2.98).",
+   "id": 91
+  },
+  {
+   "page": 6,
+   "region": "p5-text#11",
+   "kind": "text",
+   "text": "Even if two crops of rice were not taken during a year it is quite possible that a dry grain could be taken as second crop. A conservative assumption of cropping ratio for wet lands could therefore be 1.5 although we must concede that no precise quantitative justiﬁ cation can be given for this.32 We are now in a position to commence estimation as follows for rice and ragi.",
+   "id": 92
+  },
+  {
+   "page": 6,
+   "region": "p5-text#12",
+   "kind": "text",
+   "text": "Per Capita Rice Output for Each Taluka: • [Number of ploughs] × [2.578 acres per plough33] = Wet land under cultivation • [Wet land under cultivation] × [0.60 as area under rice cultivation] × [1.50 as cropping ratio] = Effective area under rice cultivation • [Effective area under rice cultivation] × [Net average yield per acre of land34] = Total output of paddy in bushels",
+   "id": 93
+  },
+  {
+   "page": 6,
+   "region": "p5-text#13",
+   "kind": "section_header",
+   "text": "Table 3: Computation of Wet and Dry Land Cultivable in Mysore",
+   "id": 94
+  },
+  {
+   "page": 6,
+   "region": "p5-text#14",
+   "kind": "text",
+   "text": " Ploughs Ploughs Wet Land Dry Land (Less 12.5%) Cultivated Cultivated (Acres) (Acres) 13 Talucs in Chatrakal Rayada 19,705.5 14,779 38,130 1,04,415 19 Talucs in Nagara Rayada 46,467 34,850 89,914 2,46,217.0163 91 Talucs in Pattanan Rayada 2,28,542 1,71,407 4,42,229 12,10,986.923 Total for Mysore 2,94,814½ 2,21,036 5,70,273 15,61,618.457",
+   "id": 95
+  },
+  {
+   "page": 6,
+   "region": "p5-text#15",
+   "kind": "section_header",
+   "text": "Table 4: Yields in Bushels per Acre, Extracted",
+   "id": 96
+  },
+  {
+   "page": 6,
+   "region": "p5-text#16",
+   "kind": "section_header",
+   "text": "from the *Journey",
+   "id": 97
+  },
+  {
+   "page": 6,
+   "region": "p5-text#17",
+   "kind": "text",
+   "text": "Vol Page No Place Rice Yields,  Ragi Yields, in the *Journey* Bushels Bushels Per Acre Per Acre 1.99 Srirangapatnam 31.3 23.35 1.100 - do - x 19.5 1.140 Maddur 41.3 x 1.366 Madhugiri 39.9 x 1.376 - do - x 28.9 1.402 Sira 36.7 27.8 2.99 Piriyapatna 28.83 22.15 3.240 Banawasi x 5.5 3.275 Nagara x 25.79 3.294 Shimoga 15.4 x 3.306 Sasavehalli x 7.4 3.330 Bellaguru 23.3 x Budhihalu 57.8 x 3.336 Banawara 42.7 x 3.396 Belur x 16.7 3.446 Kellamangala 45 x 362.23 177.09 Average yield, bushels per acre 36.2 19.7 At Belur, Buchanan mentions rice yields of 72.5 bushels per acre. These are exceptionally high and as an \"outlier\" we have kept it out.",
+   "id": 98
+  },
+  {
+   "page": 6,
+   "region": "p5-text#18",
+   "kind": "text",
+   "text": "Source: Buchanan (1807).",
+   "id": 99
+  },
+  {
+   "page": 7,
+   "region": "p6-text#1",
+   "kind": "text",
+   "text": "april 18, 2015 vol l no 16",
+   "id": 101
+  },
+  {
+   "page": 7,
+   "region": "p6-text#3",
+   "kind": "text",
+   "text": "Economic & Political Weekly 72 • Convert bushels to kg35 • [Total output of paddy] × [0.5 as conversion of paddy to rice] = rice output in kg • [Rice output]/[number of households] = Per household rice output in kg • [Per household rice output]/[5]36 = Per capita rice output in kg.",
+   "id": 103
+  },
+  {
+   "page": 7,
+   "region": "p6-text#4",
+   "kind": "text",
+   "text": "Per Capita Ragi Output for Each Taluka: • [Number of ploughs] × [7.065 acres of dry land per plough37] = Dry land under cultivation. • [Dry land under cultivation] × [0.75 as area under ragi cultivation] × [1 as cropping ratio] = Effective area under ragi cultivation • [Effective area under ragi cultivation] × [Net average yield of ragi per acre of land38] = Total output of ragi in bushels • Convert bushels to kg • [Total output of ragi]/[number of households] = Per household ragi output in kg • [Per household dry grain output]/[5] = Per capita ragi output in kg.",
+   "id": 104
+  },
+  {
+   "page": 7,
+   "region": "p6-text#5",
+   "kind": "text",
+   "text": "Table 5 shows the process by which the estimate of agricultural productivity in terms of annual and daily per capita grain output (rice plus ragi) for entire Mysore at about 433 kg and 1.18 kg respectively was arrived at. Moreover, from Table 4 we estimate agricultural productivity in terms of yield per acre to be as follows: de-husked or cleaned rice at 525 kg and ragi at 571 kg. The per capita grain output is based upon a family size of ﬁ ve persons. However, when the focus of a study is to ascertain the standard of living or per capita grain available for consumption in a region, it is more relevant to assume that a family of two adults and three children is equivalent to only three (adult) persons.39 A per capita grain output of 1.18 kg per day implies per capita grain availability of approximately 1.96 kg per day.",
+   "id": 105
+  },
+  {
+   "page": 7,
+   "region": "p6-text#6",
+   "kind": "section_header",
+   "text": "Measurement of Agricultural Productivity",
+   "id": 106
+  },
+  {
+   "page": 7,
+   "region": "p6-text#7",
+   "kind": "section_header",
+   "text": "in South Canara",
+   "id": 107
+  },
+  {
+   "page": 7,
+   "region": "p6-text#8",
+   "kind": "text",
+   "text": "The region of South Canara, presently called Dakshina Kannada, is a long, narrow strip that lies on India’s west coast, bounded on its east by the Western Ghats and covers an area of just about 4,771 square kilometers. The district faces the direct onslaught of the south–west monsoons, receiving an annual rainfall of close to 8,000 mm. It is a predominantly rice growing region. At the time of Buchanan’s *Journey*, South Canara was part of the province of Canara and Soonda of the Madras Presidency.40 Even before Buchanan entered South Canara on his journey, he had sent a list of queries to John Golsborough Ravenshaw, collector of the southern division of the Canara province. In his reply, Ravenshaw provided an important piece of information; rice-land actually cultivated was 2,25,782 *Morays*. With each Moray being equal to 1.13 acres, the total area under rice cultivation in South Canara was 2,55,134 acres. Moreover, as in the case of Mysore, Buchanan also provides us a summary of the *Caneh Sumareh*, a statement of population statistics in the ten talukas of the district. Though the details are not of relevance to us, the total population of the district, which at that time was estimated to be 3,96,672 persons, is absolutely necessary for an estimation of per capita rice output.",
+   "id": 108
+  },
+  {
+   "page": 7,
+   "region": "p6-text#9",
+   "kind": "text",
+   "text": "Buchanan reported three kinds of lands used in the cultivation of rice; the *bylu* (lower valleys), *majelu* (higher ground that have access to reservoirs) and *betta* (hill land) which is essentially rain-fed land (Buchanan: 3.37). We now attempt to approximate the cropping ratio for each of these lands. The bylu lands usually gave two crops of the same quality and sometimes even three crops. At Mangalore, Buchanan mentions: On the bylu land there are three crops in the year, 1st *Yenalu*, 2d. *Sughi* and 3d, *Colaky* (Buchanan: 3.36).",
+   "id": 109
+  },
+  {
+   "page": 7,
+   "region": "p6-text#10",
+   "kind": "text",
+   "text": "The South Canara Gazetteer, compiled by John Sturrock almost a century after the *Journey,* throws more light on rice cultivation on different types of land. Like Buchanan, Sturrock too mentions that sometimes three crops are taken bylu lands, sometimes two crops of rice and one of dry grain, sometimes only two crops of rice and on occasions even just one crop may be taken. A speciﬁ c remark that helped us making a ﬁ ner approximation was: …the greater part of *bail* (bylu) gives only two crops (of rice) (Sturrock 1894: 193).",
+   "id": 110
+  },
+  {
+   "page": 7,
+   "region": "p6-text#11",
+   "kind": "text",
+   "text": "However, just a few pages later we ﬁ nd another remark, somewhat contradictory: The staple produce of South Canara is rice (*Oryza sativa*) which is cultivated in all the valleys of this well-watered district, as many as three crops being grown every year on a *considerable portion*41 of the low-lying lands (Sturrock 1894: 199).",
+   "id": 111
+  },
+  {
+   "page": 7,
+   "region": "p6-text#12",
+   "kind": "text",
+   "text": "Although it seemed that between two and three crops were taken from bylu lands there was another issue we had to contend in making an informed guess on the cropping ratio; yield of the ﬁ rst, second crop and third crop. Here the Gazetteer was more deﬁ nitive: With some degree of approximation to the truth it may be said, in general, the outturn of the second crop to that of the ﬁ rst is as two to three, or three to four, or even four to ﬁ ve, and in certain exceptional cases, the one may be equal to the other, or even more than the ﬁ rst (Sturrock 1894: 202).",
+   "id": 112
+  },
+  {
+   "page": 7,
+   "region": "p6-text#13",
+   "kind": "text",
+   "text": "Putting these comments together, including the fact mentioned by Sturrock that when rice was not cultivated as the second or third crop there was every possibility that the",
+   "id": 113
+  },
+  {
+   "page": 7,
+   "region": "p6-text#14",
+   "kind": "section_header",
+   "text": "Table 5: Computation of Per Capita Rice and Ragi Output",
+   "id": 114
+  },
+  {
+   "page": 7,
+   "region": "p6-text#15",
+   "kind": "text",
+   "text": "(in kilograms) Wet Land Dry Land Effective Effective Total Total Total Total Rice Ragi Rice Ragi Cultivated Cultivated Area under Area under Paddy Ragi Rice Ragi Output Output Output Output (Acres) (Acres) Rice Ragi Output Output Output Output per Family per Family per Capita per Capita Cultivation  Cultivation (Bushels) (Bushels) (kg) (kg) (kg) (kg) (kg) (kg) Aggregate for Mysore state 5,70,273 15,61,619 5,13,246 11,71,214 1,85,79,494.3 2,30,72,920.1 2,69,402,667.9 6,69,114,701 622 1,544 124 309",
+   "id": 115
+  },
+  {
+   "page": 7,
+   "region": "p6-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><td>13 Talucs in Chatrakal Rayada</td><td>38,130</td><td>1,04,415</td><td>34,317</td><td>78,311</td><td>12,42,275</td><td>15,42,732</td><td>1,80,12,993</td><td>4,47,39,217</td><td>615</td><td>1,528</td><td>123</td><td>306</td></tr><tr><td>19 Talucs in Nagara Rayada</td><td>89,914</td><td>2,46,217</td><td>80,923</td><td>1,84,663</td><td>29,29,398</td><td>36,37,856</td><td>4,24,76,273</td><td>10,54,97,829</td><td>583</td><td>1,448</td><td>117</td><td>290</td></tr><tr><td>91 Talucs in Pattana Rayada</td><td>4,42,229</td><td>12,10,987</td><td>3,98,006</td><td>9,08,240</td><td>1,44,07,821</td><td>1,78,92,333</td><td>20,89,13,402</td><td>51,88,77,655</td><td>631</td><td>1,567</td><td>126</td><td>313</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 116
+  },
+  {
+   "page": 8,
+   "region": "p7-text#1",
+   "kind": "text",
+   "text": "Economic & Political Weekly EPW april 18, 2015 vol l no 16 73 ground was used for dry grain cultivation, I thought two to be more than a conservative approximation of cropping ratio for bylu land.",
+   "id": 118
+  },
+  {
+   "page": 8,
+   "region": "p7-text#2",
+   "kind": "text",
+   "text": "For majelu lands, Sturrock states that On the *majal* (majelu) ﬁ elds two crops of rice, or one of rice and another of some dry grain or pulse are raised every year (Sturrock 1894: 193). We assume a cropping ratio for majelu land to be 1.5. This was based on the above as well as another noteworthy fact pointed out by Sturrock that cultivable land was usually never left fallow: If a rice ﬁ eld is kept fallow and uncultivated after the ﬁ rst crop, it will harbour different kind of noxious weeds which would not only eat away the strength of the manure remaining in the soil, but would even deteriorate the land to such an extent as to throw a great deal of unnecessary labour on the cultivator when preparing his ﬁ elds every year for his single crop. It is seldom, therefore, that the opportunity of raising a second crop is neglected even in unfavourable seasons (Sturrock 1894: 202).",
+   "id": 119
+  },
+  {
+   "page": 8,
+   "region": "p7-text#3",
+   "kind": "text",
+   "text": "Finally, for betta lands, Sturrock categorically asserts, As the rainfall, however, is very abundant, one good crop of rice is usually obtained from the betta lands ...(Sturrock 1894: 193). We, therefore, make a rather straightforward assumption that cropping ratio for betta lands was 1.",
+   "id": 120
+  },
+  {
+   "page": 8,
+   "region": "p7-text#4",
+   "kind": "text",
+   "text": "Before we can put the cropping into effect, there is yet another complexity that we face; the proportion of each land type to total land under rice cultivation. Once again we have to draw inferences from the Gazetteer rather than Buchanan’s *Journey*. Moreover, these inferences come from a general description of the landscape of South Canara rather than any speciﬁ c data to support our assumptions. In their descriptions of the three types of lands by both, Buchanan and Sturrock, bylu lands take ﬁ rst place, followed by majelu and last by betta. This order of describing rice-lands seemed to follow from their order of prominence. Moreover, even though the district does have large tracts of forests and hill slopes towards its east, these were not typically cultivated, let alone being rice-lands. When we move westwards towards the coast where rice was (and is) extensively cultivated, the description of the landscape tells us that bylu lands would have been the most prominent: The general aspect of the District has been well described as a ﬂ atness uniform but inﬁ nitely diverse … Valley opens upon valley in picturesque and diversiﬁ ed similarity, all converging at last into the main valleys through which the larger rivers of the District run (Francis et al 2002: 370, 372).",
+   "id": 121
+  },
+  {
+   "page": 8,
+   "region": "p7-text#5",
+   "kind": "text",
+   "text": "In a study of the port town of Basrur in South Canara District, Subrahmanyam’s (1990) description of the region also indicates that rice-lands were predominantly bylu and m ajelu.",
+   "id": 122
+  },
+  {
+   "page": 8,
+   "region": "p7-text#6",
+   "kind": "text",
+   "text": "With an extensive and stable rainfall from the south-west monsoon, the area was *by and large42* tripled-cropped or double-cropped, with rice being the major product ...(p 260).",
+   "id": 123
+  },
+  {
+   "page": 8,
+   "region": "p7-text#7",
+   "kind": "text",
+   "text": "In a district that is well known, even famed, for its rice cultivation, we consider the following a fair assumption: 50% of rice-lands bylu, 30% majelu and remaining 20% betta. A ﬁ nal comment in the Gazetteer gives us conﬁ dence that our a ssumption of cropping ratio and proportion of each type of rice-land to the total rice-land under cultivation is not only reasonable but more possibly a lower bound: Even though the district is almost 25% forest, rice is by far the most important staple, the area under it *(counting twice over that cropped twice)*43 being 760 square miles (or almost 2,000 square km) (Francis et al 2002: 381).",
+   "id": 124
+  },
+  {
+   "page": 8,
+   "region": "p7-text#8",
+   "kind": "text",
+   "text": "To estimate the total quantum of rice produced from the 2,55,134 acres under rice cultivation, we use yield per acre data reported by Buchanan from a few farms from villages of Seroor, Coligay and Himana in Barkur taluka.44 These were reliable measurements of actual output since, ...the grain having been cut down, beaten, and measured, in the presence of Valuators (Buchanan 1807: page facing 3.102).",
+   "id": 125
+  },
+  {
+   "page": 8,
+   "region": "p7-text#9",
+   "kind": "text",
+   "text": "I have summarised this data in Table 6 and computed average yield of paddy in bushels for each type of land. This is then multiplied by the cropping ratio to give us an effective yield per acre per year from each type of land. We then compute a weighted average of effective yield per acre from each type of land, the weights corresponding to the proportion of each type of land to total amount of rice-land under cultivation. From this an aggregate effective yield per acre across all types of lands at 57.71 bushels of paddy per acre per year is obtained. The per capita rice output for the district is computed as  follows: Per Capita Rice Output for South Canara: • [Aggregate effective yield of paddy per acre = 57.71] × [Total area under rice cultivation] = Total output of paddy in bushels • Convert bushels to kg45 • [Total output of paddy] × [0.50 as conversion of paddy to rice46] = Rice output in kg • [Rice output]/[Population of South Canara] = Per capita rice output in kg From this we get an estimated annual per capita rice output of 533.22 kg or a daily per capita rice output of 1.46 kg. The per capita grain availability, assuming a family size equivalent to three adults, works out to 2.4 kg per day.47 Furthermore, aggregate effective yield of paddy at 57.71 bushels/acre gives a per acre rice yield of 836.80 kg. This ﬁ gure although higher than Dharampal’s (1990) and Parthasarathi’s (1998) estimates for Chingleput and Coimbatore respectively, is still lower than Hodgson’s estimates of some districts in Madras Presidency. When we consider the comment in the Gazetteer given below, this estimate can be considered realistic though more possibly an underestimate.",
+   "id": 126
+  },
+  {
+   "page": 8,
+   "region": "p7-text#10",
+   "kind": "text",
+   "text": "Table 6: Yield of Paddy per Acre per Year from Seroor, Coligay and Himana",
+   "id": 127
+  },
+  {
+   "page": 8,
+   "region": "p7-text#11",
+   "kind": "section_header",
+   "text": "Villages, South Canara",
+   "id": 128
+  },
+  {
+   "page": 8,
+   "region": "p7-text#12",
+   "kind": "text",
+   "text": "Type of Land Yield per Average Cropping Effective Yield Proportion of Weighted Acre (Bushels) Yield per Ratio per Acre Type of Land to Average Acre (Bushels) per Year Total Rice-Land Bylu 31.06 45.02 2 90.05 0.5 45.25 69.71 34.3 Majelu 25.67 23.82 1.5 35.73 0.3 10.72 21.97 Betta 5.90 7.67 1 7.67 0.2 1.54 9.48 Aggregate effective yield of paddy per acre 57.71 Source:  Buchanan (1807: 3.facing, p 102).",
+   "id": 129
+  },
+  {
+   "page": 9,
+   "region": "p8-text#1",
+   "kind": "text",
+   "text": "april 18, 2015 vol l no 16",
+   "id": 131
+  },
+  {
+   "page": 9,
+   "region": "p8-text#3",
+   "kind": "text",
+   "text": "Economic & Political Weekly",
+   "id": 133
+  },
+  {
+   "page": 9,
+   "region": "p8-text#4",
+   "kind": "text",
+   "text": "74",
+   "id": 134
+  },
+  {
+   "page": 9,
+   "region": "p8-text#5",
+   "kind": "text",
+   "text": "It is doubtful if any district in the Presidency shows such an orderly and careful cultivation …(in terms of) the choice and rotation of crops, the properties of various soils, the selection of seeds and seed-beds, the number of ploughings, the amount of manure, the distribution of water …(Francis et al 2002: 381).",
+   "id": 135
+  },
+  {
+   "page": 9,
+   "region": "p8-text#6",
+   "kind": "section_header",
+   "text": "Observations and Conclusions",
+   "id": 136
+  },
+  {
+   "page": 9,
+   "region": "p8-text#7",
+   "kind": "text",
+   "text": "What inferences can be drawn from these ﬁ gures? (1) This study shows that productivity in terms of per capita grain availability at about 1.96 kg per day is well in sync with estimates of per capita grain consumption and standard of living for the same region, based on Buchanan’s *Journey* (Sivramkrishna 2009).",
+   "id": 137
+  },
+  {
+   "page": 9,
+   "region": "p8-text#8",
+   "kind": "text",
+   "text": "(2) With a wide variance in agricultural productivity estimates for Europe, we are unable to deﬁ nitively position Mysore in the list. This, however, is not true for South Canara. Not only is its level of yield per acre relatively high but in terms of per capita grain output it, along with many other rice growing regions of India, produced high quantities of surplus that were exported to markets across India and the world.",
+   "id": 138
+  },
+  {
+   "page": 9,
+   "region": "p8-text#9",
+   "kind": "text",
+   "text": "(3) There is a difference in agricultural productivity of the two regions; South Canara’s per capita grain output and availability 20% higher than that of Mysore. On a per acre yield basis too, South Canara shows an even higher margin over Mysore. It is also important to note that apart from differences in these physical measures of productivity between Mysore and South Canara, the difference between them in terms of monetary value of output would be even greater. Dry grains like ragi were priced at just about 1s.2d per bushel whereas even low quality coarse rice was priced at about three times that of ragi at about 3s.1d per bushel (Buchanan 1807: 3.59). This fact could then reﬂ ect on the general level of agricultural prosperity in the two regions. It is, however, pertinent to mention that proto-industrialisation in the maidan was more extensive than coastal regions; mining, iron and steel manufactures, coarse blanket making, etc, were found all across Mysore. (4) From the above estimates of per capita grain consumption and availability, it is evident that Mysore would not have had substantial surpluses of grain for export out of the region. A careful reading of Buchanan’s report from Gubi where “one of the greatest weekly fairs in the country” (Buchanan 1807: 2.31) was held, reveals that although some “rice, ragy, and other grains” for consumption in the neighbourhood was found at the fair, no mention of grains is to be found in his description of “goods passing through the peninsula” (Buchanan: 2.31). However, it is necessary to mention that dry grains did ﬂ ow from deﬁ cit to surplus regions within the region, but as a whole it does not seem that there were substantial surpluses available for export. This is also evident from Buchanan’s comment that Notwithstanding this scarcity, the natives are not absolutely in want of provisions; for they bring a supply of grain from other places that have been more favoured (Buchanan: 2.34).",
+   "id": 139
+  },
+  {
+   "page": 9,
+   "region": "p8-text#10",
+   "kind": "text",
+   "text": "Such scarcities were usually the outcome of scanty rainfall and its uneven distribution across the region. However, famines rarely occurred as grain would ﬂ ow from areas where a good monsoon brought bountiful crops to deﬁ cient regions of",
+   "id": 140
+  },
+  {
+   "page": 9,
+   "region": "p8-text#11",
+   "kind": "text",
+   "text": "the state. In spite of this the maidan often suffered from an inadequate grain for all: It is said, that one fourth of the grain, which, in times of plenty, the people usually consume, is sufﬁ cient to keep them alive, and enable them to work for their subsistence (Buchanan: 1.390).",
+   "id": 141
+  },
+  {
+   "page": 9,
+   "region": "p8-text#12",
+   "kind": "text",
+   "text": "These descriptions on the nature of grain ﬂ ows in the maidan only go on to show that although grain moved from region to region it was mainly for subsistence and not a commodity of regular export. It was perhaps the exchange and trade in proto-industrial manufactures that allowed a higher real wage of 4.7 ragi baskets in this region.",
+   "id": 142
+  },
+  {
+   "page": 9,
+   "region": "p8-text#13",
+   "kind": "text",
+   "text": "(5) As in the case of Mysore, Buchanan’s *Journey* also indicates high levels of grain (rice) consumption in South Canara; for instance at Ullal, he reports:",
+   "id": 143
+  },
+  {
+   "page": 9,
+   "region": "p8-text#14",
+   "kind": "text",
+   "text": "The cultivation is chieﬂ y carried on by *Culialu*, or hired servants… A hired man gets daily 2 *Hanies* of clean rice, or annually 21¾ bushels, together with 1½ Rupees worth of cloth, a Pagoda in cash, and a house. A hired woman gets 1½ Rupee for cloth, and ¾ of the man’s allowance of grain … These wages are very high and may enable the hired servants to keep a family in the greatest abundance (Buchanan: 3.35-36).",
+   "id": 144
+  },
+  {
+   "page": 9,
+   "region": "p8-text#15",
+   "kind": "text",
+   "text": "This means that a working couple would get a real wage (paid in kind) of close to 3 kg/day of clean rice or a per capita grain availability of more than one kg per day per person (for a family equivalent to three adults). However, with the estimated per capita grain availability of 2.4 kg per day it is clear that a large exportable surplus from this region was available. (6) South Canara was an exporter of rice over centuries. Subrahmanyam (1990) tells us of the situation in the 16th and 17th centuries when: The port town of Basrur, located on the Kanara coast in 13o 37’ North …was the rice port *par excellence* on the coast. Bhatkal to the north and Mangalore to the south exported rice as well, as did a whole host of other minor Kanara ports …(p 260).",
+   "id": 145
+  },
+  {
+   "page": 9,
+   "region": "p8-text#16",
+   "kind": "text",
+   "text": "This continued well into the 19th century.",
+   "id": 146
+  },
+  {
+   "page": 9,
+   "region": "p8-text#17",
+   "kind": "text",
+   "text": "As Buchanan put it, “rice is the grand article of export.",
+   "id": 147
+  },
+  {
+   "page": 9,
+   "region": "p8-text#18",
+   "kind": "text",
+   "text": "It is sent to Muscat, Bombay, Goa, and the Malabar” (Buchanan 1807: 3.58). From the “Account of Sea Customs” attached in the *Jour- ney*, Mangalore port alone exported a few thousands of tons of rice annually as summarised in Table 7. This volume of  exports from Mangalore is uncannily similar to Washbrook’s ﬁ gures for South East Indian ports.",
+   "id": 148
+  },
+  {
+   "page": 9,
+   "region": "p8-text#19",
+   "kind": "text",
+   "text": "The English East India Company (EEIC) trade registers noted dozens of small ports along the Thanjavur coast before 1782, each thought to be responsible for the export of 5,000–10,000 tons of paddy a year (Washbrook 2006: 4).",
+   "id": 149
+  },
+  {
+   "page": 9,
+   "region": "p8-text#20",
+   "kind": "text",
+   "text": "(7) Although not an explicit objective of this study, it is nevertheless interesting to compare our productivity estimates with present levels. Looking at the ﬁ gures in Table 8 (p 75) based on Food and Agricultural Organization (FAO) data for the year 2004–05 (Ravikiran 2008), India’s stagnation (when we make a comparison over the last couple of centuries) in terms of per acre grain yields is disconcerting. What is, however, even more",
+   "id": 150
+  },
+  {
+   "page": 9,
+   "region": "p8-text#21",
+   "kind": "section_header",
+   "text": "Table 7:  Exports of Rice from Mangalore",
+   "id": 151
+  },
+  {
+   "page": 9,
+   "region": "p8-text#22",
+   "kind": "section_header",
+   "text": "Port, South Canara",
+   "id": 152
+  },
+  {
+   "page": 9,
+   "region": "p8-text#23",
+   "kind": "text",
+   "text": "Year Quantity in Quantity in Quantity in Morays Bushels Tons 1796 173,355.5 2,17,128 6,297 1797 1,57,475 1,97,237 5,720 1798 2,97,371 3,72,457 10,801 Source:  Buchanan (1807:3.facing, p  4).",
+   "id": 153
+  },
+  {
+   "page": 10,
+   "region": "p9-text#1",
+   "kind": "text",
+   "text": "Economic & Political Weekly EPW april 18, 2015 vol l no 16",
+   "id": 155
+  },
+  {
+   "page": 10,
+   "region": "p9-text#2",
+   "kind": "text",
+   "text": "75",
+   "id": 156
+  },
+  {
+   "page": 10,
+   "region": "p9-text#3",
+   "kind": "text",
+   "text": "disconcerting is India’s per capita grain output which has shown a",
+   "id": 157
+  },
+  {
+   "page": 10,
+   "region": "p9-text#4",
+   "kind": "text",
+   "text": "decline from 182 kg in 1994–95 to 155 kg by 2003–04 (Patnaik",
+   "id": 158
+  },
+  {
+   "page": 10,
+   "region": "p9-text#5",
+   "kind": "text",
+   "text": "2009).48 A comparison between these ﬁ gures and those from",
+   "id": 159
+  },
+  {
+   "page": 10,
+   "region": "p9-text#6",
+   "kind": "text",
+   "text": "precolonial India as estimated in this paper should provoke us",
+   "id": 160
+  },
+  {
+   "page": 10,
+   "region": "p9-text#7",
+   "kind": "text",
+   "text": "to pose serious questions about economic development, or",
+   "id": 161
+  },
+  {
+   "page": 10,
+   "region": "p9-text#8",
+   "kind": "text",
+   "text": "rather underdevelopment, in colo-",
+   "id": 162
+  },
+  {
+   "page": 10,
+   "region": "p9-text#9",
+   "kind": "text",
+   "text": "nial and postcolonial India.",
+   "id": 163
+  },
+  {
+   "page": 10,
+   "region": "p9-text#10",
+   "kind": "text",
+   "text": "(8) Finally, one is surprised that the",
+   "id": 164
+  },
+  {
+   "page": 10,
+   "region": "p9-text#11",
+   "kind": "text",
+   "text": "estimates turned out  realistic, even",
+   "id": 165
+  },
+  {
+   "page": 10,
+   "region": "p9-text#12",
+   "kind": "text",
+   "text": "if just as an “order of  magnitude”;",
+   "id": 166
+  },
+  {
+   "page": 10,
+   "region": "p9-text#13",
+   "kind": "text",
+   "text": "this in spite of simp lifying assump-",
+   "id": 167
+  },
+  {
+   "page": 10,
+   "region": "p9-text#14",
+   "kind": "text",
+   "text": "tions made and given the small",
+   "id": 168
+  },
+  {
+   "page": 10,
+   "region": "p9-text#15",
+   "kind": "text",
+   "text": "sample size relative to that of the region under consideration.",
+   "id": 169
+  },
+  {
+   "page": 10,
+   "region": "p9-text#16",
+   "kind": "text",
+   "text": "The credit here must go to Buchanan for the quality of data",
+   "id": 170
+  },
+  {
+   "page": 10,
+   "region": "p9-text#17",
+   "kind": "text",
+   "text": "collected and compiled on the state of agriculture in Southern",
+   "id": 171
+  },
+  {
+   "page": 10,
+   "region": "p9-text#18",
+   "kind": "text",
+   "text": "India more than 200 years ago. We can fully appreciate a re-",
+   "id": 172
+  },
+  {
+   "page": 10,
+   "region": "p9-text#19",
+   "kind": "text",
+   "text": "mark made by one of India’s most distinguished statisticians,",
+   "id": 173
+  },
+  {
+   "page": 10,
+   "region": "p9-text#20",
+   "kind": "text",
+   "text": "P C Mahalanobis, on another of Buchanan’s surveys in Bengal",
+   "id": 174
+  },
+  {
+   "page": 10,
+   "region": "p9-text#21",
+   "kind": "text",
+   "text": "(North Eastern India):",
+   "id": 175
+  },
+  {
+   "page": 10,
+   "region": "p9-text#22",
+   "kind": "text",
+   "text": "The wealth and reliability of the information (so far as this can be judged from internal evidence) make the report one of the most remarkable surveys of all time. There is nothing in any subsequent survey in India to approach the one conducted by Buchanan 140 years ago (Bhattacharya and Roy 1977: 66).",
+   "id": 176
+  },
+  {
+   "page": 10,
+   "region": "p9-text#23",
+   "kind": "text",
+   "text": "Not only do we concur with Mahalanobis’ remark but also",
+   "id": 177
+  },
+  {
+   "page": 10,
+   "region": "p9-text#24",
+   "kind": "text",
+   "text": "believe that Buchanan’s *Journey* has made it possible to",
+   "id": 178
+  },
+  {
+   "page": 10,
+   "region": "p9-text#25",
+   "kind": "text",
+   "text": "strengthen the basis to vindicate the claims of the revisionists",
+   "id": 179
+  },
+  {
+   "page": 10,
+   "region": "p9-text#26",
+   "kind": "text",
+   "text": "in the Great Divergence debate.",
+   "id": 180
+  },
+  {
+   "page": 10,
+   "region": "p9-text#27",
+   "kind": "section_header",
+   "text": "Table 8:  Per Acre Grain Yields",
+   "id": 181
+  },
+  {
+   "page": 10,
+   "region": "p9-text#28",
+   "kind": "text",
+   "text": "Country Yield Per Acre (in kg)",
+   "id": 182
+  },
+  {
+   "page": 10,
+   "region": "p9-text#29",
+   "kind": "text",
+   "text": "India 1,274",
+   "id": 183
+  },
+  {
+   "page": 10,
+   "region": "p9-text#30",
+   "kind": "text",
+   "text": "China 1,578",
+   "id": 184
+  },
+  {
+   "page": 10,
+   "region": "p9-text#31",
+   "kind": "text",
+   "text": "Japan 2,691",
+   "id": 185
+  },
+  {
+   "page": 10,
+   "region": "p9-text#32",
+   "kind": "text",
+   "text": "USA 3,011",
+   "id": 186
+  },
+  {
+   "page": 10,
+   "region": "p9-text#33",
+   "kind": "text",
+   "text": "Source: Ravikiran (2008).",
+   "id": 187
+  },
+  {
+   "page": 10,
+   "region": "p9-text#34",
+   "kind": "section_header",
+   "text": "Notes",
+   "id": 188
+  },
+  {
+   "page": 10,
+   "region": "p9-text#35",
+   "kind": "text",
+   "text": "1 Buchanan (1807) has been referred to as *Jour- ney* throughout this paper.",
+   "id": 189
+  },
+  {
+   "page": 10,
+   "region": "p9-text#36",
+   "kind": "text",
+   "text": "2 Some important revisionist works include Parthasarathi (1998), Frank (1998), Bin Wong (1998), Lee and Feng (1999), Pomeranz (2001), Sivramkrishna (2009) and Parthasarathi (2011).",
+   "id": 190
+  },
+  {
+   "page": 10,
+   "region": "p9-text#37",
+   "kind": "text",
+   "text": "3 Ragi, or ﬁ nger millet (*Eleusine coracana*), was and is still the widely consumed grain in Mysore region.",
+   "id": 191
+  },
+  {
+   "page": 10,
+   "region": "p9-text#38",
+   "kind": "text",
+   "text": "4 This aspect has been extensively discussed in Sivramkrishna (2009). The quantity of 2 kg per day per capita does seem exceptionally high. However, it is quite possible that wage labourers and others hoarded a good quantity of grain for contingencies of war and unemployment. This could have been a serious issue for as Buchanan had observed many areas were uninhabited because of wars that had ravaged the region.",
+   "id": 192
+  },
+  {
+   "page": 10,
+   "region": "p9-text#39",
+   "kind": "text",
+   "text": "5 Throughout our paper, Mysore will refer to the erstwhile State of Mysore. It does not coincide with the present district and city of Mysore, now located in the Indian state of Karnataka. 6 Sometimes also known as Francis Buchanan Hamilton or Francis Hamilton.",
+   "id": 193
+  },
+  {
+   "page": 10,
+   "region": "p9-text#40",
+   "kind": "text",
+   "text": "7 Throughout this paper, while referencing Buchanan we use the following notation (volume number, page number).",
+   "id": 194
+  },
+  {
+   "page": 10,
+   "region": "p9-text#41",
+   "kind": "text",
+   "text": "8 See Sivramkrishna (2009).",
+   "id": 195
+  },
+  {
+   "page": 10,
+   "region": "p9-text#42",
+   "kind": "text",
+   "text": "9 Throughout this paper we have assumed a paddy:rice ratio of 2:1. This is based on Buchanan’s records. At Srirangapatnam he notes, “ten parts of paddy…gives ﬁ ve parts of rice” (1.92) and at Kellamangalam he conﬁ rms, “a *Candaca* of rough rice gives half a *Candaca* of clean grain” (3.447).",
+   "id": 196
+  },
+  {
+   "page": 10,
+   "region": "p9-text#43",
+   "kind": "text",
+   "text": "10 This district borders Madras (now Chennai) in present-day Tamil Nadu.",
+   "id": 197
+  },
+  {
+   "page": 10,
+   "region": "p9-text#44",
+   "kind": "text",
+   "text": "11  Thanjavur District is a fertile rice growing region in present-day Tamil Nadu.",
+   "id": 198
+  },
+  {
+   "page": 10,
+   "region": "p9-text#45",
+   "kind": "text",
+   "text": "12 The Godavari area is also an important rice producing belt in present-day Andhra Pradesh. 13 We have converted these into metric measures wherever possible.",
+   "id": 199
+  },
+  {
+   "page": 10,
+   "region": "p9-text#46",
+   "kind": "text",
+   "text": "14 In our per capita output computations we consider an average family to have ﬁ ve persons. We consider this as reasonable for that time in this region since Buchanan too assumed “ﬁ ve inhabitants to each house” while making his population estimates (Buchanan 1807: 1.76). 15  Coimbatore is in present-day Tamil Nadu. 16 *Areca* is the local named for the betel-nut tree. 17  Stock refers to number of ploughs and other agricultural implements.",
+   "id": 200
+  },
+  {
+   "page": 10,
+   "region": "p9-text#47",
+   "kind": "text",
+   "text": "18 Buchanan mentions a third type of land called *bagait* or garden (Buchanan: 1.83). These were",
+   "id": 201
+  },
+  {
+   "page": 10,
+   "region": "p9-text#48",
+   "kind": "text",
+   "text": "used primarily for horticultural produce though sometimes also for grain cultivation. We have, however, left it out of our study as data for gardens is scarce in the *Journey*.",
+   "id": 202
+  },
+  {
+   "page": 10,
+   "region": "p9-text#49",
+   "kind": "text",
+   "text": "19 Emphasis my own.",
+   "id": 203
+  },
+  {
+   "page": 10,
+   "region": "p9-text#50",
+   "kind": "text",
+   "text": "20 These ﬁ gures have been included in Table 2 on a per plough basis.",
+   "id": 204
+  },
+  {
+   "page": 10,
+   "region": "p9-text#51",
+   "kind": "text",
+   "text": "21 Diwan Purnea was the highest de facto authority in Mysore at that time since the de jure Raja of Mysore Krishnaraja Wodeyar III was a minor.",
+   "id": 205
+  },
+  {
+   "page": 10,
+   "region": "p9-text#52",
+   "kind": "text",
+   "text": "22 This ﬁ gure of 3,078 corresponds to that in the *Caneh Sumareh* for *Pattana Ashta-gram* in *Pat- tana Rayada taluk* (Buchanan: 3.415).",
+   "id": 206
+  },
+  {
+   "page": 10,
+   "region": "p9-text#53",
+   "kind": "text",
+   "text": "23 Emphasis my own.",
+   "id": 207
+  },
+  {
+   "page": 10,
+   "region": "p9-text#54",
+   "kind": "text",
+   "text": "24 These ﬁ gures have also been included in Table 2 on a per plough basis.",
+   "id": 208
+  },
+  {
+   "page": 10,
+   "region": "p9-text#55",
+   "kind": "text",
+   "text": "25 Buchanan has provided detailed qualitative accounts of the cultivating practices. The repeated ploughing of lands has been described at many places along his journey. We have not reproduced these passages as they would take us away from the objective of this paper.",
+   "id": 209
+  },
+  {
+   "page": 10,
+   "region": "p9-text#56",
+   "kind": "text",
+   "text": "26 Buchanan often referred to ploughs as stock. 27 Also refer Sivramkrishna (2009) for more details on the commonly consumed grains in Mysore.",
+   "id": 210
+  },
+  {
+   "page": 10,
+   "region": "p9-text#57",
+   "kind": "text",
+   "text": "28 Wherever this type is not grown, we take the most commonly grown type in that region. 29 Sugar cane (not a foodgrain) was the other extensively crop grown on wet lands.",
+   "id": 211
+  },
+  {
+   "page": 10,
+   "region": "p9-text#58",
+   "kind": "text",
+   "text": "30 Buchanan reports from Madhugiri (1.375) that ragi “forms two-thirds of the whole dry crop”. However, as various other dry grains (like *jola* or corn) and pulses were cultivated on dry lands we consider 75% of dry land under ragi cultivation. The remaining 25% of the area we assume was used for non-food crops like cotton, tobacco or castor that ﬁ nd mention in the *Journey*.",
+   "id": 212
+  },
+  {
+   "page": 10,
+   "region": "p9-text#59",
+   "kind": "text",
+   "text": "31 Yield per acre of various other crops have also been reported in the *Journey*. We, however, have kept these out of our study.",
+   "id": 213
+  },
+  {
+   "page": 10,
+   "region": "p9-text#60",
+   "kind": "text",
+   "text": "32 Parthasarathi (1998) assumed that 25% of wet land was double cropped and that yields for both crops were equal. This we feel is too conservative an estimate given the extensive availability of tank irrigation in Mysore.",
+   "id": 214
+  },
+  {
+   "page": 10,
+   "region": "p9-text#61",
+   "kind": "text",
+   "text": "33 Obtained from Table 2.",
+   "id": 215
+  },
+  {
+   "page": 10,
+   "region": "p9-text#62",
+   "kind": "text",
+   "text": "34 Obtained from Table 4.",
+   "id": 216
+  },
+  {
+   "page": 10,
+   "region": "p9-text#63",
+   "kind": "text",
+   "text": "35 To compute output in kg we assume that 1 bushel = 29 kg, for both rice and ragi.",
+   "id": 217
+  },
+  {
+   "page": 10,
+   "region": "p9-text#64",
+   "kind": "text",
+   "text": "36 Assuming each family consists of ﬁ ve persons. 37 Obtained from Table 2.",
+   "id": 218
+  },
+  {
+   "page": 10,
+   "region": "p9-text#65",
+   "kind": "text",
+   "text": "38 Obtained from Table 4.",
+   "id": 219
+  },
+  {
+   "page": 10,
+   "region": "p9-text#66",
+   "kind": "text",
+   "text": "39 This measure is usually adopted while computing real wages. See, for example, Allen (2008) and Sivramkrishna (2009).",
+   "id": 220
+  },
+  {
+   "page": 10,
+   "region": "p9-text#67",
+   "kind": "text",
+   "text": "40 Presently, the erstwhile State of Mysore and South Canara District are part of the State of Karnataka.",
+   "id": 221
+  },
+  {
+   "page": 10,
+   "region": "p9-text#68",
+   "kind": "text",
+   "text": "41 Emphasis my own.",
+   "id": 222
+  },
+  {
+   "page": 10,
+   "region": "p9-text#69",
+   "kind": "text",
+   "text": "42 Emphasis my own.",
+   "id": 223
+  },
+  {
+   "page": 10,
+   "region": "p9-text#70",
+   "kind": "text",
+   "text": "43 Emphasis my own.",
+   "id": 224
+  },
+  {
+   "page": 10,
+   "region": "p9-text#71",
+   "kind": "text",
+   "text": "44 We ignore one table that gives yields from seven estates in ﬁ ve villages since no information is provided as to the type of land on which cultivation took place.",
+   "id": 225
+  },
+  {
+   "page": 10,
+   "region": "p9-text#72",
+   "kind": "text",
+   "text": "45 To compute output in kg we assume that 1 bushel = 29 kg, for both rice and ragi.",
+   "id": 226
+  },
+  {
+   "page": 10,
+   "region": "p9-text#73",
+   "kind": "text",
+   "text": "46 From Buchanan’s report at Seroor village it may seem that the clean rice:paddy ratio in South Canara is actually lower than in Mysore, varying between 37% in bylu lands to 42% in majelu lands. However, it is important to note that ﬁ gures given by him for clean rice are “after deducting the expense of beating and cleaning” (page facing 3.102). This deduction need not be taken in computing conversion of paddy to rice while estimating gross output of the district. We, therefore, maintain paddy:rice ratio of 2:1.",
+   "id": 227
+  },
+  {
+   "page": 10,
+   "region": "p9-text#74",
+   "kind": "text",
+   "text": "47 For Chingleput District, based on Dharampal’s estimates of per capita grain output at 1.78 kg per day, we get a per capita grain availability of 2.96 kg per day. Our estimates for South Canara are of a similar order of magnitude and possibly an underestimate.",
+   "id": 228
+  },
+  {
+   "page": 10,
+   "region": "p9-text#75",
+   "kind": "text",
+   "text": "48 Per capita grain *availability* was 174 kg in 1994–95 and 155 kg in 2004–05 (Patnaik 2009).",
+   "id": 229
+  },
+  {
+   "page": 10,
+   "region": "p9-text#76",
+   "kind": "section_header",
+   "text": "References",
+   "id": 230
+  },
+  {
+   "page": 10,
+   "region": "p9-text#77",
+   "kind": "text",
+   "text": "Alam, Shahid M (2006): “Global Disparities since 1800: Trends and Regional Patterns,” *Journal of World Systems Research*, 17(2): 37–59.",
+   "id": 231
+  },
+  {
+   "page": 10,
+   "region": "p9-text#78",
+   "kind": "text",
+   "text": "Allen, Robert C (2000): “Economic Structure and Agricultural Productivity in Europe, 1300– 1800,” *European Review of Economic History.* 3: 1–25. — (2004): “Agricultural Productivity and Rural Incomes in England and Yangtze Delta, c 1620– 1820,” www.economics.ox.ac.uk/members/ robert.allen/papers/chineseag.pdf — (2005): “Real Wages in Europe and Asia: A First Look at the Long-Run Patterns in Living Standards” in R C Allen, T Bengston, and M Dribe (eds), *The Past, in Living Standards in the Past: New Perspectives on Well-Being in Asia and Europe*, Oxford: Oxford University Press, 111–30. — (2008): “The Great Divergence in World Incomes: Why Are Some Countries Rich and Others Poor?,” http://www.lrz.muenchen.de /~ces/allen-lect1.pdf Allen, Robert C, Jean-Pascal Bassino, Debin Ma, Christine Moll-Murata and Jan Luiten van Zanden (2007): “Wages, Prices, and Living",
+   "id": 232
+  },
+  {
+   "page": 11,
+   "region": "p10-text#1",
+   "kind": "text",
+   "text": "april 18, 2015 vol l no 16",
+   "id": 234
+  },
+  {
+   "page": 11,
+   "region": "p10-text#3",
+   "kind": "text",
+   "text": "Economic & Political Weekly",
+   "id": 236
+  },
+  {
+   "page": 11,
+   "region": "p10-text#4",
+   "kind": "text",
+   "text": "76",
+   "id": 237
+  },
+  {
+   "page": 11,
+   "region": "p10-text#5",
+   "kind": "text",
+   "text": "Standards in China, 1738-1925: In Comparison with Europe, Japan and India,” Department of Economics, Discussion Paper Series (University of Oxford) 16.",
+   "id": 238
+  },
+  {
+   "page": 11,
+   "region": "p10-text#6",
+   "kind": "text",
+   "text": "Battacharya, Durgaprasad and Rama Deb Roy (Malakar) (1977): “Agricultural Wages in Bengal and Bihar, 1793–1972,”  *Social Scientist,* 6(1): 65–73.",
+   "id": 239
+  },
+  {
+   "page": 11,
+   "region": "p10-text#7",
+   "kind": "text",
+   "text": "Bin Wong, R (1998): *China Transformed: Historical Change and the Limits of European Experience*, Ithaca: Cornell University Press.",
+   "id": 240
+  },
+  {
+   "page": 11,
+   "region": "p10-text#8",
+   "kind": "text",
+   "text": "Brunt, Liam (1999): “Estimating English Wheat Production in the Industrial Revolution,” Discussion Papers in Economic and Social History, University of Oxford, 29.",
+   "id": 241
+  },
+  {
+   "page": 11,
+   "region": "p10-text#9",
+   "kind": "text",
+   "text": "Boomgaard, Peter (2002): “Long Hours for High Yields; Agricultural Productivity in Pre-Industrial Java,” 13th Economic History Conference, Panel on Agricultural Productivity in 18th and Early 19th-Century Eurasia.",
+   "id": 242
+  },
+  {
+   "page": 11,
+   "region": "p10-text#10",
+   "kind": "text",
+   "text": "Booth, Anne (2006): “What Do Trends in Wages Tell Us About Living Standards? Some Evidence from Southeast Asia”, paper prepared for Session 41—International Differences in Economic Welfare: A Long-Run Perspective, Helsinki: International Economic History Congress.",
+   "id": 243
+  },
+  {
+   "page": 11,
+   "region": "p10-text#11",
+   "kind": "text",
+   "text": "Broadberry, Stephen and Bishnupriya Gupta (2006): “The Early Modern Great Divergence: Wages, Prices and Economic Development in Europe and Asia, 1500–1800,” *Economic History Review*, 59(1): 2–31.",
+   "id": 244
+  },
+  {
+   "page": 11,
+   "region": "p10-text#12",
+   "kind": "text",
+   "text": "Buchanan, Francis (1807): *A Journey from Madras through the Countries of Mysore, Canara and Malabar*, 3 vols, New Delhi: Asian Educational Society, 1999 reprint.",
+   "id": 245
+  },
+  {
+   "page": 11,
+   "region": "p10-text#13",
+   "kind": "text",
+   "text": "Cosgel, Metin M (2004): “Agricultural Productivity in the Early Ottoman Empire,” Economics Working Papers, Paper 200435, Department of Economics, University of Connecticut, http://",
+   "id": 246
+  },
+  {
+   "page": 11,
+   "region": "p10-text#14",
+   "kind": "text",
+   "text": "digitalcommons.uconn.edu/econ_wpapers/ 200435 Dharampal (1990): “Productivity of Indian Agriculture in Historical Perspective,” *PPST Bulletin*, 19–20: 1–6.",
+   "id": 247
+  },
+  {
+   "page": 11,
+   "region": "p10-text#15",
+   "kind": "text",
+   "text": "Francis, W, F Nicholson, C S Middlemiss, C A Barber, E Thurston and G H Stuart (2002): *The Gazetteer of South India Volume II*, New Delhi: Mittal Publications.",
+   "id": 248
+  },
+  {
+   "page": 11,
+   "region": "p10-text#16",
+   "kind": "text",
+   "text": "Frank, Andre Gunder (1998): *Reorient: Global Economy in the Asian Age,* Berkeley: University of California Press.",
+   "id": 249
+  },
+  {
+   "page": 11,
+   "region": "p10-text#17",
+   "kind": "text",
+   "text": "Honda, Gail (1997): “Differential Structure, Differential Health: Industrialisation in Japan, 1868– 1940” in Richard H Steckel and Roderick Floud (eds), *Health and Welfare during Industrialisa- tion*, Chicago: University of Chicago Press. Kuznets, Simon (1965): “Underdeveloped Countries and the Pre-Industrial Phase in the Advanced Countries: An Attempt at Comparison” in A N Agarwal and S P Singh (eds), *The Economics of Underdevelopment*, New York: W W Norton & Co.",
+   "id": 250
+  },
+  {
+   "page": 11,
+   "region": "p10-text#18",
+   "kind": "text",
+   "text": "Landes, David S (1998): *The Wealth and Poverty of Nations: Why Some Are So Rich and Some So Poor,* New York: W W Norton & Co.",
+   "id": 251
+  },
+  {
+   "page": 11,
+   "region": "p10-text#19",
+   "kind": "text",
+   "text": "Lee, James Z and Wang Feng (1999): *One Quarter of Humanity: Malthusian Mythology and Chi- nese Realities, 1700-2000,* Cambridge, Mass: Harvard University Press.",
+   "id": 252
+  },
+  {
+   "page": 11,
+   "region": "p10-text#20",
+   "kind": "text",
+   "text": "Mancall, Peter C, J L Rosenbloom and T Weiss (2001): “Agricultural Labor Productivity in the Lower South, 1720-1800,” NBER Working Paper *#* 8375.",
+   "id": 253
+  },
+  {
+   "page": 11,
+   "region": "p10-text#21",
+   "kind": "text",
+   "text": "Parthasarathi, P (1998): “Rethinking Wages and Competitiveness in the Eighteenth Century: Britain and South India,” *Past and Present*, 158(1): 79–109. — (2011): *Why Europe Grew Rich and Asia Did*",
+   "id": 254
+  },
+  {
+   "page": 11,
+   "region": "p10-text#22",
+   "kind": "text",
+   "text": "*Not? Global Economic Divergence, 1600–1850,* New York: Cambridge University Press.",
+   "id": 255
+  },
+  {
+   "page": 11,
+   "region": "p10-text#23",
+   "kind": "text",
+   "text": "Patnaik, Utsa (2009): “Origins of the Food Crisis in India and Developing Countries,” *Monthly Re- view*, July-August, 60(3).",
+   "id": 256
+  },
+  {
+   "page": 11,
+   "region": "p10-text#24",
+   "kind": "text",
+   "text": "Payne, Stanley G (1973): “The Restored Constitutional Monarchy, 1875–99” in *A History of Spain and Portugal,* Vol 2, Chapter 21, The Library of Iberian Resources Online.",
+   "id": 257
+  },
+  {
+   "page": 11,
+   "region": "p10-text#25",
+   "kind": "text",
+   "text": "Pomeranz, Kenneth (2001): *The Great Divergence: China, Europe, and the Making of the Modern World Economy*, Princeton: Princeton University Press.",
+   "id": 258
+  },
+  {
+   "page": 11,
+   "region": "p10-text#26",
+   "kind": "text",
+   "text": "Ravikiran, G (2008): “Ominous Signs for Food Security,” *The Hindu*, 8 January.",
+   "id": 259
+  },
+  {
+   "page": 11,
+   "region": "p10-text#27",
+   "kind": "text",
+   "text": "Rice, B L (1897): *Mysore: A Gazetteer Compiled for Government,* Vol 1*, Mysore in General*, Westminster: Archibald Constable & Company. Sivramkrishna, Sashi (2009): “Ascertaining Living Standards in Erstwhile Mysore, Southern India, from Francis Buchanan’s *Journey* of 1800- 01: An Empirical Contribution to the Great Divergence Debate,” *Journal of the Economic and Social History of the Orient*, 52(4–5): 695–733. Sturrock, John (1894): *South Canara,* Madras: Government Press.",
+   "id": 260
+  },
+  {
+   "page": 11,
+   "region": "p10-text#28",
+   "kind": "text",
+   "text": "Subrahmanyam, Sanjay (1990): *The Political Econ- omy of Commerce: Southern India, 1500–1650*, Cambridge: Cambridge University Press.",
+   "id": 261
+  },
+  {
+   "page": 11,
+   "region": "p10-text#29",
+   "kind": "text",
+   "text": "Turner, M E, J V Beckett and B Afton (2001): *Farm Production in England 1700–1914,* Oxford: Oxford University Press.",
+   "id": 262
+  },
+  {
+   "page": 11,
+   "region": "p10-text#30",
+   "kind": "text",
+   "text": "Washbrook, David (2006): “Colonialism, Globalisation and the Economy of South-East India, c1700–1900,” Working Papers of the Global Economic History Network (GEHN), 24/06. Zimmerman, L J (1962): “The Distribution of World Income, 1860–1960” E de Vries (ed.) in *Essays in Unbalanced Growth*,  The Hague, Netherlands: Mouton.",
+   "id": 263
+  },
+  {
+   "page": 11,
+   "region": "p10-text#31",
+   "kind": "section_header",
+   "text": "Pp xiv + 538",
+   "id": 264
+  },
+  {
+   "page": 11,
+   "region": "p10-text#32",
+   "kind": "section_header",
+   "text": "Rs 745",
+   "id": 265
+  },
+  {
+   "page": 11,
+   "region": "p10-text#33",
+   "kind": "section_header",
+   "text": "ISBN 978-81-250-5131-2",
+   "id": 266
+  },
+  {
+   "page": 11,
+   "region": "p10-text#34",
+   "kind": "text",
+   "text": "2013",
+   "id": 267
+  },
+  {
+   "page": 11,
+   "region": "p10-text#35",
+   "kind": "section_header",
+   "text": "Higher Education in India",
+   "id": 268
+  },
+  {
+   "page": 11,
+   "region": "p10-text#36",
+   "kind": "text",
+   "text": "In Search of Equality, Quality and Quantity",
+   "id": 269
+  },
+  {
+   "page": 11,
+   "region": "p10-text#37",
+   "kind": "text",
+   "text": "*Edited by*",
+   "id": 270
+  },
+  {
+   "page": 11,
+   "region": "p10-text#38",
+   "kind": "section_header",
+   "text": "JANDHYALA B G TILAK",
+   "id": 271
+  },
+  {
+   "page": 11,
+   "region": "p10-text#39",
+   "kind": "text",
+   "text": "India has a large network of universities and colleges with a massive geographical reach and the facilities for higher",
+   "id": 272
+  },
+  {
+   "page": 11,
+   "region": "p10-text#40",
+   "kind": "text",
+   "text": "education have been expanding rapidly in recent years. The story of higher education in India has seen many challenges",
+   "id": 273
+  },
+  {
+   "page": 11,
+   "region": "p10-text#41",
+   "kind": "text",
+   "text": "over the decades and has not been without its share of problems, the most serious being a very high degree of inequity.",
+   "id": 274
+  }
+ ]
+}

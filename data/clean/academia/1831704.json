@@ -1,0 +1,3300 @@
+{
+ "meta": {
+  "work_id": 1831704,
+  "title": "Ascertaining living standards in erstwhile Mysore, southern India, from Francis Buchanan’s Journey of 1800-01: An empirical contribution to the Great Divergence debate",
+  "title_printed": "Ascertaining Living Standards in Erstwhile Mysore, Southern India, from Francis Buchanan’s Journey of 1800-01: An Empirical Contribution to the Great Divergence Debate",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2009",
+  "venue": "Journal of the Economic and Social History of the Orient",
+  "kind": "journal_article",
+  "standfirst": null,
+  "source_url": "https://www.academia.edu/1831704/Ascertaining_Living_Standards_in_Erstwhile_Mysore_Southern_India_from_Francis_Buchanans_Journey_of_1800_01_An_Empirical_Contribution_to_the_Great_Divergence_",
+  "academia": {
+   "work_id": 1831704,
+   "title": "Ascertaining Living Standards in Erstwhile Mysore, Southern India, from Francis Buchanan's Journey of 1800-01: An Empirical Contribution to the Great Divergence …",
+   "url": "https://www.academia.edu/1831704/Ascertaining_Living_Standards_in_Erstwhile_Mysore_Southern_India_from_Francis_Buchanans_Journey_of_1800_01_An_Empirical_Contribution_to_the_Great_Divergence_",
+   "venue": "Journal of the Economic and Social History  …, Jan 1, 2009",
+   "year": null,
+   "abstract": "India's position in the Great Divergence debate has remained tentative due to scanty data availability for the medieval and early modern periods. In the years 1800-01, Dr. Francis Buchanan conducted one of the first agricultural surveys in the erstwhile state of Mysore and its adjoining regions. His Journey contains a wealth of information, both quantitative and qualitative, which has not been studied systematically so far. This paper brings together the information scattered throughout his report to construct an aggregate welfare ratio in order to ascertain the overall living standard in Mysore at the turn of the nineteenth century, the eve of colonial intervention in the state. The results from this study have interesting and important implications for the Great Divergence debate.",
+   "attachment_id": 26054238,
+   "download_url": "https://www.academia.edu/attachments/26054238/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/26054238/thumbnails/1.jpg"
+  },
+  "flags": [
+   "model marked footnotes or references as clutter; kept them",
+   "indica review: col_total_mismatch",
+   "indica review: col_total_mismatch"
+  ],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-text#0",
+    "kind": "text",
+    "text": "© Koninklijke Brill NV, Leiden, 2009 DOI: 10.1163/002249909X12574071689177",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#0",
+    "kind": "text",
+    "text": "696 *S. Sivramkrishna / JESHO 52 (2009) 695-733*",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#0",
+    "kind": "text",
+    "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India*",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#1",
+    "kind": "text",
+    "text": "697",
+    "why": "clutter"
+   },
+   {
+    "page": 4,
+    "region": "p3-text#0",
+    "kind": "text",
+    "text": "698 *S. Sivramkrishna / JESHO 52 (2009) 695-733*",
+    "why": "clutter"
+   },
+   {
+    "page": 5,
+    "region": "p4-text#0",
+    "kind": "text",
+    "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India*",
+    "why": "clutter"
+   },
+   {
+    "page": 5,
+    "region": "p4-text#1",
+    "kind": "text",
+    "text": "699",
+    "why": "clutter"
+   },
+   {
+    "page": 6,
+    "region": "p5-text#0",
+    "kind": "text",
+    "text": "700 *S. Sivramkrishna / JESHO 52 (2009) 695-733*",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-text#0",
+    "kind": "text",
+    "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India*",
+    "why": "clutter"
+   },
+   {
+    "page": 9,
+    "region": "p8-text#0",
+    "kind": "text",
+    "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India*",
+    "why": "clutter"
+   },
+   {
+    "page": 11,
+    "region": "p10-text#0",
+    "kind": "text",
+    "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India*",
+    "why": "clutter"
+   },
+   {
+    "page": 13,
+    "region": "p12-text#0",
+    "kind": "text",
+    "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India*",
+    "why": "clutter"
+   },
+   {
+    "page": 15,
+    "region": "p14-text#0",
+    "kind": "text",
+    "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India*",
+    "why": "clutter"
+   },
+   {
+    "page": 17,
+    "region": "p16-text#6",
+    "kind": "section_header",
+    "text": "Ref.",
+    "why": "clutter"
+   },
+   {
+    "page": 17,
+    "region": "p16-text#8",
+    "kind": "section_header",
+    "text": "Buchanan",
+    "why": "clutter"
+   },
+   {
+    "page": 17,
+    "region": "p16-text#9",
+    "kind": "section_header",
+    "text": "Ref.",
+    "why": "clutter"
+   },
+   {
+    "page": 17,
+    "region": "p16-text#10",
+    "kind": "section_header",
+    "text": "Place Name",
+    "why": "clutter"
+   },
+   {
+    "page": 17,
+    "region": "p16-text#11",
+    "kind": "section_header",
+    "text": "Occupation",
+    "why": "clutter"
+   },
+   {
+    "page": 17,
+    "region": "p16-text#12",
+    "kind": "section_header",
+    "text": "Occupation",
+    "why": "clutter"
+   },
+   {
+    "page": 17,
+    "region": "p16-text#14",
+    "kind": "section_header",
+    "text": "Unit (day,",
+    "why": "clutter"
+   },
+   {
+    "page": 17,
+    "region": "p16-text#18",
+    "kind": "section_header",
+    "text": "Number",
+    "why": "clutter"
+   },
+   {
+    "page": 18,
+    "region": "p17-text#1",
+    "kind": "section_header",
+    "text": "Ref.",
+    "why": "clutter"
+   },
+   {
+    "page": 18,
+    "region": "p17-text#3",
+    "kind": "section_header",
+    "text": "Buchanan",
+    "why": "clutter"
+   },
+   {
+    "page": 18,
+    "region": "p17-text#4",
+    "kind": "section_header",
+    "text": "Ref.",
+    "why": "clutter"
+   },
+   {
+    "page": 18,
+    "region": "p17-text#5",
+    "kind": "section_header",
+    "text": "Place Name",
+    "why": "clutter"
+   },
+   {
+    "page": 18,
+    "region": "p17-text#6",
+    "kind": "section_header",
+    "text": "Occupation",
+    "why": "clutter"
+   },
+   {
+    "page": 18,
+    "region": "p17-text#7",
+    "kind": "section_header",
+    "text": "Occupation",
+    "why": "clutter"
+   },
+   {
+    "page": 18,
+    "region": "p17-text#9",
+    "kind": "section_header",
+    "text": "Unit (day,",
+    "why": "clutter"
+   },
+   {
+    "page": 18,
+    "region": "p17-text#13",
+    "kind": "section_header",
+    "text": "Number",
+    "why": "clutter"
+   },
+   {
+    "page": 19,
+    "region": "p18-text#1",
+    "kind": "section_header",
+    "text": "Ref.",
+    "why": "clutter"
+   },
+   {
+    "page": 19,
+    "region": "p18-text#2",
+    "kind": "section_header",
+    "text": "Buchanan",
+    "why": "clutter"
+   },
+   {
+    "page": 19,
+    "region": "p18-text#3",
+    "kind": "section_header",
+    "text": "Place Name",
+    "why": "clutter"
+   },
+   {
+    "page": 19,
+    "region": "p18-text#4",
+    "kind": "section_header",
+    "text": "Occupation",
+    "why": "clutter"
+   },
+   {
+    "page": 19,
+    "region": "p18-text#5",
+    "kind": "section_header",
+    "text": "Occupation",
+    "why": "clutter"
+   },
+   {
+    "page": 19,
+    "region": "p18-text#6",
+    "kind": "section_header",
+    "text": "Unit (day,",
+    "why": "clutter"
+   },
+   {
+    "page": 19,
+    "region": "p18-text#7",
+    "kind": "section_header",
+    "text": "Number",
+    "why": "clutter"
+   },
+   {
+    "page": 20,
+    "region": "p19-text#1",
+    "kind": "section_header",
+    "text": "Ref.",
+    "why": "clutter"
+   },
+   {
+    "page": 20,
+    "region": "p19-text#2",
+    "kind": "section_header",
+    "text": "Buchanan",
+    "why": "clutter"
+   },
+   {
+    "page": 20,
+    "region": "p19-text#3",
+    "kind": "section_header",
+    "text": "Place Name",
+    "why": "clutter"
+   },
+   {
+    "page": 20,
+    "region": "p19-text#4",
+    "kind": "section_header",
+    "text": "Occupation",
+    "why": "clutter"
+   },
+   {
+    "page": 20,
+    "region": "p19-text#5",
+    "kind": "section_header",
+    "text": "Occupation",
+    "why": "clutter"
+   },
+   {
+    "page": 20,
+    "region": "p19-text#6",
+    "kind": "section_header",
+    "text": "Unit (day,",
+    "why": "clutter"
+   },
+   {
+    "page": 20,
+    "region": "p19-text#7",
+    "kind": "section_header",
+    "text": "Number",
+    "why": "clutter"
+   },
+   {
+    "page": 21,
+    "region": "p20-text#1",
+    "kind": "section_header",
+    "text": "Ref.",
+    "why": "clutter"
+   },
+   {
+    "page": 21,
+    "region": "p20-text#2",
+    "kind": "section_header",
+    "text": "Buchanan",
+    "why": "clutter"
+   },
+   {
+    "page": 21,
+    "region": "p20-text#3",
+    "kind": "section_header",
+    "text": "Place Name",
+    "why": "clutter"
+   },
+   {
+    "page": 21,
+    "region": "p20-text#4",
+    "kind": "section_header",
+    "text": "Occupation",
+    "why": "clutter"
+   },
+   {
+    "page": 21,
+    "region": "p20-text#5",
+    "kind": "section_header",
+    "text": "Occupation",
+    "why": "clutter"
+   },
+   {
+    "page": 21,
+    "region": "p20-text#6",
+    "kind": "section_header",
+    "text": "Unit (day,",
+    "why": "clutter"
+   },
+   {
+    "page": 21,
+    "region": "p20-text#7",
+    "kind": "section_header",
+    "text": "Number",
+    "why": "clutter"
+   },
+   {
+    "page": 22,
+    "region": "p21-text#4",
+    "kind": "section_header",
+    "text": "Occupation",
+    "why": "clutter"
+   },
+   {
+    "page": 22,
+    "region": "p21-text#5",
+    "kind": "section_header",
+    "text": "Ref.No. (from",
+    "why": "clutter"
+   },
+   {
+    "page": 22,
+    "region": "p21-text#6",
+    "kind": "section_header",
+    "text": "Wage rate in d",
+    "why": "clutter"
+   },
+   {
+    "page": 22,
+    "region": "p21-text#7",
+    "kind": "section_header",
+    "text": "Rg",
+    "why": "clutter"
+   },
+   {
+    "page": 22,
+    "region": "p21-text#8",
+    "kind": "section_header",
+    "text": "Rc",
+    "why": "clutter"
+   },
+   {
+    "page": 23,
+    "region": "p22-text#1",
+    "kind": "section_header",
+    "text": "Occupation",
+    "why": "clutter"
+   },
+   {
+    "page": 23,
+    "region": "p22-text#2",
+    "kind": "section_header",
+    "text": "Ref.No. (from",
+    "why": "clutter"
+   },
+   {
+    "page": 23,
+    "region": "p22-text#3",
+    "kind": "section_header",
+    "text": "Wage rate in d",
+    "why": "clutter"
+   },
+   {
+    "page": 23,
+    "region": "p22-text#4",
+    "kind": "section_header",
+    "text": "Rg",
+    "why": "clutter"
+   },
+   {
+    "page": 23,
+    "region": "p22-text#5",
+    "kind": "section_header",
+    "text": "Rc",
+    "why": "clutter"
+   },
+   {
+    "page": 24,
+    "region": "p23-text#1",
+    "kind": "section_header",
+    "text": "Occupation",
+    "why": "clutter"
+   },
+   {
+    "page": 24,
+    "region": "p23-text#2",
+    "kind": "section_header",
+    "text": "Ref.No. (from",
+    "why": "clutter"
+   },
+   {
+    "page": 24,
+    "region": "p23-text#3",
+    "kind": "section_header",
+    "text": "Wage rate in d",
+    "why": "clutter"
+   },
+   {
+    "page": 24,
+    "region": "p23-text#4",
+    "kind": "section_header",
+    "text": "Rg",
+    "why": "clutter"
+   },
+   {
+    "page": 24,
+    "region": "p23-text#5",
+    "kind": "section_header",
+    "text": "Rc",
+    "why": "clutter"
+   },
+   {
+    "page": 25,
+    "region": "p24-text#0",
+    "kind": "text",
+    "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India*",
+    "why": "clutter"
+   },
+   {
+    "page": 27,
+    "region": "p26-text#0",
+    "kind": "text",
+    "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India*",
+    "why": "clutter"
+   },
+   {
+    "page": 29,
+    "region": "p28-text#5",
+    "kind": "section_header",
+    "text": "Rg",
+    "why": "clutter"
+   },
+   {
+    "page": 29,
+    "region": "p28-text#6",
+    "kind": "section_header",
+    "text": "Rc",
+    "why": "clutter"
+   },
+   {
+    "page": 31,
+    "region": "p30-text#0",
+    "kind": "text",
+    "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India*",
+    "why": "clutter"
+   },
+   {
+    "page": 33,
+    "region": "p32-text#0",
+    "kind": "text",
+    "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India*",
+    "why": "clutter"
+   },
+   {
+    "page": 35,
+    "region": "p34-text#0",
+    "kind": "text",
+    "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India*",
+    "why": "clutter"
+   },
+   {
+    "page": 37,
+    "region": "p36-text#0",
+    "kind": "text",
+    "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India*",
+    "why": "clutter"
+   },
+   {
+    "page": 39,
+    "region": "p38-text#0",
+    "kind": "text",
+    "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India*",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [
+    {
+     "id": 445,
+     "kind": "text",
+     "text": "JESH 52,4-5_f5_695-733.indd   732 JESH 52,4-5_f5_695-733.indd   732 11/6/2009   8:44:52 PM 11/6/2009   8:44:52 PM"
+    },
+    {
+     "id": 446,
+     "kind": "text",
+     "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India*"
+    },
+    {
+     "id": 447,
+     "kind": "text",
+     "text": "733"
+    },
+    {
+     "id": 456,
+     "kind": "text",
+     "text": "JESH 52,4-5_f5_695-733.indd   733 JESH 52,4-5_f5_695-733.indd   733 11/6/2009   8:44:52 PM 11/6/2009   8:44:52 PM"
+    }
+   ],
+   "over_cap": [],
+   "refused": [
+    {
+     "id": 12,
+     "kind": "text",
+     "text": "*) Sashi Sivramkrishna, PhD, Director, Foundation to Aid Industrial Recovery, Bangalore, India, [email address withheld], I am grateful to the anonymous referees for their valuable comments. I re"
+    },
+    {
+     "id": 13,
+     "kind": "text",
+     "text": "JESH 52,4-5_f5_695-733.indd   695 JESH 52,4-5_f5_695-733.indd   695 11/6/2009   8:44:48 PM 11/6/2009   8:44:48 PM"
+    },
+    {
+     "id": 18,
+     "kind": "text",
+     "text": "JESH 52,4-5_f5_695-733.indd   696 JESH 52,4-5_f5_695-733.indd   696 11/6/2009   8:44:48 PM 11/6/2009   8:44:48 PM"
+    },
+    {
+     "id": 23,
+     "kind": "text",
+     "text": "JESH 52,4-5_f5_695-733.indd   697 JESH 52,4-5_f5_695-733.indd   697 11/6/2009   8:44:48 PM 11/6/2009   8:44:48 PM"
+    },
+    {
+     "id": 30,
+     "kind": "text",
+     "text": "JESH 52,4-5_f5_695-733.indd   698 JESH 52,4-5_f5_695-733.indd   698 11/6/2009   8:44:48 PM 11/6/2009   8:44:48 PM"
+    },
+    {
+     "id": 37,
+     "kind": "text",
+     "text": "JESH 52,4-5_f5_695-733.indd   699 JESH 52,4-5_f5_695-733.indd   699 11/6/2009   8:44:48 PM 11/6/2009   8:44:48 PM"
+    },
+    {
+     "id": 43,
+     "kind": "text",
+     "text": "JESH 52,4-5_f5_695-733.indd   700 JESH 52,4-5_f5_695-733.indd   700 11/6/2009   8:44:48 PM 11/6/2009   8:44:48 PM"
+    }
+   ]
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-text#7",
+   "kind": "section_header",
+   "text": "Abstract",
+   "id": 7
+  },
+  {
+   "page": 1,
+   "region": "p0-text#8",
+   "kind": "text",
+   "text": "India’s position in the Great Divergence debate has remained tentative due to scanty data availability for the medieval and early modern periods. In the years 1800-01, Dr. Francis Buchanan conducted one of the ﬁ rst agricultural surveys in the erstwhile state of Mysore and its adjoining regions. His *Journey* contains a wealth of information, both quantitative and qualitative, which has not been studied systematically so far. h is paper brings together the information scattered throughout his report to construct an aggregate welfare ratio in order to ascertain the overall living standard in Mysore at the turn of the nineteenth century, the eve of colonial intervention in the state. h e results from this study have interesting and important implications for the Great Divergence debate.",
+   "id": 8
+  },
+  {
+   "page": 1,
+   "region": "p0-text#9",
+   "kind": "text",
+   "text": "La place de l’Inde dans le débat sur la Grande Divergence est encore incertaine en raison de la rareté des données disponibles pour le Moyen Âge et le début de l’époque moderne. Dans les années 1800-’01, Francis Buchanan mena l’une des premières enquêtes agricoles dans l’ancien Etat de Mysore et les contrées avoisinantes. Son Voyage contient de nombreuses données relatives à cette région, tant quantitatives que qualitatives, qui n’ont jamais fait l’objet d’études systématiques. Cet article réunit les informations disponibles dans son rapport aﬁ n de restituer un taux global de bien-être. Il s’agit de déterminer le niveau de vie moyen au Mysore au tournant du XIXe siècle, à l’aube de l’intervention coloniale dans cet Etat. Les résultats de cette étude ont des implications importantes pour le débat sur la Grande Divergence.",
+   "id": 9
+  },
+  {
+   "page": 1,
+   "region": "p0-text#10",
+   "kind": "section_header",
+   "text": "Keywords",
+   "id": 10
+  },
+  {
+   "page": 1,
+   "region": "p0-text#11",
+   "kind": "text",
+   "text": "Great Divergence, Standard of Living, Real Wages, Mysore, Francis Buchanan",
+   "id": 11
+  },
+  {
+   "page": 1,
+   "region": "p0-text#12",
+   "kind": "text",
+   "text": "*) Sashi Sivramkrishna, PhD, Director, Foundation to Aid Industrial Recovery, Bangalore, India, [email address withheld], I am grateful to the anonymous referees for their valuable comments. I remain, of course, solely responsible for the contents of this paper.",
+   "id": 12
+  },
+  {
+   "page": 1,
+   "region": "p0-text#13",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   695 JESH 52,4-5_f5_695-733.indd   695 11/6/2009   8:44:48 PM 11/6/2009   8:44:48 PM",
+   "id": 13
+  },
+  {
+   "page": 2,
+   "region": "p1-text#1",
+   "kind": "section_header",
+   "text": "Introduction",
+   "id": 15
+  },
+  {
+   "page": 2,
+   "region": "p1-text#2",
+   "kind": "text",
+   "text": "h e ongoing debate on the Great Divergence between the West and the Rest has emerged from an eﬀ ort to establish *when* living standards between nations began to take on distinctly diﬀ erent paths. Determining the period of divergence in living standards is crucial if we are to assert with any degree of conviction possible reasons for present inter-national economic disparities, i.e. *why* this divergence (Allen 2007). h is paper is a small step towards establishing the *when* rather than investigating the *why* in this continuing debate. We say *small* step because it is a compilation of a few observations in a particular region, at a particular point of time, and from one particular source. Nonetheless, given the meagre quantity of data that have driven the debate, at least in so far as India is concerned, we consider this a signiﬁ cant empirical contribution to the Great Divergence debate. h e lack of historical Gross Domestic Product (GDP) data prompted some early scholars to use backward projections to derive per capita GDP estimates for developed and currently lagging countries at a certain point of time, or “initial period”, say, 1750 (Kuznets 1965; Zimmerman 1962). h eir studies concluded that inter-national economic inequalities observed in the more recent past were in fact prominent long before the industrial revolution. h e empirical ﬁ ndings supported the claim that the superiority of the West, or more speciﬁ cally Europe, must be sought in its deep structural advantages like race, culture and institutions rather than the industrial revolution or colonisation (Landes 1998; Alam 2006). However, limitations in these studies like GDP computations based on exchange rates rather than purchasing power parity and exclusion of underground and non-monetised components of the GDP, resulted in severe biases that underestimated the GDP of currently lagging nations in the initial period. When corrected for some of these biases the results were not quite the same; the developed countries were only marginally ahead of today’s poor nations in the mid-eighteenth century (Bairoch 1981). h e reasons for the Great Divergence would thus have to be found in late eighteenth to early nineteenth century history; this period coinciding with the industrial revolution and colonisation. h is argument has been strengthened by more recent studies, collectively known as the revisionist or California School, which ﬁ x the timing of the Great Divergence to post-1800.1",
+   "id": 16
+  },
+  {
+   "page": 2,
+   "region": "p1-text#3",
+   "kind": "text",
+   "text": "1) Some of the important revisionist works are Parthasarathi (1998), Frank (1998), Bin Wong (1998), Lee and Feng (1999) and Pomeranz (2001).",
+   "id": 17
+  },
+  {
+   "page": 2,
+   "region": "p1-text#4",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   696 JESH 52,4-5_f5_695-733.indd   696 11/6/2009   8:44:48 PM 11/6/2009   8:44:48 PM",
+   "id": 18
+  },
+  {
+   "page": 3,
+   "region": "p2-text#2",
+   "kind": "text",
+   "text": "We seem to be far from any consensus in this debate. By constructing a comparative image of living standards in the past using real wages, or the physical quantity of goods and services that a given nominal or money wage buys, Allen categorically asserts that the California School is “wrong” and that Northwest Europe had moved ahead of Asia some 50-300 years before 1800, between 1500 and 1750 (Allen 2008). Studer (2008), assessing international eﬃ  ciency of grain markets, reached a similar deﬁ nitive conclusion and argues to reject the claim of the California School that Asia had reached a similar stage of economic development as Europe before the late eighteenth or early nineteenth century. Broadberry and Gupta (2006) too found that the Great Divergence between Europe and Asia was already underway before 1800.",
+   "id": 21
+  },
+  {
+   "page": 3,
+   "region": "p2-text#3",
+   "kind": "text",
+   "text": "In the Great Divergence debate the position of India has been recognised as critical but scholarship on this topic has remained tentative nonetheless. h e primary reason for this is the scantiness of the available data for various components of real wage. Allen (2005) has made a comparative study of (north) India and the West using data (for India) from published research of the 1970s (Desai 1972, 1978; Moosvi 1973), which in turn drew upon observations recorded in Abu’l Fazl’s *Ain-i Akbari* (Jarrett 1949) during Mughal rule c. 1565 CE. Parthasarathi compiled grain wages of weavers in the eighteenth and nineteenth centuries utilising scattered observations from archival and other published sources to show that “South Indian labourers had higher earnings than their British counterparts in the eighteenth and nineteenth century and lived lives of greater ﬁ nancial security” (Parthasarathi 1998: 82). However, given the prominence of weavers’ wages in his study, the generalisation of his ﬁ ndings to draw comparisons in overall living standards between England and India in the eighteenth and nineteenth centuries has been challenged by several researchers, including Anne Booth (2006) and Allen (2005). h is paper attempts to ascertain living standards in the erstwhile state of Mysore, southern India, at the turn of nineteenth century. h e year 1800 was also the period of transition from indigenous rule to colonial intervention in Mysore. h is date is particularly important from the point of view of the Great Divergence debate because it allows us to pose very speciﬁ c questions. Were real wages in Mysore comparable to those in England and elsewhere in Europe just before colonial intervention? Or was the standard of living in Mysore (or more generally, India) lagging behind the West on the eve of colonisation?",
+   "id": 22
+  },
+  {
+   "page": 3,
+   "region": "p2-text#4",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   697 JESH 52,4-5_f5_695-733.indd   697 11/6/2009   8:44:48 PM 11/6/2009   8:44:48 PM",
+   "id": 23
+  },
+  {
+   "page": 4,
+   "region": "p3-text#1",
+   "kind": "text",
+   "text": "As soon as the East India Company had a hand in the aﬀ airs of Mysore it commissioned three comprehensive surveys of the entire region; a topographical survey executed under Colin McKenzie, an agricultural survey led by Francis Buchanan2 and another to collect natural data by Benjamin Heyne (Lewis 2001). In 1807 Buchanan published his report, which is referred to hereafter as the *Journey* (Buchanan 1999). h e *Journey* contains a variety of data for standard of living computation, both quantitative and qualitative, which have not been comprehensively and systematically exploited so far.3 Some of the variables identiﬁ ed are:",
+   "id": 25
+  },
+  {
+   "page": 4,
+   "region": "p3-text#2",
+   "kind": "text",
+   "text": "1.  Nominal wage rates across occupations, including agricultural servants, seasonal labourers, weavers, quarry workers, farmers, iron smelters and shepherds; 2.  Detailed description of consumption baskets across castes and occupations; 3.  Price information on various commodities in the consumption basket; 4.  h e nature of work and work hours of labourers; 5.  Occupational distribution of the population.",
+   "id": 26
+  },
+  {
+   "page": 4,
+   "region": "p3-text#3",
+   "kind": "text",
+   "text": "h ese data will be presented and analysed to compute real wages and draw inferences on the timing of the divergence in living standards between the West and India, with particular reference to the erstwhile state of Mysore. We begin our study with a brief note on the political situation prevailing in Mysore at the end of the eighteenth century and then introduce Buchanan’s *Journey*, its nature and scope. Real wages, rather than per capita income or output, has come to be accepted as the most appropriate indicator of historical living standards in the Great Divergence debate. We closely follow Allen’s method to compute real wages, or what he terms “welfare ratios”, as a measure of living standards and review some of the ﬁ ndings on Indian living standards based on his method. h e construction of a consumption basket is a crucial element in computation of real wages. We investigate information on consumption patterns found in the *Journey* to construct appropriate consumption baskets for the region before estimating",
+   "id": 27
+  },
+  {
+   "page": 4,
+   "region": "p3-text#4",
+   "kind": "text",
+   "text": "2) Francis Buchanan later took the name Hamilton and so is sometimes called Francis Hamilton or Francis Buchanan Hamilton. However, we retain his original name because the *Journey* was published under this name.",
+   "id": 28
+  },
+  {
+   "page": 4,
+   "region": "p3-text#5",
+   "kind": "text",
+   "text": "3) Parthasarathi (1998) uses only a few observations from Buchanan’s records.",
+   "id": 29
+  },
+  {
+   "page": 4,
+   "region": "p3-text#6",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   698 JESH 52,4-5_f5_695-733.indd   698 11/6/2009   8:44:48 PM 11/6/2009   8:44:48 PM",
+   "id": 30
+  },
+  {
+   "page": 5,
+   "region": "p4-text#2",
+   "kind": "text",
+   "text": "real wages. h e core of this paper is an exhaustive exploration of Buchanan’s observations on prices, wages and incomes, which is augmented by the construction of an aggregate welfare ratio across occupational classes. From this an overall picture of living standards in pre-colonial India emerges which is quite diﬀ erent from what has been sketched for India so far. A deeper scrutiny of Buchanan’s observations and comments challenges some of the *a priori* assumptions that have hitherto been made in the literature regarding the daily calorie requirement of agricultural workers and the actual quantity of grains that were thought to consume. h ese grain wages reported by Buchanan support our aggregate welfare ratio, conﬁ rming the validity of our computation and ﬁ ndings. Finally, the results obtained from our analysis are summarised in the context of the proposed objective of the study, which is essentially empirical in nature.",
+   "id": 33
+  },
+  {
+   "page": 5,
+   "region": "p4-text#3",
+   "kind": "section_header",
+   "text": "Mysore State in 1800",
+   "id": 34
+  },
+  {
+   "page": 5,
+   "region": "p4-text#4",
+   "kind": "text",
+   "text": "h e year 1799 marked the end of indigenous rule over the state of Mysore with the defeat and killing of Tipu Sultan by the British at Srirangapatnam in the Fourth War of Mysore. Under an agreement between the British East India Company and the Wodeyars (former rulers of Mysore and adversaries of Tipu Sultan and his father, Hyder Ali), the young prince Mummadi Krishnaraja Wodeyar was reinstated to the throne in 1800. h e British did not rule over Mysore directly but thereafter exerted a domineering inﬂ uence over the administration and policies of the Wodeyar government. h e year 1800 thus marks the beginning of the colonial era. h e war of 1799 was the ﬁ nal conﬂ ict in a long series of confrontations that Mysore witnessed throughout the later half of the eighteenth century with the Nizam of Hyderabad, the Nawabs of Arcot, the Marathas and the British. Economically, Mysore faced a condition typical of any war-ravaged country at the end of the Fourth War, with famine, destruction of property, abandonment of cultivation and migration of people to neighbouring regions. h is obviously raises questions whether the computations of real wages in 1800 were typical of the region.4 A close examination of Buchanan’s and other records is required before making conclusive inferences. Geographically too the wars had taken a toll; over the course of the",
+   "id": 35
+  },
+  {
+   "page": 5,
+   "region": "p4-text#5",
+   "kind": "text",
+   "text": "4) During war, nominal wage could have been high due to labour shortages. However, the impact on real wage would depend on price levels which may also be high in a war economy. h e net eﬀ ect is diﬃ  cult to ascertain.",
+   "id": 36
+  },
+  {
+   "page": 5,
+   "region": "p4-text#6",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   699 JESH 52,4-5_f5_695-733.indd   699 11/6/2009   8:44:48 PM 11/6/2009   8:44:48 PM",
+   "id": 37
+  },
+  {
+   "page": 6,
+   "region": "p5-text#1",
+   "kind": "text",
+   "text": "eighteenth century, the kingdom of Mysore had gradually been truncated under various treaties to a smaller part of its former glory. h e boundaries of the area that came under Wodeyar rule in 1800 are shown in Map 1.",
+   "id": 39
+  },
+  {
+   "page": 6,
+   "region": "p5-text#2",
+   "kind": "section_header",
+   "text": "Buchanan’s *Journey* of 1800-01",
+   "id": 40
+  },
+  {
+   "page": 6,
+   "region": "p5-text#3",
+   "kind": "text",
+   "text": "Under the instructions of the Governor General of India, Richard Cowley, Marquis of Wellesley (in oﬃ  ce 1797-1805), Francis Buchanan traveled through many parts of southern India in one continuous stretch of some fourteen months, between 23 April 1800 and 5 July 1801. He meticulously collected information on a range of physical, political, cultural, social and economic subjects. His ﬁ ndings were published in the year 1807 in three volumes, totaling more than 1500 pages. h e text of its title page",
+   "id": 41
+  },
+  {
+   "page": 6,
+   "region": "p5-text#4",
+   "kind": "text",
+   "text": "Map 1: h e area under Wodeyar rule in 1800.",
+   "id": 42
+  },
+  {
+   "page": 6,
+   "region": "p5-text#5",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   700 JESH 52,4-5_f5_695-733.indd   700 11/6/2009   8:44:48 PM 11/6/2009   8:44:48 PM",
+   "id": 43
+  },
+  {
+   "page": 7,
+   "region": "p6-text#1",
+   "kind": "text",
+   "text": "701",
+   "id": 45
+  },
+  {
+   "page": 7,
+   "region": "p6-text#2",
+   "kind": "text",
+   "text": "is reproduced below, because it states the purpose of the work, its geographical scope and a provides a short biography of Buchanan himself.",
+   "id": 46
+  },
+  {
+   "page": 7,
+   "region": "p6-text#3",
+   "kind": "text",
+   "text": "A Journey from Madras through the Countries of Mysore, Canara, and Malabar, performed under the orders of the Most Noble the Marquis Wellesley , Governor General of India, for the express purpose of investigating the state of agriculture, arts, commerce; the religion, manners, and customs; the history natural and civil, and antiquities, in the dominions of the Rajah of Mysore, and the countries acquired by the Honourable East India Company, in the late and former wars, from Tippoo Sultaun. By Francis Buchanan, M.D. Fellow of the Royal Society, and of the Society of Antiquaries of London; Fellow of the Asiatic Society of Calcutta; and in the Medical Service of the Honourable Company of the Bengal Establishment. Published under the authority and patronage of the Honourable Directors of the East India Company. Illustrated by a map and numerous other engravings. In three volumes.",
+   "id": 47
+  },
+  {
+   "page": 7,
+   "region": "p6-text#4",
+   "kind": "text",
+   "text": "h e *Journey* is important for several reasons. First, it is a survey and not a travelogue. h e data, including wages of labourers and their conditions of work, was collected with a deliberate purpose. Buchanan was explicitly instructed by the Governor General to do so, with accuracy and care (Buchanan 1999: 1.vii-ix). Second, Buchanan’s record was probably the ﬁ rst, but certainly the last ﬁ rst-hand account of *pre-colonial* Mysore. h ird, Buchanan passed through more than 300 towns and villages in southern India. h e geographical scope of the study makes it not only useful for drawing macro-level inferences, but also to check whether the data was spatially consistent. Fourth, Buchanan was well aware of the possible misinformation that he might obtain from people and oﬃ  cials. h e precautions he took while acquiring data makes his study even more reliable and useful. For instance, at Srirangapatnam while assessing the output of grain per acre of land, he interviewed “three sensible farmers” while ensuring that “no revenue oﬃ  cer was present, nor did the ﬁ eld belong to any of the farmers” (ibid.: 1.100); a useful tip to any researcher. Finally, the timing of the *Journey* is perfect, both as an important moment in the political history of Mysore, as well as for the study of the Great Divergence.",
+   "id": 48
+  },
+  {
+   "page": 7,
+   "region": "p6-text#5",
+   "kind": "text",
+   "text": "I add one additional comment, at a more personal level, that I hope will not be out of place here. Over the last few years I have retraced parts of Buchanan’s *Journey*.5 h e experience has left me fascinated by Buchanan’s depth and range of observation. From descriptions of landscapes to iron smelting sites, from species of trees to myths and legends, Buchanan’s",
+   "id": 49
+  },
+  {
+   "page": 7,
+   "region": "p6-text#6",
+   "kind": "text",
+   "text": "5) See for example, Sivramkrishna (2009).",
+   "id": 50
+  },
+  {
+   "page": 7,
+   "region": "p6-text#7",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   701 JESH 52,4-5_f5_695-733.indd   701 11/6/2009   8:44:49 PM 11/6/2009   8:44:49 PM",
+   "id": 51
+  },
+  {
+   "page": 8,
+   "region": "p7-text#0",
+   "kind": "text",
+   "text": "702 *S. Sivramkrishna / JESHO 52 (2009) 695-733*",
+   "id": 52
+  },
+  {
+   "page": 8,
+   "region": "p7-text#1",
+   "kind": "text",
+   "text": "record has turned out apposite. I can fully appreciate a remark made by one of India’s most distinguished statisticians, P.C. Mahalanobis, on another of Buchanan’s surveys in Bengal (north eastern India):",
+   "id": 53
+  },
+  {
+   "page": 8,
+   "region": "p7-text#2",
+   "kind": "text",
+   "text": "h e wealth and reliability of the information (so far as this can be judged from internal evidence) make the report one of the most remarkable surveys of all time. h ere is nothing in any subsequent survey in India to approach the one conducted by Buchanan 140 years ago (Bhattacharya and Roy 1977: 66).",
+   "id": 54
+  },
+  {
+   "page": 8,
+   "region": "p7-text#3",
+   "kind": "text",
+   "text": "h ere are historians who would, however, disagree with this standpoint. Foremost amongst them is Marika Vicziany who calls for “extreme caution” (Vicziany 1986: 660) in using the quantitative parts of his reports. On a more speciﬁ c note, she complains that",
+   "id": 55
+  },
+  {
+   "page": 8,
+   "region": "p7-text#4",
+   "kind": "text",
+   "text": "Buchanan’s evidence about the daily life of artisans is irritatingly incomplete. *If there is good material here about wage rates*, this is rarely accompanied by information about all the other, equally important aspects of artisan life. Some artisans owned or cultivated land, but Buchanan does not tell us how much land was involved or how much income was generated by doing this. It is the lack of detail in Buchanan’s descriptive accounts which must alert us to the limitations of the statistical tables”6 (ibid.: 659-60).",
+   "id": 56
+  },
+  {
+   "page": 8,
+   "region": "p7-text#5",
+   "kind": "text",
+   "text": "Vicziany’s advice that “we should be searching for additional sources to use as an alternative to, or at the very least as a way of cross checking, Buchanan’s information” (ibid.: 660) is wise, but we see no reason to reject the wage data in Buchanan’s *Journey*. On the contrary, not subjecting it to systematic study and analysis would be a waste of important and scarce information. Moreover, even if Buchanan’s information on wages is indeed incomplete, it would only aﬀ ect our standard of living computations to the extent that our outcomes would be too low, and the actual levels would have been higher.",
+   "id": 57
+  },
+  {
+   "page": 8,
+   "region": "p7-text#6",
+   "kind": "text",
+   "text": "Buchanan’s south Indian survey included not only Mysore, but also Canara, Malabar,7 small parts of British territory and Ceded Districts. However, we restrict the geographical scope of our study to erstwhile Mysore. h is is because Mysore was a distinct political entity and because most parts of it belong to a well-deﬁ ned agro-climatic zone characterised by a plateau and relatively low rainfall.",
+   "id": 58
+  },
+  {
+   "page": 8,
+   "region": "p7-text#7",
+   "kind": "text",
+   "text": "6) Emphasis my own; wage rates are coincidentally the most important variable for our study.",
+   "id": 59
+  },
+  {
+   "page": 8,
+   "region": "p7-text#8",
+   "kind": "text",
+   "text": "7) h e coastal high rainfall regions of Malabar and Canara are separated from Mysore by the Western Ghats.",
+   "id": 60
+  },
+  {
+   "page": 8,
+   "region": "p7-text#9",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   702 JESH 52,4-5_f5_695-733.indd   702 11/6/2009   8:44:49 PM 11/6/2009   8:44:49 PM",
+   "id": 61
+  },
+  {
+   "page": 9,
+   "region": "p8-text#1",
+   "kind": "text",
+   "text": "703",
+   "id": 63
+  },
+  {
+   "page": 9,
+   "region": "p8-text#2",
+   "kind": "section_header",
+   "text": "Real Wage Computation and Allen’s Welfare Ratio",
+   "id": 64
+  },
+  {
+   "page": 9,
+   "region": "p8-text#3",
+   "kind": "text",
+   "text": "Real wages are the physical quantity of goods and services that a given nominal or money wage can buy. h e two elements required to compute real wage (wr) are nominal or money daily wage (wn) and price of a good (grain), p:",
+   "id": 65
+  },
+  {
+   "page": 9,
+   "region": "p8-text#4",
+   "kind": "text",
+   "text": "wr = wn/p . . . . . . . . . . . . . . . . . . . . . (1)",
+   "id": 66
+  },
+  {
+   "page": 9,
+   "region": "p8-text#5",
+   "kind": "text",
+   "text": "For instance, if wn is 100 Rupees (hereafter Rs.) and the price of rice is Rs.20 per kg, then wr or real wage is 5 kg of rice per day. In this example, the real wage is also called grain (rice) wage.",
+   "id": 67
+  },
+  {
+   "page": 9,
+   "region": "p8-text#6",
+   "kind": "text",
+   "text": "Allen’s methodology (Allen 2008) to compare living standards is an extension of real wage as deﬁ ned in equation (1) above to include not just a single grain but a basket of goods commonly consumed by a family. We can then compute a welfare ratio, R, where:",
+   "id": 68
+  },
+  {
+   "page": 9,
+   "region": "p8-text#7",
+   "kind": "text",
+   "text": "R = wn × Days of work in a year . . . . (2) Cost of maintaining a family for a year",
+   "id": 69
+  },
+  {
+   "page": 9,
+   "region": "p8-text#8",
+   "kind": "text",
+   "text": "h e cost of maintaining a family for a year is taken as the cost of a basket of goods for a year times three. h e multiplier three is taken to be the quantity needed to feed a family of ﬁ ve, namely two adults and three children. h is is a reasonable assumption for Buchanan too had assumed “ﬁ ve inhabitants to each house” while making an estimate of Srirangapatnam’s population (Buchanan 1999: 1.76). A higher R indicates a better standard of living. Surpluses (R > 1), however, are usually assumed to be spent on better quality food, alcohol and meat rather than multiple baskets of the same goods.",
+   "id": 70
+  },
+  {
+   "page": 9,
+   "region": "p8-text#9",
+   "kind": "text",
+   "text": "Allen (2008) deﬁ nes two types of consumption baskets, namely a “European respectability basket”8 and a barebones “subsistence basket”,9 with the items and quantities as shown in Table 1 below.",
+   "id": 71
+  },
+  {
+   "page": 9,
+   "region": "p8-text#10",
+   "kind": "text",
+   "text": "8) Allen (2008) also deﬁ nes the Mediterranean Respectability basket with wine instead of beer. However, we chose to ignore this speciﬁ c consumption basket.",
+   "id": 72
+  },
+  {
+   "page": 9,
+   "region": "p8-text#11",
+   "kind": "text",
+   "text": "9) h is basket depends on the locally preferred grain consumed. Allen uses oats in Europe and sorghum in China.",
+   "id": 73
+  },
+  {
+   "page": 9,
+   "region": "p8-text#12",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   703 JESH 52,4-5_f5_695-733.indd   703 11/6/2009   8:44:49 PM 11/6/2009   8:44:49 PM",
+   "id": 74
+  },
+  {
+   "page": 10,
+   "region": "p9-text#0",
+   "kind": "text",
+   "text": "704 *S. Sivramkrishna / JESHO 52 (2009) 695-733*",
+   "id": 75
+  },
+  {
+   "page": 10,
+   "region": "p9-text#1",
+   "kind": "section_header",
+   "text": "Concerns about Real Wages as an Indicator of Standard of Living",
+   "id": 76
+  },
+  {
+   "page": 10,
+   "region": "p9-text#2",
+   "kind": "text",
+   "text": "h e use of real wage or welfare ratio in exploring living standards is problematic. We identify two aspects pertaining to these concepts which must be addressed before we use it in this study; ﬁ rst, its computation and second, its relevance in drawing inter-regional or inter-national comparisons. Given below are some of the common concerns that arise in use of real wages in the Great Divergence debate:",
+   "id": 77
+  },
+  {
+   "page": 10,
+   "region": "p9-text#3",
+   "kind": "text",
+   "text": "1.  Even if nominal wage rates are known, computation of real wages and welfare ratios requires knowledge of the number of working days in a year. If this information is not available, that introduces a degree of arbitrariness to the study;",
+   "id": 78
+  },
+  {
+   "page": 10,
+   "region": "p9-text#4",
+   "kind": "section_header",
+   "text": "Table 1: Allen’s Consumption Baskets",
+   "id": 79
+  },
+  {
+   "page": 10,
+   "region": "p9-text#5",
+   "kind": "text",
+   "text": "Columns [b], [e] = calories per day Columns [c], [f] = proteins (grams) per day Annual cost for family = cost of above basket × 3",
+   "id": 80
+  },
+  {
+   "page": 10,
+   "region": "p9-text#6",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   704 JESH 52,4-5_f5_695-733.indd   704 11/6/2009   8:44:49 PM 11/6/2009   8:44:49 PM",
+   "id": 81
+  },
+  {
+   "page": 10,
+   "region": "p9-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><th>European</th><th>Respectability</th><th>Basket</th><th>Subsistence</th><th>Basket</th></tr><tr><th>[a]</th><th>[b]</th><th>[c]</th><th>[a]</th><th>[b]</th><th>[c]</th></tr><tr><td>Bread/grain</td><td>182 kg</td><td>1223</td><td>50</td><td>156 kg</td><td>1453</td><td>48</td></tr><tr><td>Beans/peas</td><td>52 kg</td><td>160</td><td>10</td><td>40 kg</td><td>370</td><td>28</td></tr><tr><td>Meat</td><td>26 kg</td><td>178</td><td>14</td><td>5 kg</td><td>34</td><td>3</td></tr><tr><td>Butter</td><td>5.2 kg</td><td>104</td><td>0</td><td>3 kg</td><td>60</td><td>0</td></tr></table>",
+   "caption": "Table 1: Allen’s Consumption Baskets",
+   "notes": [],
+   "id": 82
+  },
+  {
+   "page": 10,
+   "region": "p9-pdf-table1",
+   "kind": "table",
+   "html": "<table><tr><th>European</th><th>Respectability</th><th>Basket Subsistence Basket</th></tr><tr><th>[a]</th><th>[b]</th><th>[c] [a] [b] [c]</th></tr><tr><th>Bread/grain</th><th>182 kg</th><th>1223</th><th>50 156 kg 1453 48</th></tr><tr><th>Beans/peas</th><th>52 kg</th><th>160</th><th>10 40 kg 370 28</th></tr><tr><th>Meat</th><th>26 kg</th><th>178</th><th>14 5 kg 34 3</th></tr><tr><th>Butter</th><th>5.2 kg</th><th>104</th><th>0 3 kg 60 0</th></tr><tr><td>Cheese</td><td>5.2 kg</td><td>53</td><td>3</td></tr><tr><td>Eggs</td><td>52</td><td>11</td><td>1</td></tr><tr><td>Beer</td><td>182 lit</td><td>212</td><td>2</td></tr></table>",
+   "caption": "Table 1: Allen’s Consumption Baskets",
+   "notes": [
+    "Notes:",
+    "Columns [a], [d] = quantities per year"
+   ],
+   "id": 83
+  },
+  {
+   "page": 11,
+   "region": "p10-text#1",
+   "kind": "text",
+   "text": "705",
+   "id": 85
+  },
+  {
+   "page": 11,
+   "region": "p10-text#2",
+   "kind": "text",
+   "text": "2.  When data is scarce, how do we know that the selected observation is not an outlier? h e weaver whose nominal wage was recorded *may* have been a master weaver, not an “average” one; 3.  h ere is also a strong possibility of spatial variation in wage rates; for instance, rural-urban diﬀ erentials could make real wage comparisons weak; 4.  Given that farming was the primary occupation in a medieval economy, how do we compute real incomes of farmers? Further, what were the inequalities in the distribution of land and other resources (ploughs, irrigation) between farmers?",
+   "id": 86
+  },
+  {
+   "page": 11,
+   "region": "p10-text#3",
+   "kind": "text",
+   "text": "5.  Computation of real wage also requires information on prices of goods in the consumption basket. Are the recorded and/or selected prices typical, or could they have been outliers due to particular circumstances like seasonal variations, a local drought or scarcity driven by war?",
+   "id": 87
+  },
+  {
+   "page": 11,
+   "region": "p10-text#4",
+   "kind": "text",
+   "text": "6.  Is the real wage of (say) an agricultural labourer or any particular occupation representative of living standards of the whole population? For instance, could a comparison of real wages of information technology (IT) workers in India and England tell us about diﬀ erences in living standards between the two countries? In other words, is it “legitimate to draw conclusions on relative living standards in two complex societies on the basis of a comparison of wages of workers who may well have occupied a very diﬀ erent place in the overall income distribution in each economy?” (Anne Booth 2006: 5). To make realistic comparisons in living standards across regions we need knowledge of intra-regional disparities in real wages across occupations combined with estimates of occupational distribution of population.",
+   "id": 88
+  },
+  {
+   "page": 11,
+   "region": "p10-text#5",
+   "kind": "text",
+   "text": "For a country like India, where pre-colonial economic data is scarce, Buchanan’s *Journey* is nothing less than a bonanza. h e variables listed in the Introduction can be eﬀ ectively used not only to compute real wages and welfare ratios but also answer some of the above concerns in ascertaining living standards of the region’s population.",
+   "id": 89
+  },
+  {
+   "page": 11,
+   "region": "p10-text#6",
+   "kind": "section_header",
+   "text": "A Brief Summary of Real Wage Computations for India",
+   "id": 90
+  },
+  {
+   "page": 11,
+   "region": "p10-text#7",
+   "kind": "text",
+   "text": "Using welfare ratios, Allen (2007) found that prior to the industrial revolution, English and Dutch workers generally earned three to four times",
+   "id": 91
+  },
+  {
+   "page": 11,
+   "region": "p10-text#8",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   705 JESH 52,4-5_f5_695-733.indd   705 11/6/2009   8:44:49 PM 11/6/2009   8:44:49 PM",
+   "id": 92
+  },
+  {
+   "page": 12,
+   "region": "p11-text#0",
+   "kind": "text",
+   "text": "706 *S. Sivramkrishna / JESHO 52 (2009) 695-733*",
+   "id": 93
+  },
+  {
+   "page": 12,
+   "region": "p11-text#1",
+   "kind": "text",
+   "text": "subsistence basket levels (R = 3 to 4). At about this time, workers in India, China, south and central Europe lived close to a barebones subsistence basket level (R ~ 1).",
+   "id": 94
+  },
+  {
+   "page": 12,
+   "region": "p11-text#2",
+   "kind": "text",
+   "text": "In their study of Chinese real wages, Allen *et al.* (2007) found that in the eighteenth century living standards in London and Amsterdam were higher than that in China. h e latter was comparable to that of lagging parts of Europe, the Ottoman Empire, India and Japan. By the twentieth century even the backward parts of Europe show a divergence from Chinese living standards. h e study concluded that Asia’s performance was less optimistic that what the revisionists suggest (Allen *et al.* 2007: 4). A similar conclusion was also arrived at by Broadberry and Gupta (2006) from their extensive study of wages and prices in Europe and Asia for the period 1500-1800. h ey assert their opposition to the California School claiming instead that the most advanced parts of Asia in 1800 were at the same level of development as stagnating parts of the European periphery.",
+   "id": 95
+  },
+  {
+   "page": 12,
+   "region": "p11-text#3",
+   "kind": "text",
+   "text": "In opposition to these results, in a study of weavers, Parthasarthi (1998) found that South Indian labourers in the eighteenth century had higher earnings than their British counterparts. h is ﬁ nding is one of the cornerstones of the California School. However, as pointed out earlier, the question remains whether a comparison of weavers is suﬃ  cient to generalise living standards across entire populations of two countries, in this case India and England.",
+   "id": 96
+  },
+  {
+   "page": 12,
+   "region": "p11-text#4",
+   "kind": "section_header",
+   "text": "h e Consumption Basket in Mysore, c.1800",
+   "id": 97
+  },
+  {
+   "page": 12,
+   "region": "p11-text#5",
+   "kind": "text",
+   "text": "Most studies of real wages or welfare ratios have deﬁ ned the Asian, and in particular, Indian consumption basket with rice as the staple grain. Allen (2007) considers Asians ate mostly rice. Parthasarathi too computes grain wages in South India “in terms of rice, the most highly *prized* 10 cereal” (Parthasarathi 1998: 83). Although he does recognise that “this may understate grain wages in South India, as labourers may have eaten more millet, which was cheaper and more nutritious than rice” (ibid.: 83), his computations were based on the latter since “millet prices are not available” (ibid.: 83).",
+   "id": 98
+  },
+  {
+   "page": 12,
+   "region": "p11-text#6",
+   "kind": "text",
+   "text": "10) Emphasis my own.",
+   "id": 99
+  },
+  {
+   "page": 12,
+   "region": "p11-text#7",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   706 JESH 52,4-5_f5_695-733.indd   706 11/6/2009   8:44:49 PM 11/6/2009   8:44:49 PM",
+   "id": 100
+  },
+  {
+   "page": 13,
+   "region": "p12-text#1",
+   "kind": "text",
+   "text": "707",
+   "id": 102
+  },
+  {
+   "page": 13,
+   "region": "p12-text#2",
+   "kind": "text",
+   "text": "Based on Buchanan’s *Journey* and current dietary habits of the people of the Mysore region, we propose two consumption baskets:",
+   "id": 103
+  },
+  {
+   "page": 13,
+   "region": "p12-text#3",
+   "kind": "text",
+   "text": "•  A *ragi* basket, and •  A coarse rice basket",
+   "id": 104
+  },
+  {
+   "page": 13,
+   "region": "p12-text#4",
+   "kind": "text",
+   "text": "*Ragi*, or ﬁ nger millet (*Eleusine coracana*), is the widely consumed grain in Mysore region. In fact, the diet of ragi *mudde* (balls made of ragi ﬂ our), ragi *roti* (ragi ﬂ at bread), ragi *dosa* (pancakes of ragi shallow fried in oil) and a curry with lentils and vegetables that Buchanan reported 200 years ago is commonly consumed even today in many parts of Karnataka, particularly the dry land plateau. h e following passages from Buchanan establish the importance of ragi in the diet of the working classes:",
+   "id": 105
+  },
+  {
+   "page": 13,
+   "region": "p12-text#5",
+   "kind": "text",
+   "text": "h e crop of *Ragy* is by far the most important of any raised on dry ﬁ eld, and supplies all the lower ranks of society with their common food. Among them, it is reckoned the most wholesome and invigorating food for labouring people . . . (Buchanan 1999: 1.102) (Ragy) ﬂ our is dressed in various ways. h e most common are, a kind of pudding called *Sangutty*, and two kinds of cakes, called *Ruty* and *Doshy*, both of which are fried in oil . . . (ibid.: 1.102)",
+   "id": 106
+  },
+  {
+   "page": 13,
+   "region": "p12-text#6",
+   "kind": "text",
+   "text": "Referring to lentils, Buchanan speaks of a curry, locally called *sambar*, which accompanies the staple grain meal:",
+   "id": 107
+  },
+  {
+   "page": 13,
+   "region": "p12-text#7",
+   "kind": "text",
+   "text": "h e green pods, and ripe grain, are both made into Curries, as usual here, by frying them in oil with tamarinds, turmeric, onions, capsicum, and salt . . . (ibid.: 1.95).",
+   "id": 108
+  },
+  {
+   "page": 13,
+   "region": "p12-text#8",
+   "kind": "text",
+   "text": "In addition to this quantity of grain, labourers may have also had substantial quantities of curds. At Piryapatana, Buchanan observed:",
+   "id": 109
+  },
+  {
+   "page": 13,
+   "region": "p12-text#9",
+   "kind": "text",
+   "text": "h e labouring servants of the farmers are here called *Jitagara*, or hired men. h ey eat once a day at their master’s house . . . their diet consists of Ragy-ﬂ our boiled into a kind of porridge. h e seasoning consists of a few leaves bruised with capsicum and salt, and boiled in a little water. It is only the rich that use oil or *Ghee* (boiled butter) in their diet. Milk is in such plenty, that the *Jitagara* may have as much *Tyre*, or sour curds, as they please (ibid.: 2.109)",
+   "id": 110
+  },
+  {
+   "page": 13,
+   "region": "p12-text#10",
+   "kind": "text",
+   "text": "*Ghee* (clariﬁ ed butter) or butter then may not have been consumed by labourers as part of their day-to-day diet. However, we retain it in our",
+   "id": 111
+  },
+  {
+   "page": 13,
+   "region": "p12-text#11",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   707 JESH 52,4-5_f5_695-733.indd   707 11/6/2009   8:44:49 PM 11/6/2009   8:44:49 PM",
+   "id": 112
+  },
+  {
+   "page": 14,
+   "region": "p13-text#0",
+   "kind": "text",
+   "text": "708 *S. Sivramkrishna / JESHO 52 (2009) 695-733*",
+   "id": 113
+  },
+  {
+   "page": 14,
+   "region": "p13-text#1",
+   "kind": "text",
+   "text": "consumption basket so that we are able to draw comparisons with earlier studies of welfare ratios.",
+   "id": 114
+  },
+  {
+   "page": 14,
+   "region": "p13-text#2",
+   "kind": "text",
+   "text": "In some parts of the state, especially the north-central regions, *jola* or corn may have been the staple grain in the diet of labouring classes. At Harihar, Buchanan reports, “labourers feed upon Jola, or Ragy” (ibid.: 3.327).",
+   "id": 115
+  },
+  {
+   "page": 14,
+   "region": "p13-text#3",
+   "kind": "text",
+   "text": "Our proposed (daily) ragi or jola basket consists of the following:",
+   "id": 116
+  },
+  {
+   "page": 14,
+   "region": "p13-text#4",
+   "kind": "text",
+   "text": "500 gm ragi Calories: 1640 kcal Protein: 35 gm 100 gm lentils Calories: 350 kcal Protein: 25 gm 10 gm ghee or oil Calories: 90 kcal",
+   "id": 117
+  },
+  {
+   "page": 14,
+   "region": "p13-text#5",
+   "kind": "text",
+   "text": "To this we also add coarse cloth piece of 12 metre length × 0.8 metre width per year for use as a *sari* by women and *dhoti* 11 by men.",
+   "id": 118
+  },
+  {
+   "page": 14,
+   "region": "p13-text#6",
+   "kind": "text",
+   "text": "Rice, or in fact, boiled rice12 was, and still is, consumed in the region by all castes, including labouring castes “as are able to procure it” (ibid.: 1.92). Buchanan’s qualiﬁ cation tells us that though consumed by some labouring castes or classes, it may have been out of bounds for many. h is, however, contradicts Allen’s generalisation that rice was “the cheapest source of calories” (Allen 2005: 162) although in some districts with higher levels of rainfall and those with better irrigation facilities, coarse rice was the preferred grain in the diet of labouring classes.",
+   "id": 119
+  },
+  {
+   "page": 14,
+   "region": "p13-text#7",
+   "kind": "text",
+   "text": "We propose a (daily) coarse13 rice basket which contains:",
+   "id": 120
+  },
+  {
+   "page": 14,
+   "region": "p13-text#8",
+   "kind": "text",
+   "text": "500 gm rice Calories: 1640 kcal Protein: 35 gm 100 gm lentils Calories: 350 kcal Protein: 25 gm 10 gm ghee Calories: 90 kcal Coarse cloth (year) 12 m × 0.8 meters",
+   "id": 121
+  },
+  {
+   "page": 14,
+   "region": "p13-text#9",
+   "kind": "text",
+   "text": "We have constructed two baskets; both essentially barebones subsistence baskets. As we will see, using each of these baskets yields signiﬁ cantly different welfare ratios and implications for standard of living. Generalisation of the staple grain as wheat in north and rice in south India is, therefore, inappropriate. Moreover, grains like ragi or jola were chosen by the people",
+   "id": 122
+  },
+  {
+   "page": 14,
+   "region": "p13-text#10",
+   "kind": "text",
+   "text": "11) Both the *sari* and *dhoti* are woven and unstitched pieces of cloth. h e sari is draped around the body whereas the dhoti is wrapped around the waist.",
+   "id": 123
+  },
+  {
+   "page": 14,
+   "region": "p13-text#11",
+   "kind": "text",
+   "text": "12) h e *brahmin* caste do not consume boiled or par boiled rice.",
+   "id": 124
+  },
+  {
+   "page": 14,
+   "region": "p13-text#12",
+   "kind": "text",
+   "text": "13) “Best” quality rice was also reported to be available by Buchanan, but the price is almost three times that of coarse rice.",
+   "id": 125
+  },
+  {
+   "page": 14,
+   "region": "p13-text#13",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   708 JESH 52,4-5_f5_695-733.indd   708 11/6/2009   8:44:49 PM 11/6/2009   8:44:49 PM",
+   "id": 126
+  },
+  {
+   "page": 15,
+   "region": "p14-text#1",
+   "kind": "text",
+   "text": "709",
+   "id": 128
+  },
+  {
+   "page": 15,
+   "region": "p14-text#2",
+   "kind": "text",
+   "text": "not only because of their low cost but also a genuine belief in their nutritional superiority. As Buchanan observed:",
+   "id": 129
+  },
+  {
+   "page": 15,
+   "region": "p14-text#3",
+   "kind": "text",
+   "text": "(h e labourer) therefore very naturally concludes, that his usual fare is the most wholesome; while, for similar reasons, a labourer from another country will justly reprobate it. My Bengal and Madras servants, who have been accustomed to live upon rice, look upon Ragy as execrable food, and, in fact, would experience great inconvenience were they compelled to live upon it . . . (Buchanan 1999: 1.102).",
+   "id": 130
+  },
+  {
+   "page": 15,
+   "region": "p14-text#4",
+   "kind": "text",
+   "text": "Buchanan also noted that “the allowance of Jola is reckoned the most nutritious” (ibid.: 3.306). h e above barebones subsistence baskets, one with ragi and the other with coarse rice, are akin to Allen’s Beijing (sorghum) subsistence basket. h ese subsistence baskets are incomplete and do not cover many essential items of day-to-day consumption like alcohol, fuel, sugar and so on. However, a welfare ratio of greater than 1 (R > 1) will indicate that families did have surpluses14 for such items whereas an R < 1 would tell us that families were living at subsistence level, close to poverty.",
+   "id": 131
+  },
+  {
+   "page": 15,
+   "region": "p14-text#5",
+   "kind": "section_header",
+   "text": "Cost of Consumption Baskets",
+   "id": 132
+  },
+  {
+   "page": 15,
+   "region": "p14-text#6",
+   "kind": "text",
+   "text": "We have converted all currencies into pre-decimal sterling or L-s-d (pounds-shillings-pence), as was usually reported by Buchanan. We have also taken all prices (ragi, coarse rice, lentils, ghee and coarse cloth) from Buchanan’s records at Bangalore (ibid. 1999: 1.197).15 Bangalore was a trading town and the question arises whether prices here were typical for the entire region. Based on reported prices of ragi and rice in smaller places like Harihar (ibid.: 3.316), Kellamangala (ibid.: 3.437) and Hiriyur (ibid.: 3.347), we feel that Bangalore prices can be considered as typical. h e price comparisons per bushel are tabulated below in Table 2:",
+   "id": 133
+  },
+  {
+   "page": 15,
+   "region": "p14-text#7",
+   "kind": "text",
+   "text": "14) We should take these more as “order of magnitude” measurements. For example, R = 1.2 need not mean that a family had any substantial surplus. However, R = 6 (say) would more deﬁ nitively mean more than a decent standard of living.",
+   "id": 134
+  },
+  {
+   "page": 15,
+   "region": "p14-text#8",
+   "kind": "text",
+   "text": "15) Jola prices were not reported at Bangalore.",
+   "id": 135
+  },
+  {
+   "page": 15,
+   "region": "p14-text#9",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   709 JESH 52,4-5_f5_695-733.indd   709 11/6/2009   8:44:49 PM 11/6/2009   8:44:49 PM",
+   "id": 136
+  },
+  {
+   "page": 16,
+   "region": "p15-text#0",
+   "kind": "text",
+   "text": "710 *S. Sivramkrishna / JESHO 52 (2009) 695-733* h e costs of a ragi and coarse rice basket are given below in pence (d) for a year and then multiplied by three, i.e. for a family of ﬁ ve persons which Coarse cloth = 12 m × 0.8 meters 40 Total 187 × 3 = 561 Coarse Rice Basket (year) in pence 500 gm rice × 365 = 182 kg = 6.34 bushels 209 100 gm lentils × 365 = 40 kg = 1.4 bushels 23 10 gm ghee × 365 = 3.5 kg = 0.07 cwt 35 Coarse cloth = 12 m × 0.8 meters 40 Total 307 × 3 = 921 Prices of the goods taken for the above calculations pence/winter bushel h e retail price of ghee per hundredweight (cwt) is 34.3 pence (ibid.: 1.197) and coarse cloth per 12 × 0.8 metre piece is 40 pence (ibid.: 1.221).",
+   "id": 137
+  },
+  {
+   "page": 16,
+   "region": "p15-text#1",
+   "kind": "section_header",
+   "text": "Table 2: Grain prices across locations (L-s-d per bushel)",
+   "id": 138
+  },
+  {
+   "page": 16,
+   "region": "p15-text#2",
+   "kind": "section_header",
+   "text": "Bangalore",
+   "id": 139
+  },
+  {
+   "page": 16,
+   "region": "p15-text#3",
+   "kind": "section_header",
+   "text": "Harihar",
+   "id": 140
+  },
+  {
+   "page": 16,
+   "region": "p15-text#4",
+   "kind": "section_header",
+   "text": "Kellamangala",
+   "id": 141
+  },
+  {
+   "page": 16,
+   "region": "p15-text#5",
+   "kind": "section_header",
+   "text": "Hiriyur",
+   "id": 142
+  },
+  {
+   "page": 16,
+   "region": "p15-text#6",
+   "kind": "section_header",
+   "text": "Ragi",
+   "id": 143
+  },
+  {
+   "page": 16,
+   "region": "p15-text#7",
+   "kind": "text",
+   "text": "0-1-2 0-1-4 0-0-11 0-0-11.5",
+   "id": 144
+  },
+  {
+   "page": 16,
+   "region": "p15-text#8",
+   "kind": "section_header",
+   "text": "Jola",
+   "id": 145
+  },
+  {
+   "page": 16,
+   "region": "p15-text#9",
+   "kind": "text",
+   "text": "NA 0-1-4 NA NA",
+   "id": 146
+  },
+  {
+   "page": 16,
+   "region": "p15-text#10",
+   "kind": "section_header",
+   "text": "Coarse Rice",
+   "id": 147
+  },
+  {
+   "page": 16,
+   "region": "p15-text#11",
+   "kind": "text",
+   "text": "0-2-9 0-2-8 NA 0-2-2",
+   "id": 148
+  },
+  {
+   "page": 16,
+   "region": "p15-text#12",
+   "kind": "section_header",
+   "text": "NA = data not available",
+   "id": 149
+  },
+  {
+   "page": 16,
+   "region": "p15-text#13",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   710 JESH 52,4-5_f5_695-733.indd   710 11/6/2009   8:44:50 PM 11/6/2009   8:44:50 PM",
+   "id": 150
+  },
+  {
+   "page": 16,
+   "region": "p15-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><th>included two adults</th><th>and three</th><th>children.</th></tr><tr><th>Ragi Basket (year)</th><th>in</th><th>pence</th></tr><tr><td>500 gm ragi ×</td><td>365 =</td><td>182 kg =</td><td>6.34 bushels</td><td>89</td></tr><tr><td>100 gm lentils</td><td>× 365</td><td>= 40 kg =</td><td>1.4 bushels</td><td>23</td></tr><tr><td>10 gm ghee ×</td><td>365 =</td><td>3.5 kg =</td><td>0.07 cwt.</td><td>35</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 151
+  },
+  {
+   "page": 16,
+   "region": "p15-pdf-table1",
+   "kind": "table",
+   "html": "<table><tr><th>(d/wb) are as follows:</th></tr><tr><td>Retail Price of ragi:</td><td>14 (ibid.:</td><td>1.197)</td></tr><tr><td>Retail price of clean (de-husked) rice:</td><td>33 (ibid.:</td><td>1.197)</td></tr><tr><td>Retail price of lentils/pulse (huruli):</td><td>35 (ibid.:</td><td>3.316)</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 152
+  },
+  {
+   "page": 17,
+   "region": "p16-text#0",
+   "kind": "text",
+   "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India* 711",
+   "id": 153
+  },
+  {
+   "page": 17,
+   "region": "p16-text#1",
+   "kind": "section_header",
+   "text": "Computation of Welfare Ratios from Buchanan’s *Journey",
+   "id": 154
+  },
+  {
+   "page": 17,
+   "region": "p16-text#2",
+   "kind": "text",
+   "text": "We now present data collated from Buchanan’s *Journey* for the erstwhile state of Mysore. Table 3 consists of the following information:— Column 1:  Reference serial number Column 2:  Volume and page number in *Journey* from which data has been taken Column 3:  Place name (current) Column 4:  Activity or occupation mentioned by Buchanan Column 5:  Occupation categorised more broadly as follows: A: agriculture, neither servant nor labourer A-L-F: agricultural labourers (female) A-L-M: agricultural labourers (male) A-S-F: agricultural servants (female) A-S-M: agricultural servants (male) P-I: proto industry (iron and steel) P-Q-F: proto industry (quicklime) female labourers P-Q-M: proto industry (quicklime) male labourers P-S: proto industry (stone) P-W: proto industry (weavers) T: tribal Column 6:  Basis of payment mentioned by Buchanan, i.e. daily, weekly, monthly or yearly.",
+   "id": 155
+  },
+  {
+   "page": 17,
+   "region": "p16-text#3",
+   "kind": "text",
+   "text": "Column 7:  Number of working days, weeks or months considered for computation of welfare ratios.",
+   "id": 156
+  },
+  {
+   "page": 17,
+   "region": "p16-text#4",
+   "kind": "section_header",
+   "text": "Table 3: Compilation of occupations and working days from Buchanan’s *Journey",
+   "id": 157
+  },
+  {
+   "page": 17,
+   "region": "p16-text#5",
+   "kind": "text",
+   "text": "2.1 2.2 2.3 2.4 2.5 2.6 2.7",
+   "id": 158
+  },
+  {
+   "page": 17,
+   "region": "p16-text#7",
+   "kind": "section_header",
+   "text": "No.",
+   "id": 160
+  },
+  {
+   "page": 17,
+   "region": "p16-text#13",
+   "kind": "section_header",
+   "text": "classiﬁ cation",
+   "id": 166
+  },
+  {
+   "page": 17,
+   "region": "p16-text#15",
+   "kind": "section_header",
+   "text": "week,",
+   "id": 168
+  },
+  {
+   "page": 17,
+   "region": "p16-text#16",
+   "kind": "section_header",
+   "text": "month,",
+   "id": 169
+  },
+  {
+   "page": 17,
+   "region": "p16-text#17",
+   "kind": "section_header",
+   "text": "year)",
+   "id": 170
+  },
+  {
+   "page": 17,
+   "region": "p16-text#19",
+   "kind": "section_header",
+   "text": "of months",
+   "id": 172
+  },
+  {
+   "page": 17,
+   "region": "p16-text#20",
+   "kind": "section_header",
+   "text": "or days of",
+   "id": 173
+  },
+  {
+   "page": 17,
+   "region": "p16-text#21",
+   "kind": "section_header",
+   "text": "work",
+   "id": 174
+  },
+  {
+   "page": 17,
+   "region": "p16-text#22",
+   "kind": "text",
+   "text": "1",
+   "id": 175
+  },
+  {
+   "page": 17,
+   "region": "p16-text#23",
+   "kind": "section_header",
+   "text": "1.124 Srirangapatnam Village Gauda (chief), non-hereditary A month 12",
+   "id": 176
+  },
+  {
+   "page": 17,
+   "region": "p16-text#24",
+   "kind": "text",
+   "text": "2",
+   "id": 177
+  },
+  {
+   "page": 17,
+   "region": "p16-text#25",
+   "kind": "text",
+   "text": "1.124 Srirangapatnam Low caste servant of farmer within 2 miles of town A-S-M month 12 JESH 52,4-5_f5_695-733.indd   711 JESH 52,4-5_f5_695-733.indd   711 11/6/2009   8:44:50 PM 11/6/2009   8:44:50 PM",
+   "id": 178
+  },
+  {
+   "page": 18,
+   "region": "p17-text#0",
+   "kind": "text",
+   "text": "712 *S. Sivramkrishna / JESHO 52 (2009) 695-733* 2.1 2.2 2.3 2.4 2.5 2.6 2.7",
+   "id": 179
+  },
+  {
+   "page": 18,
+   "region": "p17-text#2",
+   "kind": "section_header",
+   "text": "No.",
+   "id": 181
+  },
+  {
+   "page": 18,
+   "region": "p17-text#8",
+   "kind": "section_header",
+   "text": "classiﬁ cation",
+   "id": 187
+  },
+  {
+   "page": 18,
+   "region": "p17-text#10",
+   "kind": "section_header",
+   "text": "week,",
+   "id": 189
+  },
+  {
+   "page": 18,
+   "region": "p17-text#11",
+   "kind": "section_header",
+   "text": "month,",
+   "id": 190
+  },
+  {
+   "page": 18,
+   "region": "p17-text#12",
+   "kind": "section_header",
+   "text": "year)",
+   "id": 191
+  },
+  {
+   "page": 18,
+   "region": "p17-text#14",
+   "kind": "section_header",
+   "text": "of months",
+   "id": 193
+  },
+  {
+   "page": 18,
+   "region": "p17-text#15",
+   "kind": "section_header",
+   "text": "or days of",
+   "id": 194
+  },
+  {
+   "page": 18,
+   "region": "p17-text#16",
+   "kind": "section_header",
+   "text": "work",
+   "id": 195
+  },
+  {
+   "page": 18,
+   "region": "p17-text#17",
+   "kind": "text",
+   "text": "3",
+   "id": 196
+  },
+  {
+   "page": 18,
+   "region": "p17-text#18",
+   "kind": "text",
+   "text": "1.125 Srirangapatnam Male labour for harvest within 2 miles of town A-L-M day 240",
+   "id": 197
+  },
+  {
+   "page": 18,
+   "region": "p17-text#19",
+   "kind": "text",
+   "text": "4",
+   "id": 198
+  },
+  {
+   "page": 18,
+   "region": "p17-text#20",
+   "kind": "text",
+   "text": "1.125 Srirangapatnam Female labour for transplanting rice within 2 miles of town A-L-F day 180",
+   "id": 199
+  },
+  {
+   "page": 18,
+   "region": "p17-text#21",
+   "kind": "text",
+   "text": "5",
+   "id": 200
+  },
+  {
+   "page": 18,
+   "region": "p17-text#22",
+   "kind": "text",
+   "text": "1.125 Srirangapatnam Male labour for harvest within 6-7 miles of town A-L-M month 8",
+   "id": 201
+  },
+  {
+   "page": 18,
+   "region": "p17-text#23",
+   "kind": "text",
+   "text": "6",
+   "id": 202
+  },
+  {
+   "page": 18,
+   "region": "p17-text#24",
+   "kind": "section_header",
+   "text": "1.125 Srirangapatnam Male labour for harvest further from town A-L-M month 8",
+   "id": 203
+  },
+  {
+   "page": 18,
+   "region": "p17-text#25",
+   "kind": "text",
+   "text": "7",
+   "id": 204
+  },
+  {
+   "page": 18,
+   "region": "p17-text#26",
+   "kind": "text",
+   "text": "1.133 Srirangapatnam Good workers in stone P-S month 10 (cotton cloth with silk borders) Table 3 (*cont*.)",
+   "id": 205
+  },
+  {
+   "page": 18,
+   "region": "p17-text#27",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   712 JESH 52,4-5_f5_695-733.indd   712 11/6/2009   8:44:50 PM 11/6/2009   8:44:50 PM",
+   "id": 206
+  },
+  {
+   "page": 18,
+   "region": "p17-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><th>8</th><th>1.134 Srirangapatnam Male labourer working P-Q-M day</th><th>240</th></tr><tr><th>for quicklime makers</th></tr><tr><th>9</th><th>1.134 Srirangapatnam Female labourer working P-Q-F day</th><th>240</th></tr><tr><th>for quicklime makers</th></tr><tr><th>10</th><th>1.175 Magadi Labourers who collect P-I month</th><th>12</th></tr><tr><th>sand + work at smelting</th></tr><tr><td>11</td><td>1.175 Magadi Labourers who makes P-I month</td><td>10</td></tr><tr><td>12</td><td>1.175 Magadi Headworker at forging P-I month</td><td>10</td></tr><tr><td>13</td><td>1.175 Magadi Labourer at forging shop P-I month</td><td>10</td></tr><tr><td>14</td><td>1.177 Magadi Labourer to collect and P-I month</td><td>10</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 207
+  },
+  {
+   "page": 18,
+   "region": "p17-pdf-table1",
+   "kind": "table",
+   "html": "<table><tr><th>12</th><th>1.175 Magadi Headworker at forging P-I month</th><th>10</th></tr><tr><th>13</th><th>1.175 Magadi Labourer at forging shop P-I month</th><th>10</th></tr><tr><th>14</th><th>1.177 Magadi Labourer to collect and P-I month</th><th>10</th></tr><tr><th>prepare ore, charcoal</th></tr><tr><th>15</th><th>1.177 Magadi Headworkman at P-I month</th><th>10</th></tr><tr><th>smelting furnace</th></tr><tr><td>16</td><td>1.177 Magadi Workmen at smelting P-I month</td><td>10</td></tr><tr><td>17</td><td>1.177 Magadi Hammerman at forging P-I month</td><td>10</td></tr><tr><td>18</td><td>1.177 Magadi Bellowman at forging P-I month</td><td>10</td></tr><tr><td>19</td><td>1.177 Magadi Headworkman at forging P-I</td><td>10</td></tr><tr><td>20</td><td>1.212 Bangalore Servant of master weaver P-W day</td><td>320</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 208
+  },
+  {
+   "page": 19,
+   "region": "p18-text#0",
+   "kind": "text",
+   "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India* 713 2.1 2.2 2.3 2.4 2.5 2.6 2.7",
+   "id": 209
+  },
+  {
+   "page": 19,
+   "region": "p18-text#8",
+   "kind": "text",
+   "text": "Table 3 (*cont*.)",
+   "id": 217
+  },
+  {
+   "page": 19,
+   "region": "p18-text#9",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   713 JESH 52,4-5_f5_695-733.indd   713 11/6/2009   8:44:50 PM 11/6/2009   8:44:50 PM",
+   "id": 218
+  },
+  {
+   "page": 19,
+   "region": "p18-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><th>No.</th><th>Ref. classiﬁ cation week, of</th><th>months</th></tr><tr><th>month, or</th><th>days of</th></tr><tr><th>year)</th><th>work</th></tr><tr><td>21</td><td>1.212 Bangalore Servant of master weaver P-W day</td><td>320</td></tr><tr><td>22</td><td>1.212 Bangalore Servants of Shaynagaru P-W month</td><td>12</td></tr><tr><td>23</td><td>1.216 Bangalore Servants of Padma and P-W day</td><td>320</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 219
+  },
+  {
+   "page": 19,
+   "region": "p18-pdf-table1",
+   "kind": "table",
+   "html": "<table><tr><th>23</th><th>1.216 Bangalore Servants of Padma and P-W day</th><th>320</th></tr><tr><th>Samay Shalay weavers</th></tr><tr><th>(ﬁ ne work)</th></tr><tr><th>24</th><th>1.217 Bangalore Servants of Padma and P-W day</th><th>320</th></tr><tr><th>Samay Shalay weavers</th></tr><tr><th>(coarse work)</th></tr><tr><td>25</td><td>1.218 Bangalore Togotaru weavers making P-W day</td><td>320</td></tr><tr><td>26</td><td>1.298 Kolar Batigaru servants of A-S-M year</td><td>12</td></tr><tr><td>27</td><td>1.298 Kolar Labourer (male) A-L-M day</td><td>240</td></tr><tr><td>28</td><td>1.298 Kolar Labourer (female) A-L-F day</td><td>180</td></tr><tr><td>29</td><td>1.415 Sira Batigaru servants of A-S-M month</td><td>12</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 220
+  },
+  {
+   "page": 19,
+   "region": "p18-pdf-table2",
+   "kind": "table",
+   "html": "<table><tr><th>27</th><th>1.298 Kolar Labourer (male) A-L-M day</th><th>240</th></tr><tr><th>28</th><th>1.298 Kolar Labourer (female) A-L-F day</th><th>180</th></tr><tr><th>29</th><th>1.415 Sira Batigaru servants of A-S-M month</th><th>12</th></tr><tr><th>farmers (male)</th></tr><tr><th>30</th><th>1.415 Sira Batigaru servants of A-S-F month</th><th>12</th></tr><tr><th>farmers (female)</th></tr><tr><td>31</td><td>1.415 Sira Labourer (male) A-L-M day</td><td>240</td></tr><tr><td>32</td><td>1.415 Sira Labourer (female) A-L-F day</td><td>180</td></tr><tr><td>33</td><td>1.43 Malur Yatam operator A-L-M day</td><td>240</td></tr><tr><td>34</td><td>2.108 Piryapatna Male servant of farmer A-S-M year</td><td>12</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 221
+  },
+  {
+   "page": 19,
+   "region": "p18-pdf-table3",
+   "kind": "table",
+   "html": "<table><tr><th>32</th><th>1.415 Sira Labourer (female) A-L-F day</th><th>180</th></tr><tr><th>33</th><th>1.43 Malur Yatam operator A-L-M day</th><th>240</th></tr><tr><th>34</th><th>2.108 Piryapatna Male servant of farmer A-S-M year</th><th>12</th></tr><tr><th>Jitagara (good)</th></tr><tr><th>35</th><th>2.108 Piryapatna Male servant of farmer A-S-M year</th><th>12</th></tr><tr><th>Jitagara (indiﬀ erent)</th></tr><tr><td>36</td><td>2.108 Piryapatna Female servant of farmer A-S-F year</td><td>12</td></tr><tr><td>37</td><td>2.12 Madhugiri Wages of Goala’s A year</td><td>12</td></tr><tr><td>38</td><td>2.126 Hejuru Kadu Kurubaru tribal T month</td><td>12</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 222
+  },
+  {
+   "page": 19,
+   "region": "p18-pdf-table4",
+   "kind": "table",
+   "html": "<table><tr><th>36</th><th>2.108 Piryapatna Female servant of farmer A-S-F year</th><th>12</th></tr><tr><th>37</th><th>2.12 Madhugiri Wages of Goala’s A year</th><th>12</th></tr><tr><th>38</th><th>2.126 Hejuru Kadu Kurubaru tribal T month</th><th>12</th></tr><tr><th>who watch ﬁ elds of</th></tr><tr><th>farmers for elephants and</th></tr><tr><th>wild hogs</th></tr><tr><td>39</td><td>2.14 Hampapura Charcoal maker P-I day</td><td>320</td></tr><tr><td>40</td><td>2.141 Hampapura Miner for iron smelter P-I day</td><td>320</td></tr><tr><td>41</td><td>2.141 Hampapura Washer of iron ore P-I day</td><td>320</td></tr><tr><td>42</td><td>2.141 Hampapura Principal bellowman P-I day</td><td>320</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 223
+  },
+  {
+   "page": 20,
+   "region": "p19-text#0",
+   "kind": "text",
+   "text": "714 *S. Sivramkrishna / JESHO 52 (2009) 695-733* 2.1 2.2 2.3 2.4 2.5 2.6 2.7",
+   "id": 224
+  },
+  {
+   "page": 20,
+   "region": "p19-text#8",
+   "kind": "text",
+   "text": "hob-nail works",
+   "id": 232
+  },
+  {
+   "page": 20,
+   "region": "p19-text#9",
+   "kind": "text",
+   "text": "60",
+   "id": 233
+  },
+  {
+   "page": 20,
+   "region": "p19-text#10",
+   "kind": "section_header",
+   "text": "3.399 Belur Male servant of cultivator A-S-M year 12",
+   "id": 234
+  },
+  {
+   "page": 20,
+   "region": "p19-text#11",
+   "kind": "text",
+   "text": "61",
+   "id": 235
+  },
+  {
+   "page": 20,
+   "region": "p19-text#12",
+   "kind": "section_header",
+   "text": "3.399 Belur Male labourer of cultivator on monthly hire A-S-M month 8",
+   "id": 236
+  },
+  {
+   "page": 20,
+   "region": "p19-text#13",
+   "kind": "text",
+   "text": "62",
+   "id": 237
+  },
+  {
+   "page": 20,
+   "region": "p19-text#14",
+   "kind": "section_header",
+   "text": "3.399 Belur Male labourer of cultivator on daily hire A-S-M day 240",
+   "id": 238
+  },
+  {
+   "page": 20,
+   "region": "p19-text#15",
+   "kind": "text",
+   "text": "63",
+   "id": 239
+  },
+  {
+   "page": 20,
+   "region": "p19-text#16",
+   "kind": "section_header",
+   "text": "3.428 Kankanhalli Male servant of cultivator A-S-M year 12",
+   "id": 240
+  },
+  {
+   "page": 20,
+   "region": "p19-text#17",
+   "kind": "text",
+   "text": "64",
+   "id": 241
+  },
+  {
+   "page": 20,
+   "region": "p19-text#18",
+   "kind": "text",
+   "text": "3.428 Kankanhalli Male labourer of cultivator A-L-M day 240 Table 3 (*cont*.)",
+   "id": 242
+  },
+  {
+   "page": 20,
+   "region": "p19-text#19",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   714 JESH 52,4-5_f5_695-733.indd   714 11/6/2009   8:44:50 PM 11/6/2009   8:44:50 PM",
+   "id": 243
+  },
+  {
+   "page": 20,
+   "region": "p19-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><th>No.</th><th>Ref. classiﬁ cation week, of</th><th>months</th></tr><tr><th>month, or</th><th>days of</th></tr><tr><th>year)</th><th>work</th></tr><tr><td>43</td><td>2.141 Hampapura Inferior bellowman P-I day</td><td>320</td></tr><tr><td>44</td><td>2.19 Turuvekere Lowest workman of iron P-I month</td><td>10</td></tr><tr><td>45</td><td>2.22 Turuvekere Workman’s wages at P-I month</td><td>10</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 244
+  },
+  {
+   "page": 20,
+   "region": "p19-pdf-table1",
+   "kind": "table",
+   "html": "<table><tr><th>45</th><th>2.22 Turuvekere Workman’s wages at P-I month</th><th>10</th></tr><tr><th>smelting furnace</th></tr><tr><th>46</th><th>2.22 Turuvekere Foreman’s wages at P-I month</th><th>10</th></tr><tr><th>smelting furnace</th></tr><tr><th>47</th><th>2.54 Chikkanayakanhalli Workman for A-S-M year</th><th>12</th></tr><tr><th>preparation of areca trees</th></tr><tr><td>48</td><td>3.281 Nagar Servant of cultivator A-S-M year</td><td>12</td></tr><tr><td>49</td><td>3.298 Shimoga Male servant of cultivator A-S-M year</td><td>12</td></tr><tr><td>50</td><td>3.298 Shimoga Female labourer for A-L-F day</td><td>180</td></tr><tr><td>51</td><td>3.298 Shimoga Male labourer for A-L-M day</td><td>240</td></tr><tr><td>52</td><td>3.317 Shimoga Female spinner of coarse P-W day</td><td>180</td></tr><tr><td>53</td><td>3.321 Basawanapatna Servant’s wage of A-S-M</td><td>12</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 245
+  },
+  {
+   "page": 20,
+   "region": "p19-pdf-table2",
+   "kind": "table",
+   "html": "<table><tr><th>49</th><th>3.298 Shimoga Male servant of cultivator A-S-M year</th><th>12</th></tr><tr><th>50</th><th>3.298 Shimoga Female labourer for A-L-F day</th><th>180</th></tr><tr><th>51</th><th>3.298 Shimoga Male labourer for A-L-M day</th><th>240</th></tr><tr><th>52</th><th>3.317 Shimoga Female spinner of coarse P-W day</th><th>180</th></tr><tr><th>53</th><th>3.321 Basawanapatna Servant’s wage of A-S-M</th><th>12</th></tr><tr><th>brahman cultivator</th></tr><tr><td>54</td><td>3.321 Basawanapatna Labourer (male) A-L-M day</td><td>240</td></tr><tr><td>55</td><td>3.321 Basawanapatna Labourer (female) A-L-F day</td><td>180</td></tr><tr><td>56</td><td>3.349 Hiriyur Male servant of cultivator A-S-M year</td><td>12</td></tr><tr><td>57</td><td>3.349 Hiriyur Female labourer during A-L-F week</td><td>27</td></tr><tr><td>58</td><td>3.363 Chikkabaylikere Foreman at hob-nail P-I day</td><td>320</td></tr><tr><td>59</td><td>3.363 Chikkabaylikere Other workmen at P-I day</td><td>320</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 246
+  },
+  {
+   "page": 21,
+   "region": "p20-text#0",
+   "kind": "text",
+   "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India* 715 2.1 2.2 2.3 2.4 2.5 2.6 2.7",
+   "id": 247
+  },
+  {
+   "page": 21,
+   "region": "p20-text#8",
+   "kind": "text",
+   "text": "(not acquainted with agriculture)",
+   "id": 255
+  },
+  {
+   "page": 21,
+   "region": "p20-text#9",
+   "kind": "text",
+   "text": "69",
+   "id": 256
+  },
+  {
+   "page": 21,
+   "region": "p20-text#10",
+   "kind": "text",
+   "text": "3.280.",
+   "id": 257
+  },
+  {
+   "page": 21,
+   "region": "p20-text#11",
+   "kind": "text",
+   "text": "Nagar Male slave/servant of brahman cultivator A-S-M year 12",
+   "id": 258
+  },
+  {
+   "page": 21,
+   "region": "p20-text#12",
+   "kind": "text",
+   "text": "70",
+   "id": 259
+  },
+  {
+   "page": 21,
+   "region": "p20-text#13",
+   "kind": "text",
+   "text": "3.280.",
+   "id": 260
+  },
+  {
+   "page": 21,
+   "region": "p20-text#14",
+   "kind": "text",
+   "text": "Nagar Female slave/servant of brahman cultivator A-S-F year 12 As mentioned above, the number of working days, weeks or months in a year used in the computation of real wages or welfare ratios brings in a degree of arbitrariness to the entire exercise. h ough Buchanan speciﬁ cally reports on work days or months for some occupations, he did not give any precise indication of the number of working days for agricultural *labourers* except for a small clue in his report from Shimoga; “this is their employment during the six months of toil” (ibid.: 3.298). In spite of this we have deliberately chosen the following as days or months of employment per year for agricultural labourers: men 240 days or eight months and women 180 days.16 However, small odd jobs like house construction and transport of loads in bullock carts would have been possible during non-agricultural season. We, therefore, considered two additional months of employment for male labourers during a year. h ese ﬁ gures are also based on our discussions with a few present-day landless wage labourers who said that usually agricultural work is available for six months in a year in non-irrigated areas 16) In one case weekly wage payments have been reported for women labourers. Here we have considered employment for 27 weeks.",
+   "id": 261
+  },
+  {
+   "page": 21,
+   "region": "p20-text#15",
+   "kind": "text",
+   "text": "Table 3 (*cont*.)",
+   "id": 262
+  },
+  {
+   "page": 21,
+   "region": "p20-text#16",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   715 JESH 52,4-5_f5_695-733.indd   715 11/6/2009   8:44:50 PM 11/6/2009   8:44:50 PM",
+   "id": 263
+  },
+  {
+   "page": 21,
+   "region": "p20-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><th>No.</th><th>Ref. classiﬁ cation week, of</th><th>months</th></tr><tr><th>month, or</th><th>days of</th></tr><tr><th>year)</th><th>work</th></tr><tr><td>65</td><td>3.428 Kankanhalli Female labourer of A-L-F day</td><td>180</td></tr><tr><td>66</td><td>3.454 Kellamangala Ploughman A-S-M year</td><td>12</td></tr><tr><td>67</td><td>3.455 Kellamangala Male or female day A-L-M day</td><td>240</td></tr><tr><td>68</td><td>2.90. Mulro Mussalman labourers A-L-M month</td><td>8</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 264
+  },
+  {
+   "page": 22,
+   "region": "p21-text#0",
+   "kind": "text",
+   "text": "716 *S. Sivramkrishna / JESHO 52 (2009) 695-733*",
+   "id": 265
+  },
+  {
+   "page": 22,
+   "region": "p21-text#1",
+   "kind": "text",
+   "text": "with some small jobs available during the rest of the year.17 For agricultural *servants*, Buchanan usually reports annual lumpsum wages, in cash or kind. For proto-industries, the number of working days of servants and labourers has been taken as 320 or ten months. h ere are instances in iron smelting where Buchanan mentions employment for a slightly lesser period. However, we decided to standardise employment to ten months.18 Some servants of weavers were paid on a daily basis although permanently retained by their proprietors; in these instances too we have taken the number of working days as ten months.",
+   "id": 266
+  },
+  {
+   "page": 22,
+   "region": "p21-text#2",
+   "kind": "text",
+   "text": "In Table 4, we begin with broad occupational categories as in Column 5 of Table 3 and list out the corresponding reference number (from column 2.1) for cross referencing of Table 3 and 4. Total money wages in pence including payments made in-kind are shown in column 3.3. h e latter are converted into money terms using prices for each good listed in the previous section. Welfare ratios using ragi basket (Rg) and coarse rice basket (Rc) are computed and listed in Columns 3.4 and 3.5 respectively.",
+   "id": 267
+  },
+  {
+   "page": 22,
+   "region": "p21-text#3",
+   "kind": "section_header",
+   "text": "Table 4: Computation of ragi and rice basket welfare ratios",
+   "id": 268
+  },
+  {
+   "page": 22,
+   "region": "p21-text#9",
+   "kind": "text",
+   "text": "17) We recognize that projecting present-day employment trends to the past is highly problematic; however, given the scarcity of labour c.1800 and the occupational mobility in pre-colonial India, it is well possible that people found gainful employment for more than this period. Our estimate can, therefore, be considered an underestimate or lower bound of real wage and living standards of agricultural labourers.",
+   "id": 274
+  },
+  {
+   "page": 22,
+   "region": "p21-text#10",
+   "kind": "text",
+   "text": "18) As mentioned above, Vicziany (1986) also argues that workers in proto-industries like iron smelting often cultivated their own lands which meant additional sources of income.",
+   "id": 275
+  },
+  {
+   "page": 22,
+   "region": "p21-text#11",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   716 JESH 52,4-5_f5_695-733.indd   716 11/6/2009   8:44:50 PM 11/6/2009   8:44:50 PM",
+   "id": 276
+  },
+  {
+   "page": 22,
+   "region": "p21-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><th>classiﬁ cation Table</th><th>3)</th></tr><tr><td>A</td><td>37</td><td>541</td><td>0.96</td><td>0.59</td></tr><tr><td>A</td><td>1</td><td>1935</td><td>3.45</td><td>2.10</td></tr><tr><td>A-L-F</td><td>32</td><td>180</td><td>0.32</td><td>0.20</td></tr><tr><td>A-L-F</td><td>57</td><td>202</td><td>0.36</td><td>0.22</td></tr><tr><td>A-L-F</td><td>65</td><td>270</td><td>0.48</td><td>0.29</td></tr><tr><td>A-L-F</td><td>55</td><td>315</td><td>0.56</td><td>0.34</td></tr><tr><td>A-L-F</td><td>4</td><td>360</td><td>0.64</td><td>0.39</td></tr><tr><td>A-L-F</td><td>28</td><td>360</td><td>0.64</td><td>0.39</td></tr><tr><td>A-L-F</td><td>50</td><td>415</td><td>0.74</td><td>0.45</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 277
+  },
+  {
+   "page": 23,
+   "region": "p22-text#0",
+   "kind": "text",
+   "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India* 717",
+   "id": 278
+  },
+  {
+   "page": 23,
+   "region": "p22-text#6",
+   "kind": "text",
+   "text": "Table 4 (*cont*.)",
+   "id": 284
+  },
+  {
+   "page": 23,
+   "region": "p22-text#7",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   717 JESH 52,4-5_f5_695-733.indd   717 11/6/2009   8:44:51 PM 11/6/2009   8:44:51 PM",
+   "id": 285
+  },
+  {
+   "page": 23,
+   "region": "p22-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><th>classiﬁ cation Table</th><th>3)</th></tr><tr><td>A-L-M</td><td>68</td><td>256</td><td>0.46</td><td>0.28</td></tr><tr><td>A-L-M</td><td>64</td><td>360</td><td>0.64</td><td>0.39</td></tr><tr><td>A-L-M</td><td>31</td><td>480</td><td>0.86</td><td>0.52</td></tr><tr><td>A-L-M</td><td>5</td><td>512</td><td>0.91</td><td>0.56</td></tr><tr><td>A-L-M</td><td>6</td><td>512</td><td>0.91</td><td>0.56</td></tr><tr><td>A-L-M</td><td>51</td><td>700</td><td>1.25</td><td>0.76</td></tr><tr><td>A-L-M</td><td>27</td><td>720</td><td>1.28</td><td>0.78</td></tr><tr><td>A-L-M</td><td>54</td><td>780</td><td>1.39</td><td>0.85</td></tr><tr><td>A-L-M</td><td>3</td><td>818</td><td>1.46</td><td>0.89</td></tr><tr><td>A-L-M</td><td>67</td><td>1385</td><td>2.47</td><td>1.50</td></tr><tr><td>A-L-M</td><td>33</td><td>1560</td><td>2.78</td><td>1.69</td></tr><tr><td>A-S-F</td><td>36</td><td>360</td><td>0.64</td><td>0.39</td></tr><tr><td>A-S-F</td><td>30</td><td>384</td><td>0.68</td><td>0.42</td></tr><tr><td>A-S-F</td><td>70</td><td>398</td><td>0.71</td><td>0.43</td></tr><tr><td>A-S-M</td><td>35</td><td>291</td><td>0.52</td><td>0.32</td></tr><tr><td>A-S-M</td><td>66</td><td>330</td><td>0.59</td><td>0.36</td></tr><tr><td>A-S-M</td><td>34</td><td>373</td><td>0.66</td><td>0.40</td></tr><tr><td>A-S-M</td><td>63</td><td>377</td><td>0.67</td><td>0.41</td></tr><tr><td>A-S-M</td><td>61</td><td>384</td><td>0.68</td><td>0.42</td></tr><tr><td>A-S-M</td><td>56</td><td>450</td><td>0.80</td><td>0.49</td></tr><tr><td>A-S-M</td><td>60</td><td>480</td><td>0.86</td><td>0.52</td></tr><tr><td>A-S-M</td><td>49</td><td>504</td><td>0.90</td><td>0.55</td></tr><tr><td>A-S-M</td><td>47</td><td>520</td><td>0.93</td><td>0.56</td></tr><tr><td>A-S-M</td><td>26</td><td>557</td><td>0.99</td><td>0.60</td></tr><tr><td>A-S-M</td><td>62</td><td>600</td><td>1.07</td><td>0.65</td></tr><tr><td>A-S-M</td><td>69</td><td>650</td><td>1.16</td><td>0.71</td></tr><tr><td>A-S-M</td><td>53</td><td>717</td><td>1.28</td><td>0.78</td></tr><tr><td>A-S-M</td><td>29</td><td>768</td><td>1.37</td><td>0.83</td></tr><tr><td>A-S-M</td><td>2</td><td>960</td><td>1.71</td><td>1.04</td></tr><tr><td>A-S-M</td><td>48</td><td>1053</td><td>1.88</td><td>1.14</td></tr><tr><td>P-I</td><td>39</td><td>512</td><td>0.91</td><td>0.56</td></tr><tr><td>P-I</td><td>40</td><td>512</td><td>0.91</td><td>0.56</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 286
+  },
+  {
+   "page": 24,
+   "region": "p23-text#0",
+   "kind": "text",
+   "text": "718 *S. Sivramkrishna / JESHO 52 (2009) 695-733*",
+   "id": 287
+  },
+  {
+   "page": 24,
+   "region": "p23-text#6",
+   "kind": "text",
+   "text": "Table 4 (*cont*.)",
+   "id": 293
+  },
+  {
+   "page": 24,
+   "region": "p23-text#7",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   718 JESH 52,4-5_f5_695-733.indd   718 11/6/2009   8:44:51 PM 11/6/2009   8:44:51 PM",
+   "id": 294
+  },
+  {
+   "page": 24,
+   "region": "p23-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><th>classiﬁ cation Table</th><th>3)</th></tr><tr><td>P-I</td><td>41</td><td>512</td><td>0.91</td><td>0.56</td></tr><tr><td>P-I</td><td>45</td><td>560</td><td>1.00</td><td>0.61</td></tr><tr><td>P-I</td><td>11</td><td>640</td><td>1.14</td><td>0.69</td></tr><tr><td>P-I</td><td>18</td><td>640</td><td>1.14</td><td>0.69</td></tr><tr><td>P-I</td><td>43</td><td>640</td><td>1.14</td><td>0.69</td></tr><tr><td>P-I</td><td>13</td><td>720</td><td>1.28</td><td>0.78</td></tr><tr><td>P-I</td><td>17</td><td>720</td><td>1.28</td><td>0.78</td></tr><tr><td>P-I</td><td>44</td><td>720</td><td>1.28</td><td>0.78</td></tr><tr><td>P-I</td><td>10</td><td>800</td><td>1.43</td><td>0.87</td></tr><tr><td>P-I</td><td>14</td><td>800</td><td>1.43</td><td>0.87</td></tr><tr><td>P-I</td><td>42</td><td>844</td><td>1.50</td><td>0.92</td></tr><tr><td>P-I</td><td>12</td><td>960</td><td>1.71</td><td>1.04</td></tr><tr><td>P-I</td><td>59</td><td>960</td><td>1.71</td><td>1.04</td></tr><tr><td>P-I</td><td>16</td><td>1040</td><td>1.85</td><td>1.13</td></tr><tr><td>P-I</td><td>46</td><td>1120</td><td>2.00</td><td>1.22</td></tr><tr><td>P-I</td><td>15</td><td>1200</td><td>2.14</td><td>1.30</td></tr><tr><td>P-I</td><td>19</td><td>1600</td><td>2.85</td><td>1.74</td></tr><tr><td>P-I</td><td>58</td><td>2000</td><td>3.57</td><td>2.17</td></tr><tr><td>P-Q-F</td><td>9</td><td>480</td><td>0.86</td><td>0.52</td></tr><tr><td>P-Q-M</td><td>8</td><td>1440</td><td>2.57</td><td>1.56</td></tr><tr><td>P-S</td><td>7</td><td>3220</td><td>5.74</td><td>3.50</td></tr><tr><td>P-W</td><td>52</td><td>306</td><td>0.55</td><td>0.33</td></tr><tr><td>P-W</td><td>24</td><td>960</td><td>1.71</td><td>1.04</td></tr><tr><td>P-W</td><td>25</td><td>1280</td><td>2.28</td><td>1.39</td></tr><tr><td>P-W</td><td>21</td><td>1920</td><td>3.42</td><td>2.08</td></tr><tr><td>P-W</td><td>22</td><td>1935</td><td>3.45</td><td>2.10</td></tr><tr><td>P-W</td><td>23</td><td>2160</td><td>3.85</td><td>2.35</td></tr><tr><td>P-W</td><td>20</td><td>2560</td><td>4.56</td><td>2.78</td></tr><tr><td>T</td><td>38</td><td>154</td><td>0.27</td><td>0.17</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 295
+  },
+  {
+   "page": 25,
+   "region": "p24-text#1",
+   "kind": "text",
+   "text": "719",
+   "id": 297
+  },
+  {
+   "page": 25,
+   "region": "p24-text#2",
+   "kind": "section_header",
+   "text": "An Analysis of Welfare Ratios",
+   "id": 298
+  },
+  {
+   "page": 25,
+   "region": "p24-text#3",
+   "kind": "text",
+   "text": "We are able to derive several important insights into living standards in erstwhile Mysore c.1800 from Table 4. Excluding tribal watchmen (with Rg = 0.27), most agricultural workers have ragi basket welfare ratios between 0.5 and 1.5 (0.5 < Rg < 1.5). However, when we combine male and female workers, we ﬁ nd that agricultural servants and labourers have welfare ratios between one and 2.5 (1 < Rg < 2.5). h is implies that when both husband and wife worked, families were able to raise themselves above barebones subsistence levels. h e surplus would have probably been used to fund some non-essential consumption items. If we use rice as the staple grain, welfare ratios drop by almost 40%, which would have forced labouring class families to live at barebones subsistence levels with a coarse rice basket welfare ratio of close to one (Rc ~ 1). h e above results imply that the economic role of women is of critical importance in ascertaining living standards of rural labouring class families. Allen *et al.* (2007) assert that except for China, Asian women did not usually engage themselves in gainful agriculture activity. We, however, disagree. Not only did Buchanan regularly report wages for women servants and labourers, but there are several instances where he speciﬁ cally comments on the hard work that women perform. For instance, at Madhugiri he observed,",
+   "id": 299
+  },
+  {
+   "page": 25,
+   "region": "p24-text#4",
+   "kind": "text",
+   "text": "h e labouring servants . . . lived in their own houses. h e old women of their families live at home, cook, spin, take care of children, and do all domestic labour; the men, and their young wives, hire themselves out to the wealthy farmers . . . Pregnancy occasions scarcely any interruption in the labour of the women, who are very hardy (ibid.: 1.390).",
+   "id": 300
+  },
+  {
+   "page": 25,
+   "region": "p24-text#5",
+   "kind": "text",
+   "text": "At a small village, Taiuru, Buchanan reports that amongst a cultivating caste:",
+   "id": 301
+  },
+  {
+   "page": 25,
+   "region": "p24-text#6",
+   "kind": "text",
+   "text": ". . . as the women are bought by their husbands, the men are unwilling to part with them, especially if they be good workers. h e men buy as many wives as they can; for the women are very industrious, and assist even to support their husbands (ibid. 2.153).",
+   "id": 302
+  },
+  {
+   "page": 25,
+   "region": "p24-text#7",
+   "kind": "text",
+   "text": "Even “where women do no other work” (ibid.: 3.317), Buchanan mentions that they would spin cotton thread, which would give them a daily earning of 1.639d (reference no. 52 in Table 3). In India, where women",
+   "id": 303
+  },
+  {
+   "page": 25,
+   "region": "p24-text#8",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   719 JESH 52,4-5_f5_695-733.indd   719 11/6/2009   8:44:51 PM 11/6/2009   8:44:51 PM",
+   "id": 304
+  },
+  {
+   "page": 26,
+   "region": "p25-text#0",
+   "kind": "text",
+   "text": "720 *S. Sivramkrishna / JESHO 52 (2009) 695-733*",
+   "id": 305
+  },
+  {
+   "page": 26,
+   "region": "p25-text#1",
+   "kind": "text",
+   "text": "today constitute two-thirds of the workforce (Nanavaty 2003), ignoring the economic role of women in a family’s overall welfare would make the results of any study deﬁ cient.",
+   "id": 306
+  },
+  {
+   "page": 26,
+   "region": "p25-text#2",
+   "kind": "text",
+   "text": "Some inferences can also be made about inequalities amongst labouring classes. In the case of agricultural labourers and servants, the gender-wise *intra- occupational* diﬀ erential in standard of living was generally in the range of 1:3 with a maximum diﬀ erential of 1:8.19 In proto-industries like iron and steel smelting and forging and weaving, wage diﬀ erentials between workers were also about 1:3.20 h e *inter-occupational* diﬀ erential for male workers, however, is about 1:8, even if we keep out skilled stone workers. With a ragi basket welfare ratio (Rg) of approximately 1.5 to 4, weavers had living standards at levels which may have been comparable to those in Europe. If instead of ragi we chose rice, which is likely to have been the staple grain of urban weavers, the welfare ratio (Rc ) is in the range of one to 2.5, or 1 < Rc < 2.5. Buchanan’s *Journey*, therefore, does seem to support the ﬁ ndings of Parthasarthi (1998) who argued that grain wages of weavers in India were on par and sometimes higher than weavers in Europe. However, as can be seen in Table 4 above, wages in the proto-industries like weaving, iron smelting and stone work cannot be generalised across the entire working population, particularly agricultural workers. Parthasarathi himself pointed out that for Baramahal, a dry region adjoining Mysore to the south, “weavers were the most prosperous of the labouring groups” (Parthasarathi 2001: 15). Moreover, the possibility of wives of weaver servants engaging in paid work, as did their agricultural counterparts, would have a positive bearing on living standards of *families* in these communities.",
+   "id": 307
+  },
+  {
+   "page": 26,
+   "region": "p25-text#3",
+   "kind": "text",
+   "text": "Buchanan has provided caste-wise (occupational) distribution of the population for Canara, which we have compiled and aggregated in",
+   "id": 308
+  },
+  {
+   "page": 26,
+   "region": "p25-text#4",
+   "kind": "text",
+   "text": "19) h e *yatam* (irrigation) operator could have been a seasonal job and wages may not have been paid over 240 days. We have also chosen to ignore the labourers at Kellamagala, whose wages seem unusually high. h e wages of the Mussulman labourer was rather low because of his supposed inexperience of agricultural practices (Buchanan 1999: 2.90). In the case of male servants too, the yearly wages near Srirangapatnam and Nagar, both important urban areas, may not have been typical across the entire region. h is also gives us a hint into urban-rural wage diﬀ erentials.",
+   "id": 309
+  },
+  {
+   "page": 26,
+   "region": "p25-text#5",
+   "kind": "text",
+   "text": "20) h e wage of a labourer at the forging shop seems unusually low with Rg = 0.51. h e Rg of female spinner of coarse cloth may also be excluded since this was a job carried out by women at home.",
+   "id": 310
+  },
+  {
+   "page": 26,
+   "region": "p25-text#6",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   720 JESH 52,4-5_f5_695-733.indd   720 11/6/2009   8:44:51 PM 11/6/2009   8:44:51 PM",
+   "id": 311
+  },
+  {
+   "page": 27,
+   "region": "p26-text#1",
+   "kind": "text",
+   "text": "721",
+   "id": 313
+  },
+  {
+   "page": 27,
+   "region": "p26-text#2",
+   "kind": "text",
+   "text": "Table 5.21 Canara is the coastal region of the present state of Karnataka; the latter also includes the erstwhile state of Mysore. If we assume a similar occupational distribution of population for Mysore, the important place of “cultivators” in the occupational distribution of population can be seen in Table 5. With almost 40% of the population consisting of cultivators, any study must include their standard of living and not just that of agricultural labourers.",
+   "id": 314
+  },
+  {
+   "page": 27,
+   "region": "p26-text#3",
+   "kind": "text",
+   "text": "Before we compute living standards of cultivators, we must admit that using the occupational distribution of Canara for Mysore was a second best choice given the lack of similarly disaggregated data. h ere is no doubt that the climatic and ecological conditions of the two regions are distinct, one being a coastal with heavy rainfall and the other predominantly dry land. However, as an order of magnitude computation, and given the safety margins taken into consideration below in computation of real wages, it is our contention that the occupational distribution of Canara",
+   "id": 315
+  },
+  {
+   "page": 27,
+   "region": "p26-text#4",
+   "kind": "text",
+   "text": "21) Buchanan 1999: 3.5 lists 122 castes and their occupation for ten districts of Canara. It is based on a census survey of almost 400,000 people.",
+   "id": 316
+  },
+  {
+   "page": 27,
+   "region": "p26-text#5",
+   "kind": "section_header",
+   "text": "Table 5: Occupation-wise distribution of population and computation",
+   "id": 317
+  },
+  {
+   "page": 27,
+   "region": "p26-text#6",
+   "kind": "section_header",
+   "text": "merchants, etc.",
+   "id": 318
+  },
+  {
+   "page": 27,
+   "region": "p26-text#7",
+   "kind": "section_header",
+   "text": "Servants (agricultural)",
+   "id": 319
+  },
+  {
+   "page": 27,
+   "region": "p26-text#8",
+   "kind": "text",
+   "text": "0.14 0.93 0.13",
+   "id": 320
+  },
+  {
+   "page": 27,
+   "region": "p26-text#9",
+   "kind": "section_header",
+   "text": "Servants (proto industrial)",
+   "id": 321
+  },
+  {
+   "page": 27,
+   "region": "p26-text#10",
+   "kind": "text",
+   "text": "0.005 1.635 0.01",
+   "id": 322
+  },
+  {
+   "page": 27,
+   "region": "p26-text#11",
+   "kind": "section_header",
+   "text": "Others (23.5%)",
+   "id": 323
+  },
+  {
+   "page": 27,
+   "region": "p26-text#12",
+   "kind": "text",
+   "text": "0.235 0 0.00 1",
+   "id": 324
+  },
+  {
+   "page": 27,
+   "region": "p26-text#13",
+   "kind": "text",
+   "text": "4.87",
+   "id": 325
+  },
+  {
+   "page": 27,
+   "region": "p26-text#14",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   721 JESH 52,4-5_f5_695-733.indd   721 11/6/2009   8:44:51 PM 11/6/2009   8:44:51 PM",
+   "id": 326
+  },
+  {
+   "page": 27,
+   "region": "p26-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><th>of aggregate</th><th>welfare ratio</th></tr><tr><th>Class-wise</th><th>Rg Weighted</th></tr><tr><th>population</th><th>average</th></tr><tr><th>(%)</th><th>(Rg*)</th></tr><tr><td>Small</td><td>(25%)</td><td>0.09</td><td>2.9</td><td>0.26</td></tr><tr><td>Medium</td><td>(50%)</td><td>0.17</td><td>7.68</td><td>1.31</td></tr><tr><td>Large</td><td>(25%)</td><td>0.09</td><td>15</td><td>1.35</td></tr></table>",
+   "caption": "Table 5: Occupation-wise distribution of population and computation",
+   "notes": [],
+   "id": 327
+  },
+  {
+   "page": 27,
+   "region": "p26-pdf-table1",
+   "kind": "table",
+   "html": "<table><tr><th>Class-wise</th><th>Rg Weighted</th></tr><tr><th>population</th><th>average</th></tr><tr><th>(%)</th><th>(Rg*)</th></tr><tr><th>Small (25%)</th><th>0.09</th><th>2.9</th><th>0.26</th></tr><tr><th>Medium (50%)</th><th>0.17</th><th>7.68</th><th>1.31</th></tr><tr><th>Large (25%)</th><th>0.09</th><th>15</th><th>1.35</th></tr><tr><td>Daily wage agricultural laborers</td><td>0.01</td><td>0.815</td><td>0.01</td></tr><tr><td>Extractors of palm juice</td><td>0.14</td><td>5.63</td><td>0.79</td></tr><tr><td>Proto-industrial proprietors,</td><td>0.12</td><td>8.5</td><td>1.02</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 328
+  },
+  {
+   "page": 28,
+   "region": "p27-text#0",
+   "kind": "text",
+   "text": "722 *S. Sivramkrishna / JESHO 52 (2009) 695-733*",
+   "id": 329
+  },
+  {
+   "page": 28,
+   "region": "p27-text#1",
+   "kind": "text",
+   "text": "adequately suﬃ  ces for the task on hand. Occupational data of Baramahal, which as pointed out earlier, is a dry interior southern Indian region adjoining Mysore can be found (Parthasarthi 2001) in the year 1797. However, the grouping does not provide percentage of cultivators and agricultural labourers and servants; these have been grouped together as “inhabitants” and presumed to be “agriculturalists” by Parthasarathi (ibid.: 16). We have, therefore, retained our choice of using occupational distribution of Canara over that of Baramahal.",
+   "id": 330
+  },
+  {
+   "page": 28,
+   "region": "p27-text#2",
+   "kind": "text",
+   "text": "Buchanan’s *Journey* provides us with some data, though relatively less than for wages, for computation of *cultivators’* welfare ratio. We present our method for computation of welfare ratios (Rg and Rc) for diﬀ erent cultivator (landholding size) classes in Table 6. Any ﬁ nal judgment of living standards of cultivators, however, depends on the landholding distribution amongst cultivators. Once again Buchanan’s records at several places throws some light on diﬀ erent cultivating classes. A general summary is provided in Table 7, which, though revealing, does not give us a clear picture of the percentage of farmers in each class. We, therefore, go by Buchanan’s record at Sira:",
+   "id": 331
+  },
+  {
+   "page": 28,
+   "region": "p27-text#3",
+   "kind": "text",
+   "text": "h e richest farmer in the place, who is the *Gauda*, or chief of a village . . . has ten ploughs; no other person has above six. About a fourth of the cultivators have one plough, a half two, and the remaining fourth from three to six (Buchanan 1999: 1.415)",
+   "id": 332
+  },
+  {
+   "page": 28,
+   "region": "p27-text#4",
+   "kind": "text",
+   "text": "Juxtaposing this information, we can say that most of the cultivators (about 50%) had ragi basket welfare ratios between 7.68 and 18.85. Even small cultivators, who may have constituted about 25% of cultivators, were not at barebones subsistence levels with ragi basket welfare ratio of close to three. h e remaining 25% of cultivators, or 8% of the entire population, were rich farmers with high standards of living.",
+   "id": 333
+  },
+  {
+   "page": 28,
+   "region": "p27-text#5",
+   "kind": "text",
+   "text": "In addition to cultivators of grains and sugarcane, there were also cultivators who grew commercial crops like betel-nut (*areca*) or coconuts. As seen from Table 6, these farmers were in general extremely wealthy with a ragi basket welfare ratio of close to 28 and a rice basket welfare ratio of almost 17, thereby placing them above the category of large cultivators. Unfortunately, we do not have any indication of the percentage of cultivators who belonged to this category or what part of the total produce belonged to the category of such commercial crops.",
+   "id": 334
+  },
+  {
+   "page": 28,
+   "region": "p27-text#6",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   722 JESH 52,4-5_f5_695-733.indd   722 11/6/2009   8:44:51 PM 11/6/2009   8:44:51 PM",
+   "id": 335
+  },
+  {
+   "page": 29,
+   "region": "p28-text#0",
+   "kind": "text",
+   "text": " *Ascertaining Living Standards in Erstwhile Mysore, Southern India* 723",
+   "id": 336
+  },
+  {
+   "page": 29,
+   "region": "p28-text#1",
+   "kind": "section_header",
+   "text": "Table 6: Computation of Rg and Rc for farmers and smelters",
+   "id": 337
+  },
+  {
+   "page": 29,
+   "region": "p28-text#2",
+   "kind": "section_header",
+   "text": "Place (Buchanan",
+   "id": 338
+  },
+  {
+   "page": 29,
+   "region": "p28-text#3",
+   "kind": "section_header",
+   "text": "Ploughs or area",
+   "id": 339
+  },
+  {
+   "page": 29,
+   "region": "p28-text#4",
+   "kind": "section_header",
+   "text": "Income",
+   "id": 340
+  },
+  {
+   "page": 29,
+   "region": "p28-text#7",
+   "kind": "text",
+   "text": "ous wealth Baswapattana (3.311) − Jagory Farmer growing sugarcane and making jagory on 1 wocula land 1655 2.95 1.80 Chikkanayakanahalli (2.55) − Areca Garden of 1000 trees = 8 cubits =3.6 meters apart = 3.5 acres 15592 27.80 16.93 Garden of 1000 trees = 16 cubits =7.2 meters apart = 8.5 acres 14592 26.01 15.84 Magadi (1.176) − Iron Smelting Net proﬁ t to proprietor of iron smelting unit @ 2 Fanams/smelting 1888 3.37 2.05 Net proﬁ t to proprietor of iron smelting unit @ 3 Fanams/smelting 8032 14.32 8.72 JESH 52,4-5_f5_695-733.indd   723 JESH 52,4-5_f5_695-733.indd   723 11/6/2009   8:44:51 PM 11/6/2009   8:44:51 PM",
+   "id": 343
+  },
+  {
+   "page": 29,
+   "region": "p28-pdf-table0",
+   "kind": "table",
+   "html": "<table><tr><th>vol.page, crop)</th><th>(post</th><th>tax)</th></tr><tr><th>Srirangapatnam 1 plough</th><th>= poor</th><th>1628</th><th>2.90</th><th>1.77</th></tr><tr><th>(1.124) − Grain</th><th>stock</th></tr><tr><td>2 −</td><td>3 = general</td><td>4311</td><td>7.68</td><td>4.68</td></tr><tr><td>4</td><td>− 5 = great</td><td>7325</td><td>13.06</td><td>7.95</td></tr><tr><td>6 −</td><td>7 = prodigu-</td><td>10579</td><td>18.86</td><td>11.49</td></tr></table>",
+   "caption": null,
+   "notes": [],
+   "id": 344
+  },
+  {
+   "page": 30,
+   "region": "p29-text#0",
+   "kind": "text",
+   "text": "724 *S. Sivramkrishna / JESHO 52 (2009) 695-733*",
+   "id": 345
+  },
+  {
+   "page": 30,
+   "region": "p29-text#1",
+   "kind": "section_header",
+   "text": "Table 7: Farmer classes, their assets and labour",
+   "id": 346
+  },
+  {
+   "page": 30,
+   "region": "p29-text#2",
+   "kind": "section_header",
+   "text": "Page. Vol",
+   "id": 347
+  },
+  {
+   "page": 30,
+   "region": "p29-text#3",
+   "kind": "section_header",
+   "text": "Place",
+   "id": 348
+  },
+  {
+   "page": 30,
+   "region": "p29-text#4",
+   "kind": "section_header",
+   "text": "Number of",
+   "id": 349
+  },
+  {
+   "page": 30,
+   "region": "p29-text#5",
+   "kind": "section_header",
+   "text": "Ploughs",
+   "id": 350
+  },
+  {
+   "page": 30,
+   "region": "p29-text#6",
+   "kind": "section_header",
+   "text": "Farmers",
+   "id": 351
+  },
+  {
+   "page": 30,
+   "region": "p29-text#7",
+   "kind": "section_header",
+   "text": "class",
+   "id": 352
+  },
+  {
+   "page": 30,
+   "region": "p29-text#8",
+   "kind": "section_header",
+   "text": "Acreage",
+   "id": 353
+  },
+  {
+   "page": 30,
+   "region": "p29-text#9",
+   "kind": "section_header",
+   "text": "Servants",
+   "id": 354
+  },
+  {
+   "page": 30,
+   "region": "p29-text#10",
+   "kind": "text",
+   "text": "(M, F)",
+   "id": 355
+  },
+  {
+   "page": 30,
+   "region": "p29-text#11",
+   "kind": "section_header",
+   "text": "Labourers",
+   "id": 356
+  },
+  {
+   "page": 30,
+   "region": "p29-text#12",
+   "kind": "text",
+   "text": "(M, F))",
+   "id": 357
+  },
+  {
+   "page": 30,
+   "region": "p29-text#13",
+   "kind": "section_header",
+   "text": "Oxen",
+   "id": 358
+  },
+  {
+   "page": 30,
+   "region": "p29-text#14",
+   "kind": "text",
+   "text": "1.123-4 Srirangapatnam 1 Poor 2,3 General 4,5 Great 12-13 wet; 25-36 dry 10 some 14 6,7 Prodiguous 1.389-90 Madhugiri 1 Poor 4.5 dry; 3.25 wet 1 2 3,4 Wealthy 10 First rate farmers 82 dry + wet 10 ploughmen, 2 other men, 10 women some 3.281 Nagar 10 Very great 3 Good stock 15 candacas = 165 bushels of rice 4 few if at all 6 3.321 Harihar 1 to 3 Poor (most farmers in this category) who work on advances 17 1/plough few 2 4 to 6 Do not borrow— live in ease > 6 Rich men Interestingly shepherds too were rather well-oﬀ  with a ragi basket welfare ratio of close to 15. h is may not seem convincing but as Buchanan observed, for a rich *Goala*: his clothing, being a blanket, costs a mere triﬂ e; and part of the money he expends in the marriages of the younger branches of the family, and in religious ceremonies; the remainder is buried, and a great deal of money is in this way lost . . . (ibid.: 2.13) JESH 52,4-5_f5_695-733.indd   724 JESH 52,4-5_f5_695-733.indd   724 11/6/2009   8:44:51 PM 11/6/2009   8:44:51 PM",
+   "id": 359
+  },
+  {
+   "page": 31,
+   "region": "p30-text#1",
+   "kind": "text",
+   "text": "725",
+   "id": 361
+  },
+  {
+   "page": 31,
+   "region": "p30-text#2",
+   "kind": "text",
+   "text": "Table 5 also contains a caste which specialised in the profession of extracting the juice of palm trees, which was used either for the production of *jagory* (traditional unreﬁ ned sugar) and *tari*, or fermented juice of palm trees. h is caste constituted almost 14% of the population in Canara. Even in erstwhile Mysore, Buchanan found that “in many places the *Phoenix farinifera* abounds; and intermixed with it, the *Elate sylvestris*, or wild date. From this the inhabitants extract *tari*, or *toddy* . . .” (ibid.: 1.54). Even though Tipu Sultan prohibited the consumption of liquor and even ordered that the palm tree to be cut down (ibid.: 1.56), we assume that this caste of juice extractors would also be found on the plains in about the same proportion as Canara. However, we have no record of the income of this caste in erstwhile Mysore. h e only information available is from a place near to Madras (now Chennai) where Buchanan reports that annual22 proﬁ t23 of a juice extractor is about 13L-6s-4d, giving us ragi and coarse rice welfare ratios of 5.63 and 3.44 respectively.",
+   "id": 362
+  },
+  {
+   "page": 31,
+   "region": "p30-text#3",
+   "kind": "text",
+   "text": "From our analysis so far we are able to construct a picture of living standards in erstwhile Mysore across selected occupations. h is occupational disaggregation is an improvement over many other studies of India where welfare ratios have been limited to a particular occupational class.",
+   "id": 363
+  },
+  {
+   "page": 31,
+   "region": "p30-text#4",
+   "kind": "section_header",
+   "text": "Constructing an Aggregate Welfare Ratio for Mysore c.1800",
+   "id": 364
+  },
+  {
+   "page": 31,
+   "region": "p30-text#5",
+   "kind": "text",
+   "text": "h e disaggregated welfare ratios estimated so far do not allow us to support either the California School or opponents to it. An aggregate welfare ratio for the population is necessary if we are to draw a general picture of living standards for Mysore state in 1800. We will now attempt to estimate an aggregate welfare ratio from the disaggregated class-wise welfare ratios presented above.",
+   "id": 365
+  },
+  {
+   "page": 31,
+   "region": "p30-text#6",
+   "kind": "text",
+   "text": "We return to Table 5 above in which we have computed aggregate ragi basket welfare ratio, Rg* by assigning weights based on the occupational distribution of the population. 23.5% of the population has been assigned",
+   "id": 366
+  },
+  {
+   "page": 31,
+   "region": "p30-text#7",
+   "kind": "text",
+   "text": "22) We assume 320 working days like other proto industries. Moreover, as Buchanan does mention that “the tree produces at all seasons” (ibid.: 1.10) we consider this a reasonable assumption.",
+   "id": 367
+  },
+  {
+   "page": 31,
+   "region": "p30-text#8",
+   "kind": "text",
+   "text": "23) Buchanan goes on to comment that this is probably an underestimate of actual proﬁ ts (ibid.: 1.10). However, we will take it to be satisfactory since it is the only information we have of the earnings of this caste.",
+   "id": 368
+  },
+  {
+   "page": 31,
+   "region": "p30-text#9",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   725 JESH 52,4-5_f5_695-733.indd   725 11/6/2009   8:44:51 PM 11/6/2009   8:44:51 PM",
+   "id": 369
+  },
+  {
+   "page": 32,
+   "region": "p31-text#0",
+   "kind": "text",
+   "text": "726 *S. Sivramkrishna / JESHO 52 (2009) 695-733*",
+   "id": 370
+  },
+  {
+   "page": 32,
+   "region": "p31-text#1",
+   "kind": "text",
+   "text": "to a non-earning category. h is should dampen any possible overestimation of the aggregate welfare ratio. h e ragi basket welfare ratio for each category has been estimated from Table 4, column 4 by averaging out the entire range of observation for each occupational category. For the class proto-industrial proprietors, merchants, etc. we have used the average (of the two possible data points reported by Buchanan) ragi basket welfare ratio of iron-smelters at Magadi from Table 5. Further, for agricultural servants and labourers we have taken a simple arithmetic average of men and women’s average ragi basket welfare ratio. Based on these average welfare ratios, we have then computed the weighted average across all occupations; including non-earners (see Table 5). h is gives us an aggregate (weighted average) ragi basket welfare ratio (Rg) of 4.87. h e corresponding aggregate rice basket welfare ratio (Rc) is around 3.",
+   "id": 371
+  },
+  {
+   "page": 32,
+   "region": "p31-text#2",
+   "kind": "text",
+   "text": "Does this ﬁ gure make sense? Could an average Indian, or rather a Mysorean, have had a ragi basket welfare ratio of close to ﬁ ve in 1800 A.D.? If true this can have signiﬁ cant repercussions for the Great Divergence debate and India’s position in it. Surprisingly, a closer scrutiny of some observations recorded by Buchanan suggests that this ﬁ gure may well have been possible.",
+   "id": 372
+  },
+  {
+   "page": 32,
+   "region": "p31-text#3",
+   "kind": "section_header",
+   "text": "Some Observations on Grain Wages Recorded in Buchanan’s *Journey",
+   "id": 373
+  },
+  {
+   "page": 32,
+   "region": "p31-text#4",
+   "kind": "text",
+   "text": "h ere are small pieces of information in Buchanan’s *Journey* that could easily go unnoticed. A careful reading threw up a very surprising record from a small town called Sasvehalli (ibid.: 3.306) which put Allen’s consumption basket and also our own assumptions of daily calorie intake, in doubt:",
+   "id": 374
+  },
+  {
+   "page": 32,
+   "region": "p31-text#5",
+   "kind": "text",
+   "text": "A hard labouring man is supposed to eat daily the following quantities of diﬀ erent kinds of grain; the *Mana* of this place containing 84.375 cubical inches.",
+   "id": 375
+  },
+  {
+   "page": 32,
+   "region": "p31-text#6",
+   "kind": "text",
+   "text": "1.1/2 Mana of Ragy . . .",
+   "id": 376
+  },
+  {
+   "page": 32,
+   "region": "p31-text#7",
+   "kind": "text",
+   "text": "1 Mana of Jola . . .",
+   "id": 377
+  },
+  {
+   "page": 32,
+   "region": "p31-text#8",
+   "kind": "text",
+   "text": "1 Mana of cleaned Shanay . . .",
+   "id": 378
+  },
+  {
+   "page": 32,
+   "region": "p31-text#9",
+   "kind": "text",
+   "text": "1.3/4 Mana of cleaned24 rice . . . h e allowance for Jola is reckoned the most nutritious.",
+   "id": 379
+  },
+  {
+   "page": 32,
+   "region": "p31-text#10",
+   "kind": "text",
+   "text": "24) Buchanan has speciﬁ ed “cleaned” rice. h is clears any doubt on whether the rice would have to be de-husked before cooking.",
+   "id": 380
+  },
+  {
+   "page": 32,
+   "region": "p31-text#11",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   726 JESH 52,4-5_f5_695-733.indd   726 11/6/2009   8:44:51 PM 11/6/2009   8:44:51 PM",
+   "id": 381
+  },
+  {
+   "page": 33,
+   "region": "p32-text#1",
+   "kind": "text",
+   "text": "727",
+   "id": 383
+  },
+  {
+   "page": 33,
+   "region": "p32-text#2",
+   "kind": "text",
+   "text": "With a liter of ragi being equal to 0.815 grams, one and a half Mana works out to almost two kilograms of this grain! h is is four times the quantity taken in our consumption basket so that a hard labouring man would be consuming daily almost 6400 calorie!",
+   "id": 384
+  },
+  {
+   "page": 33,
+   "region": "p32-text#3",
+   "kind": "text",
+   "text": "Is it possible that Buchanan had made a mistake or perhaps this was only a reference to what workers were *supposed* to have, not what they actually consumed? h is is unlikely given that there are several such observations recorded at diﬀ erent places and for diﬀ erent grain. At Harihar he recorded:",
+   "id": 385
+  },
+  {
+   "page": 33,
+   "region": "p32-text#4",
+   "kind": "text",
+   "text": "Mean labourers get daily half a fanam, or 3.1/2d, and women receive one half of this hire, which is seldom paid in actual money, but is given as Jola at the market price.25 h e man’s wages will purchase daily about a quarter of a bushel (ibid.: 3.321).",
+   "id": 386
+  },
+  {
+   "page": 33,
+   "region": "p32-text#5",
+   "kind": "text",
+   "text": "A working couple then would earn about 11 kg of jola daily. Even with just 180 days of gainful employment for both men and women, a family would be able procure about 1980 kg of grain or three jola baskets of 1.80 kg each. If the man would consume his share of 1.80 kg, he would obtain about 6000 calories a day!26 h is works out to a simple jola grain wage of almost four times barebones subsistence.",
+   "id": 387
+  },
+  {
+   "page": 33,
+   "region": "p32-text#6",
+   "kind": "text",
+   "text": "He makes yet another observation at the same place, noting that “the usual daily allowance of grain for one person’s eating is ½ *Chitty*, or about 27 bushels, a year . . . the labourers feed upon Jola, or Ragy” (ibid.: 3.327). Given that a bushel of jola or ragi is about 29 kg, the annual consumption works out to 780 kg per year, which is more than two kilograms a day; very close to Buchanan’s report from Sasvehalli.",
+   "id": 388
+  },
+  {
+   "page": 33,
+   "region": "p32-text#7",
+   "kind": "text",
+   "text": "At Nagar too, Buchanan reported that men and women servants get an annual combined allowance of 85 bushels of rough rice in kind apart from several petty items and some cash (ibid.: 3.280). h is quantity of rough rice works out to 1.12 kg per day of clean de-husked rice for each adult and a remaining balance of 1.12 kg for three children. Even this quantity,",
+   "id": 389
+  },
+  {
+   "page": 33,
+   "region": "p32-text#8",
+   "kind": "text",
+   "text": "25) Buchanan has also reported the post-harvest average price of grain given to him by merchants (ibid.: 3.316). h e price of jola is 16.378d/bushel. h is corresponds quite accurately with the nominal wage rate reported by him.",
+   "id": 390
+  },
+  {
+   "page": 33,
+   "region": "p32-text#9",
+   "kind": "text",
+   "text": "26) Interestingly this is closer to the daily minimum intake stipulated by the Indian Council for Medical Research (ICMR), 1981, of 3900 calories per day for a person doing hard labour. h is has also be the core of some debate between the ICMR and minimum wage legislators; the latter were content with a 2000 calorie intake for a hard labouring man. See, for example, Abhay Bang (nd).",
+   "id": 391
+  },
+  {
+   "page": 33,
+   "region": "p32-text#10",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   727 JESH 52,4-5_f5_695-733.indd   727 11/6/2009   8:44:52 PM 11/6/2009   8:44:52 PM",
+   "id": 392
+  },
+  {
+   "page": 34,
+   "region": "p33-text#0",
+   "kind": "text",
+   "text": "728 *S. Sivramkrishna / JESHO 52 (2009) 695-733*",
+   "id": 393
+  },
+  {
+   "page": 34,
+   "region": "p33-text#1",
+   "kind": "text",
+   "text": "which is lower than those reported above, gives a daily calorie intake of almost 4000 calories. Interestingly, this quantity and corresponding calorie intake adjusts almost perfectly to the price diﬀ erential between ragi and coarse rice. h e picture that emerges from Buchanan’s observations is clearly not one of people surviving at some minimum level of calories. In fact, the calorie intake of close to four times makes it quite possible that an aggregate ragi basket welfare ratio of ﬁ ve is not impossible.",
+   "id": 394
+  },
+  {
+   "page": 34,
+   "region": "p33-text#2",
+   "kind": "text",
+   "text": "Welfare, however, does not only depend on what one consumes but also on how hard he or she has to toil (Bortz and Aguila 2006). Were work conditions in India so hard or arduous that may have actually necessitated consumption of such large quantities of grain? Buchanan’s observations shed light on an agricultural labourer’s daily routine and once again, surprisingly, it may not have been as harsh as one may imagine: I quote at length Buchanan’s, (rather idyllic) report from Shimoga, which states that",
+   "id": 395
+  },
+  {
+   "page": 34,
+   "region": "p33-text#3",
+   "kind": "text",
+   "text": "these wages are very high, when it is considered that no servant works here more than six hours. h e labourers gave me the following account of the manner in which they pass their time. About eight o’clock of our day they rise from bed, and smoke tobacco; they perform their evacuations, and ablutions; and having been puriﬁ ed, they worship the gods. h en they eat, an operation in which two hours are expended. h en they rest themselves half an hour, when they proceed to the ﬁ eld, and work six hours. On their return, they again pray, and take a little of any cold victuals that they have ready. h en they look after the cattle, and give them water and fodder. h e labour of the day is now over; and the workman, having again washed and prayed, takes his supper, and about seven o’clock goes to bed, where he remains thirteen hours. h is is their employment during the six months of toil. In the remaining half of the year, little cultivation being carried on, they repair their houses, lay in a stock of ﬁ rewood, carry out dung, and do other little jobs about the farm. Masters, of course, work still less (Buchanan 1999: 3.298)",
+   "id": 396
+  },
+  {
+   "page": 34,
+   "region": "p33-text#4",
+   "kind": "text",
+   "text": "h is may have been the most positive representation, but in general “the people here work from eight in the morning until sun set, and in the middle of the day are allowed twenty-four minutes to rest and eat” (ibid.: 3.321).",
+   "id": 397
+  },
+  {
+   "page": 34,
+   "region": "p33-text#5",
+   "kind": "text",
+   "text": "At Harihar, Buchanan made a similar observation on the nature of work:",
+   "id": 398
+  },
+  {
+   "page": 34,
+   "region": "p33-text#6",
+   "kind": "text",
+   "text": "the hours of labour in this country are from eight in the morning until noon, and from two o’clock until sunset; in all about eight hours. h e labourers get up about sun rise;",
+   "id": 399
+  },
+  {
+   "page": 34,
+   "region": "p33-text#7",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   728 JESH 52,4-5_f5_695-733.indd   728 11/6/2009   8:44:52 PM 11/6/2009   8:44:52 PM",
+   "id": 400
+  },
+  {
+   "page": 35,
+   "region": "p34-text#1",
+   "kind": "text",
+   "text": "729",
+   "id": 402
+  },
+  {
+   "page": 35,
+   "region": "p34-text#2",
+   "kind": "text",
+   "text": "but an hour is spent in their evacuations, in which the Hindus are excessively tardy; and another hour is spent in ablutions, prayer, marking their faces with consecrated ashes or clay, and in eating their breakfast. h ey eat three times a day, their principal meal being at noon (ibid.: 3.350)",
+   "id": 403
+  },
+  {
+   "page": 35,
+   "region": "p34-text#3",
+   "kind": "text",
+   "text": "Life of labourers then was not one of deﬁ ciency. Even cultivators were not stressed or particularly wanting,",
+   "id": 404
+  },
+  {
+   "page": 35,
+   "region": "p34-text#4",
+   "kind": "text",
+   "text": "h e *Amildar* says, that without compulsion they (cultivators) would not cultivate more than 2/3 or ¾ of what they are able. A subsistence is all they look for, and with little labour that can be procured. Superﬂ uities, or riches, they have some reason to consider as mere temptations to the plunderer . . . (ibid.: 3.320)",
+   "id": 405
+  },
+  {
+   "page": 35,
+   "region": "p34-text#5",
+   "kind": "text",
+   "text": "In fact, we can gather from his observations that cultivators were not in any way struggling for survival:",
+   "id": 406
+  },
+  {
+   "page": 35,
+   "region": "p34-text#6",
+   "kind": "text",
+   "text": "h e *Tarugara*, or *Aduca*, collects the farmers, and prevents them from following any other occupation than that of cultivating the land. . . . h e lower classes of people in India are like children . . . the duty of the Aduca is to bustle among the farmers, and to call them out to work. He may therefore be called the beadle of the village (ibid.: 1.270).",
+   "id": 407
+  },
+  {
+   "page": 35,
+   "region": "p34-text#7",
+   "kind": "text",
+   "text": "Our aggregate welfare ratio and analysis of some qualitative remarks in the *Journey* clearly portrays a radically diﬀ erent picture of erstwhile Mysore than what the literature has so far presented. If this is indicative of conditions in south India, and there is little reason not to do so,27 then Buchanan’s *Journey* convincingly puts us on the side of the revisionist or the California School.",
+   "id": 408
+  },
+  {
+   "page": 35,
+   "region": "p34-text#8",
+   "kind": "section_header",
+   "text": "h e representativeness of the data from Buchanan’s *Journey* for living",
+   "id": 409
+  },
+  {
+   "page": 35,
+   "region": "p34-text#9",
+   "kind": "section_header",
+   "text": "standards in Southern India in the late eighteenth century",
+   "id": 410
+  },
+  {
+   "page": 35,
+   "region": "p34-text#10",
+   "kind": "text",
+   "text": "Before anyone jumps to conclusions about living standards in southern India in the early nineteenth century, we hasten to add a cautionary note on the state of the economy at the time of Buchanan’s *Journey*. We had mentioned earlier that our paper is based entirely on observations recorded at one point of time. h e possibility that the chosen moment may not have",
+   "id": 411
+  },
+  {
+   "page": 35,
+   "region": "p34-text#11",
+   "kind": "text",
+   "text": "27) h is is especially true because Mysore more than rest of southern India had witnessed several years of wars and famine in the late 1700s.",
+   "id": 412
+  },
+  {
+   "page": 35,
+   "region": "p34-text#12",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   729 JESH 52,4-5_f5_695-733.indd   729 11/6/2009   8:44:52 PM 11/6/2009   8:44:52 PM",
+   "id": 413
+  },
+  {
+   "page": 36,
+   "region": "p35-text#0",
+   "kind": "text",
+   "text": "730 *S. Sivramkrishna / JESHO 52 (2009) 695-733*",
+   "id": 414
+  },
+  {
+   "page": 36,
+   "region": "p35-text#1",
+   "kind": "text",
+   "text": "been “typical” of the times is a possibility especially since the year 1800 was a politically signiﬁ cant one in Mysore history. h e state had witnessed many wars throughout the second half of the eighteenth century, culminating with the Fourth War of Mysore in 1799. Both the rural agrarian economy as well as proto industrial sector had been aﬀ ected by these wars. However, their impact on welfare ratios is not easy to ascertain. As Kumar in her essay on South India put it,",
+   "id": 415
+  },
+  {
+   "page": 36,
+   "region": "p35-text#2",
+   "kind": "text",
+   "text": "some of the southern districts and parts of Mysore escaped the ravages of war altogether, others recovered from them fairly quickly, while in yet others, the destruction of irrigation works or of trade had more lasting eﬀ ects of depopulation and impoverishment. h e truth is that we cannot, in our present state of knowledge, make any quantitative statements about the south Indian economy from 1757 to 1800 (Kumar 1983: 353).",
+   "id": 416
+  },
+  {
+   "page": 36,
+   "region": "p35-text#3",
+   "kind": "text",
+   "text": "Buchanan had himself reported the widespread damages the wars had inﬂ icted especially around the capital, Srirangapatnam. However, at places a few hundred kilometers too he spoke of untilled land, deserted villages and irrigation works which were severely damaged. However, for us, more than the general conditions prevailing in the region, it is the impact of the war on nominal wages and prices that is most important.",
+   "id": 417
+  },
+  {
+   "page": 36,
+   "region": "p35-text#4",
+   "kind": "text",
+   "text": "As mentioned earlier, the net impact of war on real wages is diﬃ  cult to ascertain. Scarcity due to war could have increased the prices of grain but at the same time also increased the nominal wages because a decrease in available supply of labour and a consequent increase in nominal wage rates. But whether or not there really was an impact on these elements is not clear.",
+   "id": 418
+  },
+  {
+   "page": 36,
+   "region": "p35-text#5",
+   "kind": "text",
+   "text": "Real wages were, however, at about the same levels in other parts of south India as in Mysore state. At Mangalore, Buchanan reported a male servant would get 21.75 bushels of clean rice annually and a women would get about 16.3 bushels annually. h is works out to a combined wage of 38 bushels annually. In addition to these wages in kind, there were other payments in kind (a piece of cloth) and some wages in cash (Buchanan 1999: 3.35). In sum, these wages were on par with those that Buchanan reported at Nagar, a town in the state of Mysore, of 85 bushels combined for a man and woman.28 Given that the spatial variation in real wages was not sharp we believe that wages and prices reported by Buchanan in 1800 across",
+   "id": 419
+  },
+  {
+   "page": 36,
+   "region": "p35-text#6",
+   "kind": "text",
+   "text": "28) See above.",
+   "id": 420
+  },
+  {
+   "page": 36,
+   "region": "p35-text#7",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   730 JESH 52,4-5_f5_695-733.indd   730 11/6/2009   8:44:52 PM 11/6/2009   8:44:52 PM",
+   "id": 421
+  },
+  {
+   "page": 37,
+   "region": "p36-text#1",
+   "kind": "text",
+   "text": "731",
+   "id": 423
+  },
+  {
+   "page": 37,
+   "region": "p36-text#2",
+   "kind": "text",
+   "text": "Mysore were not historical outliers and can be taken as satisfactory indicators of living standards at that period of time. Kumar’s remarks lend support to our claim, that “the villagers were often left in peace, or they ﬂ ed to the hills, to return when the short-lived battle was over. Even trade was often uninterrupted by the war” (Kumar: 353). However, a useful avenue for future research, that could also render our ﬁ ndings more robust, would be to compare real wage data compiled from Buchanan’s *Journey* to archival records and reports for Madras Presidency in the late eighteenth century.",
+   "id": 424
+  },
+  {
+   "page": 37,
+   "region": "p36-text#3",
+   "kind": "section_header",
+   "text": "Conclusion",
+   "id": 425
+  },
+  {
+   "page": 37,
+   "region": "p36-text#4",
+   "kind": "text",
+   "text": "Our study has shown that at the turn of the nineteenth century with an aggregate ragi basket welfare ratio of almost ﬁ ve, the erstwhile state of Mysore could have had living standards levels comparable to even the advanced parts of Europe. h ere is little reason to think this is unreasonable when Buchanan personally witnessed and reported that the agricultural workers received “wages (that) are very high, and may enable hired servants to keep a family in the greatest abundance” (Buchanan 1999: 3.37). h ough living standards were high in 1800-1, it does not allow us to infer that it was colonisation, and colonisation only, that thereafter led to stagnation. Would Mysore have stagnated even if the British had not intervened in its aﬀ airs politically and economically? Or did the West move onto a high growth path for reasons other than colonisation? We are faced with many such counterfactual questions; seeking answers to these are beyond the scope of this paper. But one thing our study collated from Buchanan’s *Journey* reveals is that the revisionists’ claims cannot be dismissed without sourcing quantitative and qualitative data and subjecting it to thorough analysis; India’s position in the Great Divergence debate could well throw up some interesting surprises.",
+   "id": 426
+  },
+  {
+   "page": 37,
+   "region": "p36-text#5",
+   "kind": "section_header",
+   "text": "Bibliography",
+   "id": 427
+  },
+  {
+   "page": 37,
+   "region": "p36-text#6",
+   "kind": "text",
+   "text": "Alam, M. Shahid. 2006. Global Disparities Since 1800: Trends and Regional Patterns. *Journal of World-Systems Research* 17.2: 37-59.",
+   "id": 428
+  },
+  {
+   "page": 37,
+   "region": "p36-text#7",
+   "kind": "text",
+   "text": "Allen, Robert C. 2005. *Real Wages in Europe and Asia: A First Look at the Long-Term Pat- terns in Living Standards in the Past*. In *Living Standards in the Past: New Perspectives on Well-Being in Asia and Europe, eds* R.C. Allen, T. Bengtson, and M. Dribe. Oxford: Oxford University Press: 111-130.",
+   "id": 429
+  },
+  {
+   "page": 37,
+   "region": "p36-text#8",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   731 JESH 52,4-5_f5_695-733.indd   731 11/6/2009   8:44:52 PM 11/6/2009   8:44:52 PM",
+   "id": 430
+  },
+  {
+   "page": 38,
+   "region": "p37-text#0",
+   "kind": "text",
+   "text": "732 *S. Sivramkrishna / JESHO 52 (2009) 695-733*",
+   "id": 431
+  },
+  {
+   "page": 38,
+   "region": "p37-text#1",
+   "kind": "text",
+   "text": "——. 2007. How Prosperous Were the Romans? Evidence from the Diocletian’s Price Edict (301 A.D.). *Department of Economics, Discussion Paper Series, University of Oxford* 363. ——. 2008. *h e Great Divergence in World Incomes: Why Are Some Countries Rich and Oth- ers Poor?* http://www.lrz-muenchen.de/~ces/allen-lect1.pdf.",
+   "id": 432
+  },
+  {
+   "page": 38,
+   "region": "p37-text#2",
+   "kind": "text",
+   "text": "Allen, Robert C., Jean-Pascal Bassino, Debin Ma, Christine Moll-Murata and Jan Luiten van Zanden. 2007. Wages, Prices, and Living Standards in China, 1738-1925: In Comparison with Europe, Japan, and India. *Department of Economics, Discussion Paper Series, University of Oxford* 316.",
+   "id": 433
+  },
+  {
+   "page": 38,
+   "region": "p37-text#3",
+   "kind": "text",
+   "text": "Bairoch, Paul. 1981. *h e Main Trends in National Economic Disparities since the Industrial Revolution*. In *Disparities in Economic Development since the Industrial Revolution,* eds P. Bairoch and M. Levy-Leboyer. New York: St. Martin’s Press.",
+   "id": 434
+  },
+  {
+   "page": 38,
+   "region": "p37-text#4",
+   "kind": "text",
+   "text": "Bang, Abhay. (nd). Minimum Wages for Agricultural Labourers: A Critique of the Page Committee Recommendations. http://nirman.mkcl.org/Downloads/Articles/Minimum Wages for Agricultural Labour.pdf Battacharya, Durgaprasad and Rama Deb Roy (Malakar). 1977. Agricultural Wages in Bengal and Bihar, 1793-1972. *Social Scientist* 6.1: 65-73.",
+   "id": 435
+  },
+  {
+   "page": 38,
+   "region": "p37-text#5",
+   "kind": "text",
+   "text": "Bin Wong, R. 1998. *China Transformed: Historical Change and the Limits of European Expe- rience*. Ithaca: Cornell University Press.",
+   "id": 436
+  },
+  {
+   "page": 38,
+   "region": "p37-text#6",
+   "kind": "text",
+   "text": "Booth, Anne. 2006. *What do Trends in Wages Tell Us about Living Standards? Some Evidence from Southeast Asia*. Paper prepared for Session 41 (International Diﬀ erences in Economic Welfare: A Long-run Perspective). Helsinki: XIV International Economic History Congress.",
+   "id": 437
+  },
+  {
+   "page": 38,
+   "region": "p37-text#7",
+   "kind": "text",
+   "text": "Bortz, Jeﬀ rey and Marcos Aguila. 2006. Earning a Living: A History of Real Wage Studies in Twentieth Century Mexico. *Latin American Economic Review* 41.2: 112-138. Broadberry, Stephen and Bishnupriya Gupta. 2006. h e Early Modern Great Divergence: Wages, Prices and Economic Development in Europe and Asia, 1500-1800. *Economic History Review* 59.1: 2-31*.* Buchanan, Francis. 1999. *A Journey from Madras through the Countries of Mysore, Canara, and Malabar*, 3 vols. New Delhi: Asian Educational Services.",
+   "id": 438
+  },
+  {
+   "page": 38,
+   "region": "p37-text#8",
+   "kind": "text",
+   "text": "Desai, A.V. 1972. Population and Standards of Living in Akbar’s Time. *Indian Economic and Social History Review* 9:43-62. ——. 1978. Population and Standards of Living in Akbar’s Time—A Second Look. *Indian Economic and Social History Review* 14:53-80.",
+   "id": 439
+  },
+  {
+   "page": 38,
+   "region": "p37-text#9",
+   "kind": "text",
+   "text": "Frank, Andre Gunder. 1998. *Reorient: Global Economy in the Asian Age*. Berkeley: University of California Press.",
+   "id": 440
+  },
+  {
+   "page": 38,
+   "region": "p37-text#10",
+   "kind": "text",
+   "text": "Jarrett, H.S. 1949. *Ain-i-Akbari of Abu’l Fazl-i-Allami*. Calcutta: Royal Asiatic Society of Bengal.",
+   "id": 441
+  },
+  {
+   "page": 38,
+   "region": "p37-text#11",
+   "kind": "text",
+   "text": "Kumar, Dharma. 1983. South India. In *h e Cambridge Economic History of India: C. 1757- C. 1970*, eds Dharma Kumar, Tapan Raychaudhuri, Meghnad Desai, Irfan Habib. Cambridge: Cambridge University Press: 352-375.",
+   "id": 442
+  },
+  {
+   "page": 38,
+   "region": "p37-text#12",
+   "kind": "text",
+   "text": "Kuznets, Simon. 1965. *Underdeveloped Countries and the Pre-Industrial Phase in the Advanced Countries: An Attempt at Comparison.* In *h e Economics of Underdevelopment*, eds A.N. Agarwal and S.P. Singh. New York: Norton.",
+   "id": 443
+  },
+  {
+   "page": 38,
+   "region": "p37-text#13",
+   "kind": "text",
+   "text": "Landes, David S. 1998. *h e Wealth and Poverty of Nations: Why Some Are So Rich and Some So Poor*. New York: W. W. Norton & Company.",
+   "id": 444
+  },
+  {
+   "page": 38,
+   "region": "p37-text#14",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   732 JESH 52,4-5_f5_695-733.indd   732 11/6/2009   8:44:52 PM 11/6/2009   8:44:52 PM",
+   "id": 445
+  },
+  {
+   "page": 39,
+   "region": "p38-text#1",
+   "kind": "text",
+   "text": "733",
+   "id": 447
+  },
+  {
+   "page": 39,
+   "region": "p38-text#2",
+   "kind": "text",
+   "text": "Lee, James Z. and Wang Feng. 1999. *One Quarter of Humanity: Malthusian Mythology and Chinese Realities, 1700-2000*. Cambridge, Mass: Harvard University Press. Lewis, Barry. 2001. *h e Mysore Kingdom at AD 1800: Archaeological Applications of the Mysore Survey of Colin Mackenzie*. In *South Asian Archaeology Volume II,* eds C. Jarrige and V. Lefevre. Paris: Editions Recherche sur les Civilisations: 557-565.",
+   "id": 448
+  },
+  {
+   "page": 39,
+   "region": "p38-text#3",
+   "kind": "text",
+   "text": "Moosvi, S. 1973. Production, Consumption, and Population in Akbar’s Time. *Indian Eco- nomic and Social History Review* 10:181-195.",
+   "id": 449
+  },
+  {
+   "page": 39,
+   "region": "p38-text#4",
+   "kind": "text",
+   "text": "Nanavaty, Reema. 2003. Women Agriculture Workers, *Seminar* 531. Parthasarathi, Prasannan. 1998. Rethinking Wages and Competitiveness in the Eighteenth Century: Britain and South India. *Past & Present* 158.1:79-109.",
+   "id": 450
+  },
+  {
+   "page": 39,
+   "region": "p38-text#5",
+   "kind": "text",
+   "text": "Parthasarathi, Prasannan. 2001. h e Transition to a Colonial Economy Weavers, Merchants and Kings in South India, 1720-1800. Cambridge: Cambridge University Press. Pomeranz, Kenneth. 2001. *h e Great Divergence: China, Europe, and the Making of the Modern World Economy*. Princeton: Princeton University Press.",
+   "id": 451
+  },
+  {
+   "page": 39,
+   "region": "p38-text#6",
+   "kind": "text",
+   "text": "Sivramkrishna, Sashi. 2009. Production Cycles and Decline in Traditional Iron Smelting in the Maidan, Southern India, c. 1750-1950: An Environmental History Perspective. *Environment and History* 15: 163-197.",
+   "id": 452
+  },
+  {
+   "page": 39,
+   "region": "p38-text#7",
+   "kind": "text",
+   "text": "Studer, Roman. 2008. India and the Great Divergence: Assessing the Eﬃ  ciency of Grain Markets in Eighteenth- and Nineteenth-Century India. *Journal of Economic History* 68: 393-437.",
+   "id": 453
+  },
+  {
+   "page": 39,
+   "region": "p38-text#8",
+   "kind": "text",
+   "text": "Vicziany, Marika. 1986. Imperialism, Botany and Statistics in Early Nineteenth-Century India: h e Surveys of Francis Buchanan (1762-1829). *Modern Asian Studies* 20.4: 625- 660.",
+   "id": 454
+  },
+  {
+   "page": 39,
+   "region": "p38-text#9",
+   "kind": "text",
+   "text": "Zimmerman, L.J. 1962. *h e Distribution of World Income, 1860-1960.* In *Essays in Unbal- anced Growth*, ed. E. de Vries. h e Hague, Netherlands: Mouton.",
+   "id": 455
+  },
+  {
+   "page": 39,
+   "region": "p38-text#10",
+   "kind": "text",
+   "text": "JESH 52,4-5_f5_695-733.indd   733 JESH 52,4-5_f5_695-733.indd   733 11/6/2009   8:44:52 PM 11/6/2009   8:44:52 PM",
+   "id": 456
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% set section = 'index' %}
+{% block title %}Index of subjects | Sashi Sivramkrishna{% endblock %}
+{% block og_title %}Index of subjects{% endblock %}
+{% block description %}Every subject Sashi Sivramkrishna has written on, from Modern Money Theory and central banking to the history of the rupee and iron smelting in southern India, with the number of pieces on each.{% endblock %}
+{% block main %}
+<header class="pagehead">
+  <h1>Index</h1>
+  <p class="dateline"><span>Every subject he has written on. A piece can sit under more than one.</span><span>{{ subjects | length }} subjects</span></p>
+</header>
+<section class="listing grid">
+  <div class="side"></div>
+  <div class="body">
+    <ul class="subjects-list">
+      {% for s, slug, n in subjects %}<li><a href="{{ subject_url[s] }}">{{ s }}</a><span>{{ n }} piece{% if n != 1 %}s{% endif %}</span></li>{% endfor %}
+    </ul>
+  </div>
+</section>
+{% endblock %}

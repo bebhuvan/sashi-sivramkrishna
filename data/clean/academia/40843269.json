@@ -1,0 +1,422 @@
+{
+ "meta": {
+  "work_id": 40843269,
+  "title": "Why Modern Money Theory needs to be taken seriously",
+  "title_printed": "Why Modern Money Theory needs to be taken seriously",
+  "authors": [
+   "Sashi Sivaramkrishna"
+  ],
+  "date": null,
+  "venue": "Livemint",
+  "kind": "column",
+  "standfirst": "We must question blind allegiance to mainstream paradigms rather than dismiss heterodox views without serious inquiry",
+  "source_url": "https://www.academia.edu/40843269/Why_Modern_Money_Theory_needs_to_be_taken_seriously",
+  "academia": {
+   "work_id": 40843269,
+   "title": "Why Modern Money Theory needs to be taken seriously",
+   "url": "https://www.academia.edu/40843269/Why_Modern_Money_Theory_needs_to_be_taken_seriously",
+   "venue": "Livemint",
+   "year": 2019,
+   "abstract": "Livemint,  2019A rejoinder to Ajit Ranade's distorted critique of Modern Money Theory.",
+   "attachment_id": 61128805,
+   "download_url": "https://www.academia.edu/attachments/61128805/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/61128805/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-r0",
+    "kind": "page_header",
+    "text": "mint",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r1",
+    "kind": "page_header",
+    "text": "VIEWS",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r2",
+    "kind": "page_header",
+    "text": "TUESDAY, 5 NOVEMBER 2019 NEW DELHI",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r3",
+    "kind": "page_number",
+    "text": "15",
+    "why": "page_number"
+   },
+   {
+    "page": 1,
+    "region": "p0-r5",
+    "kind": "caption",
+    "text": "ISTOCKPHOTO",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r15",
+    "kind": "section_header",
+    "text": "GLOBAL VOICES",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r17#2",
+    "kind": "text",
+    "text": "The Dawn, Pakistan",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r18#2",
+    "kind": "text",
+    "text": "The Washington Post",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r19#2",
+    "kind": "text",
+    "text": "The Guardian, UK",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r20",
+    "kind": "section_header",
+    "text": "GUEST VIEW",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r21",
+    "kind": "section_header",
+    "text": "How owners and professional CEOs can get along well",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r22#0",
+    "kind": "text",
+    "text": "ASHOK HALDIA",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r23#0",
+    "kind": "text",
+    "text": "is a former secretary of the Institute of Chartered Accountants of India",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r24#0",
+    "kind": "text",
+    "text": "amily businesses in India constitute more than 95% of all businesses and have largely remained owner-driven.",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r27#0",
+    "kind": "text",
+    "text": "We should try the idea of a two-tier board: a management board and another one in a supervisory role",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": [
+    {
+     "id": 14,
+     "kind": "text",
+     "text": "Relief soon for kin of Hansen’s disease patients Pending legislation to pay compensation to family members of former Hansen’s disease patients, an outline of which was compiled by a group of lawmakers"
+    },
+    {
+     "id": 15,
+     "kind": "text",
+     "text": "The legislation to compensate the kin of other former patients alone will not fix society’s distorted view of the disease. Prime Minister Shinzo Abe, when he announced the government’s decision not to"
+    },
+    {
+     "id": 16,
+     "kind": "text",
+     "text": "The need for reforms could not be clearer The last fiscal year was one of the toughest for Pakistan, and the challenges are far from over. This is gist of the annual report just released by the State "
+    },
+    {
+     "id": 17,
+     "kind": "text",
+     "text": "The investment climate is mired in high levels of informality that draw in investible resources, preventing productivity gains. With these weaknesses, the current account deficit will simply reappear "
+    },
+    {
+     "id": 19,
+     "kind": "text",
+     "text": "Russia’s interfering eye turns towards Africa The Kremlin has turned its attentions to Africa. Facebook announced last week that it had removed three networks targeting eight of the continent’s countr"
+    },
+    {
+     "id": 20,
+     "kind": "text",
+     "text": "Facebook responded to these findings with more information, and eventually the Central African Republic, Congo, Sudan, Mozambique, Madagascar, Cameroon and Ivory Coast were all identified as targets. "
+    },
+    {
+     "id": 22,
+     "kind": "text",
+     "text": "Indonesia may be backsliding under Jokowi A second and final term can free a leader, as Joko Widodo has acknowledged. The question is how he will use his new liberty. Five years ago, he was widely hai"
+    },
+    {
+     "id": 23,
+     "kind": "text",
+     "text": "Though his progress in building infrastructure and commitment to developing social welfare has been applauded, he has been attacked for failing to tackle corruption and for giving ground to hardline I"
+    },
+    {
+     "id": 30,
+     "kind": "text",
+     "text": "The challenges of growth, technology disruptions, a paradigm shift in the regulatory regime and global competitiveness over the past two decades have led family owners and promoters with controlling i"
+    },
+    {
+     "id": 31,
+     "kind": "text",
+     "text": "ment, which goes against the interests of owners or promoters at times. This has caused tensions and, in some cases, led to bitter fights between them and the owners. Cyrus Mistry, for example, was sa"
+    },
+    {
+     "id": 32,
+     "kind": "text",
+     "text": "and numerous other laws, apart from rules of the Securities and Exchange Board of India (Sebi), without necessarily being able to exercise commensurate authority. In small family businesses, a CEO is "
+    },
+    {
+     "id": 33,
+     "kind": "text",
+     "text": "The governance structure under the Companies Act or Sebi’s public-listing requirements clearly define the role and responsibilities of the board, the shareholders and the CEO, with checks and balances"
+    },
+    {
+     "id": 34,
+     "kind": "text",
+     "text": "A professional CEO, acting as managing director under the Companies Act, is entrusted with substantial powers of management. In reality, however, owners dominate decisions since they effectively contr"
+    },
+    {
+     "id": 36,
+     "kind": "text",
+     "text": "the current governance structure needs to be revisited so that a professional CEO is granted the requisite freedom to act within the mandate given to him, and he can be held accountable based on an ob"
+    },
+    {
+     "id": 37,
+     "kind": "text",
+     "text": "Currently, in India, a company’s board of directors comprises owner directors, a CEO, executive directors, and independent other external directors. The role of the board is to provide strategic direc"
+    },
+    {
+     "id": 38,
+     "kind": "text",
+     "text": "The idea of a two-tier board—a management board and another in a supervisory role—needs to be tried, as is practised in some European and Asian countries, suita-"
+    },
+    {
+     "id": 39,
+     "kind": "text",
+     "text": "bly adapted. This will delineate the interface between owners and the CEO. The management board, with just the managing director and employee directors, could be responsible for formulating a shared v"
+    },
+    {
+     "id": 40,
+     "kind": "text",
+     "text": "The stakes for most Indian businesses to our economic growth has been substantial, and yet less than 10% of such older firms see success beyond two generations. Owners and professional managers need t"
+    }
+   ]
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-r8#0",
+   "kind": "text",
+   "text": "In just four minutes of reading time, Ajit Ranade’s opinion piece, The Inexplicable Allure Of Modern Monetary Theory, published in Mint on 21 October, attempts to bring down Modern Money Theory (MMT), a school of thought that presents a cogent alternative to the mainstream neoliberal macroeconomic discourse by fundamentally reassessing the notion of money, the modern monetary system, and the role of the state in a free-market capitalist economy. Arguably, Ranade’s article conveys an inadequate interpretation of its essential propositions, nuances and relevant policy implications.",
+   "id": 4
+  },
+  {
+   "page": 1,
+   "region": "p0-r9#0",
+   "kind": "text",
+   "text": "MMT asserts that economically sovereign states decide the unit of account, or the “money”, in which all private sector obligations to the state— primarily taxes—must be settled. In India, for example, tax obligations are settled in rupees and rupees only, either in the form of currency notes or through commercial banks which debit our accounts as well as their reserve accounts with the central bank. But how do we get these notes and how do commercial banks get positive balances of reserve money with the central bank in the first place? The answer is obvious; when the government spends rupees into existence. Theoretically and institutionally, an economically sovereign country issuing its own fiat currency cannot face a solvency crisis. The government can issue an unlimited quantum of money into existence through printing, or by means that would be more appropriate today, such as computer keystrokes, which, incidentally, is what former US Federal Reserve chief Ben Bernanke referred to when he was asked how he bailed out private banks with some $5 trillion after the 2008 US recession. However, and most importantly, “can” does not mean “should”, and no MMT proponent has ever said that sovereign governments should issue unlimited amounts of money. Any critique of MMT must begin with a reading of scholars including Randall Wray, Warren Mosler, Stephanie Kelton and Bill Mitchell, among others.",
+   "id": 5
+  },
+  {
+   "page": 1,
+   "region": "p0-r10#0",
+   "kind": "text",
+   "text": "When a government spends money into existence, it may cause inflation if the spending faces “real” physical and natural resource constraints, such as of labour, capital, technology and skills. The government must then drain out the “excess” money, say, through taxes, destroying the money spent into existence. Here, taxes are not a source of funds for government spending. Given their impact on incentives, governments could alternatively choose to issue and sell bonds to the private sector to drain excess money. Once again, the government sells its bonds only for rupees, though it doesn’t need its own promissory notes. Bond sales are not an instrument of raising revenue for the government. They serve as an instrument of controlling inflation (although not all inflation is due",
+   "id": 6
+  },
+  {
+   "page": 1,
+   "region": "p0-r11#0",
+   "kind": "text",
+   "text": "to government spending), while also providing safe assets to the private sector and an instrument for the central bank’s monetary policy operations.",
+   "id": 7
+  },
+  {
+   "page": 1,
+   "region": "p0-r12#0",
+   "kind": "text",
+   "text": "Repayment of public debt is done through the issue of new debt, rather than imposing taxes on our grandchildren. As Mosler argues, some (if not all) grandchildren are twice blessed—they inherit the bonds and thus repayments on it, as well as the benefits of the physical assets built by government spending. Dismantling erroneous and inconsistent assumptions of the Loanable Funds theory of market interest rates that has given rise to the crowding-out hypothesis, MMT argues that interest rates are not a market-clearing price, but an instrument of monetary policy operated by the central bank to achieve its final inflation target. It is possible that when a central bank anticipates higher inflation, it could raise rates, although this does not have to be based on a naïve correlation between the fiscal deficit and higher expected inflation.",
+   "id": 8
+  },
+  {
+   "page": 1,
+   "region": "p0-r13#0",
+   "kind": "text",
+   "text": "MMT further postulates that fiscal deficit targets and public debt figures are meaningless, per se. Japan, with a debt-to-gross-domestic-product ratio of 250%, struggles to check deflation, while Zimbabwe, even with an average 75% debt-to-GDP ratio since the 1990s, is unable to tame hyperinflation. In India, inflation has remained in check and interest rates are falling despite the overall fiscal deficit of the Centre and states having supposedly",
+   "id": 9
+  },
+  {
+   "page": 1,
+   "region": "p0-r14#0",
+   "kind": "text",
+   "text": "touched 8-9% of GDP. The US fiscal deficit has increased substantially in the last few years due to significant tax cuts, but there is no sign of inflation and higher interest rates. The crisis in Europe, where MMT principles do not apply, sends a clear message to the world: that austerity has failed in alleviating unemployment, and since monetary policy is a spent force, recourse to fiscal policy is inevitable.",
+   "id": 10
+  },
+  {
+   "page": 1,
+   "region": "p0-r14#1",
+   "kind": "text",
+   "text": "Repositioning the importance of fiscal policy in achieving full employment of a nation’s resources (labour, in particular), MMT advances an unequivocal policy stance: a universal job guarantee (UJG) programme that neoliberal economists unilaterally dismiss without any study and reflection as an idea of the “leftist crowd”. Contrary to intuition, MMT argues that a UJG programme will stabilize prices, aggregate demand, and consequently, private sector investment spending. As John Maynard Keynes put it, “Look after unemployment and the budget will look after itself.”",
+   "id": 11
+  },
+  {
+   "page": 1,
+   "region": "p0-r14#2",
+   "kind": "text",
+   "text": "It is important for macroeconomists today to rise to the challenges posed by unemployment and widening regional, income and wealth inequalities by questioning blind allegiance to mainstream paradigms, rather than dismissing heterodox views without serious inquiry. Popular economic commentators like Ajit Ranade could perhaps make this effort, too.",
+   "id": 12
+  },
+  {
+   "page": 1,
+   "region": "p0-r16#0",
+   "kind": "text",
+   "text": "Relief soon for kin of Hansen’s disease patients Pending legislation to pay compensation to family members of former Hansen’s disease patients, an outline of which was compiled by a group of lawmakers across party lines, finally paves the way for relief to relatives left behind after the government extended an apology and damages to the former patients themselves in the early 2000s. To make sure that the relief will help all of the former patients’ relatives who have long suffered discrimination, the financial compensation must be accompanied by greater efforts to eliminate lingering prejudice over the disease. False perceptions of Hansen’s disease were long widespread in many countries and regions. The mistaken perception of the disease as a horrible, highly contagious malady—which it was not—subjected relatives of the patients to severe discrimination in education, employment opportunities and marriage.",
+   "id": 14
+  },
+  {
+   "page": 1,
+   "region": "p0-r16#1",
+   "kind": "text",
+   "text": "The legislation to compensate the kin of other former patients alone will not fix society’s distorted view of the disease. Prime Minister Shinzo Abe, when he announced the government’s decision not to contest the court decision, pledged efforts to root out the deep-seated discrimination and prejudice over the disease—which the government admits has been insufficient to achieve the goal. Only when a correct understanding of the disease [is] established will the dignity and human rights of the former Hansen’s disease patients and their relatives be fully restored. The Japan Times",
+   "id": 15
+  },
+  {
+   "page": 1,
+   "region": "p0-r17#0",
+   "kind": "text",
+   "text": "The need for reforms could not be clearer The last fiscal year was one of the toughest for Pakistan, and the challenges are far from over. This is gist of the annual report just released by the State Bank of Pakistan [for] FY2019. The report remains timely for the important lessons it has for the present, particularly the fact that it shows our wide-lay investment scenario remains so dismal. Last year’s record high fiscal deficit of 8.9% of GDP was the result of unrealistic targets set by an outgoing government, according to the bank. A poor revenue mobilization effort combined with weak expenditure control contributed as well. The unrealistic targets can be attributed to politics, since an outgoing government was hardly incentivised to leave behind a robust revenue plan. A close reading of the report shows the importance of restoring fiscal discipline, and in equal measure of broadening the tax base. These are the two principal challenges the government is currently working on.",
+   "id": 16
+  },
+  {
+   "page": 1,
+   "region": "p0-r17#1",
+   "kind": "text",
+   "text": "The investment climate is mired in high levels of informality that draw in investible resources, preventing productivity gains. With these weaknesses, the current account deficit will simply reappear with the return of growth. The need for deep and urgent structural reforms could not be more clear.",
+   "id": 17
+  },
+  {
+   "page": 1,
+   "region": "p0-r18#0",
+   "kind": "text",
+   "text": "Russia’s interfering eye turns towards Africa The Kremlin has turned its attentions to Africa. Facebook announced last week that it had removed three networks targeting eight of the continent’s countries, linked to oligarch Yevgeniy Prigozhin—catering tycoon and Internet Research Agency financier. The influencer effort is scale as shocking as its scope: The pages in question racked up at least 1.72 million likes, and managers produced 8,900 pieces of content in a single month. Researchers from Stanford Internet Observatory uncovered clusters of inauthentic activity focusing on Libya.",
+   "id": 19
+  },
+  {
+   "page": 1,
+   "region": "p0-r18#1",
+   "kind": "text",
+   "text": "Facebook responded to these findings with more information, and eventually the Central African Republic, Congo, Sudan, Mozambique, Madagascar, Cameroon and Ivory Coast were all identified as targets. Russia leveraged its physical presence through a mercenary organization called the Wagner Group with reported connections to Russian military intelligence to insert itself smack in the center of these nations’ cyberspaces. Last week’s takedowns show that Russia’s goals are global while its tactics are local. The IRA has innovated in a manner tailored to its African audience; a separate set of removals last month revealed it is innovating in a manner tailored to its American audience, too. That makes the task confronting those committed to fighting disinformation more difficult. We wouldn’t have learned this lesson, though, if vigilant monitors hadn’t struck this last bullet.",
+   "id": 20
+  },
+  {
+   "page": 1,
+   "region": "p0-r19#0",
+   "kind": "text",
+   "text": "Indonesia may be backsliding under Jokowi A second and final term can free a leader, as Joko Widodo has acknowledged. The question is how he will use his new liberty. Five years ago, he was widely hailed as “Indonesia’s Obama”. His rise was seen as another step forward for the world’s fourth most populous country. Its transition from dictatorship two decades ago had already made it an important and much-needed model of democracy in the region and to the Muslim world. But Jokowi was also an outsider, the first president from a humble background. Unconnected to the authoritarian era, he had earned a reputation as a clean politician as governor of Jakarta. Like Mr Obama he stood for hope in a sullied political world. Now he has begun his second term. His campaign slogan was “Indonesia advancing”. But many of those who once cheered him now see a country backsliding on critical issues including human rights, religious tolerance and the general quality of its democracy.",
+   "id": 22
+  },
+  {
+   "page": 1,
+   "region": "p0-r19#1",
+   "kind": "text",
+   "text": "Though his progress in building infrastructure and commitment to developing social welfare has been applauded, he has been attacked for failing to tackle corruption and for giving ground to hardline Islamic groups rather than challenging them... It is clear that citizens should not expect any politician to be seen as a saviour. Real pressure for reform, and real opposition can only come from outside parliament.",
+   "id": 23
+  },
+  {
+   "page": 1,
+   "region": "p0-r24#1",
+   "kind": "text",
+   "text": "The challenges of growth, technology disruptions, a paradigm shift in the regulatory regime and global competitiveness over the past two decades have led family owners and promoters with controlling interests to increasingly engage professionals to lead their businesses. While doing so, however, they have tried to retain an unfettered ability to rein in, at will, their professional CEOs. Growing concerns about corporate governance in family businesses and pressures to enhance stakeholder value, amid tightened regulatory oversight, have placed professional CEOs at the centre of the governance structure. No doubt, therefore, that they have been the first in the line of fire for civil and criminal action in cases of corporate failure and economic offences, even though these might be attributed to the actions of owners. Realizing this, such CEOs have begun to exercise independent judge-",
+   "id": 30
+  },
+  {
+   "page": 1,
+   "region": "p0-r25#0",
+   "kind": "text",
+   "text": "ment, which goes against the interests of owners or promoters at times. This has caused tensions and, in some cases, led to bitter fights between them and the owners. Cyrus Mistry, for example, was sacked unceremoniously in 2016 as the chairman of Tata Sons for alleged departures from the Tata Group’s ethos and culture, and it was widely reported that the relationship between him and former chief Ratan Tata was not working well. In the case of Infosys, the founders, acting as large-stake owners, caused the exit of its professional CEO Vishal Sikka in 2017 over issues of corporate governance, though Sikka put his exit down to a continuous drumbeat of distractions and negativity (from founders) that he said was inhibiting value creation. There are many high-profile cases where professional CEOs were reportedly discredited by owners, despite their role in the transformation of these firms into successful businesses. Ironically, despite being board-managed, companies with independent directors and professional CEOs have remained “subservient” to owners. A professional manager designated as CEO—or as chief financial officer or chief operating officer—has onerous responsibilities under the Companies Act, 2013, Prevention of Money-Laundering Act,",
+   "id": 31
+  },
+  {
+   "page": 1,
+   "region": "p0-r26#0",
+   "kind": "text",
+   "text": "and numerous other laws, apart from rules of the Securities and Exchange Board of India (Sebi), without necessarily being able to exercise commensurate authority. In small family businesses, a CEO is commonly used as a shield by family owners against prosecution for legal violations.",
+   "id": 32
+  },
+  {
+   "page": 1,
+   "region": "p0-r26#1",
+   "kind": "text",
+   "text": "The governance structure under the Companies Act or Sebi’s public-listing requirements clearly define the role and responsibilities of the board, the shareholders and the CEO, with checks and balances.",
+   "id": 33
+  },
+  {
+   "page": 1,
+   "region": "p0-r26#2",
+   "kind": "text",
+   "text": "A professional CEO, acting as managing director under the Companies Act, is entrusted with substantial powers of management. In reality, however, owners dominate decisions since they effectively control the board. The role of independent directors in ensuring good governance at the board level has been illusory so far. Business owners and professional CEOs are meant to complement each other and deliver value within the bounds of good corporate governance. In recognition of this,",
+   "id": 34
+  },
+  {
+   "page": 1,
+   "region": "p0-r28#0",
+   "kind": "text",
+   "text": "the current governance structure needs to be revisited so that a professional CEO is granted the requisite freedom to act within the mandate given to him, and he can be held accountable based on an objective evaluation of his performance by the board. The structure must ensure that no fraud or impropriety takes place, and this will be easier if there is some distance between the professional CEO and the owners.",
+   "id": 36
+  },
+  {
+   "page": 1,
+   "region": "p0-r28#1",
+   "kind": "text",
+   "text": "Currently, in India, a company’s board of directors comprises owner directors, a CEO, executive directors, and independent other external directors. The role of the board is to provide strategic direction, exercise control and, at the same time, oversee the management of the company’s affairs. The role of owners and management in such a situation gets blurred, and governance suffers.",
+   "id": 37
+  },
+  {
+   "page": 1,
+   "region": "p0-r28#2",
+   "kind": "text",
+   "text": "The idea of a two-tier board—a management board and another in a supervisory role—needs to be tried, as is practised in some European and Asian countries, suita-",
+   "id": 38
+  },
+  {
+   "page": 1,
+   "region": "p0-r29#0",
+   "kind": "text",
+   "text": "bly adapted. This will delineate the interface between owners and the CEO. The management board, with just the managing director and employee directors, could be responsible for formulating a shared vision and strategy, and for the company’s management. The supervisory board, with independent and other external directors appointed by shareholders, would provide strategic direction to the other board and oversee its performance. The professional CEO would thus enjoy managerial freedom and also be held effectively accountable. If implemented, a two-tier board would also align the role of independent directors with what they’re liable for. As part of the supervisory board, they would not be held liable for decisions and actions of the management.",
+   "id": 39
+  },
+  {
+   "page": 1,
+   "region": "p0-r29#1",
+   "kind": "text",
+   "text": "The stakes for most Indian businesses to our economic growth has been substantial, and yet less than 10% of such older firms see success beyond two generations. Owners and professional managers need to be in sync in order to succeed and sustain good governance. Owners should limit their engagement to long-term value creation, and a company’s management is best left to a professional CEO. Corporate governance norms should provide a framework to nudge and facilitate this.",
+   "id": 40
+  }
+ ]
+}

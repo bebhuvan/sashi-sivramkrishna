@@ -1,0 +1,958 @@
+{
+ "meta": {
+  "work_id": 2147970,
+  "title": "The forest and the trees: Delineating the protected area debate in India",
+  "title_printed": "The Forest and the Trees: Delineating the Protected Area Debate in India",
+  "authors": [
+   "Amalendu Jyotishi",
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2011-10",
+  "venue": "Working Paper No.110/2011",
+  "kind": "working_paper",
+  "standfirst": null,
+  "source_url": "https://www.academia.edu/2147970/The_Forest_and_the_Trees_Delineating_the_Protected_Area_Debate_in_India",
+  "academia": {
+   "work_id": 2147970,
+   "title": "The Forest and the Trees: Delineating the Protected Area Debate in India",
+   "url": "https://www.academia.edu/2147970/The_Forest_and_the_Trees_Delineating_the_Protected_Area_Debate_in_India",
+   "venue": "more",
+   "year": null,
+   "abstract": "Protected areas like Reserve Forest, Sanctuaries and National Parks have been created for ecological services that accrue from these forests. However, presence of multiple stakeholders with conflicting interest makes functioning of such Protected Areas a complex system thereby giving rise to different viewpoints based on stakeholder interest. In this review paper, we attempt to understand the Protected Area debate from different stakeholder standpoints and on the basis of a review of literature that more specifically pertains to the Indian context. Moreover, any articulation of present-day constructs remains incomplete without tracing the roots of the debate to the role of colonial government in deforestation, with an important counter indication in extensive destruction of forests by traditional iron smelters. The paper concludes with a few cases to show that what apparently appears as conflicting viewpoints have possibilities for reconciliation.",
+   "attachment_id": 30203349,
+   "download_url": "https://www.academia.edu/attachments/30203349/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/30203349/thumbnails/1.jpg"
+  },
+  "flags": [
+   "model marked footnotes or references as clutter; kept them"
+  ],
+  "dropped": [
+   {
+    "page": 4,
+    "region": "p3-r0",
+    "kind": "text",
+    "text": "This page is intentionally left blank.",
+    "why": "running_head"
+   },
+   {
+    "page": 19,
+    "region": "p18-r0",
+    "kind": "text",
+    "text": "This page is intentionally left blank.",
+    "why": "running_head"
+   },
+   {
+    "page": 20,
+    "region": "p19-r0",
+    "kind": "text",
+    "text": "This page is intentionally left blank.",
+    "why": "running_head"
+   },
+   {
+    "page": 1,
+    "region": "p0-text#0",
+    "kind": "text",
+    "text": "Working Paper No.110/2011",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-text#6",
+    "kind": "text",
+    "text": "Amrita School of Business Amrita Vishwa Vidyapeetham, University Amritanagar, Ettimadai Coimbatore - 641 112 Tamil Nadu, India",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#1",
+    "kind": "text",
+    "text": "Amrita School of Business Amrita Vishwa Vidyapeetham, University Amritanagar, Ettimadai Coimbatore - 641 112 Tamil Nadu, India Telephone: +91-422-268 5000, Extn. 5430 Fax:+91(422)2656 274 Email: [email address withheld] website: http://amrita.edu/asb",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#2",
+    "kind": "text",
+    "text": "October 2011",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#3",
+    "kind": "text",
+    "text": "Copyright ©",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#4",
+    "kind": "text",
+    "text": "Published",
+    "why": "clutter"
+   },
+   {
+    "page": 5,
+    "region": "p4-text#0",
+    "kind": "text",
+    "text": "5",
+    "why": "clutter"
+   },
+   {
+    "page": 6,
+    "region": "p5-text#0",
+    "kind": "text",
+    "text": "6",
+    "why": "clutter"
+   },
+   {
+    "page": 6,
+    "region": "p5-text#1",
+    "kind": "text",
+    "text": "Working Paper No.110/2011",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-text#0",
+    "kind": "text",
+    "text": "7",
+    "why": "clutter"
+   },
+   {
+    "page": 7,
+    "region": "p6-text#1",
+    "kind": "text",
+    "text": "Jyotishi and Sivramkrishna: Forest and Trees",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [
+    {
+     "id": 126,
+     "kind": "text",
+     "text": "18"
+    },
+    {
+     "id": 127,
+     "kind": "text",
+     "text": "Working Paper No.110/2011"
+    }
+   ],
+   "over_cap": [],
+   "refused": [
+    {
+     "id": 8,
+     "kind": "text",
+     "text": "The main objective of the Working Paper series of Amrita School of Business is to help faculty members, research staﬀ, doctoral and MBA students to speedily share their research ﬁndings with professio"
+    },
+    {
+     "id": 13,
+     "kind": "text",
+     "text": "The views expressed are entirely those of the author/s and do not in any way relect the views of the institutions with which they are associated."
+    }
+   ]
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 2,
+   "region": "p1-text#0",
+   "kind": "text",
+   "text": "The main objective of the Working Paper series of Amrita School of Business is to help faculty members, research staﬀ, doctoral and MBA students to speedily share their research ﬁndings with professional colleagues and to test out their research ﬁndings at the pre-publication stage.",
+   "id": 8
+  },
+  {
+   "page": 2,
+   "region": "p1-text#5",
+   "kind": "text",
+   "text": "The views expressed are entirely those of the author/s and do not in any way relect the views of the institutions with which they are associated.",
+   "id": 13
+  },
+  {
+   "page": 3,
+   "region": "p2-text#0",
+   "kind": "section_header",
+   "text": "The Forest and the Trees:",
+   "id": 14
+  },
+  {
+   "page": 3,
+   "region": "p2-text#1",
+   "kind": "section_header",
+   "text": "Delineating the Protected Area",
+   "id": 15
+  },
+  {
+   "page": 3,
+   "region": "p2-text#2",
+   "kind": "section_header",
+   "text": "Debate in India",
+   "id": 16
+  },
+  {
+   "page": 3,
+   "region": "p2-text#3",
+   "kind": "section_header",
+   "text": "Amalendu Jyotishi* and Sashi Sivramkrishna",
+   "id": 17
+  },
+  {
+   "page": 3,
+   "region": "p2-text#4",
+   "kind": "section_header",
+   "text": "Abstract",
+   "id": 18
+  },
+  {
+   "page": 3,
+   "region": "p2-text#5",
+   "kind": "text",
+   "text": "Protected areas like Reserve Forest, Sanctuaries and National Parks have been created for ecological services that accrue from these forests. However, presence of multiple stakeholders with conlicting interest makes functioning of such Protected Areas a complex system thereby giving rise to diferent viewpoints based on stakeholder interest. In this review paper, we attempt to understand the Protected Area debate from diferent stakeholder standpoints and on the basis of a review of literature that more speciically pertains to the Indian context. Moreover, any articulation of present-day constructs remains incomplete without tracing the roots of the debate to the role of colonial government in deforestation, with an important counter indication in extensive destruction of forests by traditional iron smelters. The paper concludes with a few cases to show that what apparently appears as conlicting viewpoints have possibilities for reconciliation.",
+   "id": 19
+  },
+  {
+   "page": 3,
+   "region": "p2-text#6",
+   "kind": "text",
+   "text": "Key Words : Protected Area, Conservation, Forest Right, Forest Policy, India",
+   "id": 20
+  },
+  {
+   "page": 3,
+   "region": "p2-text#7",
+   "kind": "text",
+   "text": "*Associate Professor, Amrita School of Business, Kasvanahalli, Carmelaram PO, Bangalore  560035.",
+   "id": 21
+  },
+  {
+   "page": 3,
+   "region": "p2-text#8",
+   "kind": "text",
+   "text": "E-mail: [email address withheld] **Professor of Economics, Narsee Monjee Institute of Management Studies (NMIMS), Bangalore.",
+   "id": 22
+  },
+  {
+   "page": 5,
+   "region": "p4-text#1",
+   "kind": "text",
+   "text": "1See Rangarajan (2002), Pochuepadass (1995), Gadgil and Guha (1987, 1992), Jarsoz (1993), Saldhana (1990).",
+   "id": 24
+  },
+  {
+   "page": 5,
+   "region": "p4-text#2",
+   "kind": "section_header",
+   "text": "The Forest and the Trees:",
+   "id": 25
+  },
+  {
+   "page": 5,
+   "region": "p4-text#3",
+   "kind": "section_header",
+   "text": "Delineating the Protected Area",
+   "id": 26
+  },
+  {
+   "page": 5,
+   "region": "p4-text#4",
+   "kind": "section_header",
+   "text": "Debate in India",
+   "id": 27
+  },
+  {
+   "page": 5,
+   "region": "p4-text#5",
+   "kind": "section_header",
+   "text": "Background",
+   "id": 28
+  },
+  {
+   "page": 5,
+   "region": "p4-text#6",
+   "kind": "text",
+   "text": "Issues pertaining to forest conservation have gained momentum in the last few decades and so has the debate amongst the multiple stakeholders with conlicting interests. Making any value judgement on who may be right or wrong among them would only add one more viewpoint to an already complex issue. Conventionally, the process of forest conservation in India goes back to mid-19th century, when the colonial government realised the importance of the commercial value of forest. The logic of the argument is intertwined with the colonial government’s interest in utilising valuable timber for construction of railway tracks and ship making1, the inal objective essentially being to enhance trade of primary commodities from India. But the roots of the debate may be found even before this period; the origins of extensive forest destruction must be located in the pre-colonial iron and steel smelting industry. The present-day debate in the post-colonial period can then be seen as a continuation of this historical conlict between traditional use of forest resources and the state’s rationale for a more systematic exploitation of forest resources.  However, as forest resources started depleting rapidly, habitat destruction (both lora and fauna) and fragmentation (speciically landscape) was visibly felt, prompting the state to take initiatives to conserve remaining forests speciically for the purpose of in situ conservation of wildlife.  It was during this phase that Protected Areas (PAs) were created.  Depending upon their speciic ecological importance, many of these forested areas were declared as Sanctuaries",
+   "id": 29
+  },
+  {
+   "page": 6,
+   "region": "p5-text#2",
+   "kind": "text",
+   "text": "or National Parks (NPs) and accordingly level of protection increased in these zones. Any type of activity, including settlement, agriculture or modiication of landscape, was not permitted in these protected areas. This measure to some extent helped in reviving the status of many endangered species in these areas. In the process, however, people who depended on these forest resources felt their rights to use the forest resources threatened. These conlicting situations gave rise to several views and debates; in particular the conservation vis-à-vis development discourse.",
+   "id": 32
+  },
+  {
+   "page": 6,
+   "region": "p5-text#3",
+   "kind": "text",
+   "text": "In this paper our attempt is twofold. First, to what extent was colonial forest policy responsible for deforestation and to what extent were they justiied in asserting their claim that forest policy was in fact ensuring a more systematic utilisation of forest resources? In other words, we attempt to question the premise that deforestation as a process began only during the colonial period and not before. Second, we attempt to analyze various viewpoints in the present-day debate relating to PAs in order to identify if conservation (of ecology) and development (of human being) are two mutually exclusive goals.  Although the two arguments appear independent, they are subtly intertwined by the fact that exploitation of forests by people and the state’s claim in protecting it is an ongoing debate; the outcome at any moment of time itself becoming a basis for contesting it. It is only a fuller appreciation of the diﬀerent points of view, rather than through taking a priori positions, can we hope to arrive at possible reconciliation amongst the stakeholders and their goals of conservations and development.  The possibility of locating this space for reconciliation is the overriding objective of this paper.",
+   "id": 33
+  },
+  {
+   "page": 6,
+   "region": "p5-text#4",
+   "kind": "section_header",
+   "text": "Questioning the Construct of Deforestation during Colonial Period:",
+   "id": 34
+  },
+  {
+   "page": 6,
+   "region": "p5-text#5",
+   "kind": "text",
+   "text": "The causal aspect of iron smelting on widespread deforestation in pre- and early-colonial India has not been given suicient attention in Indian metallurgical or environmental history.  In this section we highlight this omission in Indian environmental history of the impact of traditional iron and steel smelting industry on forests. At the same time, we bring in ecology and not merely economics as a signiicant variable in explaining the decline of traditional charcoal iron smelting in India. There are two ways in which ecology and iron smelting were interrelated:",
+   "id": 35
+  },
+  {
+   "page": 6,
+   "region": "p5-text#6",
+   "kind": "text",
+   "text": "i.  Where iron smelting caused deforestation, and ii.  Where control over forests adversely aﬀected iron smelters by cutting oﬀ their fuel source, charcoal.",
+   "id": 36
+  },
+  {
+   "page": 6,
+   "region": "p5-text#7",
+   "kind": "text",
+   "text": "In the irst case, amongst other determinants, the degree of forest degrada¬tion from iron smelting depends on volume of production and management of resources. In",
+   "id": 37
+  },
+  {
+   "page": 7,
+   "region": "p6-text#2",
+   "kind": "text",
+   "text": "an earlier study2, using the Maidan3  in southern India as the region for analysis, we ascertained the spatial distribution of traditional iron smelting across the region and also estimated volume of production in one district, Tumkur, in the pre- and early-colonial period.  Drawing comparisons with other important studies on Africa and Asia [see for instance, de Barros (1986) and Ives and Messerli (1989)] indicate that the estimated volumes being produced in the Maidan could have impacted the environment severely.  We also provided a few pieces of direct evidence from the late eighteenth and early nineteenth centuries which unequivocally pointed to environmental destruction in the region.",
+   "id": 40
+  },
+  {
+   "page": 7,
+   "region": "p6-text#3",
+   "kind": "text",
+   "text": "Without going in greater details on the speciic indings of our earlier study, we wish to emphasize its key indings.  Foremost among these was the discounted role given to Indian industry in pre-colonial India.  Although there are many studies relating to iron smelting in India these have by and large emphasized India’s contribution to metallurgy; the large quantity and quality of iron and steel smelted and scientiic progress made in this activity in pre-colonial times. However, it is rather surprising to ind a complete neglect of the possible impact of charcoal iron industry on forests in pre- and early-colonial India. There is scant recognition, even at a basic technical level, that charcoal for iron consumed large quantities of wood from forests.  The focus on forest depletion usually commences in the colonial period; in particular, with the construction of India’s railway network.  Rangarajan (2002), for instance, elaborating the huge demand for railway sleepers estimated that a mile of broad-gauge track required 1,800 to 2,000 sleepers and by 1878 over two million sleepers had been used for the construction of railway lines. If each sleeper weighed a ton, about 2,000,000 tons would have been needed over two decades. This leads environmental historians to conclude, ‘the crucial watershed in the history of Indian forestry is undoubtedly the building of the railway network’ (Guha, 2001). No doubt the railways needed large amounts of wood in addition to sleepers. However, these igures pale in comparison with the amount of wood required by traditional smelters of iron and steel; with an estimated annual production of 200,000 tons (Agarwal, nd4 ) across India in pre-colonial times we can estimate that about 15,000,000 tons of wood5 would have to be converted to charcoal, annually, to smelt this quantity of iron!",
+   "id": 41
+  },
+  {
+   "page": 7,
+   "region": "p6-text#4",
+   "kind": "text",
+   "text": "The substantial production of iron and steel for use in weapons is usually considered ‘external’ to a subsistence agricultural economy, arising from the demands of",
+   "id": 42
+  },
+  {
+   "page": 7,
+   "region": "p6-text#5",
+   "kind": "text",
+   "text": "2 Sivramkrishna (2009) 3 The Maidan are the dry Deccan plateau region to the east of the Western Ghats and a large portion of the erst while State of Mysore was contained within it.",
+   "id": 43
+  },
+  {
+   "page": 7,
+   "region": "p6-text#6",
+   "kind": "text",
+   "text": "4 No date (nd) speciied.",
+   "id": 44
+  },
+  {
+   "page": 7,
+   "region": "p6-text#7",
+   "kind": "text",
+   "text": "5 Each kilo of iron required about 65-100 kg of wet wood (which would have to be converted to charcoal) for smelting iron from its ore.",
+   "id": 45
+  },
+  {
+   "page": 8,
+   "region": "p7-text#0",
+   "kind": "text",
+   "text": "8",
+   "id": 46
+  },
+  {
+   "page": 8,
+   "region": "p7-text#1",
+   "kind": "text",
+   "text": "Working Paper No.110/2011",
+   "id": 47
+  },
+  {
+   "page": 8,
+   "region": "p7-text#2",
+   "kind": "text",
+   "text": "the State or ‘a powerful segment of the population’, who are in a position to extract surpluses from the population. In a purely subsistence economy there seems to be no self-contained reason why the community may desire to bring new lands under cultivation. However, once we take in to account the intentions and needs of the State as a dominant factor in propelling agricultural growth, the role of iron and steel in weapon manufacture in expanding the boundaries of political control deserves greater attention than merely subsuming it to agriculture. Therefore extending the boundaries of cultivation may in fact be induced by the desire, or even necessity, to increase this surplus by the State (in order to maintain  larger armies) to meet its own expansionary objectives. And weapons, which could change political outcomes and precincts, consumed a lot of iron and steel. Imagine the large guns made in Bijapur: one of these was 24 feet long and a second, called Landa Kasab was 21 feet … and weighed 47 tons (Krishnan, 1954); each of those weapons would have taken a few thousand trees to manufacture!",
+   "id": 48
+  },
+  {
+   "page": 8,
+   "region": "p7-text#3",
+   "kind": "text",
+   "text": "Apart from weapons, there were other demands for iron and steel that was not purely for vil¬lage or agricultural use. In the Maidan region, there is evidence of iron be¬ing produced for the ‘external’ sector. For instance, some of the best iron was manufactured in Malavalli taluk, Mysore district. A major part of the inished manufactures where also exported to various places and almost half the crude iron was exported.  Only the remaining quantities were converted into implements. Quoting Bhanu Prakash, Joshi (2002) mentions that one Dutch consignment of this steel consisted of 20,000 ingots shipped from India.Alam(2002) in his study of iron manufacture in Golconda reveals that the Dutch East India Company had begun organising production of iron nails in its factory houses. In 1664, it had nail-making centres at Ponnepilly, Nagalwancha, Ramellepatam (Ramayapatnam), Narsapoer and Palicot where some 40,000 lbs. of nails were made annually. The number of artisans employed was about 300 at Narsapur alone and the Dutch used to purchase iron themselves presumably from indigenous sellers. Historical records are inadequate to understand how iron and steel smelting in pre-colonial India was aﬀecting the environment. It is important that Indian environmental history ex¬tends its boundaries through archaeometallurgical to unearth truths about India’s pre-colonial environmental history.",
+   "id": 49
+  },
+  {
+   "page": 8,
+   "region": "p7-text#4",
+   "kind": "text",
+   "text": "The conceptualisation of pre-colonial India as a peasant society has focused on the relationship between cultivation and forests. Gadgil and Guha(200) while attempting to provide a theoretical model of ecological history, relect this predisposition. The discovery of iron facilitated colonisation of forests by agriculturists; iron tools being used to fell trees. Apart from this deforestation that occurs on account of extending the boundaries of cultivation, such socie¬ties ‘in approximate equilibrium with their environment, dominated by local production for local use, have only moderate levels of impact in transforming landscapes’ (ibid, pg. 39).The use of forest resources is seen",
+   "id": 50
+  },
+  {
+   "page": 9,
+   "region": "p8-text#0",
+   "kind": "text",
+   "text": "9",
+   "id": 51
+  },
+  {
+   "page": 9,
+   "region": "p8-text#1",
+   "kind": "text",
+   "text": "Jyotishi and Sivramkrishna: Forest and Trees",
+   "id": 52
+  },
+  {
+   "page": 9,
+   "region": "p8-text#2",
+   "kind": "text",
+   "text": "as arising from this subsistaence-level peasant economy: grazing, irewood, basket making and so on. The possibility of iron manufacture and management of forest resources in the context of charcoal manufacture for industry requires greater emphasis. The notion of ‘community management of common property resources’(ibid) which pervades popular Indian environmental history writing may be insuicient to realise the impact of iron smelting on forests, as imposing demands on forests independent of a village community’s needs, and its consequent management, is discounted.",
+   "id": 53
+  },
+  {
+   "page": 9,
+   "region": "p8-text#3",
+   "kind": "text",
+   "text": "Iron smelting was an important industry in pre-colonial India; its signiicance cannot merely be subsumed to agriculture. Over the course of hundreds of years, iron smelting adversely impacted the natural environment in which it operated. The British used this as a legitimising reason for state control and management of forests as is evident with the following passage reported by General Dobbs, then Superintendent of the Tumkur District (in erstwhile Mysore State), who graphically described in 1854-1855 the damages wrought to tree vegetation by iron smelters:",
+   "id": 54
+  },
+  {
+   "page": 9,
+   "region": "p8-text#4",
+   "kind": "text",
+   "text": "“The district generally is very bare of trees. The jungles were however extensive when I irst assumed charge in 1835, but these are disappearing fast under the axe of the iron and steel manufacturers. When I irst visited the beautiful range of hills running between Chiknayakanahalli and Hagal¬wadi, they were clothed in trees from top to bottom; not a tree now remains except a few unit for burning. In the immediate neighbourhood of Tumkur (Davaraidrug Hills) where three-fourths of the wooding has disappeared. I stopped the progress of destruction by prohibiting iron forges altogether. The decrease of rain amongst the hills referred to has been very marked; no one who has not witnessed the process can conceive the destruction made by these forges.",
+   "id": 55
+  },
+  {
+   "page": 9,
+   "region": "p8-text#5",
+   "kind": "text",
+   "text": "Even greater ruin was caused in the Chitaldrug District from the same cause. Almost barren waste has taken the place of former wooded tracts, and that too in a district with but scanty rainfall. Luckily some forests were preserved by not being easy of access and they are now most carefully preserved” (Rice 1897, pg. 477).",
+   "id": 56
+  },
+  {
+   "page": 9,
+   "region": "p8-text#6",
+   "kind": "text",
+   "text": "In the initial period after the imposition of forest rules, iron smelting lourished possibly with easy access to bamboo and low taxes. However, when shortages of bamboo became more acute, and diiculty in ac¬cessing other hardwood trees increased, the situation for traditional smelters deteriorated, ultimately causing the activity to cease.",
+   "id": 57
+  },
+  {
+   "page": 10,
+   "region": "p9-text#0",
+   "kind": "text",
+   "text": "10",
+   "id": 58
+  },
+  {
+   "page": 10,
+   "region": "p9-text#1",
+   "kind": "text",
+   "text": "Working Paper No.110/2011",
+   "id": 59
+  },
+  {
+   "page": 10,
+   "region": "p9-text#2",
+   "kind": "section_header",
+   "text": "Viewpoints",
+   "id": 60
+  },
+  {
+   "page": 10,
+   "region": "p9-text#3",
+   "kind": "text",
+   "text": "National Parks are one form of Protected Areas which has sparked more than a decade long debate in India, raising many issues of critical relevance in its course. From a modest 65 NPs and Sanctuaries in 1960 (Kothari, 1989) the number has increased to 572 (of which 92 are National Parks) in 2000 (Kutty and Kothari, 2001). NPs are in one way viewed as appropriate instruments for conservation of wilderness and wildlife under diicult circumstances of degradation of natural resources while, at the other extreme, are considered as a colonial legacy of excluding the local people from their habitat and rights. Direct use value and revenue generation from National Parks, by virtue of their being protected areas assume lower priority over non-use and option values of biodiversity, existence values of endangered species, or indirect use values like watershed and soil maintenance functions. However, ignoring the direct use value of this resource-base can adversely aﬀect people who are directly dependent on them. In the absence of alternative sources of income in general and forest produce (including irewood, fodder, water, medicinal plants, herbs, etc.) in particular may adversely aﬀect communities depending on these resources who grossly form the poorest of society, a large proportion of belonging to Scheduled Tribes and Scheduled Castes.",
+   "id": 61
+  },
+  {
+   "page": 10,
+   "region": "p9-text#4",
+   "kind": "text",
+   "text": "Since legally human population is not permitted to settle inside NPs, the current debate hovers around the issue of redesigning the format of PAs in order to accommodate the needs of the local populace without compromising the conservation objective. This is an increasingly important issue, as around seventy percent of PAs have human habitation inside them or depend on the resources of these PAs for their livelihood. Secondly, frequent and violent clashes between the local villagers and forest and police authorities6 show that there is something severely wrong with the design and plan of the PAs. Broadly the recent debates on PAs can be put under the following concerns.",
+   "id": 62
+  },
+  {
+   "page": 10,
+   "region": "p9-text#5",
+   "kind": "text",
+   "text": "  Changing attitude from strict preservation to involvement of local people in",
+   "id": 63
+  },
+  {
+   "page": 10,
+   "region": "p9-text#6",
+   "kind": "text",
+   "text": "the conservation plan,  Changing attitude from only preservation goal to consideration of conserva-",
+   "id": 64
+  },
+  {
+   "page": 10,
+   "region": "p9-text#7",
+   "kind": "text",
+   "text": "tion and development goals simultaneously, and,  Relocating the population through a mechanism which does not create hos-",
+   "id": 65
+  },
+  {
+   "page": 10,
+   "region": "p9-text#8",
+   "kind": "text",
+   "text": "tility among the people towards conservation plans or reduce their income capabilities.",
+   "id": 66
+  },
+  {
+   "page": 10,
+   "region": "p9-text#9",
+   "kind": "text",
+   "text": "647 of 222 protected areas surveyed reported such clashes in mid 1980s (Saberwal et al. 2001)",
+   "id": 67
+  },
+  {
+   "page": 11,
+   "region": "p10-text#0",
+   "kind": "text",
+   "text": "11",
+   "id": 68
+  },
+  {
+   "page": 11,
+   "region": "p10-text#1",
+   "kind": "text",
+   "text": "Jyotishi and Sivramkrishna: Forest and Trees",
+   "id": 69
+  },
+  {
+   "page": 11,
+   "region": "p10-text#2",
+   "kind": "text",
+   "text": "Though there are evidences that strict protection plans have more often than not created antagonism among the local people towards the conservation eﬀorts, there is little evidence of successful conservation plans considering local people as one among the prominent stakeholders.",
+   "id": 70
+  },
+  {
+   "page": 11,
+   "region": "p10-text#3",
+   "kind": "text",
+   "text": "Voluntary resettlement as a proposition is typical of PAs issues. In other projects like dams and mining the choice factor is physically restricted by ‘yes’ or ‘no’ to the project and therefore group decision dominates over individual choice; this, however, is not the case for NPs. This has generated various viewpoints among the citizens, academicians, activists, forest administrators, and planners. It is extremely diicult to adhere or discard any of these views. It is also diicult to put any of these views into diﬀerent isolated categories. One will also ind peculiar convergence and divergence among these viewpoints in terms of means and ends7. For example, a few viewpoints converge in terms of means whereas they are divergent in terms of ends. Similarly, some views diverge in terms of means whereas converge in terms of ends. Therefore, strict segregation of these viewpoints is nearly impossible. Our attempt in this section is to simplify these viewpoints in some plausible form. However, we will depart from this simpliied understanding as we enter into the main discussion.",
+   "id": 71
+  },
+  {
+   "page": 11,
+   "region": "p10-text#4",
+   "kind": "text",
+   "text": "Broadly, these views can be divided into two groups. One group descends from environmentalists and conservationists8. They defend the case of PAs and advocate the protection of NPs and Sanctuaries from any human activities including settlements, grazing and agriculture. The argument put forth, claims that, PAs constitute less than ive percent of total land area in the case of India. This area inhabits most of the endangered plant and animal species as their last refuge, and therefore, it needs protection from any activity that disturbs the region9. Rest of the areas would be suficient to continue human activities.",
+   "id": 72
+  },
+  {
+   "page": 11,
+   "region": "p10-text#5",
+   "kind": "text",
+   "text": "The groups opposed to this view do not agree to this simplistic statistical explanation.   The matter, however, turns out to be more complex since there is no unanimity among those who oppose to conservationists and environmentalists understanding. One sub-strand takes the position against any kind of eviction to the settlers engaged in agriculture and related activities for two reasons. First, around three million people live inside these PAs and several million others who live in their vicinity depend on",
+   "id": 73
+  },
+  {
+   "page": 11,
+   "region": "p10-text#6",
+   "kind": "text",
+   "text": "7 One such viewpoint is cited in Iyengar (unpublished draft) while dealing with the case Shoolpaneshwar Wildlife Sanctuary which states that “the interest of the forest department and ecologists may appear to converge in short run when both try to keep the local people out of the forest, in the long run there may be conlict between both the parties when the forest department would yield to the pressure of larger economy.”",
+   "id": 74
+  },
+  {
+   "page": 11,
+   "region": "p10-text#7",
+   "kind": "text",
+   "text": "8 Such views are also termed as ‘deep ecologists’ viewpoints (for details see Pimbert and Pretty, 1995 in UNRISD Discussion paper 57). In true sense conservation is not an appropriate usage here. It should rather be replaced by the term preservation. Conservation connotes rational use of resources while preservation means total protection. (For a detailed discussion see Rangarajan,1995).",
+   "id": 75
+  },
+  {
+   "page": 11,
+   "region": "p10-text#8",
+   "kind": "section_header",
+   "text": "9 Such viewpoints are cited in Rangarajan (1995), Iyengar (unpublished draft)",
+   "id": 76
+  },
+  {
+   "page": 12,
+   "region": "p11-text#0",
+   "kind": "text",
+   "text": "12",
+   "id": 77
+  },
+  {
+   "page": 12,
+   "region": "p11-text#1",
+   "kind": "text",
+   "text": "Working Paper No.110/2011",
+   "id": 78
+  },
+  {
+   "page": 12,
+   "region": "p11-text#2",
+   "kind": "text",
+   "text": "this ecosystem for their livelihood (Kothari, 2002). Therefore, denying their access to these areas will adversely aﬀect their livelihood and push them to abject poverty and misery (Iyengar, unpublished draft; Nadkarni, 2002). Second, people have been living in this area for millennia. Without any proper relocation plan (which is often the case with any displacement activity) would mean denial of the rights of these people (Saberwal et al, 2001). The second strand takes the position of economic rationality in decision-making. The view adheres to the argument that resources should be exploited to their fullest potential, which in return will help enhancing National Income. Development will take care of most of the problems associated with poverty.",
+   "id": 79
+  },
+  {
+   "page": 12,
+   "region": "p11-text#3",
+   "kind": "text",
+   "text": "From these viewpoints it appears that conservation and development are two divergent forces. However, such dichotomous understandings are illed by various other viewpoints, which attempt to combine the goals of conservation and development. Various researchers, donor agencies, NGOs and planners seem to appreciate the dual goal of optimising development and conservation. Eco-development projects in India, which considers both i.e. involvement of local people in conservation activities as well as improvement of their living standard, justiies the appreciation of such twin objectives. One approach on similar lines is termed as Market-Linked Regulatory Approach (Shah, 2002b).  This approach recognises the immediate economic services of PAs which can be exploited to the extent conservation objectives are not hampered.  What remains unanswered is a more precise description of how the market is linked.  The standpoint that qualiies the twin objectives of (a) development of the people directly dependent on the resource and (b) conservation of the ecosystem, also justiies the state’s position (not necessarily the forest department’s position). Our interest, however, is limited to the understanding of the methods and processes through which these twin objectives can be achieved.",
+   "id": 80
+  },
+  {
+   "page": 12,
+   "region": "p11-text#4",
+   "kind": "section_header",
+   "text": "A Discussion on Conservation and Development Goals",
+   "id": 81
+  },
+  {
+   "page": 12,
+   "region": "p11-text#5",
+   "kind": "text",
+   "text": "Isolating NPs from human activity need not always be a sustainable proposition. In developing countries (speciically in the tropics) livelihood system of human beings are integrated with ecosystem maintenance. Withdrawal of this population from the area considered for NP may lead to undesirable outcomes. Murty (1996) and Chopra (2002) in their studies in Keoladeo NP ind the validity of this argument. Keoladeo is a human-made wetland in the Delhi-Rajasthan border. This wetland attracts thousands of migratory birds. The local population depended primarily on grazing in the vicinity of the wetland prior to its declaration as NP. After the declaration, further grazing was stopped around the wetland. This caused rapid weed growth in the periphery of the wetland. As a result, the wetland started shrinking which in return aﬀected the",
+   "id": 82
+  },
+  {
+   "page": 13,
+   "region": "p12-text#0",
+   "kind": "text",
+   "text": "13",
+   "id": 83
+  },
+  {
+   "page": 13,
+   "region": "p12-text#1",
+   "kind": "text",
+   "text": "Jyotishi and Sivramkrishna: Forest and Trees",
+   "id": 84
+  },
+  {
+   "page": 13,
+   "region": "p12-text#2",
+   "kind": "text",
+   "text": "incoming of migratory birds10.  The studies suggest that giving the grazing rights to the local villages will improve the ecological status of the park. Murty as well as Chopra’s inding essentially directs our attention towards the fact that resource use and conservation can go hand-in-hand. Such analyses of ecosystem function deinitely enhance our understanding on achieving the dual objective of conservation as well as development. However, Chopra also emphasizes on the fact that resource use has to be regulated in order to achieve the conservation goal. Therefore, role of regulation cannot be de-recognised. This leads to the question that how should be the institutional arrangement in order to ensure no loss (if not improvement) of welfare.",
+   "id": 85
+  },
+  {
+   "page": 13,
+   "region": "p12-text#3",
+   "kind": "text",
+   "text": "Though forests are de facto common property, access to them is being restricted due to this segregation as NPs, sanctuaries and reserve forests11. In the last few decades where the forest area has increased, it has been mostly due to conversion of the forested tracts like cultivable waste, grazing land and village forest into reserve forests (Nadkarni, 2002). Access to protected forests and speciically to NPs is limited. Therefore treating it as a common pool resource (CPR) may not be correct in true sense. However, by not recognising the importance of these resources for subsistence for many people may lead to deterioration of their living standard. In this context Jodha’s work (Jodha, 2002) on CPR gives meaningful insight. Jodha carried out an extensive study in 80 villages covering 21 districts of seven states in dry tropical regions of India. His indings essentially point out how the poor depend more on these commons for their income. Nadkarni’s (2002) argument in this context points at a diﬀerent dimension of the problem; ”There is a tendency for the commons12 to degrade or decline in the course of economic development, though there ecological functions increase in importance, requiring their conservation. This decline can hit the poor badly as they depend for their survival on them; yet, their revival need not automatically beneit the poor more since the non-poor may corner more beneits from the commons in absolute terms (if not in relative terms) (pp.88). Such indings direct our attention not only towards meeting the dual objectives of conservation and development but also the need for consideration of the poor whom the conservation activity hits badly and economic development bypasses. This again requires institutional arrangements, which can ensure enhancement of welfare of the poor.",
+   "id": 86
+  },
+  {
+   "page": 13,
+   "region": "p12-text#4",
+   "kind": "text",
+   "text": "10 A report of Bombay Natural History Society argued that the end of grazing rights for the villagers actually caused more ecological damage. The report found that in the absence of grazing in the park, the grass Paspalum is growing out of control. The excess growth of Paspalum increased the probability of grassland ires, as well as caused some diiculty for bulb feeders such as Siberian cranes (cited in Murty, 1996) 11All the areas oicially regarded as under forests need not actually be under tree cover. We should understand that oicial statistics are more legalistic than realistic.",
+   "id": 87
+  },
+  {
+   "page": 13,
+   "region": "p12-text#5",
+   "kind": "section_header",
+   "text": "12 Commons in his case includes the forests under diﬀerent legal classiication",
+   "id": 88
+  },
+  {
+   "page": 14,
+   "region": "p13-text#0",
+   "kind": "text",
+   "text": "14",
+   "id": 89
+  },
+  {
+   "page": 14,
+   "region": "p13-text#1",
+   "kind": "text",
+   "text": "Working Paper No.110/2011",
+   "id": 90
+  },
+  {
+   "page": 14,
+   "region": "p13-text#2",
+   "kind": "text",
+   "text": "In recent years the eﬀorts towards conservation also involves the objectives of improvement of livelihood of local people, which can make the process of conservation meaningful. However, often a doubt arises on possible success of such activities because the local community is not always homogeneous. One can ind diﬀerential eﬀect on diﬀerent communities once the access to the protected area is withdrawn or regulated. A study by Shyamsundar and Kramer (1997) also supports this argument. Their study in Mantadia NP in Madagascar found diﬀerential eﬀect on diﬀerent communities once the access to PA is withdrawn. However, the magnitude of eﬀect is very high for almost every community living in and around the protected area. This is one of the reasons why local population often resists the conservation eﬀort. This gives rise to another important dimension that success of conservation eﬀorts needs support and involvement of local population in the planning process. Participation of local communities in conservation planning for NP found to be poor in case of India also. Both Chopra (2002) in her study in Keoladeo, and Mahanty (2000) in her study in Nagarhole NP identify negligible participation of the local communities in conservation planning. It is therefore essential to assess the perception of the heterogeneous population living inside or in the periphery of the protected areas about the conservation initiatives. Looking at a wider scale, conservation initiatives have diﬀerential impact on diﬀerent stakeholders. Tourists, local urban population, scientists whereas are grossly the gainer of the conservation initiatives, local population directly dependant on the resources grossly pays the cost. Although, one cannot deny the fact that a few of the local population get employment and business opportunity from the conservation initiatives, such gains are marginal (Murty, 1996) compared to the losses incurred. Therefore, it would be a diicult and costly proposition to achieve the twin objectives of conservation and development without the help and participation of the local population in the process.",
+   "id": 91
+  },
+  {
+   "page": 14,
+   "region": "p13-text#3",
+   "kind": "text",
+   "text": "There is another advantage of involving local people in the conservation eﬀort. The economic cost of monitoring and guarding the forest from the poachers or illegal users is enormous.  Forest departments are often under-staﬀed and ill-equipped to deal with such illegal activities. In such instances, if local people are involved in conservation eﬀorts, monitoring costs can be minimised and local people can support the Forest Department against such illegal activities. However, feasibility of such proposition requires thorough understanding of the attitude of the forest department towards the local people and vice-versa. Given the state of relation between both, it is not an easy way out unless the Department’s attitude changes from “sole guardian of the forest” to “manager of its resources”.",
+   "id": 92
+  },
+  {
+   "page": 15,
+   "region": "p14-text#0",
+   "kind": "text",
+   "text": "15",
+   "id": 93
+  },
+  {
+   "page": 15,
+   "region": "p14-text#1",
+   "kind": "text",
+   "text": "Jyotishi and Sivramkrishna: Forest and Trees",
+   "id": 94
+  },
+  {
+   "page": 15,
+   "region": "p14-text#2",
+   "kind": "text",
+   "text": "In order to meet these dual objectives the eco-development project in various PAs had a comprehensive scheme to,  Involve local people in planning and implementation of the programmes  Take up various developmental activities in the periphery of the PAs  Conducted special programmes for voluntary relocation, and,  Take measures to promote conservation.",
+   "id": 95
+  },
+  {
+   "page": 15,
+   "region": "p14-text#3",
+   "kind": "text",
+   "text": "Though eco-development projects are considered to be the single most oicial response13 to the conservation issues without discounting the livelihood of the communities depending on this resource, success of such eﬀorts is not very well documented. Rather, one can ind several mismatches between the needs of the local communities and what the project oﬀers (Kothari, 2002).",
+   "id": 96
+  },
+  {
+   "page": 15,
+   "region": "p14-text#4",
+   "kind": "section_header",
+   "text": "Epilogue",
+   "id": 97
+  },
+  {
+   "page": 15,
+   "region": "p14-text#5",
+   "kind": "text",
+   "text": "Keeping the above discussed points in mind there is a need to research and revisit the historical construct of causes of deforestation. It would be especially useful to identify to what extent colonial policies alone were responsible for deforestation. Our review suggests large scale deforestation could have been caused due to charcoal making activities especially for iron smelting. Similar research is needed for an integrated understanding of the eco-development projects carried out in a few National Parks NPs. A sincere attempt would help to explore the feasibility of the twin objectives of conservation and development in the ecosystem management. This also would help enhance our understanding whether the resource-use pattern of communities living inside and in the periphery of the park is in conlict with conservation eﬀorts. Besides, there would be possible framework to know the level of dependency of diﬀerent communities residing inside the Park on CPR types of resources and likely impact on their income if such resource use is withdrawn.",
+   "id": 98
+  },
+  {
+   "page": 15,
+   "region": "p14-text#6",
+   "kind": "text",
+   "text": "The larger goal of such research, however, needs to be directed towards identifying and evolving institutional arrangements, which can meet the dual objectives of conservation of resource and development of the people with an unambiguous construct of historical facts.",
+   "id": 99
+  },
+  {
+   "page": 15,
+   "region": "p14-text#7",
+   "kind": "text",
+   "text": "13 Italic portion is extracted from Kothari, 2002, pp. 610",
+   "id": 100
+  },
+  {
+   "page": 16,
+   "region": "p15-text#0",
+   "kind": "text",
+   "text": "16",
+   "id": 101
+  },
+  {
+   "page": 16,
+   "region": "p15-text#1",
+   "kind": "text",
+   "text": "Working Paper No.110/2011",
+   "id": 102
+  },
+  {
+   "page": 16,
+   "region": "p15-text#2",
+   "kind": "section_header",
+   "text": "References",
+   "id": 103
+  },
+  {
+   "page": 16,
+   "region": "p15-text#3",
+   "kind": "text",
+   "text": "Agarwal, P. (nd), ‘Did you know?’, http://www.ininityfoundation.com/mandala/t_ dy/t_dy_Q15_frameset.htm Alam, Ishrat (2002), ‘Iron Manufacturers in Golconda in the 17th Century’, in Tradition and Innovation in the History of Iron Making: An Indo-European Perspective, ed. GirijaPande and Jan afGeijerstam (Nainital: PaharParikarma, 2002), 98–111.",
+   "id": 104
+  },
+  {
+   "page": 16,
+   "region": "p15-text#4",
+   "kind": "text",
+   "text": "Chopra, Kanchan (2002), “Shared Management of Protected Areas: Possibilities and Constraints in Keoladeo National Park, Bharatpur” in Dinesh Marothia (ed.) Institutionalising Common Pool Resources, Concept Publishing Company, New Delhi. de Barros, Phillip (1986), ‘Bassar: A Quantiied, Chronologically Controlled, Regional Approach to a Traditional Iron production Centre in West Africa’, Africa: Journal of the International African Institute, 56, 2 148–74.",
+   "id": 105
+  },
+  {
+   "page": 16,
+   "region": "p15-text#5",
+   "kind": "text",
+   "text": "Gadgil, Madhav and RamachandraGuha (1987). Forestry and Social Conlict in British India: A Study in the Ecological Bases of Agrarian Protest, Unpublished Draft paper.",
+   "id": 106
+  },
+  {
+   "page": 16,
+   "region": "p15-text#6",
+   "kind": "text",
+   "text": "Guha, Ramachandra (2001), ‘The Prehistory of Community Forestry in India’, Environmental History, 6(2): 231–8.",
+   "id": 107
+  },
+  {
+   "page": 16,
+   "region": "p15-text#7",
+   "kind": "text",
+   "text": "Ives, Jack D. and Bruno Messerli, The Himalayan Dilemma:Reconciling Development and Conservation, (London: Routledge, 1989).",
+   "id": 108
+  },
+  {
+   "page": 16,
+   "region": "p15-text#8",
+   "kind": "text",
+   "text": "Iyengar, Sudarshan (undated draft), Conservation versus Development: A Case Study of Shoolpaneshwar Wildlife Sanctuary in Western India, GIDR, Ahmedabad. Jarosz, Lucy (1993). ‘Deining and Explaining Tropical Deforestation: Shifting Cultivation and population growth in colonial Madagascar (1896-1940)’, Economic Geography, 69  (3).",
+   "id": 109
+  },
+  {
+   "page": 16,
+   "region": "p15-text#9",
+   "kind": "text",
+   "text": "Jodha, Narpat S (1995), “Common Property Resources and the Environmental Context: Role of Biophysical versus Social Stresses” Economic and Political Weekly, 30 (51) Jodha, Narpat S (2002), “Decline of Rural Commons: Role of Population Growth and Public Policies” in Dinesh Marothia (ed.) Institutionalising Common Pool Resources, Concept Publishing Company, New Delhi.",
+   "id": 110
+  },
+  {
+   "page": 16,
+   "region": "p15-text#10",
+   "kind": "text",
+   "text": "Joshi, Maheswar P. (2002), ‘Some Aspects of Ironworking in Antiquity vis-à-vis Central Himalaya’, in Tradition and Innovation in the History of Iron Making: An Indo-Euro¬pean Perspective, ed. GirijaPande and Jan afGeijerstam (Nainital: PaharParikarma, 47–59, p.53.",
+   "id": 111
+  },
+  {
+   "page": 16,
+   "region": "p15-text#11",
+   "kind": "text",
+   "text": "Krishnan, M.S. (1954), ‘Iron Ore, Iron and Steel’, Bulletin of the Geological Survey of India, Series A: Economic Geology, 9:71.",
+   "id": 112
+  },
+  {
+   "page": 17,
+   "region": "p16-text#0",
+   "kind": "text",
+   "text": "17",
+   "id": 113
+  },
+  {
+   "page": 17,
+   "region": "p16-text#1",
+   "kind": "text",
+   "text": "Jyotishi and Sivramkrishna: Forest and Trees",
+   "id": 114
+  },
+  {
+   "page": 17,
+   "region": "p16-text#2",
+   "kind": "text",
+   "text": "Kothari, Ashish (2002), “Nature Conservation Areas: Who Will Protect Them?” in Dinesh Marothia (ed.) Institutionalising Common Pool Resources, Concept Publishing Company, New Delhi.",
+   "id": 115
+  },
+  {
+   "page": 17,
+   "region": "p16-text#3",
+   "kind": "text",
+   "text": "Kothari, Ashish, PratibhaPande, Shekhar Singh and DilnavazVariava (1989), National Parks and Sanctuaries in India: A Status Report, Indian Institute of Public Administration, New Delhi.",
+   "id": 116
+  },
+  {
+   "page": 17,
+   "region": "p16-text#4",
+   "kind": "text",
+   "text": "Kutty, Roshni and Ashish Kothari (2001), Protected Areas in India: A Proile,Kalpavriksh, Pune Murty, M N (1996), “Contractual Arrangements for Sharing Beneits from Preservation: Joint Management of Wildlife” in A. Kothari, N. Singh and S. Suri (eds.) People and Protected Areas: Towards Participatory Conservation in India, Sage Publication, New Delhi.",
+   "id": 117
+  },
+  {
+   "page": 17,
+   "region": "p16-text#5",
+   "kind": "text",
+   "text": "Nadkarni M V with Syed Ajmal Pasha and L S Prabhakar (1989), Political Economy of Forest Use and Management, Sage Publication, New Delhi.",
+   "id": 118
+  },
+  {
+   "page": 17,
+   "region": "p16-text#6",
+   "kind": "text",
+   "text": "Nadkarni, M V (2002), “Commons, Development and the Poor” in Dinesh Marothia (ed.) Institutionalising Common Pool Resources, Concept Publishing Company, New Delhi.",
+   "id": 119
+  },
+  {
+   "page": 17,
+   "region": "p16-text#7",
+   "kind": "text",
+   "text": "Pimbert, Michel P and Jules N. Pretty (1995), Parks, People and Professionals: Putting “Participation” into Protected Area Management, Discussion Paper no. 57, United Nations Research Institute for Social Development.",
+   "id": 120
+  },
+  {
+   "page": 17,
+   "region": "p16-text#8",
+   "kind": "text",
+   "text": "Pouchepadass, Jacques (1995). “British Attitude towards Shifting Cultivation in Colonial South India: A Case Study of South Canara District 1800-1920” in David Arnold and RamachandraGuha (ed.) Nature, Culture, Imperialism, Essays on the Environment History of South Asia, Oxford University Press, Delhi.",
+   "id": 121
+  },
+  {
+   "page": 17,
+   "region": "p16-text#9",
+   "kind": "text",
+   "text": "Rangarajan, Mahesh (1995), “Wildlife-human Conlicts”, in Seminar, no. 426. Rangarajan, Mahesh (2002),Fencing the Forest: Conservation and Ecological Change in India’s Central Provinces 1860-1914, Oxford University Press, New Delhi. Saberwal, Vasant, Mahesh Rangarajan and Ashish Kothari (2001), People Parks & Wildlife: Towards Coexistence, Orient Longman, New Delhi.",
+   "id": 122
+  },
+  {
+   "page": 17,
+   "region": "p16-text#10",
+   "kind": "text",
+   "text": "Saldhana, Indra Mount (1990). ‘The Political Ecology of Traditional Farming Practices in Thana District, Maharashtra (India)’, The Journal of Peasant studies, Vol. 17, No. 3.",
+   "id": 123
+  },
+  {
+   "page": 17,
+   "region": "p16-text#11",
+   "kind": "text",
+   "text": "Shah, Amita (2002b) Conservation of Gir Eco System: Assessment of Beneits and Costs Under Alternative Management Systems, Report Submitted to EERC, IGIDR, Mumbai.",
+   "id": 124
+  },
+  {
+   "page": 17,
+   "region": "p16-text#12",
+   "kind": "text",
+   "text": "Shah, Amita, Aeshita Mukherjee and Hasmukh Joshi (2002a), Eco-Development Project in Gir Protected Area, Report, Gujarat Institute of Development Research, Ahmedabad.",
+   "id": 125
+  },
+  {
+   "page": 18,
+   "region": "p17-text#0",
+   "kind": "text",
+   "text": "18",
+   "id": 126
+  },
+  {
+   "page": 18,
+   "region": "p17-text#1",
+   "kind": "text",
+   "text": "Working Paper No.110/2011",
+   "id": 127
+  },
+  {
+   "page": 18,
+   "region": "p17-text#2",
+   "kind": "text",
+   "text": "Shyamsundar, Priya and Randall Kramer (1997), “Biodiversity Conservation – At What Cost?A Study of Households in the Vicinity of Madagascar’s Mantadia National Park, Ambio, 26 (3).",
+   "id": 128
+  },
+  {
+   "page": 18,
+   "region": "p17-text#3",
+   "kind": "text",
+   "text": "Sivramkrishna, Sashi (2009), Production Cycles and Decline in Traditional Iron Smelting in the Maidan, Southern India, c. 1750–1950: An Environmental History Perspective, Environment & History, 15(2):163-197.",
+   "id": 129
+  },
+  {
+   "page": 18,
+   "region": "p17-text#4",
+   "kind": "text",
+   "text": "Rice, B.L. (1897), The Mysore Gazetteer, Part 2, Government Press, Mysore.",
+   "id": 130
+  }
+ ]
+}

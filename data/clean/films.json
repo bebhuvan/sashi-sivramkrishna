@@ -1,0 +1,93 @@
+[
+ {
+  "key": "pawgur",
+  "title": "The Incidents at Pawgur, 1830",
+  "kind": "Docufiction",
+  "year": 2026,
+  "platform": "vimeo",
+  "video": "1206955897",
+  "video_label": "Trailer",
+  "site": "https://theincidentsatpawgur1830.in/",
+  "credit": "Script, screenplay and direction by Sashi Sivramkrishna, who also produced it. Cinematography and editing by Mithun TM.",
+  "press": [
+   {
+    "outlet": "The Hindu",
+    "date": "19 September 2026",
+    "title": "Fact, fiction and flying objects: This new docufiction journeys across prehistory, colonial records and UFO encounters in Pavagada"
+   }
+  ],
+  "source": "theincidentsatpawgur1830.in (credits, screenings, press); year from The Hindu, September 2026",
+  "synopsis": "Amid the stark landscapes of Pavagada in southern India, a fleeting UFO encounter draws two researchers and a local explorer into a journey that spans centuries. They retrace the path of a 19th century British surveyor whose meticulous records of prehistoric sites lend weight to his testimony of witnessing strange lights at dusk in Pawgur, now Pavagada—accounts uncannily similar to their own and other present-day reports of UFO sightings. The film blends documentary narration with fiction, in a cinematic experiment that re-frames the UFO phenomenon through contemporary eyes, situating it within a historical context where fact and imagination converge.",
+  "screenings": "Selected for OFFNI Cinefest 2026; a screening at the Bangalore International Centre, Bengaluru, is to be announced.",
+  "duration": 240,
+  "uploaded": "20260704",
+  "channel": "Sashi Sivramkrishna",
+  "watch_url": "https://vimeo.com/1206955897",
+  "still": "data/films/stills/pawgur.jpg"
+ },
+ {
+  "key": "indigo-factory",
+  "title": "The Indigo Factory",
+  "kind": "Documentary",
+  "year": null,
+  "platform": "youtube",
+  "video": "NuY-zQCikGU",
+  "source": "YouTube, fairblr channel",
+  "synopsis": "An ethnographical and historical narrative on the colour that changed the course of history. Indigo.",
+  "screenings": null,
+  "duration": 3586,
+  "uploaded": "20250522",
+  "channel": "fairblr",
+  "watch_url": "https://www.youtube.com/watch?v=NuY-zQCikGU",
+  "still": "data/films/stills/indigo-factory.jpg"
+ },
+ {
+  "key": "curse-of-talakad",
+  "title": "The Curse of Talakad",
+  "kind": "Documentary",
+  "year": null,
+  "platform": "youtube",
+  "video": "CYbmnHXf07g",
+  "source": "YouTube, fairblr channel",
+  "synopsis": "Let Talakad become sand, Let Malingi become a whirpool, Let the Mysore Kings fail to beget sons ... this is the Curse of Talakad. According to legend, the curse was uttered 400 years ago by the wife of a defeated viceroy of the Vijayanagar Empire on Raja Wodeyar of Mysore. People believe that the curse is true ... and continues to hold true to this day. This documentary puts together all the evidence ... archaeological, geological and historical ... giving us clues to \"solve\" the mystery of the Curse of Talakad ... almost.",
+  "screenings": "The Curse of Talakad was screened at: Film South Asia, Nepal (2005); International Film and Video Festival, Oregon, USA; XVIII International Festival of Archaeological Films, Italy; 6th AGON, Greece, 2008; VII International Archaeology Film Festival, Spain.",
+  "duration": 2825,
+  "uploaded": "20250915",
+  "channel": "fairblr",
+  "watch_url": "https://www.youtube.com/watch?v=CYbmnHXf07g",
+  "still": "data/films/stills/curse-of-talakad.jpg"
+ },
+ {
+  "key": "a-looming-past",
+  "title": "A Looming Past",
+  "kind": "Documentary",
+  "year": null,
+  "platform": "youtube",
+  "video": "LBTVQmbQz_I",
+  "source": "YouTube, fairblr channel",
+  "synopsis": "“A Looming Past” weaves together a multi-layered narrative of the lives of traditional coarse blanket weavers in a small southern Indian village in Karnataka State, Yaravarahalli. Coarse blanket weaving is a traditional caste-based occupation that continues to be practiced as it has been for centuries with almost no technological encroachment. To our surprise, we found Francis Buchanan’s description in the Journey of the blanket weaving process being practiced to this day. This documentary not only shows the ancient process of blanket weaving but also subtly reveals the relationship between the weaver and shepherd as well as the weaver and trader. An ancient occupation that has withstood the onslaught of the Industrial Revolution and colonization now stands at the threshold of globalization and rapid economic growth of the Indian economy. The effect of these forces is already being felt on coarse blanket weaving with the abandonment of looms in several neighbouring villages.",
+  "screenings": "Screened at Docubazaar (Slovenia), Forumdoc.bh.2010 (Brazil), 3rd ETNOFilm (Croatia), 12th Royal Anthropological Film Festival (UK), Days of Ethnographic Cinema (Russia), Association of Asian Studies Films Expo (USA).",
+  "duration": 3222,
+  "uploaded": "20210321",
+  "channel": "fairblr",
+  "watch_url": "https://www.youtube.com/watch?v=LBTVQmbQz_I",
+  "still": "data/films/stills/a-looming-past.jpg"
+ },
+ {
+  "key": "yes-we-can",
+  "title": "Yes We Can",
+  "kind": "Documentary",
+  "year": 2013,
+  "platform": "youtube",
+  "video": "4YJOWahClok",
+  "credit": "Directed by Sashi Sivramkrishna. Produced for the Public Service Broadcasting Trust; producer and commissioning editor Rajiv Mehrotra.",
+  "source": "YouTube, PSBT India channel (year and credits from the description)",
+  "synopsis": "Stories of four entrepreneurs, through their commonalities and differences.",
+  "screenings": null,
+  "duration": 3309,
+  "uploaded": "20170113",
+  "channel": "PSBT India",
+  "watch_url": "https://www.youtube.com/watch?v=4YJOWahClok",
+  "still": "data/films/stills/yes-we-can.jpg"
+ }
+]

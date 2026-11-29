@@ -1,0 +1,8 @@
+{
+ "_doc": "Editorial decisions a person made after looking at the source. keep_from / keep_until: printed text (start of a block) that opens and closes the author's own part of a shared page, e.g. book reviews printed back to back. Both blocks are kept.",
+ "40957323": {
+  "keep_from": "Kaveh Yazdani,",
+  "keep_until": "*NMIMS, Bangalore* SASHI SIVRAMKRISHNA",
+  "note": "Economic History Review 71(1) 2018, pp. 354-5: the PDF also carries the end of Matteo Salonia's review and the start of the review of Janet Hunter's book."
+ }
+}

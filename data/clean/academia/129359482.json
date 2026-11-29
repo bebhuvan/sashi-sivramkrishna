@@ -1,0 +1,182 @@
+{
+ "meta": {
+  "work_id": 129359482,
+  "title": "Does converting yuan into gold pose a threat to the dollar?",
+  "title_printed": "Does converting yuan into gold pose a threat to the dollar?",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2025-05-14",
+  "venue": "Moneycontrol",
+  "kind": "column",
+  "standfirst": "A thriving foreign exchange market facilitates speculation in the dollar and adds to its hegemony",
+  "source_url": "https://www.academia.edu/129359482/Does_converting_yuan_into_gold_pose_a_threat_to_the_dollar",
+  "academia": {
+   "work_id": 129359482,
+   "title": "Does converting yuan into gold pose a threat to the dollar?",
+   "url": "https://www.academia.edu/129359482/Does_converting_yuan_into_gold_pose_a_threat_to_the_dollar",
+   "venue": "Moneycontrol",
+   "year": 2025,
+   "abstract": "Does converting yuan into gold pose a threat to the dollar? A thriving foreign exchange market facilitates speculation in the dollar and adds to its hegemony.",
+   "attachment_id": 122792294,
+   "download_url": "https://www.academia.edu/attachments/122792294/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/122792294/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-r4",
+    "kind": "section_header",
+    "text": "Highlights",
+    "why": "clutter"
+   },
+   {
+    "page": 6,
+    "region": "p5-text#2",
+    "kind": "section_header",
+    "text": "Sashi Sivramkrishna is an economist, historian and documentary",
+    "why": "clutter"
+   },
+   {
+    "page": 6,
+    "region": "p5-text#3",
+    "kind": "section_header",
+    "text": "filmmaker.  Views are personal.",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": [
+    {
+     "id": 5,
+     "kind": "list",
+     "text": "Bilateral measures of payment such as oil for renminbi may boost the Chinese currency’s status in international trade Moving away from the US dollar is more difficult as the US currency accounts for t"
+    }
+   ]
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-r5",
+   "kind": "list",
+   "items": [
+    "Bilateral measures of payment such as oil for renminbi may boost the Chinese currency’s status in international trade",
+    "Moving away from the US dollar is more difficult as the US currency accounts for the lion’s share of trade and capital worldwide",
+    "Deep markets and free movement of capital buttress dollar’s supremacy",
+    "Gold cannot replace fiat currency or even increase the adoption of one currency",
+    "China’s capital account convertibility is restricted which thwarts the renminbi’s greater adoption"
+   ],
+   "id": 5
+  },
+  {
+   "page": 2,
+   "region": "p1-text#0",
+   "kind": "text",
+   "text": "Reports suggest that China and Saudi Arabia have entered an oil-for-gold arrangement (here and here), where China pays for oil in renminbi (RMB), with Saudi Arabia converting any trade surpluses into gold via the Shanghai Gold Exchange (SGE). Unverified claims also indicate that SGE is establishing vaults in Saudi Arabia, potentially facilitating RMB-based trade with an option to exchange excess holdings for gold.  If accurate, this mechanism could support the RMB's role in global trade, though it remains a minor player in international payments, with a market share still below 5 percent. While such measures may expand the RMB's role in global trade, they do not necessarily equate to de-dollarization. Despite speculation, central banks have long had the ability to convert reserves into gold and have increasingly done so in recent years, making these developments less transformative than they may initially appear.",
+   "id": 6
+  },
+  {
+   "page": 2,
+   "region": "p1-text#1",
+   "kind": "text",
+   "text": "Genuine de-dollarization involves diminishing the US dollar’s dominance as the world's primary currency—impacting its role as a medium of exchange, reserve asset, and unit of account. While discussions often focus on the first two aspects, a stable unit of account is equally critical for any currency seeking global acceptance. The ability to convert a currency into gold *at the market rate* does not constitute a shift toward a gold standard, which requires conversion *at a fixed exchange rate*. While RMB convertibility into gold at market value supports its role in transactions, it does not suggest a move to replace the dollar with gold.",
+   "id": 7
+  },
+  {
+   "page": 3,
+   "region": "p2-text#0",
+   "kind": "text",
+   "text": "A significant drawback of any commodity-based standard—whether physical assets like gold or digital assets like cryptocurrencies—is their inherent price volatility, which undermines their reliability as benchmarks for valuing goods and services. Sharp fluctuations in value can disrupt economic decision-making, creating uncertainty in financial transactions.",
+   "id": 8
+  },
+  {
+   "page": 3,
+   "region": "p2-text#1",
+   "kind": "text",
+   "text": "Fiat currencies, by contrast, offer a distinct advantage due to their supply flexibility. As liabilities of the state and its regulated financial institutions, they can be created or removed through fiscal and monetary policy—unlike physical commodities, which are finite or grow at unpredictable rates. As economies expand and transaction volumes rise, a limited commodity-backed currency system could trigger deflation, discouraging spending and slowing economic growth.",
+   "id": 9
+  },
+  {
+   "page": 3,
+   "region": "p2-text#2",
+   "kind": "text",
+   "text": "Governments carefully manage fiat currency supply to maintain price stability and prevent deflation, with central banks often targeting modest inflation levels of about 2 percent for predictable pricing. However, excessive inflation can weaken a currency’s global appeal, eroding its function as a reliable store of value. For instance, a depreciating dollar reduces real earnings for exporting nations while diminishing the purchasing power of their reserves.",
+   "id": 10
+  },
+  {
+   "page": 3,
+   "region": "p2-text#3",
+   "kind": "text",
+   "text": "Since the 1970s, the United States has prioritized inflation control, recognizing that the stability of the dollar is essential for its continued dominance as the global reserve currency. This era marked a crucial shift in macroeconomic objectives, with inflation management taking precedence over employment policies—an approach that solidified the dollar’s international influence.",
+   "id": 11
+  },
+  {
+   "page": 4,
+   "region": "p3-text#0",
+   "kind": "text",
+   "text": "US policies promoting globalization and the weakening of trade unions to curb wage growth can be viewed within this framework, as wage suppression contributed to maintaining price stability. More recently, Trump’s efforts to restore domestic manufacturing through tariffs have been seen as inflationary. Additionally, his criticism of the Federal Reserve’s independence in setting interest rates further underscored his effort to shift economic focus from inflation control to growth and job creation. These measures, aimed at revitalizing American industry and employment, have induced dollar depreciation, prompting some nations to explore alternatives to reduce dependence on the US dollar.",
+   "id": 12
+  },
+  {
+   "page": 4,
+   "region": "p3-text#1",
+   "kind": "text",
+   "text": "A critical factor in the search for an alternative to the US dollar as the world’s primary reserve currency is the availability of deep and liquid capital and financial markets. Consider, for instance, a multinational corporation aiming to raise several billion dollars for a large-scale project. It may obtain loans from banks, issue corporate bonds, and secure funding through widely traded equity shares. For this to be feasible, the corporation must access capital without significantly disrupting market rates—a defining trait of deep markets. Simultaneously, its assets should be convertible into large volumes of cash without triggering major price fluctuations, ensuring market liquidity. Such conditions are achievable only if banks have steady access to liquidity, such as dollar reserves.",
+   "id": 13
+  },
+  {
+   "page": 4,
+   "region": "p3-text#2",
+   "kind": "text",
+   "text": "Sustaining financial stability on this scale necessitates deep and liquid repo markets, where transactions routinely amount to several trillion dollars. These markets rely on an abundant supply of safe collateral, with US Treasuries serving as the preferred choice due to",
+   "id": 14
+  },
+  {
+   "page": 5,
+   "region": "p4-text#0",
+   "kind": "text",
+   "text": "their liquidity and reliability—although recent US policy decisions may have weakened the latter to some extent.",
+   "id": 15
+  },
+  {
+   "page": 5,
+   "region": "p4-text#1",
+   "kind": "text",
+   "text": "Despite the existence of deep and liquid markets, liquidity can rapidly freeze up during periods of financial stress, as witnessed in the 2008 and 2020 crises. In such moments, central banks often step in as lenders of last resort to prevent market paralysis. The US Fed’s extension of dollar liquidity provisions to central banks worldwide—not just to domestic institutions—proved instrumental in mitigating dollar funding risks during these crises.",
+   "id": 16
+  },
+  {
+   "page": 5,
+   "region": "p4-text#2",
+   "kind": "text",
+   "text": "One often overlooked contributor to a currency’s international status is speculation. A deep and active foreign exchange market for the dollar has fostered widespread speculative activity, leading to the development of dollar-based financial instruments such as futures contracts, swaps, and options, which further enhance liquidity.  Speculative trading dominates the forex market, accounting for approximately 87 percent to 90 percent of all transactions. Meanwhile, trade and investment-related transactions constitute only a small fraction. The US dollar remains central to global forex activity, involved in 88 percent of all trades, with daily forex market turnover reaching an estimated $7.5 trillion.",
+   "id": 17
+  },
+  {
+   "page": 5,
+   "region": "p4-text#3",
+   "kind": "text",
+   "text": "Finally, for a currency to attain true international status, it must be fully convertible across all accounts—not just for transactions on the current account of the balance of payments, but also for capital and financial account operations. Without capital account convertibility, investors and speculators face constraints in shifting funds between currencies, hindering the development of deep and liquid financial markets.",
+   "id": 18
+  },
+  {
+   "page": 6,
+   "region": "p5-text#0",
+   "kind": "text",
+   "text": "The RMB, supported by China’s growing global trade influence and economic scale, stands as a formidable contender to the US dollar. However, stringent restrictions on capital account convertibility continue to impede foreign access to China’s financial markets. One potential solution could involve re-pegging the Hong Kong dollar to the renminbi instead of the US dollar, as is currently the case.  Such a move would leverage Hong Kong’s sophisticated capital markets, offering international investors greater access to Chinese financial assets without necessitating full liberalization of China’s capital account.",
+   "id": 19
+  },
+  {
+   "page": 6,
+   "region": "p5-text#1",
+   "kind": "text",
+   "text": "Despite ongoing efforts to reduce dependence on the dollar, superficial measures like conversion of RMB to gold on exchanges *per se* will not significantly pose to a threat to the dollar as international currency.",
+   "id": 20
+  }
+ ]
+}

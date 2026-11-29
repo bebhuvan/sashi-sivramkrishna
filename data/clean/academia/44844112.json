@@ -1,0 +1,100 @@
+{
+ "meta": {
+  "work_id": 44844112,
+  "title": "Do we need to change India’s flexible inflation targeting framework?",
+  "title_printed": "Do we need to change India’s flexible inflation targeting framework?",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2021-01-04",
+  "venue": "Moneycontrol.com",
+  "kind": "column",
+  "standfirst": "*If low interest rates are not enough to revive growth, then the private sector will not really be able to kickstart the economy and the burden for growth will fall entirely on the government, until vaccination restores confidence*",
+  "source_url": "https://www.academia.edu/44844112/Do_we_need_to_change_Indias_flexible_inflation_targeting_framework",
+  "academia": {
+   "work_id": 44844112,
+   "title": "Do we need to change India's flexible inflation targeting framework?",
+   "url": "https://www.academia.edu/44844112/Do_we_need_to_change_Indias_flexible_inflation_targeting_framework",
+   "venue": "Moneycontrol",
+   "year": 2021,
+   "abstract": "The escape from this Catch-22 situation lies in the widespread success of a vaccination program, restoration of production, a revival of confidence and reversal in the secular decline of private sector investment spending.  Until then India is likely to implement expansionary fiscal policy in the coming budget to ensure a recovery.  The RBI will probably be accommodative and relax strict IT, just as it is doing presently, although without explicitly stating that it is doing so.",
+   "attachment_id": 65351282,
+   "download_url": "https://www.academia.edu/attachments/65351282/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/65351282/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-text#3",
+    "kind": "section_header",
+    "text": "Moneycontrol.com",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#4",
+    "kind": "text",
+    "text": "*SASHI SIVRAMKRISHNA is an economist, economic and environmental historian, and documentary filmmaker. Twitter: @Sashi31363 Views are personal.*",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-text#5",
+   "kind": "text",
+   "text": "Within a span of just five years after India adopted an inflation targeting (IT) framework, economists and policymakers are debating whether or not there is a need to maintain or change the target band of 4 +/- 2 percent or abandon the framework itself.  Recent reports suggest that while the government would like some relaxation in the framework, the Governor the Reserve Bank of India (RBI) is in favour of maintaining it.  The final decision, as the target comes up for review in March 2021, ultimately rests with the government.",
+   "id": 5
+  },
+  {
+   "page": 1,
+   "region": "p0-text#6",
+   "kind": "text",
+   "text": "An IT framework, with a specific number or a band, consists of an announcement of the target across different time horizons by the central bank and/or the government, nature of accountability of the central bank in achieving the target and granting it a degree of independence in setting the interest rate to achieve the target.  Uncompromising adherence to the target makes the IT framework credible, anchors inflation expectations so that wage and other contracts can be drawn accordingly, thereby preventing inflation from accelerating out of control in a wage-price spiral.  There is, however, another critical element in this framework highlighted by Ben Bernanke and Frederic Mishkin: ‘explicit acknowledgment that *low and stable* inflation is the overriding goal of monetary policy.’  This is considered a necessary condition for efficient private sector decision-making that will propel a market economy to full employment or more precisely, the ‘natural’ or ‘non-accelerating inflation rate of unemployment’ (NAIRU), which is a buffer stock of unemployed labour that prevents escalation of wages.",
+   "id": 6
+  },
+  {
+   "page": 1,
+   "region": "p0-text#7",
+   "kind": "text",
+   "text": "Self-imposed targets – inflation, deficits and public debt – act as constraints to delineate the economic role of the state in a market economy.  When governments attempt to increase the growth rate by increased spending, the central bank can raise interest rates and make credit more expensive, curbing private sector consumption and investment spending. This ‘threat’ of neutralizing the effect of government spending on inflation by an independent central bank checks unwarranted fiscal profligacy and ensures that governments adhere to their deficit target, usually around 3 percent of GDP.",
+   "id": 7
+  },
+  {
+   "page": 2,
+   "region": "p1-text#0",
+   "kind": "text",
+   "text": "After the twin exogenous shocks of demonetization and GST (goods and services tax) implementation, the Indian economy slid into a growth recession with massive unemployment.  The situation became more complex after the Covid pandemic struck in March 2020 that soon turned into a ‘stagflationary’ crisis.  Supply was severely disrupted even as demand tanked.  The sharp recovery since the lockdown was lifted, however, led to inflationary pressures building up due to a burst of consumer spending but a lag in restoration of supply chains.  The government is anxiously hoping that the economy will soon turn the corner and return to its pre-2016 growth trajectory of 7+ percent.  For this to happen, the economy must fire on all cylinders.  Given its pro-austerity bias until now, the government was relying on the private sector to take the lead.  Obviously then, low interest rates seem indispensable to realize this.",
+   "id": 8
+  },
+  {
+   "page": 2,
+   "region": "p1-text#1",
+   "kind": "text",
+   "text": "However, there are many doubts on the efficacy of interest rates in elevating an economy from recession.  Lowering interest rates will mean lower pay-outs by the government and consequently, less money in the hands of the private sector.  In order to achieve their savings target, households may raise their propensity to save or lower their propensity to consume. This could adversely affect aggregate demand and consequently, investment spending.  Furthermore, lower interest rates can induce the private sector to chase higher returns from speculation, triggering asset and commodity price bubbles.  Meanwhile, data shows no evidence that lower interest rates in India have resulted in higher credit growth and/or gross fixed capital formation (investment) as a percentage of GDP.  On the external front, capital flight on account of lower interest rates could result in depreciation of the rupee.  With inelastic exports and imports, an exchange rate crisis could emerge, especially if oil prices are to spike.  In the last meeting of the Monetary Policy Committee (MPC), J.R. Varma, raised an interesting point about lower interest rates benefitting an ‘oligopolistic core’ that could assert their growing market power by raising mark-ups in future, fuelling inflationary pressures.  Finally, a key reason for inflation is supply shocks but given that they are outside a central bank’s control, IT can only stabilize the price level by tightening aggregate demand.  After all, the inspiration for IT emerged with former Chairman of the Federal Reserve, Paul Volcker taming inflation with a recession in the late 1970s by increasing US interest rates to about 20 percent.",
+   "id": 9
+  },
+  {
+   "page": 2,
+   "region": "p1-text#2",
+   "kind": "text",
+   "text": "Given these limitations of a low interest rate regime, the government possibly senses that fiscal support will be required in the immediate future until the private sector recovers, perhaps at the cost of a higher rate of inflation, which has already breached the stipulated upper limit of 6 percent. Adherence to the present target may induce the MPC to put a spanner in the works by hiking interest rates.  However, just as in the case of lowering interest rates, the effect of raising interest rates are uncertain too, although economists do believe that pulling on a string hard enough (to rein in inflation) is likely to be more effective than pushing on one (to stimulate growth).  If this is indeed the case, it means that private sector will not really be able to kickstart the economy and the burden for growth will fall entirely on the government.",
+   "id": 10
+  },
+  {
+   "page": 2,
+   "region": "p1-text#3",
+   "kind": "text",
+   "text": "The escape from this Catch-22 situation lies in the widespread success of a vaccination program, restoration of production, a revival of confidence and reversal in the secular decline of private sector investment spending.  Until then India is likely to implement expansionary fiscal policy in the coming budget to ensure a recovery.  The RBI will probably be accommodative and relax strict IT, just as it is doing presently, although without explicitly stating that it is doing so.",
+   "id": 11
+  }
+ ]
+}

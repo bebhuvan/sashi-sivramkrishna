@@ -1,0 +1,184 @@
+{
+ "meta": {
+  "work_id": 72095670,
+  "title": "Digital rupee | Will people still deposit money in commercial banks?",
+  "title_printed": "Digital Rupee | Will people still deposit money in commercial banks?",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": "2022-02-21",
+  "venue": "Moneycontrol",
+  "kind": "column",
+  "standfirst": "While the consequences of CBDCs on cryptocurrencies like Bitcoin and Ethereum are attracting widespread attention, it is the possible repercussions of CBDCs on the commercial banking system that could be far more disruptive",
+  "source_url": "https://www.academia.edu/72095670/Digital_Rupee_Will_people_still_deposit_money_in_commercial_banks",
+  "academia": {
+   "work_id": 72095670,
+   "title": "Digital Rupee | Will people still deposit money in commercial banks?",
+   "url": "https://www.academia.edu/72095670/Digital_Rupee_Will_people_still_deposit_money_in_commercial_banks",
+   "venue": "Moneycontrol",
+   "year": 2022,
+   "abstract": "While the consequences of CBDCs on cryptocurrencies like Bitcoin and Ethereum are attracting widespread attention, it is the possible repercussions of CBDCs on the commercial banking system that could be far more disruptive.",
+   "attachment_id": 81163323,
+   "download_url": "https://www.academia.edu/attachments/81163323/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/81163323/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-r0",
+    "kind": "page_header",
+    "text": "moneycontrol PRO",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r5",
+    "kind": "figure",
+    "text": "",
+    "why": "figure_drop:stock_image"
+   },
+   {
+    "page": 2,
+    "region": "p1-r9#0",
+    "kind": "text",
+    "text": "Sashi Sivramkrishna studies macroeconomics from a Modern Money Theory (MMT) perspective.",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-r10#0",
+    "kind": "text",
+    "text": "Views are personal and do not represent the stand of this publication.",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-r11#0",
+    "kind": "text",
+    "text": "SASHI SIVRAMKRISHNA is an economist, economic and environmental historian, and documentary filmmaker. Twitter: @Sashi31363.",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-r6#0",
+   "kind": "text",
+   "text": "In Budget 2022, the Union government introduced Central Bank Digital Currency (CBDC) which will give a big boost to digital economy. It is proposed to introduce Digital Rupee based on blockchain and other technologies, and will be issue by the Reserve Bank of India starting this year.",
+   "id": 4
+  },
+  {
+   "page": 1,
+   "region": "p0-r7#0",
+   "kind": "text",
+   "text": "FM Nirmala Sitharaman in her Budget speech on February 1 announced the launch of a digital rupee in 2022-23. The digital rupee — more generally referred to as Central Bank Digital Currency (CBDC) — will be issued by the Reserve Bank of India (RBI).",
+   "id": 5
+  },
+  {
+   "page": 1,
+   "region": "p0-r8#0",
+   "kind": "text",
+   "text": "China was the first country to launch its own CBDC called the Digital Currency Electronic Payment (DCEP). The soft launch of the digital yuan, eCNY, took place in August 2020. By the end of October 2021, some 140 million people had opened eCNY accounts at the People’s Bank of China and transactions amounting to $ 5.4 billion had been settled using digital currency.",
+   "id": 6
+  },
+  {
+   "page": 1,
+   "region": "p0-r9#0",
+   "kind": "text",
+   "text": "More recently, in October 2021, the Central Bank of Nigeria launched the eNAIRA, complemented by an official mobile wallet app. While many other countries are expected to announce their CBDCs soon, India is all set for its own launch this financial year.",
+   "id": 7
+  },
+  {
+   "page": 1,
+   "region": "p0-r10#0",
+   "kind": "text",
+   "text": "In any modern economy, obligations that arise in market exchanges between entities are settled using either the financial liabilities of the state (currency or cash issued by a country’s central bank) and/or the financial liabilities of commercial banks (deposit accounts – current or savings). The general acceptability of cash and deposit accounts in settlement of claims arises from their being legal tender or in other words, financial liabilities that are accepted (and nothing else) as final settlement owed to the state including taxes, fines and penalties.",
+   "id": 8
+  },
+  {
+   "page": 1,
+   "region": "p0-r11#0",
+   "kind": "text",
+   "text": "Settlements between private agents and to the state must be effected across space, quickly, at minimal costs and for transactions ranging from very small to very large values. This has become possible with digital payments like UPI, IMPS, NEFT and RTGS wherein deposits at commercial banks can be transferred between economic agents instantaneously. However, interbank settlements using reserve accounts at (that are financial liabilities of) the central bank are still required.",
+   "id": 9
+  },
+  {
+   "page": 1,
+   "region": "p0-r12#0",
+   "kind": "text",
+   "text": "CBDCs could potentially disrupt the commercial banking system as we know it by making it possible for settlements to take place using digital currency (cash in an electronic form), which are the financial liabilities of the state, i.e., the central bank itself.",
+   "id": 10
+  },
+  {
+   "page": 2,
+   "region": "p1-r0#0",
+   "kind": "text",
+   "text": "The impact on commercial banks as the main intermediaries in payments settlement depends on the proposed design of digital rupee system. Will individuals and businesses be allowed to open accounts directly at the RBI?",
+   "id": 11
+  },
+  {
+   "page": 2,
+   "region": "p1-r1#0",
+   "kind": "text",
+   "text": "Presently, the monetary system allows only commercial banks but not individuals and businesses to have accounts at the RBI. Deposits at commercial banks are not risk-free. A commercial bank’s net worth can turn negative with increasing non-performing assets (NPAs), or in other words, a bank can go bankrupt. Deposit insurance provides cover only up to Rs. 5 lakh. In contrast, a deposit account at the central bank would be risk-free.",
+   "id": 12
+  },
+  {
+   "page": 2,
+   "region": "p1-r2#0",
+   "kind": "text",
+   "text": "Could the opportunity to open accounts at the RBI then potentially cause bank runs when people move their deposits from commercial banks to their CBDC-accounts at the RBI?",
+   "id": 13
+  },
+  {
+   "page": 2,
+   "region": "p1-r3#0",
+   "kind": "text",
+   "text": "This will depend on whether the RBI enforces a cap on the amount that can be held in or other restrictions on CBDC accounts.",
+   "id": 14
+  },
+  {
+   "page": 2,
+   "region": "p1-r4#0",
+   "kind": "text",
+   "text": "There are strong advocates of CBDCs who argue that commercial banks and associated card companies extract large rents given that private agents are almost entirely dependent on them at present for settlements. Payments settlement using CBDCs also raises issues related to data privacy and concerns over the state monitoring transactions of its citizens. Once again, proponents of CBDCs argue that even currently, surveillance is possible: state agencies can access data from banks upon request. At the same time, it is important to realize that CBDCs could actually ensure higher standards of data protection given that information is currently being exploited for profits by private players. Nonetheless, there are calls by these proponents for some form of anonymous CBDCs, at least for small value transactions that would replicate the anonymity afforded by physical cash.",
+   "id": 15
+  },
+  {
+   "page": 2,
+   "region": "p1-r5#0",
+   "kind": "text",
+   "text": "While the consequences of CBDCs on cryptocurrencies like Bitcoin and Ethereum is attracting widespread attention, it is the possible repercussions of CBDCs on the commercial banking system that could be far more disruptive.",
+   "id": 16
+  },
+  {
+   "page": 2,
+   "region": "p1-r6#0",
+   "kind": "text",
+   "text": "Moreover, as we discuss in part two of this article (due tomorrow), CBDCs could not only unsettle the deposit-taking of commercial banks but also dissipate their role in credit-creation.",
+   "id": 17
+  },
+  {
+   "page": 2,
+   "region": "p1-r7#0",
+   "kind": "text",
+   "text": "What seems like the introduction of a simple service by the central bank may well transform the deposit and payments settlement system and the role of commercial banks as we know it.",
+   "id": 18
+  },
+  {
+   "page": 2,
+   "region": "p1-r8#0",
+   "kind": "text",
+   "text": "In response to a query on this issue, Mark Carney, former Governor of the Bank of England, said, “Banks are a means to an end, not ends in themselves, and they will have to adapt to a much more competitive environment.”",
+   "id": 19
+  }
+ ]
+}

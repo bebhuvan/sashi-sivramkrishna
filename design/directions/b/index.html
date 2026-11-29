@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sashi Sivramkrishna · B Editorial</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root{
+  --bg:#ffffff; --bg-2:#f4f4f7; --ink:#111218; --ink-2:#464854; --ink-3:#6b6d79; --rule:#e6e6ec;
+  --accent:#2f3fb0; --band:#141a52; --band-ink:#f2f3ff; --band-2:#a8b2ff;
+  --display:"Instrument Serif",Georgia,serif; --sans:"Inter",system-ui,sans-serif; --text:"Source Serif 4",Georgia,serif;
+  color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0b0c14; --bg-2:#14162280; --ink:#f1f1f4; --ink-2:#b9bac6; --ink-3:#8b8d9b; --rule:#23252f;
+  --accent:#9fabff; --band:#151b4d; --band-ink:#f2f3ff; --band-2:#a8b2ff; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0b0c14; --bg-2:#141622; --ink:#f1f1f4; --ink-2:#b9bac6; --ink-3:#8b8d9b; --rule:#23252f;
+  --accent:#9fabff; --band:#151b4d; --band-ink:#f2f3ff; --band-2:#a8b2ff; color-scheme:dark}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;transition:background .4s,color .4s}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+ul,ol{list-style:none;padding:0}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+.page{max-width:84rem;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(16px,2vw,32px)}
+
+.top{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--rule)}
+.mark{font-family:var(--display);font-size:26px;letter-spacing:-.01em;line-height:1}
+.top nav{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:500;color:var(--ink-2)}
+.top nav a:hover,.top nav a[aria-current]{color:var(--ink)}
+.search{display:inline-flex;gap:8px;align-items:center;padding:7px 12px;border:1px solid var(--rule);border-radius:999px;color:var(--ink-3)}
+.search kbd{font:500 11px var(--sans);border:1px solid var(--rule);border-radius:4px;padding:1px 5px}
+.toggle{background:none;border:0;color:var(--ink-2);cursor:pointer;display:grid;padding:6px;margin:-6px}
+@media (max-width:760px){.top nav a.sec{display:none}.search span,.search kbd{display:none}}
+
+/* hero: the name set huge, portrait facing */
+.hero{padding:clamp(32px,6vw,72px) 0 clamp(48px,7vw,96px);align-items:end}
+.hero .left{grid-column:1/8}
+.hero .role{font-size:14px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(3.4rem,7.6vw,8.25rem);line-height:.88;letter-spacing:-.035em;margin:20px 0 0 -.04em}
+.hero h1 em{font-style:italic;display:block;padding-left:.35em}
+.hero .lead{font-size:clamp(18px,1.6vw,21px);line-height:1.5;color:var(--ink-2);max-width:32rem;margin-top:36px}
+.stats{display:flex;gap:clamp(20px,3.5vw,48px);margin-top:40px;flex-wrap:wrap}
+.stats a{display:block}
+.stats b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(2.4rem,4vw,3.4rem);line-height:1;font-variant-numeric:lining-nums}
+.stats span{font-size:13px;color:var(--ink-3);font-weight:500}
+.stats a:hover b{color:var(--accent)}
+.hero .photo{grid-column:8/13;position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:4px;background:var(--bg-2)}
+.hero .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;transform:scale(1.06);animation:settle 1.6s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes settle{to{transform:scale(1)}}
+.hero .photo figcaption{position:absolute;left:14px;bottom:12px;font-size:12px;color:#fff;opacity:.85;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+@media (max-width:860px){.hero .left,.hero .photo{grid-column:1/-1}.hero .photo{margin-top:40px;aspect-ratio:4/3}}
+
+/* section heads */
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;padding:20px 0 32px;border-top:1px solid var(--ink)}
+.sec-head h2{font-family:var(--display);font-weight:400;font-size:clamp(2.4rem,4.5vw,3.75rem);line-height:1;letter-spacing:-.02em}
+.sec-head h2 span{font-family:var(--sans);font-size:13px;font-weight:500;color:var(--ink-3);letter-spacing:.04em;vertical-align:super;margin-left:10px}
+.sec-head a{font-size:14px;font-weight:500;white-space:nowrap}
+.sec-head a:hover{color:var(--accent)}
+section{padding:clamp(56px,8vw,112px) 0 0}
+
+/* writing: one lead story, two beside it, then a quiet list */
+.stories{row-gap:40px}
+.lead-story{grid-column:1/7}
+.side-story{grid-column:span 3;border-left:1px solid var(--rule);padding-left:clamp(16px,2vw,32px)}
+.kick{font-size:13px;font-weight:500;color:var(--ink-3);letter-spacing:.01em}
+.kick i{font-style:normal;color:var(--accent)}
+.lead-story h3{font-family:var(--display);font-weight:400;font-size:clamp(2rem,3.4vw,3rem);line-height:1.04;letter-spacing:-.015em;margin:14px 0 16px;text-wrap:balance}
+.lead-story p{font-family:var(--text);font-size:19px;line-height:1.55;color:var(--ink-2)}
+.side-story h3{font-family:var(--display);font-weight:400;font-size:clamp(1.5rem,2vw,1.85rem);line-height:1.1;margin:12px 0 12px;text-wrap:balance}
+.side-story p{font-family:var(--text);font-size:16px;line-height:1.5;color:var(--ink-2)}
+.stories a:hover h3{color:var(--accent)}
+@media (max-width:960px){.lead-story{grid-column:1/-1}.side-story{grid-column:span 6;border:0;padding:0}}
+@media (max-width:600px){.side-story{grid-column:1/-1}}
+.rows{margin-top:56px;columns:2;column-gap:clamp(16px,4vw,64px)}
+.rows li{break-inside:avoid}
+.rows a{display:grid;grid-template-columns:1fr auto;gap:16px;padding:14px 0;border-top:1px solid var(--rule);align-items:baseline}
+.rows .t{font-family:var(--text);font-size:17px;line-height:1.35}
+.rows time{font-size:13px;color:var(--ink-3);font-variant-numeric:tabular-nums;white-space:nowrap}
+.rows a:hover .t{color:var(--accent)}
+@media (max-width:760px){.rows{columns:1}}
+
+/* lectures: an indigo band, edge to edge */
+.band{background:var(--band);color:var(--band-ink);margin-top:clamp(72px,10vw,128px);padding:clamp(56px,8vw,104px) 0}
+.band .sec-head{border-color:var(--band-ink)}
+.band .sec-head span,.band .muted{color:var(--band-2)}
+.band .intro{grid-column:1/5;font-family:var(--text);font-size:20px;line-height:1.5;opacity:.9}
+.band .intro a{display:inline-block;margin-top:24px;font-family:var(--sans);font-size:14px;font-weight:600;border:1px solid var(--band-ink);border-radius:999px;padding:10px 18px}
+.band .intro a:hover{background:var(--band-ink);color:var(--band)}
+.parts{grid-column:6/13}
+.parts li{display:grid;grid-template-columns:2.5rem 1fr 7rem 3.2rem;gap:16px;align-items:center;padding:14px 0;border-top:1px solid rgba(255,255,255,.16)}
+.parts .n{font-family:var(--display);font-size:24px;color:var(--band-2)}
+.parts .t{font-family:var(--display);font-size:clamp(20px,2vw,26px);line-height:1.1}
+.parts .bar{height:2px;background:rgba(255,255,255,.14);position:relative}
+.parts .bar i{position:absolute;inset:0 auto 0 0;background:var(--band-2);width:var(--w);transform-origin:left;transform:scaleX(0);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.parts.on .bar i{transform:scaleX(1)}
+.parts li:nth-child(2) i{transition-delay:.08s}.parts li:nth-child(3) i{transition-delay:.16s}.parts li:nth-child(4) i{transition-delay:.24s}.parts li:nth-child(5) i{transition-delay:.32s}.parts li:nth-child(6) i{transition-delay:.4s}.parts li:nth-child(7) i{transition-delay:.48s}
+.parts .h{font-size:13px;text-align:right;font-variant-numeric:tabular-nums;color:var(--band-2)}
+@media (max-width:900px){.band .intro,.parts{grid-column:1/-1}.parts{margin-top:40px}.parts li{grid-template-columns:2rem 1fr 3.2rem}.parts .bar{display:none}}
+
+/* films */
+.films{row-gap:32px}
+.film-lead{grid-column:1/8}
+.film-lead img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
+.film-lead h3{font-family:var(--display);font-weight:400;font-size:clamp(2rem,3vw,2.75rem);line-height:1.05;margin:18px 0 10px}
+.film-lead p{font-family:var(--text);font-size:17px;color:var(--ink-2);max-width:36rem}
+.film-more{grid-column:8/13;display:grid;grid-template-columns:1fr 1fr;gap:24px 20px;align-content:start}
+.film-more img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.film-more a{display:block;overflow:hidden}
+.film-more a:hover img{transform:scale(1.03)}
+.film-more h3{font-family:var(--display);font-weight:400;font-size:20px;line-height:1.15;margin-top:10px}
+.films a:hover h3{color:var(--accent)}
+@media (max-width:900px){.film-lead,.film-more{grid-column:1/-1}}
+
+/* research with engravings */
+.papers{row-gap:48px}
+.paper{grid-column:span 4;display:block}
+.paper .plate{height:200px;background:var(--accent);-webkit-mask:var(--src) left bottom/contain no-repeat;mask:var(--src) left bottom/contain no-repeat;margin-bottom:24px;opacity:.9}
+.paper h3{font-family:var(--display);font-weight:400;font-size:clamp(1.5rem,2vw,1.9rem);line-height:1.1;margin:10px 0;text-wrap:balance}
+.paper p{font-family:var(--text);font-size:16px;color:var(--ink-2)}
+.paper:hover h3{color:var(--accent)}
+@media (max-width:900px){.paper{grid-column:1/-1}.paper .plate{height:140px}}
+
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips a{display:inline-flex;gap:8px;align-items:baseline;padding:10px 16px;border:1px solid var(--rule);border-radius:999px;font-size:15px;transition:border-color .2s,background .2s}
+.chips a span{font-size:12px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.chips a:hover{border-color:var(--accent);color:var(--accent)}
+
+footer{margin-top:clamp(96px,12vw,160px);padding:48px 0 120px;border-top:1px solid var(--ink)}
+footer .grid>*{grid-column:span 6}
+footer .mark{font-size:40px}
+footer p{font-family:var(--text);font-size:16px;color:var(--ink-2);margin-top:16px;max-width:30rem}
+footer ul{display:grid;grid-template-columns:1fr 1fr;gap:8px 24px;font-size:14px;font-weight:500;align-content:start}
+footer ul a:hover{color:var(--accent)}
+@media (max-width:760px){footer .grid>*{grid-column:1/-1}footer ul{margin-top:32px}}
+
+/* reading page */
+.opening{padding:clamp(40px,7vw,96px) 0 clamp(32px,4vw,56px);row-gap:24px}
+.opening .crumbs{grid-column:1/-1;font-size:13px;font-weight:500;color:var(--ink-3)}
+.opening .crumbs a{color:var(--accent)}
+.opening h1{grid-column:1/11;font-family:var(--display);font-weight:400;font-size:clamp(3rem,7.5vw,6.5rem);line-height:.95;letter-spacing:-.03em;text-wrap:balance}
+.opening .dek{grid-column:1/8;font-family:var(--text);font-style:italic;font-size:clamp(19px,1.8vw,23px);line-height:1.45;color:var(--ink-2)}
+.byline{grid-column:1/-1;display:flex;gap:28px;flex-wrap:wrap;padding-top:24px;border-top:1px solid var(--rule);font-size:14px}
+.byline span{color:var(--ink-3)}.byline b{font-weight:500;color:var(--ink);margin-left:6px}
+@media (max-width:860px){.opening h1,.opening .dek{grid-column:1/-1}}
+.reading{padding-top:clamp(24px,4vw,56px)}
+.reading aside{grid-column:1/4;position:sticky;top:24px;align-self:start;font-size:13px;color:var(--ink-3)}
+.reading aside h2{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px;color:var(--ink-2)}
+.reading aside li{padding:6px 0;border-top:1px solid var(--rule)}
+.reading aside a:hover{color:var(--accent)}
+.prose{grid-column:4/10;font-family:var(--text);font-size:20px;line-height:1.7;font-variant-numeric:oldstyle-nums}
+.prose p+p{margin-top:1.15em}
+.prose>p:first-child{font-size:23px;line-height:1.6}
+@media (max-width:960px){.reading aside{display:none}.prose{grid-column:1/-1;max-width:38rem;margin:0 auto}}
+.endmatter{grid-column:4/10;margin-top:64px;padding:32px;background:var(--bg-2);border-radius:6px;font-size:14px;line-height:1.6}
+.endmatter dl{display:grid;grid-template-columns:8rem 1fr;gap:10px 16px;margin:0}
+.endmatter dt{color:var(--ink-3);font-weight:500}.endmatter dd{margin:0;font-family:var(--text);font-size:16px}
+.endmatter a{color:var(--accent)}
+@media (max-width:960px){.endmatter{grid-column:1/-1}}
+.progress{position:fixed;top:0;left:0;right:0;height:3px;background:var(--accent);transform-origin:left;transform:scaleX(0);z-index:20}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.parts .bar i{transform:none}}
+</style>
+</head>
+<body>
+
+<div class="page"><header class="top"><a class="mark" href="index.html">Sashi Sivramkrishna</a><nav aria-label="Sections"><a class="sec" href="#">Writing</a><a class="sec" href="#">Research</a><a class="sec" href="#">Lectures</a><a class="sec" href="#">Films</a><a class="sec" href="#">Index</a><a class="search" href="#"><svg width="14" height="14" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.75" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.75 12.75 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></a><button class="toggle" type="button" data-theme-toggle><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.75a7.25 7.25 0 0 1 0 14.5z" fill="currentColor"/></svg></button></nav></header></div>
+<main>
+<section class="page" style="padding-top:0"><div class="grid hero">
+  <div class="left">
+    <p class="role">Economist &amp; historian</p>
+    <h1>Sashi <em>Sivramkrishna</em></h1>
+    <p class="lead">How money works, where the rupee came from, and what the iron, forests and gold of southern India tell us about its past. Columns, papers, lectures and films, all in one place.</p>
+    <div class="stats">
+      <a href="#writing"><b data-count="112">112</b><span>Columns &amp; essays</span></a>
+      <a href="#research"><b data-count="31">31</b><span>Papers</span></a>
+      <a href="#lectures"><b data-count="125">125</b><span>Lectures</span></a>
+      <a href="#films"><b data-count="5">5</b><span>Films</span></a>
+    </div>
+  </div>
+  <figure class="photo"><img src="../img/sashi.webp" alt="Sashi Sivramkrishna at the foot of a standing stone"></figure>
+</div></section>
+
+<section class="page" id="writing">
+  <div class="sec-head"><h2>Writing<span>112</span></h2><a href="#">All writing →</a></div>
+  <div class="grid stories">
+    <a class="lead-story" href="essay.html"><span class="kick"><i>Moneycontrol</i> · 22 May 2025 · Latest</span><h3>Bond yields and downgrades: Debunking the mainstream economic myths</h3><p>Moody’s recent downgrade of US debt rattled bond markets, triggering sharp moves in yields. But dig deeper, and you’ll find a more complex reality behind the headlines</p></a>
+    <a class="side-story" href="essay.html"><span class="kick"><i>Moneycontrol</i> · 14 May 2025</span><h3>Does converting yuan into gold pose a threat to the dollar?</h3><p>A thriving foreign exchange market facilitates speculation in the dollar and adds to its…</p></a><a class="side-story" href="essay.html"><span class="kick"><i>Moneycontrol</i> · 30 April 2025</span><h3>Utah pays vendors in gold: Toward a gold standard?</h3><p>As Utah moves to let vendors accept gold and silver as payment, some see the glint of a gold standard revival. But beneath the shine lies a…</p></a>
+  </div>
+  <ul class="rows"><li><a href="essay.html"><span class="t">Trump’s diktats are undermining the dollar as international currency</span><time>17 April 2025</time></a></li><li><a href="essay.html"><span class="t">The Mar-a-Lago Accord: An imminent proposal to restructure the global financial order</span><time>2 April 2025</time></a></li><li><a href="essay.html"><span class="t">Trump’s tariff gambit sparks dollar dominance debate</span><time>21 March 2025</time></a></li><li><a href="essay.html"><span class="t">Deconstructing the DOGE narrative about government debt</span><time>10 March 2025</time></a></li><li><a href="essay.html"><span class="t">Why is everyone chasing gold?</span><time>25 February 2025</time></a></li><li><a href="essay.html"><span class="t">Trump 2.0: A nightmare for macroeconomic policymakers</span><time>20 February 2025</time></a></li><li><a href="essay.html"><span class="t">Neoliberalism is dead, long live neoliberalism</span><time>31 January 2025</time></a></li><li><a href="essay.html"><span class="t">A 90-hour work week makes you a poor consumer -- and your company a poorer producer</span><time>15 January 2025</time></a></li></ul>
+</section>
+
+<section class="band" id="lectures"><div class="page">
+  <div class="sec-head"><h2>Lectures<span>125</span></h2><a href="#">All lectures →</a></div>
+  <div class="grid">
+    <div class="intro"><p>Macroeconomics from a Modern Money Theory perspective. A complete course in 125 short lectures, about 23 hours, from what money is to crises read through sectoral balances. Every lecture has a transcript.</p><a href="#">Start with lecture one</a></div>
+    <ol class="parts"><li><span class="n">1</span><span class="t">Macroeconomics &amp; Money</span><span class="bar"><i style="--w:65.5%"></i></span><span class="h">3:09</span></li><li><span class="n">2</span><span class="t">Fiscal Policy</span><span class="bar"><i style="--w:89.4%"></i></span><span class="h">4:18</span></li><li><span class="n">3</span><span class="t">Modern Banking &amp; Credit</span><span class="bar"><i style="--w:80.4%"></i></span><span class="h">3:51</span></li><li><span class="n">4</span><span class="t">Monetary Policy &amp; Central Bank Operations</span><span class="bar"><i style="--w:100.0%"></i></span><span class="h">4:48</span></li><li><span class="n">5</span><span class="t">Inflation, Profits &amp; Unemployment</span><span class="bar"><i style="--w:66.3%"></i></span><span class="h">3:11</span></li><li><span class="n">6</span><span class="t">International Country Studies</span><span class="bar"><i style="--w:76.3%"></i></span><span class="h">3:40</span></li><li><span class="n">7</span><span class="t">Summary and Conclusion</span><span class="bar"><i style="--w:6.6%"></i></span><span class="h">0:19</span></li></ol>
+  </div>
+</div></section>
+
+<section class="page" id="films">
+  <div class="sec-head"><h2>Films<span>5</span></h2><a href="#">All films →</a></div>
+  <div class="grid films">
+    <a class="film-lead" href="#"><img src="../img/pawgur.webp" alt=""><span class="kick" style="display:block;margin-top:18px"><i>Docufiction</i> · 2026</span><h3>The Incidents at Pawgur, 1830</h3><p>Amid the stark landscapes of Pavagada in southern India, a fleeting UFO encounter draws two researchers and a local explorer into a journey that spans centuries. They retrace the path of a 19th century British surveyor whose…</p></a>
+    <div class="film-more"><a href="#"><img src="../img/indigo-factory.webp" alt="" loading="lazy"><span class="kick">Documentary · 60 min</span><h3>The Indigo Factory</h3></a><a href="#"><img src="../img/curse-of-talakad.webp" alt="" loading="lazy"><span class="kick">Documentary · 47 min</span><h3>The Curse of Talakad</h3></a><a href="#"><img src="../img/a-looming-past.webp" alt="" loading="lazy"><span class="kick">Documentary · 54 min</span><h3>A Looming Past</h3></a><a href="#"><img src="../img/yes-we-can.webp" alt="" loading="lazy"><span class="kick">Documentary · 55 min</span><h3>Yes We Can</h3></a></div>
+  </div>
+</section>
+
+<section class="page" id="research">
+  <div class="sec-head"><h2>Research<span>31</span></h2><a href="#">All research →</a></div>
+  <div class="grid papers"><a class="paper" href="essay.html"><div class="plate" style="--src:url(../img/forge.png)" aria-hidden="true"></div><span class="kick"><i>Essays in Economic &amp; Business History</i> · 2023</span><h3>George Gunton&#x27;s divergent view on the origin of the Great Divergence: The dynamics of social wants in England and India</h3><p>This article recovers the overlooked work of nineteenth-century economist George Gunton, who argued that the Great Divergence was driven by…</p></a><a class="paper" href="essay.html"><div class="plate" style="--src:url(../img/plough.png)" aria-hidden="true"></div><span class="kick"><i>NMIMS Journal of Economics &amp; Public Policy</i> · 2019</span><h3>The crux of the Argentine paradox: a sectoral financial balances perspective</h3><p>The author uses a sectoral financial balances framework to argue that Argentina&#x27;s recurring economic crises stem from the private domestic sector&#x27;s…</p></a><a class="paper" href="essay.html"><div class="plate" style="--src:url(../img/furnace.png)" aria-hidden="true"></div><span class="kick"><i>Studies in Business and Economics</i> · 2019</span><h3>Macroeconomic implications of US sanctions on Iran: a sectoral financial balances analysis</h3><p>This paper uses the sectoral financial balances model to analyze the macroeconomic impact of US sanctions on Iran&#x27;s economy. It argues that domestic…</p></a></div>
+</section>
+
+<section class="page" id="index">
+  <div class="sec-head"><h2>Subjects<span>19</span></h2></div>
+  <div class="chips"><a href="#">Central banks and monetary policy<span>52</span></a><a href="#">Fiscal policy and deficits<span>44</span></a><a href="#">Economic thought and economists<span>37</span></a><a href="#">India&#x27;s economy and budgets<span>37</span></a><a href="#">Modern Money Theory<span>33</span></a><a href="#">Country crises and sectoral balances<span>23</span></a><a href="#">Industry, firms and markets<span>23</span></a><a href="#">Banking and credit<span>19</span></a><a href="#">The dollar and the world economy<span>19</span></a><a href="#">The rupee and monetary history<span>16</span></a><a href="#">Development and poverty<span>15</span></a><a href="#">Environmental history<span>11</span></a><a href="#">Francis Buchanan and Mysore<span>10</span></a><a href="#">Digital money and crypto<span>8</span></a><a href="#">Iron, steel and forests<span>8</span></a><a href="#">Gold<span>7</span></a><a href="#">The Great Divergence<span>4</span></a><a href="#">Gold mining in Nilgiri-Wayanad<span>3</span></a><a href="#">Agriculture and contract farming<span>1</span></a></div>
+</section>
+</main>
+<footer class="page"><div class="grid"><div><a class="mark" href="index.html">Sashi Sivramkrishna</a>
+<p>Economist and historian. MA in economics, University of Bombay; PhD, Cornell. Every piece links to where it first appeared and is reproduced with his permission. Engravings from Francis Buchanan’s <i>Journey</i> (1807).</p></div>
+<ul><li><a href="#">YouTube</a></li><li><a href="#">Academia.edu</a></li><li><a href="#">Udemy course</a></li><li><a href="#">RSS feed</a></li><li><a href="#">Full text for machines</a></li></ul></div></footer>
+<aside class="proto-switch" aria-label="Prototype switcher"><a href="../d/index.html">D · Quiet + Index</a><a href="../a/index.html">A</a><a href="../b/index.html" aria-current=page>B</a><a href="../c/index.html">C</a><a href="essay.html">Reading page →</a></aside>
+<style>
+.proto-switch{position:fixed;z-index:50;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:2px;padding:4px;border-radius:999px;
+  background:rgba(20,20,28,.88);backdrop-filter:blur(8px);font:500 12px/1 system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.18);white-space:nowrap}
+.proto-switch a{color:#c9cbd6;padding:8px 12px;border-radius:999px;text-decoration:none}
+.proto-switch a:hover{color:#fff}
+.proto-switch a[aria-current]{background:#fff;color:#111}
+@media (max-width:520px){.proto-switch a{padding:8px 8px}}
+@media print{.proto-switch{display:none}}
+</style>
+<script>
+const root=document.documentElement;
+const isDark=()=>(root.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))==="dark";
+for(const b of document.querySelectorAll("[data-theme-toggle]")){
+  const label=()=>b.setAttribute("aria-label",isDark()?"Switch to light theme":"Switch to dark theme");
+  b.addEventListener("click",()=>{const n=isDark()?"light":"dark";root.dataset.theme=n;try{localStorage.setItem("theme",n)}catch(e){}label()});label();
+}
+</script>
+<script>
+const parts=document.querySelector(".parts");
+new IntersectionObserver((es,o)=>{for(const x of es)if(x.isIntersecting){parts.classList.add("on");o.disconnect()}},{threshold:.3}).observe(parts);
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches)for(const b of document.querySelectorAll("[data-count]")){
+  const n=+b.dataset.count,t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/1400);b.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
+</script>
+</body>
+</html>

@@ -1,0 +1,856 @@
+{
+ "meta": {
+  "work_id": 28409565,
+  "title": "China’s macroeconomic policy options: A sectoral financial balances perspective",
+  "title_printed": "CHINA’S MACROECONOMIC POLICY OPTIONS: A SECTORAL FINANCIAL BALANCES PERSPECTIVE",
+  "authors": [
+   "Sivramkrishna Sashi"
+  ],
+  "date": null,
+  "venue": "more",
+  "kind": "journal_article",
+  "standfirst": null,
+  "source_url": "https://www.academia.edu/28409565/CHINAS_MACROECONOMIC_POLICY_OPTIONS_A_SECTORAL_FINANCIAL_BALANCES_PERSPECTIVE",
+  "academia": {
+   "work_id": 28409565,
+   "title": "CHINA'S MACROECONOMIC POLICY OPTIONS: A SECTORAL FINANCIAL BALANCES PERSPECTIVE",
+   "url": "https://www.academia.edu/28409565/CHINAS_MACROECONOMIC_POLICY_OPTIONS_A_SECTORAL_FINANCIAL_BALANCES_PERSPECTIVE",
+   "venue": "more",
+   "year": null,
+   "abstract": "This paper attempts to discern the macroeconomic policy options open to China after its stock market crash in August 2015. While several facts and figures on different facets of the Chinese economy keep pouring in – high levels household savings, rising indebtedness of private sector, slowing GDP growth rates, contracting current account surplus, and many more – it is difficult to get a holistic picture of the Chinese macroeconomy and the policy options that it has in wake of the significant changes taking place. The Sectoral Financial Balances (SFB) model, which has its basis in a simple accounting identity, provides a simple, consistent and logical framework that can help us work through the fog and put these facts and figures in perspective. At the same it allows us to trace the movement of the economy through time and draw insights into the possible trajectory of the economy given trends in various macroeconomic parameters. From our analysis, can we say that China is heading towards a major crisis? And what could be the possible policy response of the Chinese government in averting such a crisis? These are important questions that need urgent answers.",
+   "attachment_id": 48750051,
+   "download_url": "https://www.academia.edu/attachments/48750051/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/48750051/thumbnails/1.jpg"
+  },
+  "flags": [
+   "model marked footnotes or references as clutter; kept them"
+  ],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-r0",
+    "kind": "page_header",
+    "text": "Studies in Business and Economics no. 11(1)/2016",
+    "why": "page_header"
+   },
+   {
+    "page": 1,
+    "region": "p0-r12",
+    "kind": "page_number",
+    "text": "- 152 -",
+    "why": "page_number"
+   },
+   {
+    "page": 1,
+    "region": "p0-r13",
+    "kind": "page_footer",
+    "text": "- 10.1515/sbe-2016-0013",
+    "why": "page_footer"
+   },
+   {
+    "page": 1,
+    "region": "p0-r14",
+    "kind": "page_footer",
+    "text": "Downloaded from PubFactory at 08/19/2016 05:13:39PM",
+    "why": "page_footer"
+   },
+   {
+    "page": 1,
+    "region": "p0-r15",
+    "kind": "page_footer",
+    "text": "via free access",
+    "why": "page_footer"
+   },
+   {
+    "page": 2,
+    "region": "p1-r0",
+    "kind": "page_header",
+    "text": "Studies in Business and Economics no. 11(1)/2016",
+    "why": "page_header"
+   },
+   {
+    "page": 2,
+    "region": "p1-r6",
+    "kind": "page_number",
+    "text": "- 153 -",
+    "why": "page_number"
+   },
+   {
+    "page": 2,
+    "region": "p1-r7",
+    "kind": "page_footer",
+    "text": "Downloaded from PubFactory at 08/19/2016 05:13:39PM - 10.1515/sbe-2016-0013 via free access",
+    "why": "page_footer"
+   },
+   {
+    "page": 3,
+    "region": "p2-r0",
+    "kind": "page_header",
+    "text": "Studies in Business and Economics no. 11(1)/2016",
+    "why": "page_header"
+   },
+   {
+    "page": 3,
+    "region": "p2-r8",
+    "kind": "page_number",
+    "text": "- 154 -",
+    "why": "page_number"
+   },
+   {
+    "page": 3,
+    "region": "p2-r9",
+    "kind": "page_footer",
+    "text": "10.1515/sbe-2016-0013 Downloaded from PubFactory at 08/19/2016 05:13:39PM via free access",
+    "why": "page_footer"
+   },
+   {
+    "page": 4,
+    "region": "p3-r0",
+    "kind": "page_header",
+    "text": "Studies in Business and Economics no. 11(1)/2016",
+    "why": "page_header"
+   },
+   {
+    "page": 4,
+    "region": "p3-r4",
+    "kind": "caption",
+    "text": "Figure 1: The SFB template",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 4,
+    "region": "p3-r7",
+    "kind": "page_number",
+    "text": "- 155 -",
+    "why": "page_number"
+   },
+   {
+    "page": 4,
+    "region": "p3-r8",
+    "kind": "page_footer",
+    "text": "- 10.1515/sbe-2016-0013 Downloaded from PubFactory at 08/19/2016 05:13:39PM via free access",
+    "why": "page_footer"
+   },
+   {
+    "page": 5,
+    "region": "p4-r0",
+    "kind": "page_header",
+    "text": "Studies in Business and Economics no. 11(1)/2016",
+    "why": "page_header"
+   },
+   {
+    "page": 5,
+    "region": "p4-r3",
+    "kind": "caption",
+    "text": "Source: http://www.tradingeconomics.com/china/government-budget",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 5,
+    "region": "p4-r9",
+    "kind": "page_number",
+    "text": "- 156 -",
+    "why": "page_number"
+   },
+   {
+    "page": 5,
+    "region": "p4-r10",
+    "kind": "page_footer",
+    "text": "- 10.1515/sbe-2016-0013 Downloaded from PubFactory at 08/19/2016 05:13:39PM via free access",
+    "why": "page_footer"
+   },
+   {
+    "page": 6,
+    "region": "p5-r0",
+    "kind": "page_header",
+    "text": "Studies in Business and Economics no. 11(1)/2016",
+    "why": "page_header"
+   },
+   {
+    "page": 6,
+    "region": "p5-r5",
+    "kind": "page_number",
+    "text": "- 157 -",
+    "why": "page_number"
+   },
+   {
+    "page": 6,
+    "region": "p5-r6",
+    "kind": "page_footer",
+    "text": "10.1515/sbe-2016-0013",
+    "why": "page_footer"
+   },
+   {
+    "page": 6,
+    "region": "p5-r7",
+    "kind": "page_footer",
+    "text": "Downloaded from PubFactory at 08/19/2016 05:13:39PM",
+    "why": "page_footer"
+   },
+   {
+    "page": 6,
+    "region": "p5-r8",
+    "kind": "page_footer",
+    "text": "via free access",
+    "why": "page_footer"
+   },
+   {
+    "page": 7,
+    "region": "p6-r0",
+    "kind": "page_header",
+    "text": "Studies in Business and Economics no. 11(1)/2016",
+    "why": "page_header"
+   },
+   {
+    "page": 7,
+    "region": "p6-r5",
+    "kind": "page_number",
+    "text": "- 158 -",
+    "why": "page_number"
+   },
+   {
+    "page": 7,
+    "region": "p6-r6",
+    "kind": "page_footer",
+    "text": "- 10.1515/sbe-2016-0013",
+    "why": "page_footer"
+   },
+   {
+    "page": 7,
+    "region": "p6-r7",
+    "kind": "page_footer",
+    "text": "Downloaded from PubFactory at 08/19/2016 05:13:39PM",
+    "why": "page_footer"
+   },
+   {
+    "page": 7,
+    "region": "p6-r8",
+    "kind": "page_footer",
+    "text": "via free access",
+    "why": "page_footer"
+   },
+   {
+    "page": 8,
+    "region": "p7-r0",
+    "kind": "page_header",
+    "text": "Studies in Business and Economics no. 11(1)/2016",
+    "why": "page_header"
+   },
+   {
+    "page": 8,
+    "region": "p7-r4",
+    "kind": "page_number",
+    "text": "- 159 -",
+    "why": "page_number"
+   },
+   {
+    "page": 8,
+    "region": "p7-r5",
+    "kind": "page_footer",
+    "text": "- 10.1515/sbe-2016-0013 Downloaded from PubFactory at 08/19/2016 05:13:39PM via free access",
+    "why": "page_footer"
+   },
+   {
+    "page": 9,
+    "region": "p8-r0",
+    "kind": "page_header",
+    "text": "Studies in Business and Economics no. 11(1)/2016",
+    "why": "page_header"
+   },
+   {
+    "page": 9,
+    "region": "p8-r4",
+    "kind": "caption",
+    "text": "Source: http://www.tradingeconomics.com/china/external-debt-stocks-long-term-private-sector-dod-us-dollar-wb-data.html",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 9,
+    "region": "p8-r5",
+    "kind": "page_footer",
+    "text": "- 160 -",
+    "why": "page_footer"
+   },
+   {
+    "page": 9,
+    "region": "p8-r6",
+    "kind": "page_footer",
+    "text": "- 10.1515/sbe-2016-0013",
+    "why": "page_footer"
+   },
+   {
+    "page": 9,
+    "region": "p8-r7",
+    "kind": "page_footer",
+    "text": "Downloaded from PubFactory at 08/19/2016 05:13:39PM",
+    "why": "page_footer"
+   },
+   {
+    "page": 9,
+    "region": "p8-r8",
+    "kind": "page_footer",
+    "text": "via free access",
+    "why": "page_footer"
+   },
+   {
+    "page": 10,
+    "region": "p9-r0",
+    "kind": "page_header",
+    "text": "Studies in Business and Economics no. 11(1)/2016",
+    "why": "page_header"
+   },
+   {
+    "page": 10,
+    "region": "p9-r3",
+    "kind": "page_number",
+    "text": "- 161 -",
+    "why": "page_number"
+   },
+   {
+    "page": 10,
+    "region": "p9-r4",
+    "kind": "page_footer",
+    "text": "- 10.1515/sbe-2016-0013",
+    "why": "page_footer"
+   },
+   {
+    "page": 10,
+    "region": "p9-r5",
+    "kind": "page_footer",
+    "text": "Downloaded from PubFactory at 08/19/2016 05:13:39PM",
+    "why": "page_footer"
+   },
+   {
+    "page": 10,
+    "region": "p9-r6",
+    "kind": "page_footer",
+    "text": "via free access",
+    "why": "page_footer"
+   },
+   {
+    "page": 11,
+    "region": "p10-r0",
+    "kind": "page_header",
+    "text": "Studies in Business and Economics no. 11(1)/2016",
+    "why": "page_header"
+   },
+   {
+    "page": 11,
+    "region": "p10-r2",
+    "kind": "caption",
+    "text": "Sources: http://knoema.com/OECDNA2014/oecd-national-accounts-at-a-glance-2014?tsId=1053240 http://www.stats.gov.cn/english/PressRelease/201501/t20150120_671038.html http://www.indexmundi.com/facts/china/final-consumption-expenditure http://data.worldbank.org/indicator/NE.CON.PETC.ZS",
+    "why": "caption_inside_figure"
+   },
+   {
+    "page": 11,
+    "region": "p10-r6",
+    "kind": "page_footer",
+    "text": "- 162 - 10.1515/sbe-2016-0013 Downloaded from PubFactory at 08/19/2016 05:13:39PM via free access",
+    "why": "page_footer"
+   },
+   {
+    "page": 12,
+    "region": "p11-r0",
+    "kind": "page_header",
+    "text": "Studies in Business and Economics no. 11(1)/2016",
+    "why": "page_header"
+   },
+   {
+    "page": 12,
+    "region": "p11-r7",
+    "kind": "page_number",
+    "text": "- 163 -",
+    "why": "page_number"
+   },
+   {
+    "page": 12,
+    "region": "p11-r8",
+    "kind": "page_footer",
+    "text": "- 10.1515/sbe-2016-0013 Downloaded from PubFactory at 08/19/2016 05:13:39PM via free access",
+    "why": "page_footer"
+   },
+   {
+    "page": 1,
+    "region": "p0-r1#0",
+    "kind": "text",
+    "text": "DOI 10.1515/sbe-2016-0013",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r5#0",
+    "kind": "text",
+    "text": "School of Business Management",
+    "why": "clutter"
+   },
+   {
+    "page": 1,
+    "region": "p0-r6#0",
+    "kind": "text",
+    "text": "Narsee Monjee Institute of Management Studies, Bengaluru, India",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [
+    {
+     "id": 60,
+     "kind": "footnote",
+     "text": "Notes: 1 Reuters, China defends devaluation, sees “limited” impact, 29 Aug 2015, available at: http://www.cnbc.com/2015/08/29/china-defends-devaluation-sees-limited-impact.html 2 Christine Lagarde, Th"
+    }
+   ],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-r7",
+   "kind": "section_header",
+   "text": "Abstract:",
+   "id": 6
+  },
+  {
+   "page": 1,
+   "region": "p0-r8#0",
+   "kind": "text",
+   "text": "This paper attempts to discern the macroeconomic policy options open to China after its stock market crash in August 2015. While several facts and figures on different facets of the Chinese economy keep pouring in – high levels household savings, rising indebtedness of private sector, slowing GDP growth rates, contracting current account surplus, and many more – it is difficult to get a holistic picture of the Chinese macroeconomy and the policy options that it has in wake of the significant changes taking place. The Sectoral Financial Balances (SFB) model, which has its basis in a simple accounting identity, provides a simple, consistent and logical framework that can help us work through the fog and put these facts and figures in perspective. At the same it allows us to trace the movement of the economy through time and draw insights into the possible trajectory of the economy given trends in various macroeconomic parameters. From our analysis, can we say that China is heading towards a major crisis? And what could be the possible policy response of the Chinese government in averting such a crisis? These are important questions that need urgent answers.",
+   "id": 7
+  },
+  {
+   "page": 1,
+   "region": "p0-r9#0",
+   "kind": "text",
+   "text": "Key words: China, macroeconomic policy, Sectoral financial balances, fiscal deficit, stock market crash",
+   "id": 8
+  },
+  {
+   "page": 1,
+   "region": "p0-r10",
+   "kind": "section_header",
+   "text": "1. Introduction",
+   "id": 9
+  },
+  {
+   "page": 1,
+   "region": "p0-r11#0",
+   "kind": "text",
+   "text": "August 24, 2015; a Black Monday for stock markets across the world. The collapse began in China but the effects reverberated through the day and throughout the world, wiping out hundreds of billions if not trillions of dollars of wealth. The crisis was supposedly triggered off by the devaluation of the Chinese yuan (CNY) on August 11 by some 2%, raising serious concerns about the state of the Chinese economy. This view was, however, questioned by Chinese authorities; the adjustment in the yuan was more in the nature of a realignment of the currency to the market rate. A more likely reason, according to them was the looming possibility at that time of an interest",
+   "id": 10
+  },
+  {
+   "page": 2,
+   "region": "p1-r1#0",
+   "kind": "text",
+   "text": "rate hike by the US Federal Reserve.ix Whatever may have been the cause of the crash there is no doubt that it has initiated a larger debate on an imminent slowdown in global economic growth. On the eve of 2016, Christine Lagarde, Managing Director of the International Monetary Fund (IMF) warned that “the prospect of rising interest rates in the US and China’s slowdown are contributing to uncertainty and higher economic volatility worldwide. Indeed, there has been a sharp deceleration in the growth of global trade, with the drop in commodity prices posing problems for resource-based economies.”x A global crisis then, if it does indeed turn out to be so, is forcing us to recognize the prominence of China and the possible repercussions that an economic perturbation there could have on the world. It is therefore not surprising that news and analysis started pouring in on the Chinese economy soon after the August meltdown; however, given the multitude of interrelated variables – exchange rates, current account balances on China’s balance of payments, slowdown in GDP growth, low levels of household consumption, high debt of private corporate sector, and so on – it is difficult to get an aggregate picture of the state of the Chinese economy. This paper is an attempt to put together several stylized facts and figures into a theoretical framework that not only presents us with a macroeconomic view of the Chinese economy but also sheds light on the possible direction its policy response. Before proceeding with our objective, we introduce the simple but much neglected and possibly unknown (especially to mainstream economists) macroeconomic model – the Sectoral Financial Balances (SFB) model developed by the Post-Keynesian economist, Wynne Godley. We will then return to our analysis of the Chinese macroeconomy using the SFB framework.",
+   "id": 11
+  },
+  {
+   "page": 2,
+   "region": "p1-r2",
+   "kind": "section_header",
+   "text": "2. The Sectoral Financial Balances Model",
+   "id": 12
+  },
+  {
+   "page": 2,
+   "region": "p1-r3#0",
+   "kind": "text",
+   "text": "The SFB model builds on the double entry accounting axiom that every debit has a corresponding credit or for every asset there must be a corresponding liability. Unlike complicated and sometimes rather obscure dynamic stochastic general equilibrium (DSGE) models, the SFB model is built on fundamental accounting axioms that must hold true. If we divide an economy into three sectors namely the private domestic sector, the government sector and external sector then net financial asset accumulation across these sectors must sum to zero. In other words, for financial asset accumulation in one or at most two sectors there must be a corresponding accumulation of liabilities in at least one of the other sectors. Therefore,",
+   "id": 13
+  },
+  {
+   "page": 2,
+   "region": "p1-r4",
+   "kind": "formula",
+   "text": "(T – G) + (S – I) + (M – X) = 0 …. (1)",
+   "id": 14
+  },
+  {
+   "page": 2,
+   "region": "p1-r5#0",
+   "kind": "text",
+   "text": "where G = government expenditure, T = tax revenues, S = private sector savings, I = private sector investment, M = imports and X = exportsxi. Note that a current account surplus (deficit) where X – M > 0 (X – M < 0) implies outflow (inflow) of capital from (into) the domestic economy and accumulation of liabilities (assets) by foreigners. Rewriting equation (1) we get:",
+   "id": 15
+  },
+  {
+   "page": 3,
+   "region": "p2-r1",
+   "kind": "formula",
+   "text": "(S – I) = (G – T) + (X – M) …. (2)",
+   "id": 16
+  },
+  {
+   "page": 3,
+   "region": "p2-r2#0",
+   "kind": "text",
+   "text": "Equation (2) establishes that net asset accumulation of the private sector must entail a corresponding accumulation of liabilities by at least one of the two sectors; the government and/or the foreign sector/s.",
+   "id": 17
+  },
+  {
+   "page": 3,
+   "region": "p2-r3#0",
+   "kind": "text",
+   "text": "The SFB model can be mapped on to a 4-quadrant (Q-1 to Q-4) graph as in Figure 1. The SI line drawn at an angle of 45o through the origin is a set of points where (S – I) = 0. Consider point A on the SI line where given (S – I) = 0 we have from equation 2, (X – M) = – (G – T) where the latter can be written as (T – G) or a fiscal surplus. If (S – I) = 0, a positive current account balance must then be equal to a fiscal surplus.",
+   "id": 18
+  },
+  {
+   "page": 3,
+   "region": "p2-r4#0",
+   "kind": "text",
+   "text": "Now consider a point such as B where in absolute terms (X – M) > – (G – T). Therefore,",
+   "id": 19
+  },
+  {
+   "page": 3,
+   "region": "p2-r5",
+   "kind": "formula",
+   "text": "(X – M) – [– (G – T)] > 0 or (X – M) + (G – T) > 0",
+   "id": 20
+  },
+  {
+   "page": 3,
+   "region": "p2-r6#0",
+   "kind": "text",
+   "text": "From equation (2) we therefore have (S – I) > 0 at point B. In general all points to the right (left) of the SI line are points where S – I > 0 (S – I < 0) or the domestic private sector is accumulating a positive quantity of net financial assets (liabilities).",
+   "id": 21
+  },
+  {
+   "page": 3,
+   "region": "p2-r7#0",
+   "kind": "text",
+   "text": "The shaded area in the template where S – I > 0, i.e. where the domestic private sector is accumulating net financial assets is considered to be viable space for any economy to be in the longer-term. Post-Keynesian economics, in particular Modern Money Theory (MMT), has elaborately discussed the importance of this simple but essential fact. Drawing from Wray (2011) I briefly explain its logic. Let’s begin with a one-sector economy with only a domestic private sector. In such a case, financial assets by one person must be offset by financial liabilities of another; your account in a bank (asset) is offset by the bank’s liability to you (deposit). When you take a housing loan, the asset of the finance company (loan to you) to matched by your liability to the company (loan taken by you). While financial assets are always equal to financial liabilities, real assets can still be accumulated. Such real assets are not the liability of another agent in the economy. Consider buying a car; when you buy a car from a company on loan your IOU is the company’s asset while it is your financial liability. But the car is now an asset in your books of accounts that it not the liability of the company. While financial assets and liabilities cancel out each other, the car remains the real asset on your books; this is also called net worth or the total assets (financial assets + real assets) minus financial liabilities. To accumulate net financial assets it is necessary for the private sector as a whole to earn more than it spends (keeping aside real assets). This is, however possible if and only if there is a sector “outside” the",
+   "id": 22
+  },
+  {
+   "page": 4,
+   "region": "p3-r1#0",
+   "kind": "text",
+   "text": "private sector which accumulates financial liabilities. In an open economy with three sectors (private domestic, government and foreign sectors) this could be either the government sector (which runs fiscal deficits) and/or the foreigners (who allow the domestic economy to run a current account surplus) and thereby accumulate liabilities in the domestic economy.",
+   "id": 23
+  },
+  {
+   "page": 4,
+   "region": "p3-r2#0",
+   "kind": "text",
+   "text": "What happens if the private sector continually accumulates net financial liabilities? Although this may be possible for a limited period of time, a linear build-up is unsustainable as it would have to settle claims of a sector external to itself within a finite time horizon. In other words, it is spending more than its income; a proposition which cannot continue without end. In fact, if we look at data across most countries, both household and corporate sector savings are usually positive. For China, household savings stood at about 22% and corporate savings at about 20% in 2010 (Ma & Yi 2010). Usually the private sector strives to accumulate financial assets over and above real assets. If targets are not met, it is possible that the private sector revises its propensity to save. Based on these insights, we consider the shaded area in Figure 1 as financially viable and sustainable for an economy.",
+   "id": 24
+  },
+  {
+   "page": 4,
+   "region": "p3-r3",
+   "kind": "figure",
+   "src": "data/clean/figures/28409565/p3-r3.webp",
+   "alt": "A diagram titled The SFB template showing a coordinate system with four quadrants, a diagonal line labeled SI, a shaded region, and two points labeled A and B.",
+   "caption": "Figure 1: The SFB template",
+   "figure_kind": "diagram",
+   "text": "",
+   "image_text": "Figure 1: The SFB template",
+   "id": 25
+  },
+  {
+   "page": 4,
+   "region": "p3-r5",
+   "kind": "section_header",
+   "text": "3. Changes in China’s Sectoral Financial Balances",
+   "id": 26
+  },
+  {
+   "page": 4,
+   "region": "p3-r6#0",
+   "kind": "text",
+   "text": "Let me begin with (G – T) or the government fiscal deficit. The case of China is little different from the rest of the world. While local governments run a deficit, the Chinese central government usually runs a budget surplus, providing resources to the former. Schramm (2015, p. 247) provides a breakup of governmental finances for the",
+   "id": 27
+  },
+  {
+   "page": 5,
+   "region": "p4-r1#0",
+   "kind": "text",
+   "text": "year 2011; the overall budget deficit was 1% with a central government surplus of 7% of GDP and local government deficits of 8%. Typically China’s deficits have remained between 1-2% of GDP. Even the need for stimulus spending in response to the global crisis of 2008 raised the Chinese deficit to just 2.8% in 2010. Figure 2 shows overall Chinese budget surplus/deficit between the years 2006 and 2014.",
+   "id": 28
+  },
+  {
+   "page": 5,
+   "region": "p4-r2",
+   "kind": "figure",
+   "src": "data/clean/figures/28409565/p4-r2.webp",
+   "alt": "A bar chart showing China's government budget as a percentage of GDP for the years 2006 and 2007.",
+   "caption": "Source: http://www.tradingeconomics.com/china/government-budget",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Figure 2: China's Fiscal Balance",
+   "id": 29
+  },
+  {
+   "page": 5,
+   "region": "p4-r4#0",
+   "kind": "text",
+   "text": "A specific fiscal deficit capxii would constrain the achievable space available to the domestic economy. In Figure 1, only the shaded area above the dotted horizontal line should be considered relevant. The question is whether China has such a self-imposed constraint. An interesting report in the Nikkei Asian Review mentions that: Few are aware that China has set a target of holding its ratio of fiscal deficit to gross domestic product to within 3%. Beijing had essentially kept that target under wraps before it embarked on a 4 trillion yuan ($645 billion at the current exchange rate) economic stimulus program in response to the crisis triggered by the Lehman Brothers collapse in 2008.",
+   "id": 30
+  },
+  {
+   "page": 5,
+   "region": "p4-r5#0",
+   "kind": "text",
+   "text": "… Under President Xi Jinping, who took office in autumn 2012, the government has maintained the target by avoiding massive outlays in the face of a slowing economy (Takahashi 2015).",
+   "id": 31
+  },
+  {
+   "page": 5,
+   "region": "p4-r6#0",
+   "kind": "text",
+   "text": "The cap on fiscal deficits has been set on account of the fear of inflation; one of the triggers for the Tiananmen Square pro-democracy protests of 1989 was high inflation rates of nearly 20%.",
+   "id": 32
+  },
+  {
+   "page": 5,
+   "region": "p4-r7#0",
+   "kind": "text",
+   "text": "If irresponsible spending were to trigger a price surge that fuelled social instability, it would shake the foundations of the Xi administration. Officials in the Chinese Communist Party have insisted that even the tiniest signs of inflation must be removed (ibid).",
+   "id": 33
+  },
+  {
+   "page": 5,
+   "region": "p4-r8#0",
+   "kind": "text",
+   "text": "The final element in the SFB equation is the external sector or current account balance, which can be either negative (a deficit) or positive (surplus). The current account on the balance of payments is a key driver of the Chinese economy. While",
+   "id": 34
+  },
+  {
+   "page": 6,
+   "region": "p5-r1#0",
+   "kind": "text",
+   "text": "China has consistently realized a surplus on its current account ever since the mid-1990s, steep growth in current account surpluses began from the early 2000s, peaking in 2008 at 10% of GDP. However, since then the surplus has shown a marked downward trend and now stands at a mere 2% of GDP. The general feeling is that the recent devaluation in the yuan was a last bid effort to boost its dwindling exports, which at best only partially true. Figure 3 indicates China’s robust balance of trade surplus although Figure 4 cautions that it is a sharper decline in growth of imports which have contributed to a growing positive balance of trade rather than a growth of exports.",
+   "id": 35
+  },
+  {
+   "page": 6,
+   "region": "p5-r2",
+   "kind": "figure",
+   "src": "data/clean/figures/28409565/p5-r2.webp",
+   "alt": "Two line charts showing the trends in Chinese imports, exports, and balance of trade in absolute US dollars and percentage growth from 2006 to 2014.",
+   "caption": null,
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Figure 3: Chinese Imports, Exports & Balance of Trade",
+   "id": 36
+  },
+  {
+   "page": 6,
+   "region": "p5-r3",
+   "kind": "figure",
+   "src": "data/clean/figures/28409565/p5-r3.webp",
+   "alt": "A line chart showing the percentage growth of Chinese imports, exports, and balance of trade from 2006 to 2014.",
+   "caption": null,
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Figure 4: % Growth in Chinese Imports, Exports & Balance of Trade",
+   "id": 37
+  },
+  {
+   "page": 6,
+   "region": "p5-r4#0",
+   "kind": "text",
+   "text": "The current account balance trend for China is, however, quite different from its balance of trade; the former showing a secular decline since the 2008 global recession (Figure 5). The declining current account surplus despite a growing trade surplus is because of the growing deficit in the non-tradable component of China’s current account (Figure 6). A negative investment income arising due to yields on",
+   "id": 38
+  },
+  {
+   "page": 7,
+   "region": "p6-r1#0",
+   "kind": "text",
+   "text": "China’s overseas assets (2.9%) being half that of its overseas liabilities between 2004 and 2013 (Zhang & Tan 2014, p. 8) has eaten away a significant portion of its positive trade balance, leaving it with a shrinking current account surplus.",
+   "id": 39
+  },
+  {
+   "page": 7,
+   "region": "p6-r2",
+   "kind": "figure",
+   "src": "data/clean/figures/28409565/p6-r2.webp",
+   "alt": "A composite image showing a bar chart of current account data and a line graph of non-trade related financial data over several years.",
+   "caption": null,
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Figure 5: Current account balance (% of GDP) [Chart showing current account balance from 2005 to 2014] Source: http://www.tradingeconomics.com/china/current-account-to-gdp",
+   "id": 40
+  },
+  {
+   "page": 7,
+   "region": "p6-r3",
+   "kind": "figure",
+   "src": "data/clean/figures/28409565/p6-r3.webp",
+   "alt": "A line chart showing the trend of non-tradables in China's current account from 2006 to 2013, measured in US$ billions.",
+   "caption": null,
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Figure 6: Non-tradables in China’s current account [Chart showing non-tradables in China's current account from 2006 to 2014] Sources: http://wits.worldbank.org/CountryProfile/Country/CHN/Year/2006/Summary http://www.google.com/publicdata/explore?ds=k3s92bru78li6_#!ctype=l&strail=false&bcs=d&nselm=h&met_y=bca&scale_y=lin &ind_y=false&rdim=world&idim=world:Earth&idim=country:CN&ifdim=world&hl=en_US&dl=en_US&ind=false",
+   "id": 41
+  },
+  {
+   "page": 7,
+   "region": "p6-r4#0",
+   "kind": "text",
+   "text": "We can now map government and current account balances on the SFB template for the year 2014 (Figure 7). At point V2014 with a fiscal deficit of close to 1% and a current account surplus of just 2%, net private financial asset accumulation was restricted to just 3% of GDP. Keeping (G – T) constant, a decline in current account surplus to 1% would mean to a movement to (say) point V1 where private sector net savings would be just 2%. If China’s current account surpluses turn to deficits, it moves to point V2 where private sector net savings would be less than 2%. Keeping current account surplus at 2%, any cut in the fiscal deficits (like point V3) would mean",
+   "id": 42
+  },
+  {
+   "page": 8,
+   "region": "p7-r1#0",
+   "kind": "text",
+   "text": "the accommodation of a smaller level of net financial private sector savings. In a nutshell then 3% (V2014) is the maximum level of domestic private sector asset accumulation that can take place in China presently given the levels of fiscal deficits (1%) and current account surpluses (2%).",
+   "id": 43
+  },
+  {
+   "page": 8,
+   "region": "p7-r2",
+   "kind": "figure",
+   "src": "data/clean/figures/28409565/p7-r2.webp",
+   "alt": "A coordinate plane graph showing a shaded region with labeled points V2 and Q-3, representing economic data.",
+   "caption": null,
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Figure 7: Changing elements in China's SFB equation",
+   "id": 44
+  },
+  {
+   "page": 8,
+   "region": "p7-r3#0",
+   "kind": "text",
+   "text": "The critical question is whether the private sector is satisfied with its level of net financial asset accumulation? As shown in Figure 8, consider year 2008 or point V2008 when the fiscal surplus or – (G – T) was 0.58% while current account surplus or (X – M) was 9.5% of GDP. Net financial accumulation by the private sectorxiii (S – I) would have then been at point about 10% of GDP. In 2010 China moved to point V2010 with a fiscal deficit of (G – T) at 2.8% while (X – M) fell to 4.8% of GDP. Private sector net financial accumulation would then have been 8% of GDP.xiv However, as seen is the paragraph above V2014 stands at just 3%. The negative trend in the level of net private savings is, I contend, a significant cause of worry for China. Is there likely to be a revision in levels of private sector savings and investment given that it now stands at just 60% of 2010 and 50% of 2008 levels? To answer this question, we must briefly delve into each element of private sector savings; S and I.",
+   "id": 45
+  },
+  {
+   "page": 9,
+   "region": "p8-r1",
+   "kind": "figure",
+   "src": "data/clean/figures/28409565/p8-r1.webp",
+   "alt": "A line chart showing the changing SFB position of China over time with data points labeled V2010 and V2014.",
+   "caption": null,
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Figure 8: China's changing SFB position",
+   "id": 46
+  },
+  {
+   "page": 9,
+   "region": "p8-r2#0",
+   "kind": "text",
+   "text": "On the private sector investment (I) front, there is imminent possibility of it declining on account of several reasons; large amounts of accumulated debt (Figure 9), low capacity utilization and accumulating non-performing liabilities in certain sectors. In addition to these reasons, it is the downward trend in China’s GDP growth rate (Figure 10) that could induce severe stress on the corporate sector as it struggles to service debt in the face of a slowdown in growth of revenues and profits. The fear of “deleveraging” then by the corporate sector – selling off assets to repay debt – is a possibility although its magnitude remains uncertain. At the same time, falling investment would also induce reduction in GDP growth, triggering off a vicious cycle of contraction in investment and output growth. It is this volatility in investment which, as Keynes feared, makes capitalism inherently unstable and vulnerable to business cycles.",
+   "id": 47
+  },
+  {
+   "page": 9,
+   "region": "p8-r3",
+   "kind": "figure",
+   "src": "data/clean/figures/28409565/p8-r3.webp",
+   "alt": "A line chart showing the growth of China's private sector external debt stocks in US dollars from 2006 to 2013.",
+   "caption": "Source: http://www.tradingeconomics.com/china/external-debt-stocks-long-term-private-sector-dod-us-dollar-wb-data.html",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Figure 9: China's private sector external debt stocks",
+   "id": 48
+  },
+  {
+   "page": 10,
+   "region": "p9-r1#0",
+   "kind": "text",
+   "text": "What could be the impact of falling investment on net private sector asset accumulation and adjustments likely to follow?  All else constant, a decline in investment will mean an increase in (S – I) and a consequent disequilibrium in SFB.  Something will then have to give way; slowing investment and a slowdown in GDP growth (which is already a concern for China) would prompt a fall in the quantum of savings, tax collections and imports assuming a fixed marginal propensity to save, tax and import respectively.  The economy would settle at some lower level of Y where equation (2) would hold.  But is this assumption on marginal propensities remaining fixed realistic in the context of China?  It is likely that the marginal propensity to save in particular may witness an upward revision on account of the general sentiment and flagging confidence in China’s growth story as well as the huge losses suffered by the public in the stock market collapse.",
+   "id": 49
+  },
+  {
+   "page": 10,
+   "region": "p9-r2#0",
+   "kind": "text",
+   "text": "While there has been much discussion on the need for China to raise its level of domestic consumption expenditure, it remains doubtful whether this can actually happen to the extent required.   Figure 11 shows trends in Chinese consumption data – it is evident that there has been only a marginal increase in its growth since 2013.  Several studies find that the precautionary motive seems to have a major bearing on Chinese household savings propensity (Liu 2014).  If the desired level of net asset accumulation by the private sector cannot be met at its present 3% level, the need for adjustment in the other components of SFB is inevitable.  These adjustments must, however, not emanate from declining GDP.  How is this possible?",
+   "id": 50
+  },
+  {
+   "page": 11,
+   "region": "p10-r1",
+   "kind": "figure",
+   "src": "data/clean/figures/28409565/p10-r1.webp",
+   "alt": "A line chart showing economic data trends over time, specifically focusing on percentages of GDP.",
+   "caption": null,
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Figure 11: China's final consumption expenditure",
+   "id": 51
+  },
+  {
+   "page": 11,
+   "region": "p10-r3#0",
+   "kind": "text",
+   "text": "First, the Chinese government will have to make attempts to increase exports. Devaluation of its currency is not only necessary but also considered legitimate given the trend in the real effective exchange rate (Figure 12). Second, the current account could slide into negative territory – this could happen due to fall in exports and/or an increase in imports. The former would, however, have a severe impact on China’s GDP growth while the latter would run contradictory to depreciation of the yuan. Third, the government could increase its fiscal deficits. Increased accumulation of governmental liabilities could not only raise GDP growth but also allow the private sector to reach their desired net financial asset accumulation targets. Moreover, with Chinese public debt at less than 60% of GDP, the government has sufficient space to increase the fiscal deficit. There are already reports that 2015 deficits would be in higher at 2.7% of GDP. But the big question remains; will the Chinese government renegade on its self-imposed constraint of ensuring that the fiscal deficit does not exceed 3% of GDP?",
+   "id": 52
+  },
+  {
+   "page": 11,
+   "region": "p10-r4",
+   "kind": "figure",
+   "src": "data/clean/figures/28409565/p10-r4.webp",
+   "alt": "A line chart titled Figure 12: Effective exchange rate showing the fluctuation and general upward trend of an exchange rate index from 2006 to 2015.",
+   "caption": "Sources: http://knoema.com/OECDNA2014/oecd-national-accounts-at-a-glance-2014?tsId=1053240 http://www.stats.gov.cn/english/PressRelease/201501/t20150120_671038.html http://www.indexmundi.com/facts/china/final-consumption-expenditure http://data.worldbank.org/indicator/NE.CON.PETC.ZS",
+   "figure_kind": "chart",
+   "text": "",
+   "image_text": "Figure 12: Effective exchange rate",
+   "id": 53
+  },
+  {
+   "page": 11,
+   "region": "p10-r5",
+   "kind": "caption",
+   "text": "Source: http://www.bis.org/statistics/eer/",
+   "id": 54
+  },
+  {
+   "page": 12,
+   "region": "p11-r1#0",
+   "kind": "text",
+   "text": "Soon after the stock market crisis in August 2015, there were indications that this process was already underway; Finance Minister Lou Jiwei said that central government spending will rise 10 percent this year, more than the 7 percent growth budgeted at the start of the year, according to a statement late Saturday on the People's Bank of China website.xv",
+   "id": 55
+  },
+  {
+   "page": 12,
+   "region": "p11-r2",
+   "kind": "section_header",
+   "text": "4. Conclusion",
+   "id": 56
+  },
+  {
+   "page": 12,
+   "region": "p11-r3#0",
+   "kind": "text",
+   "text": "It is unlikely that, given the declining GDP growth trajectory of the Chinese economy along with the recent stock market crashes that the desired level of private sector net financial accumulation in China will be revised downwards. In such a situation, China will make a concerted effort to raise its current account surpluses through currency devaluation/depreciation. If success is limited by currency wars between emerging market economies, we must inevitably see a rise in government fiscal deficits to accommodate the desired level of private sector net savings. If this does not happen it is likely that there will be an upward revision in Chinese household marginal propensity to save and sluggish consumption expenditure induced recession.",
+   "id": 57
+  },
+  {
+   "page": 12,
+   "region": "p11-r4",
+   "kind": "section_header",
+   "text": "5. References",
+   "id": 58
+  },
+  {
+   "page": 12,
+   "region": "p11-r5",
+   "kind": "list",
+   "items": [
+    "Ma, Guonan, Yi, Wang (2010), China’s high savings rate: myth and reality, BIS Working Paper No. 312, Bank for International Settlements, Switzerland, available at: http://www.bis.org/publ/work312.pdf",
+    "Liu, Zheng (2014) Job Uncertainty and Chinese Household Savings, FRBSF Economic Letters, Federal Reserve Bank of San Francisco, available at: http://www.frbsf.org/economic-research/publications/economic-etter/2014/february/job-uncertainty-china-household-savings-state-owned-enterprises-iron-rice-bowl/",
+    "Schramm, Ronald M. (2015), The Chinese macroeconomy and financial system: a U.S. perspective, Routledge, New York.",
+    "Takahashi T. (2015), Will China risk another public spending spree? 2 Jun 2015, Nikkei Asian Review, available at: http://asia.nikkei.com/Politics-Economy/Economy/Will-China-risk-another-public-spending-spree",
+    "Wray, R (2011), The basics of macro accounting, New Economic Perspectives, available at: http://neweconomicperspectives.org/2011/06/mmp-blog-2-basics-of-macro-accounting.html",
+    "Zhang, Ming, Tan, Xiaofen (2014), China’s fading twin surpluses and its policy implications, Quarterly Report No. 201419, International Investment Studies."
+   ],
+   "id": 59
+  },
+  {
+   "page": 12,
+   "region": "p11-r6",
+   "kind": "footnote",
+   "text": "Notes: 1 Reuters, China defends devaluation, sees “limited” impact, 29 Aug 2015, available at: http://www.cnbc.com/2015/08/29/china-defends-devaluation-sees-limited-impact.html 2 Christine Lagarde, The transitions of 2016, 31 Dec 2015, available at: http://www.livemint.com/Opinion/h994MmbLOmhwG8i56hJDXP/Christine-Lagarde--The-transitions-of-2016.html 3 Though we usually speak of imports and exports, these include goods, services as well as non-tradable items on the current account. 4 This is a self-imposed constrained by governments. 5 Data for private sector only is not easily available; figures on gross savings and investment for combined household, corporate and government sectors are more commonly available. 6 Many advanced countries of the world maintain specific accounts pertaining to sectoral financial balances. In such cases equation (2) is met when we consider each financial balances of each sector independently. In the case of China, like many other less developed countries, we cannot find specific accounts of these three sectors, especially net financial asset accumulation of the private sector. We have, therefore, taken (S – I) based on government and current account balances. 7 Reuters, China emphasizes stability at G20, fiscal spending quickens, 6 Sept 2015, available at: http://www.reuters.com/article/2015/09/06/us-g20-china-economy-idUSKCN0R604T20150906",
+   "id": 60
+  }
+ ]
+}

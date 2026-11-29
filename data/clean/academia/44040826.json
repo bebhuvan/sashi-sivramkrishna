@@ -1,0 +1,142 @@
+{
+ "meta": {
+  "work_id": 44040826,
+  "title": "Comments on Sabyasachi Kar’s article",
+  "title_printed": "Comments on Sabyasachi Kar’s article",
+  "authors": [
+   "Sashi Sivramkrishna"
+  ],
+  "date": null,
+  "venue": null,
+  "kind": "note",
+  "standfirst": null,
+  "source_url": "https://www.academia.edu/44040826/Comments_on_Kars_article",
+  "academia": {
+   "work_id": 44040826,
+   "title": "Comments on Kar's article",
+   "url": "https://www.academia.edu/44040826/Comments_on_Kars_article",
+   "venue": null,
+   "year": null,
+   "abstract": null,
+   "attachment_id": 64380587,
+   "download_url": "https://www.academia.edu/attachments/64380587/download_file?s=profile",
+   "thumbnail": "https://attachments.academia-assets.com/64380587/thumbnails/1.jpg"
+  },
+  "flags": [],
+  "dropped": [
+   {
+    "page": 1,
+    "region": "p0-text#0",
+    "kind": "text",
+    "text": "1 ",
+    "why": "clutter"
+   },
+   {
+    "page": 2,
+    "region": "p1-text#0",
+    "kind": "text",
+    "text": "2 ",
+    "why": "clutter"
+   },
+   {
+    "page": 3,
+    "region": "p2-text#0",
+    "kind": "text",
+    "text": "3 ",
+    "why": "clutter"
+   }
+  ],
+  "rejected_clutter": {
+   "protected": [],
+   "over_cap": [],
+   "refused": []
+  },
+  "cost_usd": 0.0
+ },
+ "blocks": [
+  {
+   "page": 1,
+   "region": "p0-text#3",
+   "kind": "text",
+   "text": "These are my personal comments relating to Sabyasachi Kar’s recent article.",
+   "id": 3
+  },
+  {
+   "page": 1,
+   "region": "p0-text#4",
+   "kind": "text",
+   "text": "Purpose of inflation targeting, central bank independence and FRBM is to put a check on government spending so that we (supposedly) have low and stable inflation.  Once successful, the private sector will ensure that economy is put on its optimal growth path.  The primary cause of inflation is seen to be increased aggregate demand (AD) due to expansionary fiscal policy (in particular, excessive spending) that also tightens the labour market forcing wage increases.  If the government errs on its fiscal commitments, the central bank can raise interest rates till AD contracts and the economy cools down.",
+   "id": 4
+  },
+  {
+   "page": 1,
+   "region": "p0-text#5",
+   "kind": "text",
+   "text": "The problem with this policy (ideological) is that the private sector is not able to achieve what it’s supposed to.  In spite of years of FRBM and relatively low inflation, our potential growth rate is declining and furthermore, we seem to be perpetually operating below potential.  So, instead of pointing fingers at the private sector, the blame is often put on the government for not spending on infrastructure and instead squandering money on revenue expenditures.",
+   "id": 5
+  },
+  {
+   "page": 1,
+   "region": "p0-text#6",
+   "kind": "text",
+   "text": "The private sector wants to raise productivity through “structural reforms” (in the labour market), which is essentially bringing down wages.  This argument falls into fallacy of composition trap (Figure below illustrates the problem).  In fact, it will either lead to low AD and/or put households into debt that will have to be followed at some point of time with a deleveraging cycle.",
+   "id": 6
+  },
+  {
+   "page": 1,
+   "region": "p0-text#7",
+   "kind": "text",
+   "text": "Source",
+   "id": 7
+  },
+  {
+   "page": 1,
+   "region": "p0-text#8",
+   "kind": "text",
+   "text": "So, the essential question posed by Kar is, how do we get the government to finance infrastructure without giving up inflation targeting + CB independence + FRBM?   The suggestion is to have a “standing fiscal facility” (SFF) that can achieve this by keeping the activation and exit options completely in the hands of the central bank (CB)!  The CB “can ensure that the money is spent on capital formation by conditioning the release of current tranches, on past tranches having been spent satisfactorily.”  All this ensures that money is wisely spent on capital expenditure and infrastructure projects and not squandered on revenue expenses.",
+   "id": 8
+  },
+  {
+   "page": 2,
+   "region": "p1-text#1",
+   "kind": "text",
+   "text": "This proposal sounds similar to Viral Acharya’s fiscal council: Acharya called for an objective monitoring of consolidated debt and deficit numbers of the government which required an “independent bipartisan fiscal council that will hold a mirror to the government’s budgets and every budget should be approved by this council before it is announced…” So, who chooses the members of the council? And will it consist of professors from NYU and Chicago? Or U Mass and the New School?  IIM or JNU?  And who will hold the mirror to the council? The next question is obviously where does the CB get the money for it.  Simple: monetize the deficit. FRBM can be relaxed since the government now spends on infrastructure.",
+   "id": 10
+  },
+  {
+   "page": 2,
+   "region": "p1-text#2",
+   "kind": "text",
+   "text": " “Since the standing facility effectively implies direct monetization of capital expenditure by the central bank, this solution is possible only if a revised fiscal framework allows such monetization under the conditions described above.”",
+   "id": 11
+  },
+  {
+   "page": 2,
+   "region": "p1-text#3",
+   "kind": "text",
+   "text": " No problem for government debt because debt/GDP ratio will remain within bounds as GDP increases along with quantum of debt.  The problem of inflation is brushed aside; “The concern about inflation is addressed through the inflation targeting mechanism.” Kar argues that it is acceptable to monetize the debt if it spent in ways that increase productivity (assuming that infrastructure spending → ↑AS → ↑productivity so that inflation is in check even as AD↑).  The CB has the power to know what is wasteful and what is not and decides when to allow the government to spend and when to stop.",
+   "id": 12
+  },
+  {
+   "page": 2,
+   "region": "p1-text#4",
+   "kind": "text",
+   "text": " Being an ardent MMTer (MMT = Modern Money Theory), I support the “monetization of debt” although I would hesitate to refer to government debt as “debt” and rather think of it as private sector net financial asset accumulation.  Now the only problem is to ensure that the money is not wasted on unproductive expenditures.  If this is indeed possible, then we are in a perfect MMT situation.  Just keep monetizing debt and use the money to perpetually move AD and AS.  In fact, this is what I have articulated in my book, “Maximum Government, Maximum Governance” (2019). Kar argues that an independent SFF/CB can ensure this with additional powers delegated to them. To me this is naïve and will never happen.  Will any government ever relinquish such powers to a set of economists/professionals?  Hopefully, not.  Who is accountable if the infra projects turn out to be wasteful?  Also, the SFF gives governments an opportunity to escape from their responsibilities.  The media will make a spectacle of differences which will certainly crop up between SFF/RBI and government.  For instance, RBI sharing “profits” with the government.  In fact, the world is moving the other way. Central bank independence is being questioned. Neoliberalism and the Washington Consensus are under attack (and for good reasons, perhaps).  However, at the same time, there are concerted efforts at the financialization of international development.  The World Bank’s “Maximizing Finance for Development” (MFD) is a case-in-point.  Keeping governments small in developing countries so that MFD has enough space to accommodate international capital will keep rating agencies busy with their eyes on the fiscal deficit.  We must be weary of this trend.  Daniela Gabor's work on this subject is critical of this development.",
+   "id": 13
+  },
+  {
+   "page": 2,
+   "region": "p1-text#5",
+   "kind": "text",
+   "text": " I am in full agreement with the fact that money is not a constraint for the government and the question is how do we ensure that it is spent “wisely”?  My suggestion is that we should get rid of CB independence and announce this.  Get rid of the FRBM too.  Of course, rating agencies will react strongly (although this is may be a mild word for their response).  Let the government monetize the",
+   "id": 14
+  },
+  {
+   "page": 3,
+   "region": "p2-text#1",
+   "kind": "text",
+   "text": "debt (MMT shows why this is no different from raising money in the market through primary dealers – my recent piece in Moneycontrol).  There must be pressure on governments to spend money “wisely” but this can come only when there is clear and unequivocal accountability on the government for missed targets.  Let the government be solely responsible for unemployment (preferably full employment) and inflation by publicly announcing both targets (why only inflation?). The interest rate should also be announced by the government (although it can be decided jointly with the CB on what the interest rate should be).  The targeted employment rate + inflation can be based on a plan drawn up by relevant institutions and authorities like Niti Aayog, NIPFP and others. The government can decide from a menu of choices (as an MMTer I would recommend a universal job guarantee program but don’t want to discuss it here).  Deviations from the employment + inflation targets should, however, be the sole responsibility of the government and government only.",
+   "id": 16
+  }
+ ]
+}
