@@ -34,7 +34,8 @@ caches model answers, so re-runs are cheap.
 | Lectures | `pipeline/lectures.py` | `data/clean/lectures.json` |
 | Films | `pipeline/films.py [--candidates]` | `data/clean/films.json`, `data/films/stills/` |
 | Review | `pipeline/review_queue.py` | `data/clean/academia/_review.md` |
-| Fonts (once) | `pipeline/fonts.py` | `site/static/fonts/` (self-hosted Newsreader subsets, with an added `lnum`) |
+| Lost letters | `pipeline/lost_letters.py` (then read the list) | `data/clean/lost_letters.json` |
+| Fonts (once) | `pipeline/fonts.py` | `site/static/fonts/` (three self-hosted Newsreader cuts, with an added `lnum`) |
 | Site | `site/build.py [--serve]`, then `pipeline/check_site.py` | `dist/` |
 | Deploy | `site/deploy.sh` (builds with `SITE_URL`, then `wrangler deploy`) | https://sashi-sivramkrishna.r-bhuvanesh2007.workers.dev |
 
@@ -91,21 +92,38 @@ https://sashi-sivramkrishna.r-bhuvanesh2007.workers.dev as a preview for Sashi, 
 `SITE_NOINDEX=1`: robots.txt disallows everything and every response carries `X-Robots-Tag: noindex`,
 so the workers.dev address never competes with the real domain in search. When a domain is chosen:
 attach it to the Worker, then `SITE_URL=https://<domain> SITE_NOINDEX=0 site/deploy.sh`.
-`pipeline/check_site.py` (needs `site/build.py --serve` running) opens every page at phone width and
-reports console errors, 404s, broken images, horizontal overflow, and any element running into the
-page margin (overflow the page clips never shows as scrolling). `./verify.sh` runs the tests, a full
-build, that check on all ~300 pages, and gitleaks; it must pass before anything is called done.
+`pipeline/check_site.py` (needs a server on the built site; `--port N`, default 8770) opens every page at
+phone width and reports console errors, Content-Security-Policy violations, 404s, broken images,
+horizontal overflow, any element running into the page margin (overflow the page clips never shows as
+scrolling), and any page that does not show all five section links (and, on search, its scopes).
+`./verify.sh` runs `ruff format --check`, `ruff check` (bug-finding rules only: E9, F, B, PLW1510), the
+tests, `pip-audit` over the locked dependencies (needs the network), a full build, that check on all
+~300 pages served on a free port, and gitleaks; it must pass before anything is called done. No CI yet:
+there is no GitHub remote.
 
-- Speed: CSS is inlined into every page (26 KB, 6 KB compressed; a page is 12 to 13 KB compressed);
-  fonts, plates and the portrait are fingerprinted under `/static/` and `_headers` caches them for a
-  year (Cloudflare Pages / Netlify format; other hosts need the same rules). Fonts are self-hosted:
-  two preloaded core subsets, 125 KB roman and 140 KB italic, larger than Source Serif's 80 to 86 KB
-  because the optical-size axis is kept (it gives the display headings their own cut); an extended
-  subset (Greek, Latin Extended, maths) loads only on pages that use it. Fallback `@font-face` rules
-  are scaled to Newsreader (Georgia 91.2%, Times 100.6%), so the swap barely moves text. Plates ship
-  as 16-level alpha PNGs at 400 and 800 px; the portrait as AVIF/WebP at three widths; figures wider
-  than 1600 px are downsized. Lighthouse was last run on the previous design (2026-10-21: home 97,
-  column 99, paper 98, lecture 98, CLS 0); not yet re-run after the 2026-11-29 redesign.
+- Speed (2026-11-29, after review 0001): Lighthouse 13.6, mobile, simulated slow 4G, served with
+  brotli and the `_headers` cache rules as Cloudflare does: home, column, paper, lecture, Writing and
+  Lectures 100, Films 99; accessibility, best practices and SEO 100 on all; CLS 0; blocking time 0 to
+  40 ms (it was 470 to 1,430 ms before these changes). What it took:
+  - Fonts: three cuts of Newsreader (`pipeline/fonts.py`) instead of the full variable font: text
+    (37 KB), italic (23 KB) and display (50 KB), all preloaded; 110 KB instead of 264 KB. Extended
+    subsets (Greek, Latin Extended, maths) load only on pages that use them. Fallback `@font-face`
+    rules are scaled to Newsreader (Georgia 91.2%, Times 100.6%), so the swap barely moves text.
+  - `content-visibility: auto` on home sections, list years, course parts, films, research themes and
+    every paragraph of long texts, with `contain-intrinsic-block-size` (height only: a single
+    `contain-intrinsic-size` value also sets the width and broke the course map on phones).
+  - The masthead reads the scroll position after the first paint, not during load (that forced a
+    full layout: 290 ms on the home page).
+  - Lecture pages show a typographic play panel instead of YouTube's thumbnail, so nothing is fetched
+    from Google until someone presses play (privacy, and the page's largest image is no longer remote).
+  - Speculation rules prerender a same-site page when its link is hovered, so most clicks feel instant.
+  - CSS stays inlined (26 KB, 6 KB compressed). A page is 14 to 17 KB gzip, less with brotli. Fonts,
+    plates and the portrait are fingerprinted under `/static/` and cached for a year (`_headers`).
+- Security headers: each page carries a Content-Security-Policy `<meta>` that allows exactly its own
+  inline scripts by SHA-256 hash (computed at build in `with_csp()`; lecture pages differ), self-hosted
+  everything else, WebAssembly for Pagefind, and frames only from youtube-nocookie and player.vimeo.
+  `_headers` adds `frame-ancestors 'none'`, X-Frame-Options, HSTS, COOP, Permissions-Policy, nosniff and
+  Referrer-Policy. Styles stay inline by design (`'unsafe-inline'` for styles only).
 - Search and machines: JSON-LD `@graph` on every page (Person with a stable `@id`, WebSite,
   BreadcrumbList; OpinionNewsArticle for columns, ScholarlyArticle for papers, Article otherwise;
   VideoObject with duration and transcript; Course for the lecture series; ProfilePage on home);
@@ -115,7 +133,7 @@ build, that check on all ~300 pages, and gitleaks; it must pass before anything 
 - Search: `/search/` (linked from the masthead on every page; `/` jumps to it from anywhere) runs on
   Pagefind (`pagefind[extended]` in `.venv`), which build.py runs over `dist/` as its last step.
   Only reading pages and lecture pages are indexed (`data-pagefind-body`); meta, contents, plates,
-  video and end matter are ignored. Filters: section (Writing, Research, Lectures), subject, year.
+  video and end matter are ignored. Filters: section (Writing, Research, Lectures, Films), subject, year.
   Metadata: a kicker line (venue and date, or lecture and part). Sort: date. The index is chunked,
   so a first query fetches about 260 KB and later ones far less. The UI is our own (search.html), not
   Pagefind's widget. It keeps the query in the URL (`?q=…&in=Lectures`, so WebSite JSON-LD carries a
@@ -134,7 +152,17 @@ build, that check on all ~300 pages, and gitleaks; it must pass before anything 
   skips headings over 80 characters, lead-ins ending in a colon, formulae and repeats. Lists whose items
   all start "1.", "2." render as numbered lists. Straight quotes become typographic ones (`curl()`:
   "world's" -> "world’s", 'excessive' -> ‘excessive’), on text only, never inside HTML tags; lecture
-  titles, summaries and transcripts and film text get the same. Tests in `tests/test_text.py`.
+  titles, summaries and transcripts and film text get the same (subject names are curled only where shown,
+  since they are lookup keys); addresses and anchors are made as if the quotes were straight, so no URL
+  changed. Letters lost with ligatures are restored from a list a person read
+  (`data/clean/lost_letters.json`: 156 words, 543 places, "speciic" -> "specific"), and a lost "Th" is
+  restored where the text proves it ("h e impact", or "he gross revenue" opening a sentence). Page
+  titles over about 48 characters drop the " | Sashi Sivramkrishna" suffix; lecture titles that repeat
+  get "(part 2, lecture 14)" in the page title. Word-note images carry a plain alt text. Tests in
+  `tests/test_text.py`.
+- Held back (`HELD` in build.py): work 5471579, *From merchant to merchant-ruler* (Business History,
+  2013): after every page break its extraction lost eight letters, so it is unreadable; re-extract it
+  before publishing.
 
 Open questions for Sashi: photo rights and credit (portrait, field photos), dates for the 10 Word
 notes, model-written lecture titles.
@@ -163,7 +191,7 @@ Rules every element follows:
   `lnum`, so `pipeline/fonts.py` adds one (its lining digits exist as `zero.lf` …).
 
 Pages:
-- Masthead: sticky, gains a hairline once scrolled; wordmark, nav (Writing, Lectures, Films, Research,
+- Masthead: sticky (not on phones, where the nav is a second row that scrolls sideways), gains a hairline once scrolled; wordmark, nav (Writing, Lectures, Films, Research,
   Index; the current one underlined in indigo), and a matching pair of icon buttons, search and a
   moon that turns into a sun in dark mode (Bhuvanesh: the old search word and half-circle "suck").
 - Home is a title page: italic role, his name in two lines (Newsreader 300, about 6.6rem), a one-line
@@ -178,7 +206,7 @@ Pages:
   sorted as an index reads ("The Great Divergence" under G). A separate filterable "Everything"
   archive and a running-text subject list were tried and rejected as clumsy and noisy.
 - List pages (Writing, Research, each subject, Lectures, Films, Index, Search) share one head: the
-  section's numeral and an italic count in columns 1-3, a large light title and lede in 4-12, then a
+  section's numeral (none on a subject page or search) and an italic count in columns 1-3, a large light title and lede in 4-12, then a
   hairline. Below, a sticky side list (subjects, the course's parts, or search scopes; the current
   one in indigo) and the entries, grouped by year with the year in the margin (anchors `#y2025`).
 - Reading pages are one centred column (38rem at 20px, line height 1.62; Bhuvanesh found the earlier

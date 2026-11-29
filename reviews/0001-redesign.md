@@ -39,7 +39,7 @@ missing "fi" and "Th" letters.
 - Fix: show the nav on small screens, for example as a second, scrollable row under the wordmark, as
   before. Restore the `.side:has(.search-filter)` override so the search scopes show as a row. Extend
   `check_site.py` to assert the nav links are visible at 390 px.
-- Resolution:
+- Resolution (2026-11-29): Fixed. Below 861 px the nav is a second masthead row that scrolls sideways (the masthead is not sticky there); the search scopes show as a row. `check_site.py` now fails any page that does not show all five section links, or the search scopes, at 390 px.
 
 ### 2. [medium] Curling quotes before slugify changed 11 published URLs, with no redirects
 - Where: `site/build.py:592` (`w[k] = tidy(w[k])` on the title) followed by `site/build.py:594`
@@ -54,7 +54,7 @@ missing "fi" and "Th" letters.
   only…)") should not change identifiers.
 - Fix: build the slug from the stored title, not the display title (or freeze slugs in data). If the
   new slugs are kept, write a `_redirects` file for the 11 old paths. Add a test that slugs are stable.
-- Resolution:
+- Resolution (2026-11-29): Fixed. `slugify()` treats curly quotes as the straight ones they replaced, so every address and anchor is as before; test `test_addresses_ignore_curly_quotes`.
 
 ### 3. [medium] The new "ends in a digit" paragraph join mostly merges page footers and footnote numbers into prose
 - Where: `site/build.py:429` (`[A-Za-z0-9,;(\-–]$`)
@@ -74,7 +74,7 @@ missing "fi" and "Th" letters.
   `[.:;!?]\s?\d+$`, which is a footnote marker) and when `a` does not look like a running head or footer
   (an all-caps run, a URL, or `n/N`). Add the 1861868 and 38078317 pairs to `tests/test_text.py` as
   must-not-join cases.
-- Resolution:
+- Resolution (2026-11-29): Fixed. A trailing number joins only when it belongs to the sentence (85-90, £40, Rs.5, F1); footnote markers after punctuation, a bare page number after a word, n/N counters and URL footers do not. Across the archive the digit rule now makes exactly the 4 right joins (was 45). The 1861868, 38078317 and 41153911 pairs and a tandfonline footer are must-not-join tests.
 
 ### 4. [high, existing before this change; reader-visible output] One paper is largely garbled and five are missing letters
 - Where: `dist/research/from-merchant-to-merchant-ruler-a-structureconductperformance/` (work 5471579);
@@ -92,7 +92,7 @@ missing "fi" and "Th" letters.
 - Fix: hold 5471579 back until it is re-extracted (or publish only its clean part with a note). Add a
   build-time check that fails when a page has words that are not in the vocabulary at a high rate, or
   known broken stems ("irst", "inancial", "signiicant", "eneit").
-- Resolution:
+- Resolution (2026-11-29): Fixed for the five papers: `pipeline/lost_letters.py` proposes ligature repairs, a person read all 171 and rejected 15 (real words or ambiguous fragments), and the build applies the remaining 156 words (543 places) from `data/clean/lost_letters.json`; a lost "Th" is restored where the text proves it. None of the reported broken stems remain in dist/. 5471579 is held back (`HELD` in build.py) until it is re-extracted. A build-time unknown-word check was not added; the lost-letter script is the tool to rerun after new extractions.
 
 ### 5. [low] curl() turns decade apostrophes into opening quotes
 - Where: `site/build.py:118`
@@ -102,14 +102,14 @@ missing "fi" and "Th" letters.
 - Fix: before the opening-quote rule, treat `'` followed by two digits and "s" (or by a digit run) as an
   apostrophe. In `smart_quotes`, do not treat the start of a run that follows a closing tag as an opening
   position when the next character is a letter. Add both cases to the tests.
-- Resolution:
+- Resolution (2026-11-29): Fixed. Decades take an apostrophe (’80s); a quote right after a closing tag is an apostrophe or closing quote; both tested.
 
 ### 6. [low] Subject names are the one text left with straight quotes
 - Where: `site/build.py:592` (works fields are curled), but subjects come straight from `works.json`
 - Failure: "India's economy and budgets" shows with a straight apostrophe in the side list, the Index,
   the subject page h1 and the home index, next to curly quotes everywhere else.
 - Fix: curl subject names for display, but keep them as the lookup key and slug source.
-- Resolution:
+- Resolution (2026-11-29): Fixed. Subject names are curled where shown (a `curl` filter) and kept straight as lookup keys and slug sources.
 
 ### 7. [low] Course-map numerals are below WCAG contrast in light mode
 - Where: `site/static/site.css:30` (`--accent-2: #8f9bd6`), used at `:187` (`.map .n`) and `:265`
@@ -117,7 +117,7 @@ missing "fi" and "Th" letters.
 - Failure: #8f9bd6 on white is 2.68:1, under the 3:1 minimum even for large text. On the home page these
   part numbers are not `aria-hidden` and carry meaning. Dark mode (#56609a on #0f1016) is 3.2:1.
 - Fix: darken `--accent-2` in light mode to at least 3:1 (for example around #7383c8, then re-measure).
-- Resolution:
+- Resolution (2026-11-29): Fixed. `--accent-2` is #7383c8 in light mode (3.6:1) and #646fae in dark (4.0:1).
 
 ### 8. [low] Play-button label is unreadable on hover when dark mode comes from the OS setting
 - Where: `site/static/site.css:299-300`
@@ -125,7 +125,7 @@ missing "fi" and "Th" letters.
   mode and no toggle used, the hover state is white text on #9cadff, 2.1:1.
 - Fix: add the same rule inside `@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) … }`,
   as the file does elsewhere.
-- Resolution:
+- Resolution (2026-11-29): Fixed. The same rule now also sits under `prefers-color-scheme: dark`.
 
 ### 9. [medium] verify.sh is missing lint, format, typecheck and dependency audit, and nothing runs it in CI
 - Where: `verify.sh`; no `.github/workflows`; CLAUDE.md, Conventions: "No GitHub remote yet"
@@ -136,7 +136,7 @@ missing "fi" and "Th" letters.
   remote").
 - Fix: add `ruff format --check`, `ruff check` and `pip-audit` (or `uv` audit) to verify.sh. Create the
   GitHub remote and a workflow that runs verify.sh with a frozen `uv sync`.
-- Resolution:
+- Resolution (2026-11-29): Partly fixed. verify.sh now runs `ruff format --check`, `ruff check` (E9, F, B, PLW1510; the 20 findings were fixed, including pandoc and tesseract calls that ignored failure) and `pip-audit` (no known vulnerabilities). CI waits for a GitHub remote, which needs the owner's decision.
 
 ### 10. [medium, existing before this change] No Content-Security-Policy, and the redesign added more inline script
 - Where: `site/build.py:907-922` (`HEADERS`)
@@ -147,7 +147,7 @@ missing "fi" and "Th" letters.
 - Fix: emit a CSP with script hashes computed at build (the scripts are static), `frame-src` limited to
   youtube-nocookie and player.vimeo, `img-src 'self' i.ytimg.com`, `frame-ancestors 'none'`, plus
   `Permissions-Policy`.
-- Resolution:
+- Resolution (2026-11-29): Fixed. Per-page CSP meta with SHA-256 hashes of each inline script, frames limited to youtube-nocookie and player.vimeo, plus frame-ancestors, X-Frame-Options, HSTS, COOP and Permissions-Policy in `_headers`. Checked in a browser: theme toggle, search (WebAssembly), both players and copy citation run with no violations; `check_site.py` now fails on any CSP console message.
 
 ### 11. [low] The seven-day dependency age rule lives only in the lockfile
 - Where: `uv.lock:10` (`exclude-newer = "2026-11-22T05:29:12Z"`); `pyproject.toml` `[tool.uv]` has no
@@ -155,7 +155,7 @@ missing "fi" and "Th" letters.
 - Failure: the next `uv lock` or `uv add` run without the flag can pull a release published hours earlier.
 - Rule: global CLAUDE.md: "Latest stable release that is at least 7 days old".
 - Fix: set the rule in `pyproject.toml` `[tool.uv]` (or a `uv.toml`), so every resolve applies it.
-- Resolution:
+- Resolution (2026-11-29): Fixed. `exclude-newer = "7 days"` in `[tool.uv]`; re-resolving changed no versions.
 
 ### 12. [low] verify.sh silently checks whatever is already listening on port 8770
 - Where: `verify.sh:19-22`
@@ -166,7 +166,7 @@ missing "fi" and "Th" letters.
 - Fix: fail if the port is busy before starting, or serve on a free port and pass it to `check_site.py`.
   The site check also runs only at 390 px. Mid widths (600 to 1440 px) were checked by hand in this review
   and showed no overflow, but nothing guards them.
-- Resolution:
+- Resolution (2026-11-29): Fixed. verify.sh serves on a free port it picked and passes it to `check_site.py --port`, and stops if its server did not start. Mid widths are still checked by hand only.
 
 ### 13. [low] Docs disagree with the code in small ways
 - Where: `CLAUDE.md:118` says search filters are "section (Writing, Research, Lectures)", but the search
@@ -174,10 +174,10 @@ missing "fi" and "Th" letters.
   is 14.1 KB and a column page is 16.7 KB. The spec says list pages "share one head: the section's numeral",
   but subject and search pages have none.
 - Fix: correct the text, or say which compression the size figures assume.
-- Resolution:
+- Resolution (2026-11-29): Fixed in CLAUDE.md (search filters include Films; page sizes stated as gzip, 14 to 17 KB; subject and search pages noted as having no numeral).
 
 ### 14. [low] Needless duplicate template variable
 - Where: `site/build.py:810`, `site/build.py:877` (`subjects=subjects, subjects_index=subjects`)
 - Failure: two names for the same list; a future change to one ordering silently diverges from the other.
 - Fix: use one variable.
-- Resolution:
+- Resolution (2026-11-29): Fixed. One `subjects` variable.
