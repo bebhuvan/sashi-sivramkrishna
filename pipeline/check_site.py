@@ -1,6 +1,7 @@
 """Open every page of the built site (served on :8770) at phone width and report problems:
 console errors, failed requests, broken images, and horizontal overflow."""
 import asyncio
+import shutil
 from pathlib import Path
 
 from playwright.async_api import async_playwright
@@ -9,13 +10,25 @@ ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 
 
+CLIPPED = """[...document.querySelectorAll("main *")].filter(el => {
+  if (el.closest(".table-wrap, .toc, .listing > .side, [hidden]")) return false;
+  const page = el.parentElement.closest(".page"), r = el.getBoundingClientRect();
+  if (!page || !r.width || !r.height || getComputedStyle(el).visibility === "hidden") return false;
+  const edge = page.getBoundingClientRect().right - parseFloat(getComputedStyle(page).paddingRight);
+  return r.right > edge + 1;
+}).map(el => el.tagName.toLowerCase() + "." + [...el.classList].join("."))"""
+
+
 async def main():
     paths = sorted("/" + str(p.parent.relative_to(DIST)).replace(".", "") + "/" if p.parent != DIST else "/"
                    for p in DIST.rglob("index.html"))
     paths = [p.replace("//", "/") for p in paths]
     problems = []
     async with async_playwright() as p:
-        b = await p.chromium.launch(channel="chrome")
+        # Google Chrome where installed, else the system Chromium
+        chromium = shutil.which("chromium") or shutil.which("chromium-browser")
+        b = await (p.chromium.launch(channel="chrome") if shutil.which("google-chrome") or not chromium
+                   else p.chromium.launch(executable_path=chromium))
         ctx = await b.new_context(viewport={"width": 390, "height": 844})
         sem = asyncio.Semaphore(6)
 
@@ -28,8 +41,11 @@ async def main():
                 await pg.goto(f"http://127.0.0.1:8770{path}", wait_until="load")
                 sw = await pg.evaluate("document.documentElement.scrollWidth")
                 broken = await pg.evaluate("[...document.images].filter(i => i.complete && i.naturalWidth === 0).map(i => i.src)")
-                if errs or broken or sw > 391:
-                    problems.append((path, sw, errs[:3], broken[:3]))
+                # Overflow the page clips (overflow-x: clip) never shows in scrollWidth: also look for any
+                # visible element running into the page margin, outside the containers meant to scroll.
+                clipped = await pg.evaluate(CLIPPED)
+                if errs or broken or sw > 391 or clipped:
+                    problems.append((path, sw, errs[:3], broken[:3], clipped[:3]))
                 await pg.close()
         await asyncio.gather(*(one(x) for x in paths))
         await b.close()

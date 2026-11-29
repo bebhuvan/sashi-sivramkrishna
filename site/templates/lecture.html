@@ -9,54 +9,56 @@
 <link rel="alternate" type="text/markdown" href="index.md" title="Transcript as plain text">
 {% endblock %}
 {% block main %}
-<article data-pagefind-body>
+<div class="progress" aria-hidden="true"></div>
+<article class="article page" data-pagefind-body>
 <div hidden data-pagefind-ignore>
   <span data-pagefind-filter="section">Lectures</span>
   {% if l.date %}<span data-pagefind-filter="year">{{ l.date[:4] }}</span>{% endif %}
   <span data-pagefind-meta="kicker">{% if l.series and l.series.part %}Lecture {{ l.series.lecture }}, {{ l.series.part_title }}{% else %}Talk{% endif %}, {{ (l.duration or 0) | hm }}</span>
   <span data-pagefind-sort="date">{{ l.date or '0000' }}</span>
 </div>
-<header class="opening grid no-plate">
-  <dl class="meta" data-pagefind-ignore>
-    {% if l.series and l.series.part %}<dt>Course</dt><dd><a href="/lectures/#part-{{ l.series.part }}">{{ l.series.part_title }}</a>, lecture&nbsp;{{ l.series.lecture }}</dd>{% endif %}
-    <dt>Length</dt><dd>{{ (l.duration or 0) | hm }}</dd>
-    {% if l.upload_date %}<dt>Posted</dt><dd><time datetime="{{ l.date }}">{{ l.date_text }}</time></dd>{% endif %}
-    <dt>Watch</dt><dd><a href="https://www.youtube.com/watch?v={{ l.id }}" rel="noopener">On YouTube</a></dd>
-  </dl>
-  <div class="head">
-    <h1>{{ l.title }}</h1>
-    {% if l.summary %}<p class="dek">{{ l.summary }}</p>{% endif %}
-  </div>
+<header class="r-head">
+  <p class="kick" data-pagefind-ignore>{% if l.series and l.series.part %}<a href="/lectures/#part-{{ l.series.part }}">Part {{ l.series.part }}, {{ l.series.part_title }}</a>, lecture {{ l.series.lecture }}{% else %}<a href="/lectures/#talks">Talk</a>{% endif %}</p>
+  <h1{% if l.title | length > 64 %} class="long"{% endif %}>{{ l.title }}</h1>
+  {% if l.summary %}<p class="dek">{{ l.summary }}</p>{% endif %}
+  <p class="byline" data-pagefind-ignore>
+    <span><b>Sashi Sivramkrishna</b></span>
+    <span>{{ (l.duration or 0) | hm }}</span>
+    {% if l.upload_date %}<span><time datetime="{{ l.date }}">{{ l.date_text }}</time></span>{% endif %}
+    <span><a href="https://www.youtube.com/watch?v={{ l.id }}" rel="noopener">On YouTube</a></span>
+  </p>
 </header>
 
-<div class="reading grid">
-  <div class="prose">
-    <div class="video" data-pagefind-ignore>
-      <button type="button" data-id="{{ l.id }}"><img src="https://i.ytimg.com/vi/{{ l.id }}/hqdefault.jpg" width="480" height="360" alt="" fetchpriority="high"><span>Play the lecture</span></button>
-    </div>
-    <p class="transcript-note" data-pagefind-ignore>Transcript from YouTube’s automatic captions, lightly tidied. Select a time to play from that point.{% if l.title_by != 'youtube' %} The title and summary above were written from the transcript.{% endif %}</p>
-    <div class="transcript">
-      {% for s in l.segments %}<p><a class="t" data-pagefind-ignore href="https://www.youtube.com/watch?v={{ l.id }}&t={{ s.start | int }}s" data-t="{{ s.start | int }}">{{ s.start | mmss }}</a><span>{{ s.text }}</span></p>
-      {% endfor %}
-    </div>
+<div class="r-video" data-pagefind-ignore>
+  <div class="video">
+    <button type="button" data-id="{{ l.id }}"><img src="https://i.ytimg.com/vi/{{ l.id }}/hqdefault.jpg" width="480" height="360" alt="" fetchpriority="high"><span>Play the lecture</span></button>
   </div>
-  <footer class="endmatter" data-pagefind-ignore>
-    <nav class="next" aria-label="More lectures">
-      <h2 class="label">In this series</h2>
-      <ul class="papers">
-        {% if prev %}<li><a href="{{ prev.url }}">{{ prev.title }}<i>Previous</i></a></li>{% endif %}
-        {% if next %}<li><a href="{{ next.url }}">{{ next.title }}<i>Next</i></a></li>{% endif %}
-      </ul>
-    </nav>
-  </footer>
+  <p class="transcript-note meta">Transcript from YouTube’s automatic captions, lightly tidied. Select a time to play from that point.{% if l.title_by != 'youtube' %} The title and summary above were written from the transcript.{% endif %}</p>
 </div>
+
+<div class="transcript">
+  {% for s in l.segments %}<p><a class="t" data-pagefind-ignore href="https://www.youtube.com/watch?v={{ l.id }}&t={{ s.start | int }}s" data-t="{{ s.start | int }}">{{ s.start | mmss }}</a><span>{{ s.text }}</span></p>
+  {% endfor %}
+</div>
+
+<footer class="end" data-pagefind-ignore>
+  {% if prev or next %}
+  <nav class="next" aria-label="More lectures">
+    <h2>{% if l.series and l.series.part %}In this course{% else %}More talks{% endif %}</h2>
+    <ul class="entries">
+      {% if prev %}<li><a href="{{ prev.url }}"><span class="t">{{ prev.title }}</span><span class="meta">Previous</span></a></li>{% endif %}
+      {% if next %}<li><a href="{{ next.url }}"><span class="t">{{ next.title }}</span><span class="meta">Next</span></a></li>{% endif %}
+    </ul>
+  </nav>
+  {% endif %}
+</footer>
 </article>
 {% endblock %}
 {% block scripts %}
 <script>
 const box=document.querySelector(".video");
-function play(t){box.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${box.dataset.id||'{{ l.id }}'}?autoplay=1&start=${t||0}" title="{{ l.title | e }}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;}
+function play(t){box.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/{{ l.id }}?autoplay=1&start=${t||0}" title="{{ l.title | e }}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;}
 box.querySelector("button").addEventListener("click",()=>play(0));
-document.querySelectorAll(".transcript .t").forEach(a=>a.addEventListener("click",ev=>{ev.preventDefault();play(a.dataset.t);box.scrollIntoView({behavior:"smooth",block:"start"});}));
+document.querySelectorAll(".transcript .t").forEach(a=>a.addEventListener("click",ev=>{ev.preventDefault();play(a.dataset.t);box.scrollIntoView({behavior:"smooth",block:"center"});}));
 </script>
 {% endblock %}

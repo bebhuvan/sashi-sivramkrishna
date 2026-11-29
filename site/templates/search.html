@@ -6,14 +6,17 @@
 {% block head %}<meta name="robots" content="noindex, follow">
 <link rel="preload" href="/pagefind/pagefind.js" as="script" crossorigin>{% endblock %}
 {% block main %}
-<header class="pagehead">
-  <h1>Search</h1>
-  <p class="dateline"><span>The full text of every column, paper and lecture transcript, and the films.</span><span>{{ n_works }} pieces, {{ n_lectures }} lectures and talks</span></p>
+<header class="page grid pagehead">
+  <div class="side"><span class="meta">{{ n_works }} pieces, {{ n_lectures }} lectures and talks</span></div>
+  <div class="main">
+    <h1>Search</h1>
+    <p class="lede">The full text of every column, paper and lecture transcript, and the films.</p>
+  </div>
 </header>
-<section class="listing grid">
+<section class="page grid listing">
   <div class="side">
-    <nav class="subject-nav search-filter" aria-label="Search in">
-      <h2 class="label">Search in</h2>
+    <nav class="side-nav search-filter" aria-label="Search in">
+      <h2>Search in</h2>
       <ul>
         <li><a href="?" data-in="" aria-current="page">Everything</a></li>
         <li><a href="?in=Writing" data-in="Writing">Writing</a></li>
@@ -29,10 +32,10 @@
       <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Rupee, sectoral balances, Buchanan…" autofocus>
       <input type="hidden" name="in" value="">
     </form>
-    <p class="search-status" role="status" aria-live="polite"></p>
-    <ol class="catalogue results"></ol>
-    <button class="more-results" type="button" hidden>Show more</button>
-    <noscript><p class="search-status">Search needs JavaScript. Every piece is also listed under <a href="/writing/">Writing</a>, <a href="/research/">Research</a> and <a href="/lectures/">Lectures</a>.</p></noscript>
+    <p class="search-status meta" role="status" aria-live="polite"></p>
+    <ol class="entries roomy results"></ol>
+    <button class="go more-results" type="button" hidden>Show more</button>
+    <noscript><p class="search-status meta">Search needs JavaScript. Every piece is also listed under <a href="/writing/">Writing</a>, <a href="/research/">Research</a> and <a href="/lectures/">Lectures</a>.</p></noscript>
   </div>
 </section>
 {% endblock %}
@@ -92,11 +95,10 @@ async function render() {
     const sub = (d.sub_results || []).find(r => r.url.includes("#") && r.title && r.title !== d.meta.title);
     if (sub && (d.filters.section || [])[0] === "Films") { d.url = sub.url.replace("#t-", "#"); d.meta.title = sub.title; d.excerpt = sub.excerpt; d.meta.kicker = "Film"; }
   }
-  list.insertAdjacentHTML("beforeend", batch.map(d => `<li>
-    <span class="when">${esc(d.filters.section?.[0] || "")}</span>
-    <div><h2><a href="${d.url}">${esc(d.meta.title || "")}</a></h2>
-    <p class="venue">${esc(d.meta.kicker || "")}</p>
-    <p class="sum">${d.excerpt}</p></div></li>`).join(""));
+  list.insertAdjacentHTML("beforeend", batch.map(d => `<li><a href="${d.url}">
+    <span class="t">${esc(d.meta.title || "")}</span>
+    <span class="meta"><span class="k">${esc(d.filters.section?.[0] || "")}</span>${d.meta.kicker ? " · " + esc(d.meta.kicker) : ""}</span>
+    <span class="sum">${d.excerpt}</span></a></li>`).join(""));
   const tried = Math.min(PAGE, hits.length - shown);
   shown += tried;
   more.hidden = shown >= hits.length || batch.length < tried;

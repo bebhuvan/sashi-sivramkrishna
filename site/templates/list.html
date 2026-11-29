@@ -5,31 +5,31 @@
 {% block main %}
 {% set n = groups | map(attribute=1) | map('length') | sum %}
 {% set ys = groups | map(attribute=0) | reject('equalto', 'Undated') | list %}
-<header class="pagehead">
-  <h1{% if title | length > 18 %} class="long"{% endif %}>{{ title }}</h1>
-  <p class="dateline"><span>{{ lede }}</span><span>{{ n }} piece{% if n != 1 %}s{% endif %}{% if ys %}, {{ ys[-1] }}{% if ys[-1] != ys[0] %}–{{ ys[0] }}{% endif %}{% endif %}</span></p>
+<header class="page grid pagehead">
+  <div class="side"><span class="numeral">{{ numeral or '' }}</span><span class="meta">{{ n }} piece{% if n != 1 %}s{% endif %}{% if ys %}, {{ ys[-1] }}{% if ys[-1] != ys[0] %}–{{ ys[0] }}{% endif %}{% endif %}</span></div>
+  <div class="main">
+    <h1{% if title | length > 18 %} class="long"{% endif %}>{{ title }}</h1>
+    <p class="lede">{{ lede }}</p>
+  </div>
 </header>
-<section class="listing grid">
+<section class="page grid listing">
   <div class="side">
-    <nav class="subject-nav" aria-label="Subjects">
-      <h2 class="label">Subjects</h2>
-      <ul>{% for s, slug, n in subjects %}<li><a href="{{ subject_url[s] }}"{% if s == current %} aria-current="page"{% endif %}>{{ s }}&nbsp;<span>{{ n }}</span></a></li>{% endfor %}</ul>
+    <nav class="side-nav" aria-label="Subjects">
+      <h2>Subjects</h2>
+      <ul>{% for s, slug, k in subjects %}<li><a href="{{ subject_url[s] }}"{% if s == current %} aria-current="page"{% endif %}>{{ s }}<span>{{ k }}</span></a></li>{% endfor %}</ul>
     </nav>
   </div>
   <div class="body">
     {% for year, ws in groups %}
-    <section class="year" aria-label="{{ year }}">
-      <h2 class="label">{{ year }}</h2>
-      <ol class="catalogue" reversed>
+    <section class="year sub" id="y{{ year }}" aria-label="{{ year }}">
+      <h2 class="y">{{ year }}</h2>
+      <ol class="entries roomy" reversed>
         {% for w in ws %}
-        <li>
-          <span class="when">{% if w.date_short %}<time datetime="{{ w.date }}">{{ w.date_short }}</time>{% endif %}</span>
-          <div>
-            <h3><a href="{{ w.url }}">{{ w.title }}</a></h3>
-            {% if w.venue or w.coauthors %}<p class="venue">{{ w.venue or '' }}{% if w.coauthors %}{% if w.venue %}. {% endif %}With {{ w.coauthors | join(', ') }}{% endif %}</p>{% endif %}
-            {% if w.standfirst %}<p class="sum">{{ w.standfirst | inline }}</p>{% elif w.summary %}<p class="sum">{{ w.summary }}</p>{% endif %}
-          </div>
-        </li>
+        <li><a href="{{ w.url }}">
+          <span class="t">{{ w.title }}</span>
+          <span class="meta">{{ [w.venue, w.date_short] | select | join(', ') }}{% if w.coauthors %}{% if w.venue or w.date_short %}. {% endif %}With {{ w.coauthors | join(', ') }}{% endif %}</span>
+          {% if w.standfirst %}<span class="sum">{{ w.standfirst | inline }}</span>{% elif w.summary %}<span class="sum">{{ w.summary }}</span>{% endif %}
+        </a></li>
         {% endfor %}
       </ol>
     </section>

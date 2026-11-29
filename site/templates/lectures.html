@@ -4,37 +4,37 @@
 {% block og_title %}Macroeconomics: a Modern Money Theory perspective{% endblock %}
 {% block description %}Macroeconomics from a Modern Money Theory perspective: {{ count }} lectures, {{ total | hm }}, each with a transcript.{% endblock %}
 {% block main %}
-<header class="pagehead">
-  <h1>Lectures</h1>
-  <p class="dateline"><span>Macroeconomics from a Modern Money Theory perspective. Every lecture has a searchable transcript.</span><span>{{ count }} lectures, {{ total | hm }}</span></p>
+<header class="page grid pagehead">
+  <div class="side"><span class="numeral">II</span><span class="meta">{{ count }} lectures, {{ total | hm }}</span></div>
+  <div class="main">
+    <h1>Lectures</h1>
+    <p class="lede">A complete course in macroeconomics from a Modern Money Theory perspective. It starts with what money is, works through fiscal policy, banking and central banks, and ends with crises in other countries read through their sectoral balances. Every lecture has a searchable transcript.</p>
+  </div>
 </header>
-<section class="listing grid">
+<section class="page grid listing">
   <div class="side">
-    <nav class="subject-nav part-nav" aria-label="Parts of the course">
-      <h2 class="label">Parts</h2>
-      <ol>{% for p in parts %}<li><a href="#part-{{ p.n }}"><b>{{ p.n }}</b> {{ p.title }}</a></li>{% endfor %}{% if talks %}<li><a href="#talks"><b></b> Talks and other videos</a></li>{% endif %}</ol>
+    <nav class="side-nav parts" aria-label="Parts of the course">
+      <h2>Parts</h2>
+      <ol>{% for p in parts %}<li><a href="#part-{{ p.n }}"><b>{{ p.n }}</b>{{ p.title }}</a></li>{% endfor %}{% if talks %}<li><a href="#talks"><b></b>Talks and other videos</a></li>{% endif %}</ol>
     </nav>
   </div>
   <div class="body">
     {% for p in parts %}
     <div class="part" id="part-{{ p.n }}">
-      <p class="kicker">Part {{ p.n }}</p>
-      <h2>{{ p.title }}</h2>
-      <p> {{ p.lectures | length }} lecture{% if p.lectures | length != 1 %}s{% endif %}, {{ p.seconds | hm }}</p>
-      <ol class="lessons-list">
+      <div class="part-head"><span class="n" aria-hidden="true">{{ p.n }}</span><div><h2><span class="visually-hidden">Part {{ p.n }}: </span>{{ p.title }}</h2><span class="meta">{{ p.lectures | length }} lecture{% if p.lectures | length != 1 %}s{% endif %}, {{ p.seconds | hm }}</span></div></div>
+      <ol class="lessons">
         {% for l in p.lectures %}
-        <li><a href="{{ l.url }}"><span class="n">{{ l.series.lecture or '' }}</span><span>{{ l.title }}</span><span class="d">{{ (l.duration or 0) | mmss }}</span></a></li>
+        <li><a href="{{ l.url }}"><span class="n">{{ l.series.lecture or '' }}</span><span class="t">{{ l.title }}</span><span class="d">{{ (l.duration or 0) | mmss }}</span></a></li>
         {% endfor %}
       </ol>
     </div>
     {% endfor %}
     {% if talks %}
     <div class="part" id="talks">
-      <h2>Talks and other videos</h2>
-      <p>Talks given elsewhere and shorter videos.</p>
-      <ol class="lessons-list">
+      <div class="part-head"><span class="n" aria-hidden="true"></span><div><h2>Talks and other videos</h2><span class="meta">Talks given elsewhere, and shorter videos.</span></div></div>
+      <ol class="lessons">
         {% for l in talks %}{% if l.segments %}
-        <li><a href="{{ l.url }}"><span class="n" aria-hidden="true"></span><span>{{ l.title }}</span><span class="d">{{ (l.duration or 0) | mmss }}</span></a></li>
+        <li><a href="{{ l.url }}"><span class="n" aria-hidden="true"></span><span class="t">{{ l.title }}</span><span class="d">{{ (l.duration or 0) | mmss }}</span></a></li>
         {% endif %}{% endfor %}
       </ol>
     </div>

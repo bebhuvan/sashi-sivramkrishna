@@ -6,12 +6,12 @@
 <title>{% block title %}Sashi Sivramkrishna{% endblock %}</title>
 <meta name="description" content="{% filter clip %}{% block description %}Sashi Sivramkrishna, economist and historian: columns, papers and lectures on money, Modern Money Theory, the history of the rupee, and the iron, forests and gold of southern India.{% endblock %}{% endfilter %}">
 <link rel="canonical" href="{{ canonical }}">
-<link rel="preload" href="{{ asset('fonts/source-serif-4-roman-core.woff2') }}" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{{ asset('fonts/source-serif-4-italic-core.woff2') }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ asset('fonts/newsreader-roman-core.woff2') }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ asset('fonts/newsreader-italic-core.woff2') }}" as="font" type="font/woff2" crossorigin>
 {% block preload %}{% endblock %}
 <style>{{ css | safe }}</style>
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0d1230" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0f1016" media="(prefers-color-scheme: dark)">
 <meta name="author" content="Sashi Sivramkrishna">
 <meta property="og:site_name" content="Sashi Sivramkrishna">
 <meta property="og:locale" content="en_IN">
@@ -33,44 +33,45 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="page">
-  <header class="mast grid">
-    {% if is_home %}<span class="home running label">Collected writing and lectures</span>{% else %}<a class="home" href="/">Sashi Sivramkrishna</a>{% endif %}
+<header class="mast">
+  <div class="page grid">
+    <a class="home" href="/"{% if is_home %} aria-current="page"{% endif %}>Sashi Sivramkrishna</a>
     <nav aria-label="Sections">
-      <a href="/writing/"{% if section == 'writing' %} aria-current="page"{% endif %}>Writing</a>
-      <a href="/research/"{% if section == 'research' %} aria-current="page"{% endif %}>Research</a>
-      <a href="/lectures/"{% if section == 'lectures' %} aria-current="page"{% endif %}>Lectures</a>
-      <a href="/films/"{% if section == 'films' %} aria-current="page"{% endif %}>Films</a>
-      <a href="/subjects/"{% if section == 'index' %} aria-current="page"{% endif %}>Index</a>
+      {% for key, label, url in [('writing', 'Writing', '/writing/'), ('lectures', 'Lectures', '/lectures/'), ('films', 'Films', '/films/'), ('research', 'Research', '/research/'), ('index', 'Index', '/subjects/')] %}
+      <a href="{{ url }}"{% if section == key %} aria-current="page"{% endif %}>{{ label }}</a>
+      {% endfor %}
     </nav>
     <div class="tools">
-      <a class="search-link" href="/search/"{% if section == 'search' %} aria-current="page"{% endif %} aria-label="Search" title="Search (press /)"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.75" fill="none" stroke="currentColor" stroke-width="1.25"/><path d="M12.75 12.75 17 17" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/></svg><span>Search</span></a>
-      <button class="theme-toggle" type="button" aria-label="Switch to dark theme"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7.25" fill="none" stroke="currentColor" stroke-width="1.25"/><path d="M10 2.75a7.25 7.25 0 0 1 0 14.5z" fill="currentColor"/></svg></button>
+      <a class="icon" href="/search/"{% if section == 'search' %} aria-current="page"{% endif %} aria-label="Search" title="Search (press /)"><svg viewBox="0 0 20 20" width="19" height="19" aria-hidden="true"><circle cx="8.75" cy="8.75" r="5.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a>
+      <button class="icon theme-toggle" type="button" aria-label="Switch to dark theme"><svg viewBox="0 0 20 20" width="19" height="19" aria-hidden="true"><path class="moon" d="M15.5 12.6A6.5 6.5 0 0 1 7.4 4.5a6.5 6.5 0 1 0 8.1 8.1z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><g class="sun" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="10" cy="10" r="3.4"/><path d="M10 2.5v1.6M10 15.9v1.6M2.5 10h1.6M15.9 10h1.6M4.7 4.7l1.1 1.1M14.2 14.2l1.1 1.1M4.7 15.3l1.1-1.1M14.2 5.8l1.1-1.1"/></g></svg></button>
     </div>
-  </header>
+  </div>
+</header>
 
-  <main id="main">{% block main %}{% endblock %}</main>
+<main id="main">{% block main %}{% endblock %}</main>
 
-  <footer class="colophon grid">
-    <h2 class="label">Colophon</h2>
+<footer class="colophon page">
+  <div class="grid">
+    <span class="name">Sashi Sivramkrishna</span>
     <div class="text">
-      <p>Sashi Sivramkrishna took his MA in economics at the University of Bombay and his PhD at Cornell. He chairs the Foundation to Aid Industrial Recovery in New Delhi and Bengaluru.</p>
-      <p>Every piece here links to where it first appeared and is reproduced with his permission. Engravings are from Francis Buchanan’s <i>Journey</i> (1807), digitised by the Wellcome Collection. Set in Source Serif.</p>
+      <p>Economist and historian. He took his MA in economics at the University of Bombay and his PhD at Cornell, and chairs the Foundation to Aid Industrial Recovery in New Delhi and Bengaluru.</p>
+      <p>Every piece here links to where it first appeared and is reproduced with his permission. Engravings from Francis Buchanan’s <i>Journey</i> (1807), digitised by the Wellcome Collection. Set in Newsreader.</p>
     </div>
     <ul class="links">
       <li><a href="{{ person.youtube }}" rel="me">YouTube</a></li>
       <li><a href="{{ person.academia }}" rel="me">Academia.edu</a></li>
       <li><a href="{{ person.udemy }}">Udemy course</a></li>
-      <li><a href="/llms.txt">Full text for machines</a></li>
       <li><a href="/feed.xml">Feed</a></li>
+      <li><a href="/llms.txt">Full text for machines</a></li>
     </ul>
-  </footer>
-</div>
+  </div>
+</footer>
 <script>
-const btn=document.querySelector(".theme-toggle"),root=document.documentElement;
+const root=document.documentElement,btn=document.querySelector(".theme-toggle"),mast=document.querySelector(".mast");
 const dark=()=>(root.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))==="dark";
 const label=()=>btn.setAttribute("aria-label",dark()?"Switch to light theme":"Switch to dark theme");
 btn.addEventListener("click",()=>{const n=dark()?"light":"dark";root.dataset.theme=n;try{localStorage.setItem("theme",n)}catch(e){}label()});label();
+const edge=()=>mast.classList.toggle("scrolled",scrollY>8);addEventListener("scroll",edge,{passive:true});edge();
 addEventListener("keydown",e=>{if(e.key!=="/"||e.metaKey||e.ctrlKey||e.altKey||/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)||e.target.isContentEditable)return;const q=document.getElementById("q");e.preventDefault();q?q.focus():location.href="/search/"});
 </script>
 {% block scripts %}{% endblock %}

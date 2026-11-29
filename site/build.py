@@ -71,7 +71,7 @@ PLATE_SIZES = {"sm": 400, "lg": 800}  # longest side in px: home frames (11rem) 
 FIGURE_MAX = 1600                     # widest figure we ship; the reading column is ~700px
 
 COLUMN_KINDS = {"column", "note", "other", "book_review"}
-INK, INK2, INK3, INDIGO, RULE = (21, 22, 31), (71, 74, 89), (104, 107, 122), (42, 61, 143), (227, 227, 234)
+INK, INK2, INK3, INDIGO, RULE = (20, 21, 28), (70, 72, 85), (107, 109, 122), (44, 60, 150), (231, 231, 237)
 
 
 def slugify(text, limit=72):
@@ -108,7 +108,22 @@ def tidy(text):
         whole = m.group(1) + m.group(2).translate(TIDY) + m.group(3)
         return whole if whole.lower() in vocabulary() else m.group(0)
     text = LIGATURE_GAP.sub(join, text or "")
-    return re.sub(r"[\ue000-\uf8ff]", "", text.translate(TIDY))
+    return smart_quotes(re.sub(r"[\ue000-\uf8ff]", "", text.translate(TIDY)))
+
+
+def curl(text):
+    """Straight quotes -> typographic ones: apostrophes inside words, opening quotes after a space or
+    bracket, closing quotes everywhere else ("world's" -> "world’s", 'the 'excessive' debt' -> ‘…’)."""
+    text = re.sub(r"(?<=[A-Za-z0-9])'(?=[A-Za-z])", "’", text)
+    text = re.sub(r"(^|(?<=[\s(\[—–]))'(?=\S)", "‘", text)
+    text = re.sub(r"(^|(?<=[\s(\[—–]))\"(?=\S)", "“", text)
+    return text.replace("'", "’").replace('"', "”")
+
+
+def smart_quotes(text):
+    """curl() applied to the text between tags only, so HTML attributes keep their straight quotes."""
+    parts = re.split(r"(<[^>]*>)", text)
+    return "".join(part if i % 2 else curl(part) for i, part in enumerate(parts))
 
 
 def display_heading(text):
@@ -134,6 +149,17 @@ def clip(text, limit=158):
     if len(t) > limit:
         t = t[:limit].rsplit(" ", 1)[0].rstrip(",;:.–—-") + "…"
     return Markup(html.escape(t, quote=True))
+
+
+def sentences(text, limit):
+    """Whole sentences up to about `limit` characters, so a quoted synopsis never stops mid-phrase."""
+    out = ""
+    for part in re.split(r"(?<=[.!?])\s+", re.sub(r"\s+", " ", text or "").strip()):
+        trial = f"{out} {part}".strip()
+        if out and len(trial) > limit:
+            break
+        out = trial
+    return out
 
 
 def nice_date(d):
@@ -221,7 +247,7 @@ def build_plates(assets):
 
 def build_portrait(assets):
     src = Image.open(STATIC / "img" / "sashi.jpg").convert("RGB")
-    p = {"w": src.width, "h": src.height, "sizes": "(max-width: 48rem) calc(100vw - 2rem), (max-width: 64rem) 40vw, 384px"}
+    p = {"w": src.width, "h": src.height, "sizes": "(max-width: 54rem) calc(100vw - 2.5rem), 22rem"}
     for fmt, kw in (("avif", {"quality": 50}), ("webp", {"quality": 76, "method": 6})):
         parts = []
         for w in (400, 560, src.width):
@@ -306,11 +332,11 @@ def build_css(assets):
 @functools.lru_cache(maxsize=None)
 def card_font(style, wght, opsz, size):
     """Static instance of the variable font for Pillow, cached on disk."""
-    name = f"ss4-{style}-{wght}-{opsz}.ttf"
+    name = f"newsreader-{style}-{wght}-{opsz}.ttf"
     path = CACHE / "fonts" / name
     if not path.exists():
         path.parent.mkdir(parents=True, exist_ok=True)
-        src = ROOT / "data" / "fonts" / ("SourceSerif4[opsz,wght].ttf" if style == "roman" else "SourceSerif4-Italic[opsz,wght].ttf")
+        src = ROOT / "data" / "fonts" / ("Newsreader[opsz,wght].ttf" if style == "roman" else "Newsreader-Italic[opsz,wght].ttf")
         instancer.instantiateVariableFont(TTFont(src), {"wght": wght, "opsz": opsz}).save(path)
     return ImageFont.truetype(str(path), size)
 
@@ -327,7 +353,7 @@ def wrap(draw, text, font, width):
     return lines + ([line] if line else [])
 
 
-CARD_VERSION = "2"
+CARD_VERSION = "3"
 
 
 def card(dest, title, meta, kicker, plate=None):
@@ -338,10 +364,10 @@ def card(dest, title, meta, kicker, plate=None):
         W, H, M = 1200, 630, 72
         im = Image.new("RGB", (W, H), "white")
         d = ImageDraw.Draw(im)
-        d.text((M, M - 8), "Sashi Sivramkrishna", font=card_font("roman", 600, 32, 30), fill=INK)
+        d.text((M, M - 8), "Sashi Sivramkrishna", font=card_font("roman", 500, 24, 30), fill=INK)
         kf = card_font("italic", 400, 20, 26)
         d.text((W - M - d.textlength(kicker, font=kf), M - 4), kicker, font=kf, fill=INK3)
-        d.line((M, M + 44, W - M, M + 44), fill=INK, width=2)
+        d.line((M, M + 44, W - M, M + 44), fill=RULE, width=2)
         text_w = W - 2 * M
         if plate:
             mask = Image.open(STATIC / "img" / f"{plate}.png").getchannel("A")
@@ -349,7 +375,7 @@ def card(dest, title, meta, kicker, plate=None):
             im.paste(Image.new("RGB", mask.size, INDIGO), (W - M - mask.width, H - M - mask.height), mask)
             text_w = W - 3 * M - mask.width
         for size in (72, 64, 56, 50, 44, 40):
-            tf = card_font("roman", 400, 60, size)
+            tf = card_font("roman", 350, 72, size)
             lines = wrap(d, title, tf, text_w)
             if len(lines) <= 4:
                 break
@@ -376,9 +402,9 @@ def default_card(assets):
     top = min(max(0, round(photo.height * .62) - H // 2), photo.height - H)
     im.paste(photo.crop((0, top, pw, top + H)), (W - pw, 0))
     d = ImageDraw.Draw(im)
-    d.text((M, 150), "Sashi", font=card_font("roman", 400, 60, 96), fill=INK)
-    d.text((M, 250), "Sivramkrishna", font=card_font("roman", 400, 60, 96), fill=INK)
-    d.line((M, 390, W - pw - M, 390), fill=INK, width=2)
+    d.text((M, 150), "Sashi", font=card_font("roman", 300, 72, 100), fill=INK)
+    d.text((M, 250), "Sivramkrishna", font=card_font("roman", 300, 72, 100), fill=INK)
+    d.line((M, 390, W - pw - M, 390), fill=RULE, width=2)
     lf = card_font("italic", 400, 20, 30)
     y = 420
     for ln in wrap(d, "Economist and historian. Columns, papers and lectures on money, the rupee and the economic past of southern India.", lf, W - pw - 2 * M):
@@ -400,7 +426,7 @@ def continues(a, b):
     b starts in lowercase, or a ends on a connective ("and", "of", "the") and b on a capitalised word.
     Captions, numbered items and anything short are never joined."""
     a, b = a.rstrip(), b.lstrip()
-    if len(a) < 60 or len(b) < 15 or NOT_CONTINUATION.match(b) or not re.search(r"[A-Za-z,;(\-–]$", a):
+    if len(a) < 60 or len(b) < 15 or NOT_CONTINUATION.match(b) or not re.search(r"[A-Za-z0-9,;(\-–]$", a):
         return False
     if re.match(r"[a-z]", b):
         return True
@@ -585,6 +611,15 @@ def load():
         u = l.get("upload_date") or ""
         l["date"] = f"{u[:4]}-{u[4:6]}-{u[6:]}" if len(u) == 8 else None
         l["date_text"] = nice_date(l["date"])
+        for k in ("title", "summary"):
+            if l.get(k):
+                l[k] = curl(l[k])
+        for seg in l.get("segments") or []:
+            seg["text"] = curl(seg["text"])
+    for f in films:
+        for k in ("title", "synopsis", "screenings", "credit"):
+            if f.get(k):
+                f[k] = curl(f[k])
     return works, lectures, films
 
 
@@ -683,6 +718,7 @@ def env(assets, plates):
     e = Environment(loader=FileSystemLoader(SITE / "templates"), autoescape=select_autoescape(["html"]))
     e.filters["inline"] = lambda t: Markup(inline(t))
     e.filters["clip"] = clip
+    e.filters["sentences"] = sentences
     e.filters["mmss"] = lambda s: f"{int(s) // 60}:{int(s) % 60:02d}" if s < 3600 else f"{int(s) // 3600}:{int(s) % 3600 // 60:02d}:{int(s) % 60:02d}"
     e.filters["hm"] = lambda s: (f"{int(s) // 3600} h {int(s) % 3600 // 60:02d} min" if s >= 3600 else f"{max(1, round(s / 60))} min")
     e.globals.update(person=PERSON, base_url=BASE_URL, asset=assets,
@@ -720,7 +756,8 @@ def build():
     for w in works:
         for s in w["subjects"]:
             by_subject[s].append(w)
-    subjects = sorted(((s, slugify(s), len(ws)) for s, ws in by_subject.items()), key=lambda x: x[0].lower())
+    # Alphabetical as an index reads: "The Great Divergence" files under G
+    subjects = sorted(((s, slugify(s), len(ws)) for s, ws in by_subject.items()), key=lambda x: re.sub(r"^The ", "", x[0]).lower())
     subject_url = {s: f"/subjects/{slug}/" for s, slug, _ in subjects}
     datekey = lambda w: (w.get("date") or "0000")
     writing = sorted([w for w in works if w["section"] == "writing"], key=datekey, reverse=True)
@@ -760,7 +797,7 @@ def build():
               "iron smelting and forests, the rupee, and sectoral financial balances, each readable in full.", research)]
     for key, title, lede, desc, ws in lists:
         page("list.html", f"/{key}/", title=title, lede=lede, description=desc, groups=group_by_year(ws),
-             subjects=subjects, subject_url=subject_url, section=key,
+             subjects=subjects, subject_url=subject_url, section=key, numeral={"writing": "I", "research": "IV"}[key],
              ld=collection_ld(f"/{key}/", title, desc, [("Home", "/"), (title, f"/{key}/")]))
     for s, slug, n in subjects:
         ws = sorted(by_subject[s], key=datekey, reverse=True)
@@ -770,7 +807,7 @@ def build():
         page("list.html", url, title=s, lede=lede, description=desc, groups=group_by_year(ws), subjects=subjects,
              subject_url=subject_url, section="index", current=s,
              ld=collection_ld(url, s, desc, [("Home", "/"), ("Index", "/subjects/"), (s, url)]))
-    page("subjects.html", "/subjects/", subjects=subjects, subject_url=subject_url,
+    page("subjects.html", "/subjects/", subjects=subjects, subjects_index=subjects, subject_url=subject_url,
          ld=collection_ld("/subjects/", "Index of subjects", "Every subject Sashi Sivramkrishna has written on.",
                           [("Home", "/"), ("Index", "/subjects/")]))
 
@@ -828,13 +865,17 @@ def build():
                      "mainEntity": {"@id": PERSON_ID}, "isPartOf": {"@id": SITE_ID}},
                     {**person_node(True, [s for s, _, _ in sorted(subjects, key=lambda x: -x[2])]),
                      "image": BASE_URL + portrait["jpg"]}, website_node())
-    fronted = [w for w in writing if w.get("standfirst") and w.get("venue")][:4]  # pieces with the publisher's own standfirst
-    rest = [w for w in writing if w not in fronted][:6]
-    years = sorted(w["year"] for w in works if w["year"])
-    page("home.html", "/", latest=fronted[0], trio=fronted[1:4], writing=group_by_year(rest),
-         first_year=years[0], last_year=years[-1], research_chapters=chapters(research, plates), parts=parts,
-         count=len(course), total=total, subjects=subjects, subject_url=subject_url, portrait=portrait,
-         n_writing=len(writing), n_research=len(research), talks=[l for l in talks if (l.get('duration') or 0) >= 300][:4], films=films, stills=stills, ld=home_ld)
+    lead = next(w for w in writing if w.get("standfirst") and w.get("venue"))  # leads with the publisher's own standfirst
+    follow = [w for w in writing if w is not lead][:2]
+    shown = {id(lead), *map(id, follow)}
+    by_year = [(y, [w for w in ws if id(w) not in shown]) for y, ws in group_by_year(writing) if y != "Undated"]
+    by_year = [(y, ws) for y, ws in by_year if ws]
+    year_blocks = [(y, ws[:4], len(ws) - 4 if len(ws) > 4 else 0) for y, ws in by_year[:3]]
+    earlier = [(y, len(ws)) for y, ws in by_year[3:]]
+    page("home.html", "/", lead=lead, follow=follow, year_blocks=year_blocks, earlier=earlier,
+         research_chapters=chapters(research, plates), parts=parts, first_lecture=course[0] if course else None,
+         count=len(course), total=total, subjects=subjects, subjects_index=subjects, subject_url=subject_url,
+         portrait=portrait, n_writing=len(writing), n_research=len(research), films=films, stills=stills, ld=home_ld)
 
     # ——— search (index built by Pagefind after every page is written; see below) ———
     page("search.html", "/search/", n_works=len(works), n_lectures=len([l for l in course + talks if l["segments"]]))

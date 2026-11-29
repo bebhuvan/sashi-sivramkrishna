@@ -1,140 +1,121 @@
 {% extends "base.html" %}
+{% set is_home = True %}
 {% block title %}Sashi Sivramkrishna, economist and historian{% endblock %}
 {% block og_title %}Sashi Sivramkrishna{% endblock %}
-{% block preload %}<link rel="preload" as="image" imagesrcset="{{ portrait.srcset_avif }}" imagesizes="{{ portrait.sizes }}" type="image/avif" media="(min-width: 48.01rem)">{% endblock %}
+{% block preload %}<link rel="preload" as="image" imagesrcset="{{ portrait.srcset_avif }}" imagesizes="{{ portrait.sizes }}" type="image/avif">{% endblock %}
+{% macro head(n, id, title, desc, link=None, href=None) %}
+  <header class="sec-head"><span class="numeral">{{ n }}</span><h2 id="h-{{ id }}">{{ title }}</h2><p class="meta">{{ desc }}</p>{% if link %}<a class="go" href="{{ href }}">{{ link }}</a>{% endif %}</header>
+{% endmacro %}
+{% macro where(w, short=False) %}{{ [w.venue, w.date_short if short else w.date_text] | select | join(', ') }}{% endmacro %}
 {% block main %}
-<section class="frontispiece grid" aria-labelledby="name">
-  <div class="title">
-    <p class="role">Economist and historian</p>
-    <h1 id="name">Sashi<br>Sivramkrishna</h1>
-    <p class="lead">He writes about how money works, where the rupee came from, and what the iron, forests and gold of southern India tell us about its economic past.</p>
-    <a class="latest" href="{{ latest.url }}">
-      <span class="label">Latest</span>
-      <span class="t">{{ latest.title }}</span>
-      <span class="m"><i>{{ latest.venue }}</i>{% if latest.date_text %}, {{ latest.date_text }}{% endif %}</span>
-    </a>
-  </div>
-  <figure class="portrait">
-    <picture>
-      <source type="image/avif" srcset="{{ portrait.srcset_avif }}" sizes="{{ portrait.sizes }}">
-      <source type="image/webp" srcset="{{ portrait.srcset_webp }}" sizes="{{ portrait.sizes }}">
-      <img src="{{ portrait.jpg }}" width="{{ portrait.w }}" height="{{ portrait.h }}" decoding="async" alt="Sashi Sivramkrishna sitting at the foot of a tall standing stone in dry open country">
-    </picture>
-  </figure>
-</section>
+<div class="page">
+  <section class="grid open" aria-labelledby="name">
+    <div class="words">
+      <p class="role rise">Economist and historian</p>
+      <h1 id="name" class="rise"><span>Sashi</span><span>Sivramkrishna</span></h1>
+      <p class="lede rise">He writes about how money works, where the rupee came from, and what the iron, forests and gold of southern India tell us about its past.</p>
+      <nav class="contents rise" aria-label="Contents">
+        <ol>
+          {% for n, id, t, c in [('I', 'writing', 'Writing', n_writing ~ ' pieces'), ('II', 'lectures', 'Lectures', count ~ ' lectures'), ('III', 'films', 'Films', films | length ~ ' films'), ('IV', 'research', 'Research', n_research ~ ' papers'), ('V', 'index', 'Index', subjects | length ~ ' subjects')] %}
+          <li><a href="#{{ id }}"><span class="numeral">{{ n }}</span><span class="t">{{ t }}</span><span class="meta">{{ c }}</span></a></li>
+          {% endfor %}
+        </ol>
+      </nav>
+    </div>
+    <figure class="rise">
+      <picture>
+        <source type="image/avif" srcset="{{ portrait.srcset_avif }}" sizes="{{ portrait.sizes }}">
+        <source type="image/webp" srcset="{{ portrait.srcset_webp }}" sizes="{{ portrait.sizes }}">
+        <img src="{{ portrait.jpg }}" width="{{ portrait.w }}" height="{{ portrait.h }}" decoding="async" fetchpriority="high" alt="Sashi Sivramkrishna sitting at the foot of a tall standing stone in dry open country">
+      </picture>
+    </figure>
+  </section>
+</div>
 
-<nav class="toc-row grid" aria-label="Contents">
-  <h2 class="label">Contents</h2>
-  <ol>
-    <li><a href="/writing/"><span class="numeral">I</span><span class="t">Writing</span><span class="d">{{ n_writing }} columns and essays, in full</span></a></li>
-    <li><a href="/research/"><span class="numeral">II</span><span class="t">Research</span><span class="d">{{ n_research }} papers and reviews</span></a></li>
-    <li><a href="/lectures/"><span class="numeral">III</span><span class="t">Lectures</span><span class="d">{{ count }} lectures, {{ (total / 3600) | round | int }} hours, with transcripts</span></a></li>
-    <li><a href="/films/"><span class="numeral">IV</span><span class="t">Films</span><span class="d">{{ films | rejectattr("kind", "equalto", "Docufiction") | list | length }} documentaries and a docufiction</span></a></li>
-    <li><a href="/subjects/"><span class="numeral">V</span><span class="t">Index</span><span class="d">{{ subjects | length }} subjects</span></a></li>
-  </ol>
-</nav>
-
-<section class="section grid" id="writing" aria-labelledby="h-writing">
-  <header><h2 id="h-writing">Writing</h2><p>Columns for Moneycontrol, The Wire, the Times of India, Deccan Herald, Mint and others, in full.</p><a class="more" href="/writing/">All {{ n_writing }} pieces</a></header>
-  <div class="body">
-    <ul class="trio">
-      {% for w in trio %}
-      <li>
-        <p class="kicker">{% if w.venue %}<i>{{ w.venue }}</i>, {% endif %}{% if w.date_short %}<time datetime="{{ w.date }}">{{ w.date_short }} {{ w.year }}</time>{% endif %}</p>
-        <h3><a href="{{ w.url }}">{{ w.title }}</a></h3>
-        {% if w.standfirst %}<p>{{ w.standfirst | truncate(150, False, '…', 10) | inline }}</p>{% endif %}
-      </li>
+<section class="page" id="writing" aria-labelledby="h-writing"><div class="grid sec">
+  {{ head('I', 'writing', 'Writing', 'Columns for Moneycontrol, The Wire, Mint, Deccan Herald and others, each in full.', 'All ' ~ n_writing ~ ' pieces', '/writing/') }}
+  <div class="sec-body">
+    <div class="sub">
+      <a class="lead" href="{{ lead.url }}"><span class="meta">{{ where(lead) }}</span><h3>{{ lead.title }}</h3>{% if lead.standfirst %}<p>{{ lead.standfirst | inline }}</p>{% endif %}</a>
+      <div class="follow">{% for w in follow %}<a href="{{ w.url }}"><span class="meta">{{ where(w) }}</span><h3>{{ w.title }}</h3></a>{% endfor %}</div>
+    </div>
+    <div class="years">
+      {% for year, ws, more in year_blocks %}
+      <div class="year sub">
+        <span class="y">{{ year }}</span>
+        <ul class="entries">
+          {% for w in ws %}<li><a href="{{ w.url }}"><span class="t">{{ w.title }}</span><span class="meta">{{ where(w, True) }}</span></a></li>{% endfor %}
+          {% if more %}<li><a class="go" href="/writing/#y{{ year }}">{{ more }} more from {{ year }}</a></li>{% endif %}
+        </ul>
+      </div>
       {% endfor %}
-    </ul>
-    {% for year, ws in writing %}
-    <div class="year"><h3 class="label">{{ year }}</h3>
-      <ul class="entries">{% for w in ws %}<li><div class="row"><a href="{{ w.url }}">{{ w.title }}</a>{% if w.date_short %}<time datetime="{{ w.date }}">{{ w.date_short }}</time>{% else %}<span class="when"></span>{% endif %}</div></li>{% endfor %}</ul>
+      {% if earlier %}
+      <div class="year sub"><span class="y" aria-hidden="true"></span>
+        <p class="earlier">Earlier {% for year, n in earlier %} <a href="/writing/#y{{ year }}">{{ year }}<sup>{{ n }}</sup></a>{% endfor %}</p>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+</div></section>
+
+<section class="page" id="lectures" aria-labelledby="h-lectures"><div class="grid sec">
+  {{ head('II', 'lectures', 'Lectures', count ~ ' short lectures, ' ~ (total | hm) ~ '. Every one has a full transcript.', 'All lectures', '/lectures/') }}
+  <div class="sec-body">
+    <p class="intro">A complete course in macroeconomics from a Modern Money Theory perspective. It starts with what money is, works through fiscal policy, banking and central banks, and ends with crises in other countries read through their sectoral balances.</p>
+    <ol class="map">
+      {% for p in parts %}
+      <li><a class="part" href="/lectures/#part-{{ p.n }}"><span class="n">{{ p.n }}</span><span><span class="t">{{ p.title }}</span><span class="meta">{{ p.lectures | length }} lecture{% if p.lectures | length != 1 %}s{% endif %}, {{ p.seconds | hm }}</span></span></a></li>
+      {% endfor %}
+      <li class="begin">{% if first_lecture %}<a class="go" href="{{ first_lecture.url }}">Start with the first lecture</a>{% endif %}<a class="go" href="{{ person.udemy }}">Take it as a course on Udemy</a></li>
+    </ol>
+  </div>
+</div></section>
+
+{% if films %}
+{% set f0 = films[0] %}
+<section class="page" id="films" aria-labelledby="h-films"><div class="grid sec">
+  {{ head('III', 'films', 'Films', 'Documentaries on the history and people of southern India, and a new docufiction.', 'All films', '/films/') }}
+  <div class="sec-body films">
+    <a class="film-lead" href="/films/#{{ f0.key }}">
+      <div class="im"><picture>
+        <source type="image/avif" srcset="{{ stills[f0.key].srcset_avif }}" sizes="(max-width: 54rem) 100vw, 40rem">
+        <source type="image/webp" srcset="{{ stills[f0.key].srcset_webp }}" sizes="(max-width: 54rem) 100vw, 40rem">
+        <img src="{{ stills[f0.key].jpg }}" width="{{ stills[f0.key].w }}" height="{{ stills[f0.key].h }}" alt="A still from {{ f0.title }}" loading="lazy" decoding="async">
+      </picture></div>
+      <div class="txt"><span class="meta">{{ [f0.kind, f0.year] | select | join(', ') }}</span><h3>{{ f0.title }}</h3><p>{{ f0.synopsis | sentences(230) }}</p><span class="go">Watch the {{ 'trailer' if f0.video_label == 'Trailer' else 'film' }}</span></div>
+    </a>
+    <div class="film-row">
+      {% for f in films[1:] %}
+      <a href="/films/#{{ f.key }}"><div class="im"><picture>
+        <source type="image/avif" srcset="{{ stills[f.key].srcset_avif }}" sizes="(max-width: 54rem) 50vw, 14rem">
+        <source type="image/webp" srcset="{{ stills[f.key].srcset_webp }}" sizes="(max-width: 54rem) 50vw, 14rem">
+        <img src="{{ stills[f.key].jpg }}" width="{{ stills[f.key].w }}" height="{{ stills[f.key].h }}" alt="" loading="lazy" decoding="async">
+      </picture></div><h3>{{ f.title }}</h3><span class="meta">{{ [f.kind, f.year] | select | join(', ') }}, {{ (f.duration or 0) | hm }}</span></a>
+      {% endfor %}
+    </div>
+  </div>
+</div></section>
+{% endif %}
+
+<section class="page" id="research" aria-labelledby="h-research"><div class="grid sec">
+  {{ head('IV', 'research', 'Research', 'Journal articles and working papers, each readable as a page.', 'All ' ~ n_research ~ ' papers', '/research/') }}
+  <div class="sec-body">
+    {% for c in research_chapters %}
+    <div class="theme sub">
+      <div class="plate" role="img" aria-label="{{ c.alt }}" style="--src:url({{ plate_url(c.plate, 'sm') }})"></div>
+      <div class="txt">
+        <h3>{{ c.title }}</h3><p class="lede">{{ c.lede }}</p>
+        <ul class="entries">{% for w in c.works[:2] %}<li><a href="{{ w.url }}"><span class="t">{{ w.title }}</span><span class="meta">{{ [w.venue, w.year] | select | join(', ') }}</span></a></li>{% endfor %}</ul>
+      </div>
     </div>
     {% endfor %}
   </div>
-</section>
+</div></section>
 
-<section class="section band grid" id="lectures" aria-labelledby="h-lectures">
-  <header><h2 id="h-lectures">Lectures</h2><p>Macroeconomics from a Modern Money Theory perspective. Every lecture has a transcript.</p><a class="more" href="/lectures/">All lectures</a></header>
-  <div class="body">
-    <p class="syllabus-intro">A complete course in {{ count }} short lectures, about {{ (total / 3600) | round | int }} hours in all. It starts with what money is, works through fiscal policy, banking and central banks, and ends with crises in other countries read through their sectoral balances.</p>
-    <ol class="syllabus">
-      {% set longest = parts | map(attribute='seconds') | max %}
-      {% for p in parts %}
-      <li><a href="/lectures/#part-{{ p.n }}"><span class="n">{{ p.n }}</span><span class="t">{{ p.title }}</span><span class="c">{{ p.lectures | length }} lecture{% if p.lectures | length != 1 %}s{% endif %}</span><span class="h"><b style="width:{{ (100 * p.seconds / longest) | round(1) }}%" aria-hidden="true"></b><span>{{ (p.seconds // 3600) | int }}:{{ '%02d' % ((p.seconds % 3600) // 60) }}</span></span></a></li>
-      {% endfor %}
-    </ol>
+<section class="page" id="index" aria-labelledby="h-index"><div class="grid sec">
+  {{ head('V', 'index', 'Index', 'Every subject he has written on, with the number of pieces.', None) }}
+  <div class="sec-body">
+    <div class="index">{% for s, slug, n in subjects_index %}<a href="{{ subject_url[s] }}"><span class="name">{{ s }}</span><span class="dots" aria-hidden="true"></span><span class="c">{{ n }}</span></a>{% endfor %}</div>
   </div>
-</section>
-
-<section class="section grid" id="research" aria-labelledby="h-research">
-  <header><h2 id="h-research">Research</h2><p>Journal articles, working papers and reviews, each readable as a page.</p><a class="more" href="/research/">All {{ n_research }} papers</a></header>
-  <div class="body chapters">
-    {% for c in research_chapters %}
-    <article class="chapter">
-      <div class="frame"><div class="plate" role="img" aria-label="{{ c.alt }}" style="--src:url({{ plate_url(c.plate, 'sm') }}); aspect-ratio: {{ c.ratio }}"></div></div>
-      <div><p class="numeral" aria-hidden="true">{{ ['I', 'II', 'III'][loop.index0] }}</p><h3>{{ c.title }}</h3><p>{{ c.lede }}</p>
-        <ul class="papers">{% for w in c.works %}<li><a href="{{ w.url }}">{{ w.title }}<i>{{ w.venue or '' }}{% if w.venue and w.year %}, {% endif %}{{ w.year or '' }}</i></a></li>{% endfor %}</ul>
-      </div>
-    </article>
-    {% endfor %}
-  </div>
-</section>
-
-{% if films %}
-{% set lead = films[0] %}
-<section class="section grid" id="films" aria-labelledby="h-films">
-  <header><h2 id="h-films">Films</h2><p>Documentaries on the history and people of southern India, and a new docufiction.</p><a class="more" href="/films/">All films</a></header>
-  <div class="body">
-    <a class="film-lead" href="/films/#{{ lead.key }}">
-      <picture>
-        <source type="image/avif" srcset="{{ stills[lead.key].srcset_avif }}" sizes="{{ stills[lead.key].sizes }}">
-        <source type="image/webp" srcset="{{ stills[lead.key].srcset_webp }}" sizes="{{ stills[lead.key].sizes }}">
-        <img src="{{ stills[lead.key].jpg }}" width="{{ stills[lead.key].w }}" height="{{ stills[lead.key].h }}" alt="A still from {{ lead.title }}" loading="lazy" decoding="async">
-      </picture>
-      <span class="kicker">{{ lead.kind }}{% if lead.year %}, {{ lead.year }}{% endif %}</span>
-      <span class="t">{{ lead.title }}</span>
-      <span class="d">{{ lead.synopsis | truncate(230, killwords=False, end='…') }}</span>
-    </a>
-    <ul class="film-row">
-      {% for f in films[1:] %}
-      <li><a href="/films/#{{ f.key }}">
-        <picture>
-          <source type="image/avif" srcset="{{ stills[f.key].srcset_avif }}" sizes="(max-width: 48rem) 50vw, 200px">
-          <source type="image/webp" srcset="{{ stills[f.key].srcset_webp }}" sizes="(max-width: 48rem) 50vw, 200px">
-          <img src="{{ stills[f.key].jpg }}" width="{{ stills[f.key].w }}" height="{{ stills[f.key].h }}" alt="" loading="lazy" decoding="async">
-        </picture>
-        <span class="t">{{ f.title }}</span>
-        <span class="kicker">{{ (f.duration or 0) | hm }}{% if f.year %}, {{ f.year }}{% endif %}</span>
-      </a></li>
-      {% endfor %}
-    </ul>
-  </div>
-</section>
-{% endif %}
-
-<section class="interlude grid" id="talks" aria-labelledby="h-talks">
-  <figure class="interlude-plate">
-    <div class="plate" role="img" aria-label="Engraving of a humped Mysore bull" style="--src:url({{ plate_url('bull', 'lg') }}); aspect-ratio: {{ plate_ratio('bull') }}"></div>
-    <figcaption>Seringapatam bull. Francis Buchanan, <i>A Journey from Madras through the Countries of Mysore, Canara and Malabar</i>, 1807.</figcaption>
-  </figure>
-  <div class="interlude-text">
-    <blockquote>“Although I have done parts of it in bits and pieces, I still have a long way to go.”<footer>On retracing Francis Buchanan’s journey of 1800–01</footer></blockquote>
-    <h2 id="h-talks" class="label">Talks</h2>
-    <ul class="papers">{% for l in talks %}{% if l.segments %}<li><a href="{{ l.url }}">{{ l.title }}<i>{{ (l.duration or 0) | hm }}</i></a></li>{% endif %}{% endfor %}</ul>
-  </div>
-</section>
-
-<section class="section grid" id="index" aria-labelledby="h-index">
-  <header><h2 id="h-index">Index</h2><p>Every subject he has written on, with the number of pieces.</p></header>
-  <div class="body">
-    <ul class="index">
-      {% for letter, group in subjects | groupby('0.0') %}
-      <li class="group"><span class="letter" aria-hidden="true">{{ letter }}</span><ul>
-        {% for s, slug, n in group %}<li><a href="{{ subject_url[s] }}">{{ s }}</a>&nbsp;<span>{{ n }}</span></li>{% endfor %}
-      </ul></li>
-      {% endfor %}
-    </ul>
-  </div>
-</section>
+</div></section>
 {% endblock %}

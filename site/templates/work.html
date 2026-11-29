@@ -17,7 +17,9 @@
 {% endblock %}
 {% block main %}
 {% set tl = w.title | length %}
-<article data-pagefind-body>
+{% set kind = {'column': 'Column', 'note': 'Note', 'book_review': 'Review', 'journal_article': 'Paper', 'working_paper': 'Working paper'}.get(w.kind, 'Essay' if w.section == 'writing' else 'Paper') %}
+<div class="progress" aria-hidden="true"></div>
+<article class="article page" data-pagefind-body>
 <div hidden data-pagefind-ignore>
   <span data-pagefind-filter="section">{{ 'Writing' if w.section == 'writing' else 'Research' }}</span>
   {% for s in w.subjects %}<span data-pagefind-filter="subject">{{ s }}</span>{% endfor %}
@@ -25,57 +27,58 @@
   <span data-pagefind-meta="kicker">{{ [w.venue, w.date_text] | select | join(', ') }}</span>
   <span data-pagefind-sort="date">{{ w.date or '0000' }}</span>
 </div>
-<header class="opening grid{% if not plate %} no-plate{% endif %}">
-  <dl class="meta" data-pagefind-ignore>
-    {% if w.venue or w.date_text %}<dt>First published</dt><dd>{% if w.venue %}<i>{{ w.venue }}</i>{% endif %}{% if w.venue and w.date_text %}, {% endif %}{% if w.date_text %}<time datetime="{{ w.date }}">{{ w.date_text }}</time>{% endif %}</dd>{% endif %}
-    <dt>By</dt><dd>{{ w.authors | join(', ') }}</dd>
-    <dt>Length</dt><dd>{{ minutes }} minute read</dd>
-    {% if w.subjects %}<dt>Subjects</dt><dd>{% for s in w.subjects %}<a href="{{ subject_url[s] }}">{{ s }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>{% endif %}
-  </dl>
-  <div class="head">
-    <h1{% if tl > 110 %} class="xlong"{% elif tl > 64 %} class="long"{% endif %}>{{ w.title }}</h1>
-    {% if w.standfirst %}<p class="dek">{{ w.standfirst | inline }}</p>{% endif %}
-  </div>
+<header class="r-head">
   {% if plate %}
-  <figure class="opening-plate" data-pagefind-ignore>
-    <div class="plate" role="img" aria-label="{{ plate.alt }}" style="--src:url({{ plate_url(plate.name, 'lg') }}); --r: {{ plate.r }}"></div>
-    <figcaption>{{ plate.caption }} from Francis Buchanan’s <i>Journey</i>, 1807.</figcaption>
+  <figure class="r-plate" data-pagefind-ignore>
+    <div class="plate" role="img" aria-label="{{ plate.alt }}" style="--src:url({{ plate_url(plate.name, 'sm') }})"></div>
+    <figcaption class="meta">{{ plate.caption }}, from Francis Buchanan’s <i>Journey</i>, 1807.</figcaption>
   </figure>
   {% endif %}
+  <p class="kick" data-pagefind-ignore><a href="/{{ w.section }}/">{{ kind }}</a>{% if w.venue %} in <i>{{ w.venue }}</i>{% endif %}</p>
+  <h1{% if tl > 110 %} class="xlong"{% elif tl > 64 %} class="long"{% endif %}>{{ w.title }}</h1>
+  {% if w.standfirst %}<p class="dek">{{ w.standfirst | inline }}</p>{% endif %}
+  <p class="byline" data-pagefind-ignore>
+    <span><b>{{ w.authors | join(', ') }}</b></span>
+    {% if w.date_text %}<span><time datetime="{{ w.date }}">{{ w.date_text }}</time></span>{% endif %}
+    <span>{{ minutes }} minute read</span>
+  </p>
 </header>
 
-<div class="reading grid">
-  {% if toc | length > 1 %}
-  <nav class="toc" aria-label="In this piece" data-pagefind-ignore>
-    <h2 class="label">In this piece</h2>
-    <ul>{% for id, t in toc %}<li><a href="#{{ id }}">{{ t }}</a></li>{% endfor %}</ul>
+{% if toc | length > 1 %}
+<nav class="toc" aria-label="In this piece" data-pagefind-ignore>
+  <h2>In this piece</h2>
+  <ul>{% for id, t in toc %}<li><a href="#{{ id }}">{{ t }}</a></li>{% endfor %}</ul>
+</nav>
+{% endif %}
+
+<div class="prose{% if w.section == 'writing' and not body.lstrip().startswith('<h') %} drop{% endif %}">
+{{ body | safe }}
+{% if notes %}<section class="notes" aria-label="Notes"><h2>Notes</h2>{{ notes | safe }}</section>{% endif %}
+</div>
+
+<footer class="end" data-pagefind-ignore>
+  <dl>
+    <dt>First published</dt><dd>{% if w.venue %}<i>{{ w.venue }}</i>{% else %}Unpublished note{% endif %}{% if w.date_text %}, {{ w.date_text }}{% endif %}.{% if w.original_url %} <a href="{{ w.original_url }}" rel="noopener">Read it where it first ran</a>.{% endif %}</dd>
+    {% if w.subjects %}<dt>Filed under</dt><dd>{% for s in w.subjects %}<a href="{{ subject_url[s] }}">{{ s }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>{% endif %}
+    <dt>Cite as</dt><dd><span class="cite-text">{{ w.authors | join(', ') }}. “{{ w.title_printed | replace('\n', ' ') }}.” {% if w.venue %}<i>{{ w.venue }}</i>{% endif %}{% if w.date_text %}, {{ w.date_text }}{% endif %}.</span><button class="copy" type="button">Copy</button></dd>
+    {% if w.academia_url %}<dt>Original file</dt><dd><a href="{{ w.academia_url }}" rel="noopener">On Academia.edu</a></dd>{% endif %}
+    <dt>Plain text</dt><dd><a href="index.md">index.md</a></dd>
+  </dl>
+  {% if related %}
+  <nav class="next" aria-label="Read next">
+    <h2>Read next</h2>
+    <ul class="entries">{% for r in related %}<li><a href="{{ r.url }}"><span class="t">{{ r.title }}</span><span class="meta">{{ [r.venue, r.year] | select | join(', ') }}</span></a></li>{% endfor %}</ul>
   </nav>
   {% endif %}
-  <div class="prose">
-{{ body | safe }}
-{% if notes %}<section class="notes" aria-label="Notes"><h2 class="label">Notes</h2>{{ notes | safe }}</section>{% endif %}
-  </div>
-  <footer class="endmatter" data-pagefind-ignore>
-    <dl>
-      <dt>First published</dt><dd>{% if w.venue %}<i>{{ w.venue }}</i>{% else %}Unpublished note{% endif %}{% if w.date_text %}, {{ w.date_text }}{% endif %}.{% if w.original_url %} <a href="{{ w.original_url }}" rel="noopener">Read it where it first ran</a>.{% endif %}</dd>
-      {% if w.academia_url %}<dt>Original file</dt><dd><a href="{{ w.academia_url }}" rel="noopener">On Academia.edu</a></dd>{% endif %}
-      <dt>Cite</dt><dd><span class="cite-text">{{ w.authors | join(', ') }}. “{{ w.title_printed | replace('\n', ' ') }}.” {% if w.venue %}<i>{{ w.venue }}</i>{% endif %}{% if w.date_text %}, {{ w.date_text }}{% endif %}.</span><button class="copy" type="button">Copy</button></dd>
-      <dt>Plain text</dt><dd><a href="index.md">index.md</a></dd>
-    </dl>
-    {% if related %}
-    <nav class="next" aria-label="Read next">
-      <h2 class="label">Read next</h2>
-      <ul class="papers">{% for r in related %}<li><a href="{{ r.url }}">{{ r.title }}<i>{{ r.venue or '' }}{% if r.venue and r.year %}, {% endif %}{{ r.year or '' }}</i></a></li>{% endfor %}</ul>
-    </nav>
-    {% endif %}
-  </footer>
-</div>
+</footer>
 </article>
 {% endblock %}
 {% block scripts %}
 <script>
 const copy=document.querySelector(".copy");
 copy&&copy.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(document.querySelector(".cite-text").textContent.trim());copy.textContent="Copied"}catch(e){}});
+const bar=document.querySelector(".progress"),prose=document.querySelector(".prose");
+addEventListener("scroll",()=>{const r=prose.getBoundingClientRect(),k=Math.max(0,Math.min(1,-r.top/Math.max(1,r.height-innerHeight*.6)));bar.style.transform="scaleX("+k+")"},{passive:true});
 const toc=[...document.querySelectorAll(".toc a")];
 if(toc.length&&"IntersectionObserver"in window){const heads=toc.map(a=>document.getElementById(a.hash.slice(1))).filter(Boolean);let cur;
 const io=new IntersectionObserver(()=>{let a=heads[0];for(const h of heads){if(h.getBoundingClientRect().top<innerHeight*.3)a=h}if(a!==cur){cur=a;toc.forEach(l=>l.hash==="#"+a.id?l.setAttribute("aria-current","true"):l.removeAttribute("aria-current"))}},{rootMargin:"0px 0px -70% 0px"});heads.forEach(h=>io.observe(h))}

@@ -4,16 +4,17 @@
 {% block og_title %}Index of subjects{% endblock %}
 {% block description %}Every subject Sashi Sivramkrishna has written on, from Modern Money Theory and central banking to the history of the rupee and iron smelting in southern India, with the number of pieces on each.{% endblock %}
 {% block main %}
-<header class="pagehead">
-  <h1>Index</h1>
-  <p class="dateline"><span>Every subject he has written on. A piece can sit under more than one.</span><span>{{ subjects | length }} subjects</span></p>
+<header class="page grid pagehead">
+  <div class="side"><span class="numeral">V</span><span class="meta">{{ subjects | length }} subjects</span></div>
+  <div class="main">
+    <h1>Index</h1>
+    <p class="lede">Every subject he has written on, with the number of pieces on each. A piece can sit under more than one.</p>
+  </div>
 </header>
-<section class="listing grid">
+<section class="page grid listing">
   <div class="side"></div>
   <div class="body">
-    <ul class="subjects-list">
-      {% for s, slug, n in subjects %}<li><a href="{{ subject_url[s] }}">{{ s }}</a><span>{{ n }} piece{% if n != 1 %}s{% endif %}</span></li>{% endfor %}
-    </ul>
+    <div class="index">{% for s, slug, n in subjects_index %}<a href="{{ subject_url[s] }}"><span class="name">{{ s }}</span><span class="dots" aria-hidden="true"></span><span class="c">{{ n }}</span></a>{% endfor %}</div>
   </div>
 </section>
 {% endblock %}
