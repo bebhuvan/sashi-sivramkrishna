@@ -1,0 +1,19 @@
+[project]
+name = "sashi-site"
+version = "0.1.0"
+description = "Static archive site for Sashi Sivramkrishna's writing, lectures and films"
+requires-python = ">=3.12"
+# The site build, its checks and the font/plate tools. Exact versions; uv.lock pins the rest.
+# The extraction pipeline (Indica, model clients, yt-dlp) runs from its own environment and is not listed here.
+dependencies = [
+    "jinja2==3.1.6",
+    "pillow==13.0.0",
+    "fonttools[woff]==4.67.0",
+    "pagefind[extended]==1.5.2",
+    "playwright==1.64.0",
+    "numpy==2.5.4",
+    "pymupdf==2.0",
+]
+
+[tool.uv]
+package = false
