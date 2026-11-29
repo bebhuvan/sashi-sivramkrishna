@@ -14,7 +14,7 @@
 <section class="page grid listing">
   <div class="side"></div>
   <div class="body">
-    <div class="index">{% for s, slug, n in subjects_index %}<a href="{{ subject_url[s] }}"><span class="name">{{ s }}</span><span class="dots" aria-hidden="true"></span><span class="c">{{ n }}</span></a>{% endfor %}</div>
+    <div class="index">{% for s, slug, n in subjects %}<a href="{{ subject_url[s] }}"><span class="name">{{ s | curl }}</span><span class="dots" aria-hidden="true"></span><span class="c">{{ n }}</span></a>{% endfor %}</div>
   </div>
 </section>
 {% endblock %}

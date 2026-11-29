@@ -5,6 +5,7 @@ Shows (a) whether OpenCode's free tier rate-limits a modest parallel batch and
 
 Usage: .venv/bin/python pipeline/experiments/burst_test.py opencode/deepseek-v4.1-flash-free E_toi_column 8
 """
+
 import json
 import sys
 import time
@@ -27,14 +28,18 @@ ref = ref_for(page)
 
 def one(i: int) -> dict:
     try:
-        r = gemini_call(model.split('/', 1)[1], PROMPT, img) if model.startswith('gemini/') else oc.ask(model, PROMPT, img)
+        r = gemini_call(model.split("/", 1)[1], PROMPT, img) if model.startswith("gemini/") else oc.ask(model, PROMPT, img)
     except Exception as e:  # noqa: BLE001
         r = {"text": "", "seconds": None, "error": repr(e)[:200]}
     (out / f"{page}.{i}.md").write_text(r["text"])
     s = score(ref, r["text"]) if r["text"] else {}
-    row = {"i": i, "secs": r.get("seconds"), "error": str(r.get("error"))[:200] if r.get("error") else None,
-           **{k: s.get(k) for k in ("word", "num", "miss", "extra")},
-           "diffs": [d for d in s.get("diffs", []) if not d.startswith("numbers")][:8]}
+    row = {
+        "i": i,
+        "secs": r.get("seconds"),
+        "error": str(r.get("error"))[:200] if r.get("error") else None,
+        **{k: s.get(k) for k in ("word", "num", "miss", "extra")},
+        "diffs": [d for d in s.get("diffs", []) if not d.startswith("numbers")][:8],
+    }
     print(json.dumps(row), flush=True)
     return row
 

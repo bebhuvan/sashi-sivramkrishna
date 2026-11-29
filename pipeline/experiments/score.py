@@ -13,6 +13,7 @@ Reading-order mistakes show up as both miss and extra.
 
 Usage: .venv/bin/python pipeline/experiments/score.py [vision|cleanup]
 """
+
 from __future__ import annotations
 
 import difflib
@@ -75,6 +76,7 @@ def score(ref: str, hyp: str) -> dict:
         diffs.append(f"{op}: ref[{' '.join(rw[i1:i2])[:80]}] -> out[{' '.join(hw[j1:j2])[:80]}]")
     # numeric fidelity: multiset of signed numbers (catches dropped minus signs / wrong digits in tables)
     from collections import Counter
+
     rn = Counter(re.findall(r"-?\d+(?:\.\d+)?", r))
     hn = Counter(re.findall(r"-?\d+(?:\.\d+)?", h))
     common = sum((rn & hn).values())
@@ -82,8 +84,17 @@ def score(ref: str, hyp: str) -> dict:
     num_p = common / max(1, sum(hn.values()))
     num_f1 = 2 * num_r * num_p / max(1e-9, num_r + num_p)
     diffs.append(f"numbers missing={dict(rn - hn)} extra={dict(hn - rn)}")
-    return {"hyph": leftover_hyphens(ref, hyp), "char": round(cr, 3), "num": round(num_f1, 3), "word": round(sm.ratio(), 3), "ref_words": len(rw),
-            "out_words": len(hw), "miss": miss, "extra": extra, "diffs": diffs}
+    return {
+        "hyph": leftover_hyphens(ref, hyp),
+        "char": round(cr, 3),
+        "num": round(num_f1, 3),
+        "word": round(sm.ratio(), 3),
+        "ref_words": len(rw),
+        "out_words": len(hw),
+        "miss": miss,
+        "extra": extra,
+        "diffs": diffs,
+    }
 
 
 def ref_for(page: str) -> str | None:
@@ -108,13 +119,23 @@ def main(kind: str = "vision") -> None:
         if ref is None:
             continue
         s = score(ref, md.read_text())
-        rows.append({"model": model, "page": page, "secs": last.get("seconds"), "tries": len(meta["attempts"]),
-                     "err": bool(last.get("error")), **s})
+        rows.append(
+            {
+                "model": model,
+                "page": page,
+                "secs": last.get("seconds"),
+                "tries": len(meta["attempts"]),
+                "err": bool(last.get("error")),
+                **s,
+            }
+        )
     (base / "scores.json").write_text(json.dumps(rows, indent=1))
     print(f"{'model':40} {'page':18} {'char':>6} {'word':>6} {'num':>6} {'miss':>5} {'extra':>5} {'hyph':>4} {'secs':>6} tries")
     for r in sorted(rows, key=lambda r: (r["page"], -r["word"])):
-        print(f"{r['model']:40} {r['page']:18} {r['char']:6.3f} {r['word']:6.3f} {r['num']:6.3f} {r['miss']:5d} {r['extra']:5d} {r['hyph']:4d} "
-              f"{r['secs'] or 0:6.1f} {r['tries']}{' ERR' if r['err'] else ''}")
+        print(
+            f"{r['model']:40} {r['page']:18} {r['char']:6.3f} {r['word']:6.3f} {r['num']:6.3f} {r['miss']:5d} {r['extra']:5d} {r['hyph']:4d} "
+            f"{r['secs'] or 0:6.1f} {r['tries']}{' ERR' if r['err'] else ''}"
+        )
 
 
 if __name__ == "__main__":

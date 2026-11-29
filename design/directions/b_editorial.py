@@ -172,7 +172,8 @@ footer ul a:hover{color:var(--accent)}
 
 def _top(current=""):
     nav = "".join(
-        f'<a class="sec" href="#"{" aria-current=page" if current == n else ""}>{n}</a>' for n in ("Writing", "Research", "Lectures", "Films", "Index")
+        f'<a class="sec" href="#"{" aria-current=page" if current == n else ""}>{n}</a>'
+        for n in ("Writing", "Research", "Lectures", "Films", "Index")
     )
     return f'<header class="top"><a class="mark" href="index.html">Sashi Sivramkrishna</a><nav aria-label="Sections">{nav}<a class="search" href="#"><svg width="14" height="14" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.75" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.75 12.75 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></a>{TOGGLE}</nav></header>'
 
@@ -190,7 +191,8 @@ def home(d):
         for w in (s1, s2)
     )
     rows = "".join(
-        f'<li><a href="essay.html"><span class="t">{e(w["title"])}</span><time>{e(w["date_text"])}</time></a></li>' for w in d["recent"]
+        f'<li><a href="essay.html"><span class="t">{e(w["title"])}</span><time>{e(w["date_text"])}</time></a></li>'
+        for w in d["recent"]
     )
     longest = max(p["seconds"] for p in d["course"])
     parts = "".join(
@@ -268,7 +270,9 @@ new IntersectionObserver((es,o)=>{for(const x of es)if(x.isIntersecting){parts.c
 if(!matchMedia("(prefers-reduced-motion: reduce)").matches)for(const b of document.querySelectorAll("[data-count]")){
   const n=+b.dataset.count,t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/1400);b.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
 </script>"""
-    return shell(title="Sashi Sivramkrishna · B Editorial", fonts=FONTS, css=CSS, body=body, current="b", page="index.html", extra_js=js)
+    return shell(
+        title="Sashi Sivramkrishna · B Editorial", fonts=FONTS, css=CSS, body=body, current="b", page="index.html", extra_js=js
+    )
 
 
 def essay(d):
@@ -297,4 +301,6 @@ def essay(d):
 </main>
 {FOOT}"""
     js = """<script>const pr=document.querySelector(".progress");addEventListener("scroll",()=>{const h=document.documentElement;pr.style.transform="scaleX("+(h.scrollTop/(h.scrollHeight-h.clientHeight))+")"},{passive:true})</script>"""
-    return shell(title=f"{w['title']} · B Editorial", fonts=FONTS, css=CSS, body=body, current="b", page="essay.html", extra_js=js)
+    return shell(
+        title=f"{w['title']} · B Editorial", fonts=FONTS, css=CSS, body=body, current="b", page="essay.html", extra_js=js
+    )

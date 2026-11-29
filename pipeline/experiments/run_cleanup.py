@@ -8,6 +8,7 @@ Inputs:
 Usage: (opencode serve --pure --port 4096 running) .venv/bin/python pipeline/experiments/run_cleanup.py
 Outputs: data/experiments/vision/cleanup/<model-slug>/<input>.md + .json
 """
+
 from __future__ import annotations
 
 import json
@@ -82,8 +83,11 @@ def run_model(model: str, oc: OpenCodeClient) -> None:
             time.sleep(20 * (attempt + 1))
         (d / f"{name}.md").write_text(res["text"])
         (d / f"{name}.json").write_text(json.dumps({"model": model, "input": name, "attempts": attempts}, indent=1, default=str))
-        print(f"{model:40} {name:18} {res.get('seconds')}s chars={len(res['text'])} tries={len(attempts)}"
-              f"{' ERR ' + str(res.get('error'))[:120] if res.get('error') else ''}", flush=True)
+        print(
+            f"{model:40} {name:18} {res.get('seconds')}s chars={len(res['text'])} tries={len(attempts)}"
+            f"{' ERR ' + str(res.get('error'))[:120] if res.get('error') else ''}",
+            flush=True,
+        )
 
 
 if __name__ == "__main__":

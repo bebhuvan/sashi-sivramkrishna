@@ -3,6 +3,7 @@
 The site colours them with CSS (background: var(--indigo); mask-image: url(...)), so one file
 serves both themes.
 """
+
 import io
 import sys
 from pathlib import Path
@@ -21,7 +22,7 @@ def to_mask(img, floor=0.06, span=0.38, max_side=1800):
     bg = np.asarray(img.convert("L").filter(ImageFilter.GaussianBlur(25)), dtype=np.float32) / 255
     ink = np.clip(1 - g / np.maximum(bg, 1e-3), 0, 1)
     a = np.clip((ink - floor) / span, 0, 1)
-    a = (a ** 0.85 * 255).astype(np.uint8)
+    a = (a**0.85 * 255).astype(np.uint8)
     # despeckle: engraving strokes and stipple sit in dense neighbourhoods, foxing specks are isolated
     ink_px = Image.fromarray(((a > 50) * 255).astype(np.uint8))
     density = np.asarray(ink_px.filter(ImageFilter.BoxBlur(18)), dtype=np.float32) / 255

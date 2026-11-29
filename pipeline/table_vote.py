@@ -10,6 +10,7 @@ of the three indices) are applied to the voted values.
     python pipeline/table_vote.py 1831701 5-8 --cols 14 --check hdi_mean
 Output: data/clean/tables/<work_id>_p<pages>.json
 """
+
 import argparse
 import base64
 import json
@@ -31,9 +32,11 @@ OUT = ROOT / "data" / "clean" / "tables"
 READERS = ["gemini-3.1-flash-lite", "gemini-2.5-flash", "qwen/qwen3.7-flash", "qwen/qwen3.8-flash"]
 MAJORITY = 3
 
-PROMPT = ("This page has one data table. Output ONLY its data rows, one per line: the row label, then "
-          "the {n} numbers in order, all separated by ' | '. Copy every digit and minus sign exactly as "
-          "printed. No header row, no commentary, no code fences.")
+PROMPT = (
+    "This page has one data table. Output ONLY its data rows, one per line: the row label, then "
+    "the {n} numbers in order, all separated by ' | '. Copy every digit and minus sign exactly as "
+    "printed. No header row, no commentary, no code fences."
+)
 
 # Arithmetic the printed table must satisfy, as (columns involved, test). Columns are 0-based.
 CHECKS = {
@@ -49,8 +52,12 @@ CHECKS = {
 
 # Cells a person settled by looking at the scan: {work_id: {(page, row label, column): (value, note)}}
 OVERRIDES = {
-    "1831701": {(8, "Uruguay", 12): ("0.736", "checked by eye against the 300/400 dpi scan, 2026-10-21; "
-                                             "both Gemini readers had 0.756, both Qwen readers 0.736")},
+    "1831701": {
+        (8, "Uruguay", 12): (
+            "0.736",
+            "checked by eye against the 300/400 dpi scan, 2026-10-21; both Gemini readers had 0.756, both Qwen readers 0.736",
+        )
+    },
 }
 
 
@@ -58,25 +65,42 @@ def read(model, png, n):
     prompt = PROMPT.format(n=n)
     if model.startswith("gemini"):
         c = genai.Client(api_key=ENV["GEMINI_API_KEY"])
-        r = c.models.generate_content(model=model, contents=[types.Part.from_bytes(data=png, mime_type="image/png"), prompt],
-                                      config={"temperature": 0})
+        r = c.models.generate_content(
+            model=model, contents=[types.Part.from_bytes(data=png, mime_type="image/png"), prompt], config={"temperature": 0}
+        )
         reason = str(r.candidates[0].finish_reason) if r.candidates else "none"
         return r.text or "", reason
     err = None
     for attempt in range(4):
         try:
-            r = httpx.post("https://openrouter.ai/api/v1/chat/completions", timeout=300,
-                           headers={"Authorization": f"Bearer {ENV['OPENROUTER_API_KEY']}"},
-                           json={"model": model, "temperature": 0, "messages": [{"role": "user", "content": [
-                               {"type": "image_url", "image_url": {"url": "data:image/png;base64," + base64.b64encode(png).decode()}},
-                               {"type": "text", "text": prompt}]}]})
+            r = httpx.post(
+                "https://openrouter.ai/api/v1/chat/completions",
+                timeout=300,
+                headers={"Authorization": f"Bearer {ENV['OPENROUTER_API_KEY']}"},
+                json={
+                    "model": model,
+                    "temperature": 0,
+                    "messages": [
+                        {
+                            "role": "user",
+                            "content": [
+                                {
+                                    "type": "image_url",
+                                    "image_url": {"url": "data:image/png;base64," + base64.b64encode(png).decode()},
+                                },
+                                {"type": "text", "text": prompt},
+                            ],
+                        }
+                    ],
+                },
+            )
             j = r.json()
             if "choices" in j and j["choices"][0]["message"].get("content"):
                 return j["choices"][0]["message"]["content"], j["choices"][0].get("finish_reason")
             err = j.get("error", {}).get("message", r.status_code)
         except Exception as e:  # network errors, bad JSON
             err = str(e)
-        time.sleep(5 * 2 ** attempt)
+        time.sleep(5 * 2**attempt)
     return "", f"error {err}"
 
 
@@ -96,6 +120,7 @@ def parse(text, n):
 def same_row(a, b):
     """Readers spell labels differently ("Republic of Iraq" / "Iraq", "Korea, Republic of")."""
     import difflib
+
     ta, tb = set(re.findall(r"[a-z]+", a.lower())), set(re.findall(r"[a-z]+", b.lower()))
     if ta and tb and (ta <= tb or tb <= ta):
         return True
@@ -107,9 +132,9 @@ def align(readings):
     groups = []  # list of {reader: (label, values)}
     for m, rows in readings.items():
         start = 0
-        for i, (label, vals) in enumerate(rows):
+        for _i, (label, vals) in enumerate(rows):
             hit = None
-            for g in groups[max(0, start - 3): start + 6]:
+            for g in groups[max(0, start - 3) : start + 6]:
                 if m not in g and any(same_row(label, l) for l, _ in g.values()):
                     hit = g
                     break
@@ -123,8 +148,13 @@ def align(readings):
     for g in groups:  # one country filed twice: neighbouring groups with the same label and different readers
         prev = merged[-1] if merged else None
         similar_values = prev and any(
-            sum(x == y for x, y in zip(va, vb)) >= 0.8 * len(va) for _, va in prev.values() for _, vb in g.values())
-        if prev and not set(prev) & set(g) and (similar_values or any(same_row(a, b) for a, _ in prev.values() for b, _ in g.values())):
+            sum(x == y for x, y in zip(va, vb, strict=False)) >= 0.8 * len(va) for _, va in prev.values() for _, vb in g.values()
+        )
+        if (
+            prev
+            and not set(prev) & set(g)
+            and (similar_values or any(same_row(a, b) for a, _ in prev.values() for b, _ in g.values()))
+        ):
             prev.update(g)
         else:
             merged.append(g)
@@ -148,7 +178,7 @@ def main(wid, pages, n, check):
     for pno in range(lo, hi + 1):
         png = doc[pno - 1].get_pixmap(dpi=300).tobytes("png")
         with ThreadPoolExecutor(len(READERS)) as ex:
-            outs = dict(zip(READERS, ex.map(lambda m: read(m, png, n), READERS)))
+            outs = dict(zip(READERS, ex.map(lambda m: read(m, png, n), READERS), strict=True))  # noqa: B023 (map runs here)
         readings = {m: parse(t, n) for m, (t, _) in outs.items()}
         result["reader_status"][pno] = {m: {"finish": outs[m][1], "rows": len(readings[m])} for m in READERS}
         for g in align(readings):
@@ -165,16 +195,17 @@ def main(wid, pages, n, check):
             open_cols = [i for i, c in enumerate(cells) if c is None]
             if check and open_cols and len(g) >= 2:
                 import itertools
+
                 options = [sorted(Counter(v[i] for _, v in g.values())) for i in open_cols]
                 fits = []
                 for combo in itertools.product(*options):
                     trial = list(cells)
-                    for i, val in zip(open_cols, combo):
+                    for i, val in zip(open_cols, combo, strict=True):
                         trial[i] = val
                     if satisfies(check, trial):
                         fits.append(combo)
                 if len(fits) == 1:
-                    for i, val in zip(open_cols, fits[0]):
+                    for i, val in zip(open_cols, fits[0], strict=True):
                         cells[i], how[i] = val, "checksum"
             for (opage, olabel, ocol), (oval, onote) in OVERRIDES.get(wid, {}).items():
                 if opage == pno and same_row(olabel, labels.most_common(1)[0][0]) and cells[ocol - 1] is None:
@@ -182,8 +213,14 @@ def main(wid, pages, n, check):
             for i, c in enumerate(cells):
                 if c is None:
                     unresolved.append({"col": i + 1, "readings": {m: v[i] for m, (_, v) in g.items()}})
-            row = {"page": pno, "label": labels.most_common(1)[0][0], "values": cells, "how": how,
-                   "unresolved": unresolved, "readers_with_row": len(g)}
+            row = {
+                "page": pno,
+                "label": labels.most_common(1)[0][0],
+                "values": cells,
+                "how": how,
+                "unresolved": unresolved,
+                "readers_with_row": len(g),
+            }
             if check and None not in cells:
                 row["check_ok"] = satisfies(check, cells)
             result["rows"].append(row)
@@ -194,8 +231,10 @@ def main(wid, pages, n, check):
     rows = result["rows"]
     full = [r for r in rows if not r["unresolved"]]
     by_check = sum(1 for r in rows for h in r["how"] if h == "checksum")
-    print(f"{len(rows)} rows; {len(full)} complete; {by_check} cells settled by the table's own arithmetic; "
-          f"{sum(len(r['unresolved']) for r in rows)} cells unresolved")
+    print(
+        f"{len(rows)} rows; {len(full)} complete; {by_check} cells settled by the table's own arithmetic; "
+        f"{sum(len(r['unresolved']) for r in rows)} cells unresolved"
+    )
     if check:
         checked = [r for r in rows if "check_ok" in r]
         print(f"row checks '{check}': {sum(1 for r in checked if r['check_ok'])}/{len(checked)} complete rows pass")
@@ -203,7 +242,10 @@ def main(wid, pages, n, check):
             if not r["check_ok"]:
                 print(f"  check fails: p{r['page']} {r['label']} {r['values'][:4]}")
     for p, st in result["reader_status"].items():
-        print(f"  page {p}: " + ", ".join(f"{m.split('/')[-1]} {s['rows']} rows ({str(s['finish']).split('.')[-1]})" for m, s in st.items()))
+        print(
+            f"  page {p}: "
+            + ", ".join(f"{m.split('/')[-1]} {s['rows']} rows ({str(s['finish']).split('.')[-1]})" for m, s in st.items())
+        )
     for r in rows:
         for u in r["unresolved"][:2]:
             print(f"  no majority: p{r['page']} {r['label']} col {u['col']}: {u['readings']}")

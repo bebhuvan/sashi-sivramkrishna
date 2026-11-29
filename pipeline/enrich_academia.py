@@ -1,12 +1,13 @@
 """Add publication facts and subjects to every cleaned work: data/clean/works.json.
 
-  - Academia work pages (cached in data/academia/work_pages/) give citation_* meta tags and the
-    abstract. A date printed in the document beats the work page, which beats the profile's year.
-  - Original article URLs found in print-to-PDF text layers are kept only when the URL slug
-    matches the article's title (a column can cite someone else's article).
-  - Subjects come from a fixed list so the index stays consistent; Gemini picks 1-3 per work
-    from the title, standfirst and opening text, plus free-form names of people and places.
+- Academia work pages (cached in data/academia/work_pages/) give citation_* meta tags and the
+  abstract. A date printed in the document beats the work page, which beats the profile's year.
+- Original article URLs found in print-to-PDF text layers are kept only when the URL slug
+  matches the article's title (a column can cite someone else's article).
+- Subjects come from a fixed list so the index stays consistent; Gemini picks 1-3 per work
+  from the title, standfirst and opening text, plus free-form names of people and places.
 """
+
 import hashlib
 import html
 import json
@@ -28,21 +29,40 @@ CACHE = ROOT / "data" / "clean" / "_model_cache"
 OUT = ROOT / "data" / "clean" / "works.json"
 
 SUBJECTS = [
-    "Modern Money Theory", "Fiscal policy and deficits", "Central banks and monetary policy", "Banking and credit",
-    "The rupee and monetary history", "Gold", "Digital money and crypto", "The dollar and the world economy",
-    "Country crises and sectoral balances", "India's economy and budgets", "Iron, steel and forests",
-    "Francis Buchanan and Mysore", "The Great Divergence", "Gold mining in Nilgiri-Wayanad",
-    "Development and poverty", "Agriculture and contract farming", "Industry, firms and markets",
-    "Environmental history", "Economic thought and economists",
+    "Modern Money Theory",
+    "Fiscal policy and deficits",
+    "Central banks and monetary policy",
+    "Banking and credit",
+    "The rupee and monetary history",
+    "Gold",
+    "Digital money and crypto",
+    "The dollar and the world economy",
+    "Country crises and sectoral balances",
+    "India's economy and budgets",
+    "Iron, steel and forests",
+    "Francis Buchanan and Mysore",
+    "The Great Divergence",
+    "Gold mining in Nilgiri-Wayanad",
+    "Development and poverty",
+    "Agriculture and contract farming",
+    "Industry, firms and markets",
+    "Environmental history",
+    "Economic thought and economists",
 ]
 
 SCHEMA = {
     "type": "object",
     "properties": {
         "subjects": {"type": "array", "items": {"type": "string", "enum": SUBJECTS}, "minItems": 1, "maxItems": 3},
-        "names": {"type": "array", "items": {"type": "string"},
-                  "description": "People, places, institutions and events the piece is substantially about (not passing mentions). Up to 8."},
-        "summary": {"type": "string", "description": "Two plain sentences on what the piece argues, for a reader deciding whether to read it. No hype."},
+        "names": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "People, places, institutions and events the piece is substantially about (not passing mentions). Up to 8.",
+        },
+        "summary": {
+            "type": "string",
+            "description": "Two plain sentences on what the piece argues, for a reader deciding whether to read it. No hype.",
+        },
     },
     "required": ["subjects", "names", "summary"],
 }
@@ -85,7 +105,9 @@ def page_meta(wid):
     tags = {}
     for name, content in re.findall(r'<meta name="(citation_[a-z_]+)" content="([^"]*)"', t):
         tags.setdefault(name, []).append(html.unescape(content))
-    ld = re.search(r'<script type="application/ld\+json">(\{"@context":"https://schema.org","@type":"ScholarlyArticle".*?)</script>', t, re.S)
+    ld = re.search(
+        r'<script type="application/ld\+json">(\{"@context":"https://schema.org","@type":"ScholarlyArticle".*?)</script>', t, re.S
+    )
     abstract = None
     if ld:
         try:
@@ -103,9 +125,9 @@ def slug_words(s):
 def repair_url(url):
     """Undo print-to-PDF damage: soft hyphens for slashes' neighbours, page counters glued on."""
     url = url.replace("\u00ad", "-")
-    url = re.sub(r"/?\d+/\d+[^/]*/?$", "", url)        # "...class1/10India", ".../1/10×The/" page counters
+    url = re.sub(r"/?\d+/\d+[^/]*/?$", "", url)  # "...class1/10India", ".../1/10×The/" page counters
     if "newsclick.in" in url:
-        url = re.sub(r"(?<=[a-z])\d$", "", url)       # newsclick slugs never end in a page digit
+        url = re.sub(r"(?<=[a-z])\d$", "", url)  # newsclick slugs never end in a page digit
     return url.rstrip("/") + ("/" if "thewire.in" in url else "")
 
 
@@ -121,8 +143,11 @@ def verified_url(wid, title, candidates, session, checks):
     if url not in checks:
         try:
             r = session.get(url, timeout=40, allow_redirects=True)
-            page_title = html.unescape(re.search(r"<title[^>]*>(.*?)</title>", r.text, re.S | re.I).group(1)).strip() \
-                if r.status_code == 200 and re.search(r"<title", r.text, re.I) else None
+            page_title = (
+                html.unescape(re.search(r"<title[^>]*>(.*?)</title>", r.text, re.S | re.I).group(1)).strip()
+                if r.status_code == 200 and re.search(r"<title", r.text, re.I)
+                else None
+            )
             checks[url] = {"status": r.status_code, "final_url": str(r.url), "page_title": page_title}
         except Exception as e:
             checks[url] = {"status": None, "error": str(e)[:200]}
@@ -144,8 +169,13 @@ def best_date(doc_date, cit, year):
 
 
 def classify(provider, meta, body_text):
-    prompt = PROMPT.format(title=meta["title"], venue=meta.get("venue"), date=meta.get("date"),
-                           standfirst=meta.get("standfirst") or "", text=body_text[:6000])
+    prompt = PROMPT.format(
+        title=meta["title"],
+        venue=meta.get("venue"),
+        date=meta.get("date"),
+        standfirst=meta.get("standfirst") or "",
+        text=body_text[:6000],
+    )
     key = hashlib.sha256(("subjects-v1" + prompt).encode()).hexdigest()[:24]
     f = CACHE / f"{key}.json"
     if f.exists():
@@ -178,13 +208,21 @@ def main():
         ans = classify(provider, m, text)
         cit = pm.get("citation", {})
         return {
-            "work_id": m["work_id"], "title": m["title"], "title_printed": m["title_printed"], "authors": m["authors"],
+            "work_id": m["work_id"],
+            "title": m["title"],
+            "title_printed": m["title_printed"],
+            "authors": m["authors"],
             "date": best_date(m.get("date"), cit, m["academia"].get("year")),
-            "venue": m.get("venue") or cit.get("citation_journal_title"), "kind": m.get("kind"),
-            "standfirst": m.get("standfirst"), "abstract": pm.get("abstract"), "summary": ans["summary"],
-            "subjects": ans["subjects"], "names": ans.get("names", [])[:8],
+            "venue": m.get("venue") or cit.get("citation_journal_title"),
+            "kind": m.get("kind"),
+            "standfirst": m.get("standfirst"),
+            "abstract": pm.get("abstract"),
+            "summary": ans["summary"],
+            "subjects": ans["subjects"],
+            "names": ans.get("names", [])[:8],
             "original_url": urls.get(m["work_id"]),
-            "academia_url": m["academia"].get("url"), "words": len(text.split()),
+            "academia_url": m["academia"].get("url"),
+            "words": len(text.split()),
             "flags": m["flags"],
         }
 
@@ -208,23 +246,44 @@ def main():
         c = cat_by_id.get(f.stem, {})
         text = re.sub(r"[*_<>#\[\]]", "", f.read_text())
         title = (c.get("title") or f.stem).strip()
-        meta = {"title": title, "venue": c.get("venue") if c.get("venue") not in ("more", "") else None,
-                "date": c.get("year"), "standfirst": None}
+        meta = {
+            "title": title,
+            "venue": c.get("venue") if c.get("venue") not in ("more", "") else None,
+            "date": c.get("year"),
+            "standfirst": None,
+        }
         ans = classify(provider, meta, text)
         pm = page_meta(f.stem)
-        works.append({
-            "work_id": int(f.stem), "title": title[0].upper() + title[1:], "title_printed": title,
-            "authors": ["Sashi Sivramkrishna"], "date": best_date(None, pm.get("citation"), c.get("year")),
-            "venue": meta["venue"], "kind": "note", "standfirst": None, "abstract": pm.get("abstract"),
-            "summary": ans["summary"], "subjects": ans["subjects"], "names": ans.get("names", [])[:8],
-            "original_url": None, "academia_url": c.get("url"), "words": len(text.split()), "flags": [],
-            "format": "docx", "source_file": str(f.relative_to(ROOT)),
-        })
+        works.append(
+            {
+                "work_id": int(f.stem),
+                "title": title[0].upper() + title[1:],
+                "title_printed": title,
+                "authors": ["Sashi Sivramkrishna"],
+                "date": best_date(None, pm.get("citation"), c.get("year")),
+                "venue": meta["venue"],
+                "kind": "note",
+                "standfirst": None,
+                "abstract": pm.get("abstract"),
+                "summary": ans["summary"],
+                "subjects": ans["subjects"],
+                "names": ans.get("names", [])[:8],
+                "original_url": None,
+                "academia_url": c.get("url"),
+                "words": len(text.split()),
+                "flags": [],
+                "format": "docx",
+                "source_file": str(f.relative_to(ROOT)),
+            }
+        )
     OUT.write_text(json.dumps(works, indent=1, ensure_ascii=False))
     from collections import Counter
-    print(f"{len(works)} works; dated to the day: {sum(1 for w in works if w['date'] and len(w['date']) == 10)}, "
-          f"to the month: {sum(1 for w in works if w['date'] and len(w['date']) == 7)}, year only: "
-          f"{sum(1 for w in works if w['date'] and len(w['date']) == 4)}, undated: {sum(1 for w in works if not w['date'])}")
+
+    print(
+        f"{len(works)} works; dated to the day: {sum(1 for w in works if w['date'] and len(w['date']) == 10)}, "
+        f"to the month: {sum(1 for w in works if w['date'] and len(w['date']) == 7)}, year only: "
+        f"{sum(1 for w in works if w['date'] and len(w['date']) == 4)}, undated: {sum(1 for w in works if not w['date'])}"
+    )
     print("verified original URLs:", sum(1 for w in works if w["original_url"]), "of", len(candidates), "candidates")
     print("subjects:", Counter(s for w in works for s in w["subjects"]).most_common())
 

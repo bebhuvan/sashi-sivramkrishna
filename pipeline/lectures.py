@@ -6,6 +6,7 @@ sounds ("uh", "um") are removed. Each video also gets a real title and a two-sen
 written by Gemini 3.1 Flash Lite from its transcript, because the uploads are titled only
 "Part 1: ... - Lecture 4". Model-written titles are labelled as such in the data.
 """
+
 import hashlib
 import json
 import re
@@ -20,13 +21,19 @@ YT = ROOT / "data" / "youtube"
 CACHE = ROOT / "data" / "clean" / "_model_cache"
 OUT = ROOT / "data" / "clean" / "lectures.json"
 
-NAME = re.compile(r"\b(?:Sashi|Shashi|Sasi|Sashe)?\s*(?:Shiv|Siv|Sriv|Shriv)[a-z]*\s*[Rr]am\s*[Kk]rish?na\b|\bSraam Krishna\b|\bShivramkrishna\b", re.I)
+NAME = re.compile(
+    r"\b(?:Sashi|Shashi|Sasi|Sashe)?\s*(?:Shiv|Siv|Sriv|Shriv)[a-z]*\s*[Rr]am\s*[Kk]rish?na\b|\bSraam Krishna\b|\bShivramkrishna\b",
+    re.I,
+)
 FILLER = re.compile(r"(?:(?<=\s)|^)(?:uh|um|uhm|erm)(?:,)?\s+", re.I)
 
 SCHEMA = {
     "type": "object",
     "properties": {
-        "title": {"type": "string", "description": "A plain, specific title for this lecture in sentence case, at most 9 words. No 'Lecture N', no colon-subtitle unless needed."},
+        "title": {
+            "type": "string",
+            "description": "A plain, specific title for this lecture in sentence case, at most 9 words. No 'Lecture N', no colon-subtitle unless needed.",
+        },
         "summary": {"type": "string", "description": "Two plain sentences on what the lecture covers."},
     },
     "required": ["title", "summary"],
@@ -60,9 +67,18 @@ def main():
         f = YT / "clean" / f"{v['id']}.json"
         tr = json.loads(f.read_text()) if f.exists() else None
         segs = [{"start": s["start"], "end": s["end"], "text": tidy(s["text"])} for s in (tr or {}).get("segments", [])]
-        rec = {"id": v["id"], "youtube_title": v["title"], "upload_date": v.get("upload_date"), "duration": v.get("duration"),
-               "source": v.get("source", "own"), "series": v.get("series"), "description": v.get("description"),
-               "thumbnail": v.get("thumbnail"), "caption_track": (tr or {}).get("track"), "segments": segs}
+        rec = {
+            "id": v["id"],
+            "youtube_title": v["title"],
+            "upload_date": v.get("upload_date"),
+            "duration": v.get("duration"),
+            "source": v.get("source", "own"),
+            "series": v.get("series"),
+            "description": v.get("description"),
+            "thumbnail": v.get("thumbnail"),
+            "caption_track": (tr or {}).get("track"),
+            "segments": segs,
+        }
         if segs and (v.get("series") or v.get("source") == "external"):
             text = " ".join(s["text"] for s in segs)[:7000]
             prompt = PROMPT.format(title=v["title"], part=(v.get("series") or {}).get("part_title"), text=text)

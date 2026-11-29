@@ -20,7 +20,7 @@
   </div>
   <div class="body">
     {% for p in parts %}
-    <div class="part" id="part-{{ p.n }}">
+    <div class="course-part" id="part-{{ p.n }}">
       <div class="part-head"><span class="n" aria-hidden="true">{{ p.n }}</span><div><h2><span class="visually-hidden">Part {{ p.n }}: </span>{{ p.title }}</h2><span class="meta">{{ p.lectures | length }} lecture{% if p.lectures | length != 1 %}s{% endif %}, {{ p.seconds | hm }}</span></div></div>
       <ol class="lessons">
         {% for l in p.lectures %}
@@ -30,7 +30,7 @@
     </div>
     {% endfor %}
     {% if talks %}
-    <div class="part" id="talks">
+    <div class="course-part" id="talks">
       <div class="part-head"><span class="n" aria-hidden="true"></span><div><h2>Talks and other videos</h2><span class="meta">Talks given elsewhere, and shorter videos.</span></div></div>
       <ol class="lessons">
         {% for l in talks %}{% if l.segments %}

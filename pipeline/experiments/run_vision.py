@@ -7,6 +7,7 @@ Usage:
 Outputs: data/experiments/vision/out/<model-slug>/<page>.md and .json (timing, tokens, errors).
 Keys for Gemini are read from the sibling Indica project's .env (never printed).
 """
+
 from __future__ import annotations
 
 import argparse
@@ -68,8 +69,7 @@ def gemini_call(model_id: str, prompt: str, image: Path) -> dict:
         return {
             "text": r.text or "",
             "seconds": round(time.time() - t0, 1),
-            "tokens": {"input": u.prompt_token_count, "output": u.candidates_token_count,
-                       "reasoning": u.thoughts_token_count},
+            "tokens": {"input": u.prompt_token_count, "output": u.candidates_token_count, "reasoning": u.thoughts_token_count},
             "error": None,
         }
     except Exception as e:  # noqa: BLE001
@@ -98,8 +98,11 @@ def run_model(model: str, pages: list[Path], oc: OpenCodeClient | None) -> None:
         (d / f"{name}.md").write_text(res["text"])
         (d / f"{name}.json").write_text(json.dumps({"model": model, "page": name, "attempts": attempts}, indent=1, default=str))
         err = res.get("error")
-        print(f"{model:42} {name:18} {res.get('seconds')}s chars={len(res['text'])} tries={len(attempts)}"
-              f"{' ERR ' + str(err)[:120] if err else ''}", flush=True)
+        print(
+            f"{model:42} {name:18} {res.get('seconds')}s chars={len(res['text'])} tries={len(attempts)}"
+            f"{' ERR ' + str(err)[:120] if err else ''}",
+            flush=True,
+        )
 
 
 def main() -> None:

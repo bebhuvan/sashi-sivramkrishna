@@ -5,6 +5,7 @@ real text, or only an OCR layer we should not trust), or blank. A document is "d
 every content page is digital, "scanned" when none is, and "mixed" otherwise. Office files are
 read directly, so they need no model at all.
 """
+
 import json
 import re
 import zipfile
@@ -17,8 +18,8 @@ SRC = ROOT / "data" / "academia" / "pdf"
 CATALOG = ROOT / "data" / "academia" / "catalog.json"
 OUT = ROOT / "data" / "academia" / "triage.json"
 
-MIN_CHARS = 200          # a content page with a real text layer has at least this much text
-IMAGE_COVER = 0.6        # an image covering this share of the page means it is a scan or photo
+MIN_CHARS = 200  # a content page with a real text layer has at least this much text
+IMAGE_COVER = 0.6  # an image covering this share of the page means it is a scan or photo
 
 
 def words_ok(text):
@@ -45,8 +46,13 @@ def page_kind(page):
         kind = "blank"
     else:
         kind = "digital_sparse"
-    return {"kind": kind, "chars": len(text), "image_cover": round(cover, 2), "word_quality": round(words_ok(text), 2),
-            "ocr_layer": bool(text) and cover >= IMAGE_COVER}
+    return {
+        "kind": kind,
+        "chars": len(text),
+        "image_cover": round(cover, 2),
+        "word_quality": round(words_ok(text), 2),
+        "ocr_layer": bool(text) and cover >= IMAGE_COVER,
+    }
 
 
 def docx_words(path):
@@ -61,21 +67,39 @@ def main():
     rows = []
     for f in sorted(SRC.iterdir()):
         w = meta.get(f.stem, {})
-        row = {"work_id": int(f.stem), "file": f.name, "format": f.suffix[1:], "title": w.get("title"),
-               "venue": w.get("venue"), "year": w.get("year")}
+        row = {
+            "work_id": int(f.stem),
+            "file": f.name,
+            "format": f.suffix[1:],
+            "title": w.get("title"),
+            "venue": w.get("venue"),
+            "year": w.get("year"),
+        }
         if f.suffix == ".pdf":
             doc = pymupdf.open(f)
             pages = [page_kind(p) for p in doc]
             kinds = [p["kind"] for p in pages if p["kind"] != "blank"]
-            row.update(pages=len(doc), producer=(doc.metadata or {}).get("producer"), creator=(doc.metadata or {}).get("creator"),
-                       page_kinds=pages,
-                       digital_pages=sum(k.startswith("digital") for k in kinds),
-                       scanned_pages=sum(k == "scanned" for k in kinds),
-                       ocr_layer_pages=sum(p["ocr_layer"] for p in pages))
-            row["kind"] = ("digital" if kinds and all(k.startswith("digital") for k in kinds)
-                           else "scanned" if kinds and all(k == "scanned" for k in kinds)
-                           else "mixed" if kinds else "empty")
-            row["text_quality"] = round(sum(p["word_quality"] * p["chars"] for p in pages) / max(1, sum(p["chars"] for p in pages)), 2)
+            row.update(
+                pages=len(doc),
+                producer=(doc.metadata or {}).get("producer"),
+                creator=(doc.metadata or {}).get("creator"),
+                page_kinds=pages,
+                digital_pages=sum(k.startswith("digital") for k in kinds),
+                scanned_pages=sum(k == "scanned" for k in kinds),
+                ocr_layer_pages=sum(p["ocr_layer"] for p in pages),
+            )
+            row["kind"] = (
+                "digital"
+                if kinds and all(k.startswith("digital") for k in kinds)
+                else "scanned"
+                if kinds and all(k == "scanned" for k in kinds)
+                else "mixed"
+                if kinds
+                else "empty"
+            )
+            row["text_quality"] = round(
+                sum(p["word_quality"] * p["chars"] for p in pages) / max(1, sum(p["chars"] for p in pages)), 2
+            )
         else:
             row.update(kind="office", pages=None, words=docx_words(f))
         rows.append(row)

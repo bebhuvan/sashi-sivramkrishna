@@ -14,6 +14,7 @@ in letter case alone. Every document then gets a word-level audit against the so
     python pipeline/clean_academia.py              # all
     python pipeline/clean_academia.py 129511765    # some
 """
+
 import hashlib
 import html
 import json
@@ -99,7 +100,8 @@ def join_lines(a, b, corpus_words):
         tail = WORD.match(b).group(0) if WORD.match(b) else ""
         joined = (head + tail).lower()
         keep_hyphen = (f"{head}-{tail}".lower() in corpus_words) or (
-            joined not in VOCAB and joined not in corpus_words and head.lower() in VOCAB and tail.lower() in VOCAB)
+            joined not in VOCAB and joined not in corpus_words and head.lower() in VOCAB and tail.lower() in VOCAB
+        )
         return a + b if keep_hyphen else a[:-1] + b
     return a + " " + b
 
@@ -126,7 +128,10 @@ def paragraphs(region, corpus_words):
         med = statistics.median(pos) if pos else 0
         widths = [b["x1"] - b["x0"] for b in boxes]
     full = statistics.quantiles(widths, n=10)[-1] if len(widths) >= 4 else max(widths)
-    bold = [all(sp.get("bold") for sp in l["spans"] if sp["text"].strip()) and any(sp["text"].strip() for sp in l["spans"]) for l in lines]
+    bold = [
+        all(sp.get("bold") for sp in l["spans"] if sp["text"].strip()) and any(sp["text"].strip() for sp in l["spans"])
+        for l in lines
+    ]
     subhead = [bold[i] and not all(bold) and len(texts[i].split()) <= 12 for i in range(len(texts))]
     paras, cur = [], (HEAD_MARK + texts[0]) if subhead[0] else texts[0]
     for i in range(1, len(texts)):
@@ -147,7 +152,11 @@ def paragraphs(region, corpus_words):
     return [ITALIC_SEAM.sub(r"\1", p) for p in paras if p.strip()]
 
 
-OVERRIDES = json.loads((ROOT / "data" / "clean" / "overrides.json").read_text()) if (ROOT / "data" / "clean" / "overrides.json").exists() else {}
+OVERRIDES = (
+    json.loads((ROOT / "data" / "clean" / "overrides.json").read_text())
+    if (ROOT / "data" / "clean" / "overrides.json").exists()
+    else {}
+)
 FIGURES = {}
 
 
@@ -156,7 +165,7 @@ def figures_for(wid):
     global FIGURES
     if not FIGURES:
         f = ROOT / "data" / "clean" / "figures.json"
-        for fig in (json.loads(f.read_text()) if f.exists() else []):
+        for fig in json.loads(f.read_text()) if f.exists() else []:
             FIGURES.setdefault(str(fig["work_id"]), {})[fig["region"]] = fig
     return FIGURES.get(str(wid), {})
 
@@ -173,8 +182,14 @@ def voted_tables(wid):
 
 def voted_html(rows, header):
     head = "".join(f"<th>{html.escape(h)}</th>" for h in header) if header else ""
-    body = "".join("<tr><th scope=\"row\">" + html.escape(r["label"]) + "</th>" +
-                   "".join(f"<td>{html.escape(v or '')}</td>" for v in r["values"]) + "</tr>" for r in rows)
+    body = "".join(
+        '<tr><th scope="row">'
+        + html.escape(r["label"])
+        + "</th>"
+        + "".join(f"<td>{html.escape(v or '')}</td>" for v in r["values"])
+        + "</tr>"
+        for r in rows
+    )
     return f"<table>{'<thead><tr>' + head + '</tr></thead>' if head else ''}<tbody>{body}</tbody></table>"
 
 
@@ -192,7 +207,9 @@ def cells_html(table):
                 continue
             tag = "th" if c.get("is_header") else "td"
             span = "".join(f' {k}="{c[f"{k}_span"]}"' for k in ("row", "col") if (c.get(f"{k}_span") or 1) > 1)
-            tds.append(f"<{tag}{span.replace('row=', 'rowspan=').replace('col=', 'colspan=')}>{html.escape(c.get('text') or '')}</{tag}>")
+            tds.append(
+                f"<{tag}{span.replace('row=', 'rowspan=').replace('col=', 'colspan=')}>{html.escape(c.get('text') or '')}</{tag}>"
+            )
         rows.append("<tr>" + "".join(tds) + "</tr>")
     return "<table>" + "".join(rows) + "</table>"
 
@@ -219,9 +236,13 @@ def build_blocks(dom, wid=None):
     # running heads that Indica labelled as ordinary text: short and repeated on 3+ pages
     seen = Counter()
     for p in pages:
-        for t in {norm_furniture(" ".join(span_text(l["spans"]) for l in r["text_block"]["lines"]))
-                  for r in p["regions"] if r.get("text_block") and r["region_type"] in ("text", "section_header", "title")
-                  and len(" ".join(span_text(l["spans"]) for l in r["text_block"]["lines"])) < 90}:
+        for t in {
+            norm_furniture(" ".join(span_text(l["spans"]) for l in r["text_block"]["lines"]))
+            for r in p["regions"]
+            if r.get("text_block")
+            and r["region_type"] in ("text", "section_header", "title")
+            and len(" ".join(span_text(l["spans"]) for l in r["text_block"]["lines"])) < 90
+        }:
             if t:
                 seen[t] += 1
     repeated = {t for t, c in seen.items() if c >= 3 and len(pages) >= 3}
@@ -240,22 +261,38 @@ def build_blocks(dom, wid=None):
     blocks, dropped = [], []
 
     def vector_block(fig, base):
-        return {**base, "kind": "figure", "region": fig["region"], "src": fig["file"], "alt": fig["alt"],
-                "caption": fig.get("caption"), "figure_kind": fig["kind"], "text": "", "image_text": ""}
+        return {
+            **base,
+            "kind": "figure",
+            "region": fig["region"],
+            "src": fig["file"],
+            "alt": fig["alt"],
+            "caption": fig.get("caption"),
+            "figure_kind": fig["kind"],
+            "text": "",
+            "image_text": "",
+        }
 
     for p in pages:
         pending = sorted(vectors.get(p["index"], []), key=lambda f: f["vector_rect"][1])
         for r in sorted(p["regions"], key=lambda r: r["reading_order"]):
             kind = r["region_type"]
             b_ = r["bbox"]
-            fr = (b_["x0"] / b_["page_width"], b_["y0"] / b_["page_height"], b_["x1"] / b_["page_width"], b_["y1"] / b_["page_height"])
+            fr = (
+                b_["x0"] / b_["page_width"],
+                b_["y0"] / b_["page_height"],
+                b_["x1"] / b_["page_width"],
+                b_["y1"] / b_["page_height"],
+            )
             inside = next((f for f in vectors.get(p["index"], []) if overlap_share(fr, f["vector_rect"]) >= 0.6), None)
             while pending and pending[0]["vector_rect"][1] <= fr[1] + 0.005:
                 fig = pending.pop(0)
                 blocks.append(vector_block(fig, {"page": p["index"] + 1, "region": fig["region"], "kind": "figure"}))
             if inside and kind not in ("footnote", "section_header"):
                 raw_ = " ".join(span_text(l["spans"]) for l in (r.get("text_block") or {}).get("lines", []))
-                dropped.append({"page": p["index"] + 1, "region": r["id"], "kind": kind, "text": raw_, "why": "text_inside_vector_chart"})
+                dropped.append(
+                    {"page": p["index"] + 1, "region": r["id"], "kind": kind, "text": raw_, "why": "text_inside_vector_chart"}
+                )
                 if inside in pending:
                     pending.remove(inside)
                     blocks.append(vector_block(inside, {"page": p["index"] + 1, "region": inside["region"], "kind": "figure"}))
@@ -269,12 +306,26 @@ def build_blocks(dom, wid=None):
             fig = figs.get(r["id"])
             if fig and (kind in ("figure", "chart") or kind == "table"):
                 if fig["status"] == "publish":
-                    blocks.append({**base, "kind": "figure", "src": fig["file"], "alt": fig["alt"],
-                                   "caption": fig.get("caption"), "figure_kind": fig["kind"], "text": "",
-                                   "image_text": raw})  # labels inside the chart: kept, as pixels
+                    blocks.append(
+                        {
+                            **base,
+                            "kind": "figure",
+                            "src": fig["file"],
+                            "alt": fig["alt"],
+                            "caption": fig.get("caption"),
+                            "figure_kind": fig["kind"],
+                            "text": "",
+                            "image_text": raw,
+                        }
+                    )  # labels inside the chart: kept, as pixels
                 else:
-                    dropped.append({**base, "text": " ".join(filter(None, [fig.get("caption"), raw])),
-                                    "why": f"figure_{fig['status']}:{fig['kind']}"})
+                    dropped.append(
+                        {
+                            **base,
+                            "text": " ".join(filter(None, [fig.get("caption"), raw])),
+                            "why": f"figure_{fig['status']}:{fig['kind']}",
+                        }
+                    )
                     skip_caption = True
                 continue
             if kind == "caption" and skip_caption:
@@ -290,12 +341,21 @@ def build_blocks(dom, wid=None):
                 rows = voted.pop(p["index"] + 1)
                 header = re.findall(r"\bC[I1l\d]+\b", raw[:120])
                 header = [f"C{i + 1}" for i in range(len(header))] if header else None
-                blocks.append({**base, "html": voted_html(rows, header), "caption": None, "notes": None,
-                               "source": "voted", "votes": [r["how"] for r in rows]})
+                blocks.append(
+                    {
+                        **base,
+                        "html": voted_html(rows, header),
+                        "caption": None,
+                        "notes": None,
+                        "source": "voted",
+                        "votes": [r["how"] for r in rows],
+                    }
+                )
             elif kind == "table" and r.get("table"):
                 t = r["table"]
-                blocks.append({**base, "html": t.get("html") or cells_html(t), "caption": t.get("caption"),
-                               "notes": t.get("notes")})
+                blocks.append(
+                    {**base, "html": t.get("html") or cells_html(t), "caption": t.get("caption"), "notes": t.get("notes")}
+                )
             elif kind in ("figure", "chart"):
                 blocks.append({**base, "image_ref": r.get("image_ref"), "text": raw if raw.lower() != "image" else ""})
             elif kind == "list":
@@ -305,15 +365,28 @@ def build_blocks(dom, wid=None):
                 k = 0
                 for run, fig in split_at_charts(r, vectors.get(p["index"], [])):
                     if fig is not None:  # lines inside a vector chart: its labels
-                        dropped.append({**base, "region": f"{r['id']}#chart", "text": " ".join(span_text(l["spans"]) for l in run),
-                                        "why": "text_inside_vector_chart"})
+                        dropped.append(
+                            {
+                                **base,
+                                "region": f"{r['id']}#chart",
+                                "text": " ".join(span_text(l["spans"]) for l in run),
+                                "why": "text_inside_vector_chart",
+                            }
+                        )
                         if fig in pending:
                             pending.remove(fig)
                             blocks.append(vector_block(fig, {"page": p["index"] + 1, "region": fig["region"], "kind": "figure"}))
                         continue
                     for para in paragraphs({**r, "text_block": {"lines": run}}, corpus):
                         if para.startswith(HEAD_MARK):
-                            blocks.append({**base, "kind": "section_header", "region": f"{r['id']}#{k}", "text": para[len(HEAD_MARK):].strip("* ")})
+                            blocks.append(
+                                {
+                                    **base,
+                                    "kind": "section_header",
+                                    "region": f"{r['id']}#{k}",
+                                    "text": para[len(HEAD_MARK) :].strip("* "),
+                                }
+                            )
                         else:
                             blocks.append({**base, "region": f"{r['id']}#{k}", "text": para})
                         k += 1
@@ -327,8 +400,20 @@ def build_blocks(dom, wid=None):
 
 
 HEADING = re.compile(r"^(?:\d+(?:\.\d+)*\.?|[IVX]+\.)\s+[A-Z][^.]{2,90}$")
-BARE_HEADINGS = {"introduction", "conclusion", "conclusions", "references", "bibliography", "acknowledgements",
-                 "acknowledgments", "notes", "abstract", "appendix", "concluding remarks", "discussion"}
+BARE_HEADINGS = {
+    "introduction",
+    "conclusion",
+    "conclusions",
+    "references",
+    "bibliography",
+    "acknowledgements",
+    "acknowledgments",
+    "notes",
+    "abstract",
+    "appendix",
+    "concluding remarks",
+    "discussion",
+}
 
 
 def tidy_structure(body, title, authors):
@@ -350,10 +435,21 @@ def tidy_structure(body, title, authors):
                 b = {**b, "kind": "text"}  # "% of GDP" and other chart labels are not headings
         text = (b.get("text") or "").strip().strip("*").strip()
         sq = squash(text)
-        if b["kind"] == "text" and i < 8 and sq and (sq in names or all(squash(p) in names | {""} for p in re.split(r",| and |&", text))):
+        if (
+            b["kind"] == "text"
+            and i < 8
+            and sq
+            and (sq in names or all(squash(p) in names | {""} for p in re.split(r",| and |&", text)))
+        ):
             drops.append(b)
             continue
-        if b["kind"] in ("text", "section_header", "title") and i > 2 and sq and t_sq and (sq == t_sq or (len(sq) > 25 and t_sq.startswith(sq))):
+        if (
+            b["kind"] in ("text", "section_header", "title")
+            and i > 2
+            and sq
+            and t_sq
+            and (sq == t_sq or (len(sq) > 25 and t_sq.startswith(sq)))
+        ):
             drops.append(b)
             continue
         if b["kind"] == "text" and len(text.split()) <= 12 and (HEADING.match(text) or text.lower().rstrip(":") in BARE_HEADINGS):
@@ -369,7 +465,7 @@ def split_at_charts(region, charts):
         return [(lines, None)]
     runs = []
     for l in lines:
-        b = (l["provenance"].get("bbox_pdf") or l["provenance"].get("bbox_image"))
+        b = l["provenance"].get("bbox_pdf") or l["provenance"].get("bbox_image")
         fig = None
         if b:
             fr = (b["x0"] / b["page_width"], b["y0"] / b["page_height"], b["x1"] / b["page_width"], b["y1"] / b["page_height"])
@@ -393,20 +489,54 @@ SCHEMA = {
     "type": "object",
     "properties": {
         "title_printed": {"type": "string", "description": "The title exactly as printed in the document."},
-        "title_display": {"type": "string", "description": "Same title in sentence case: only letter case may change. Keep proper nouns, acronyms and the first word capitalised."},
+        "title_display": {
+            "type": "string",
+            "description": "Same title in sentence case: only letter case may change. Keep proper nouns, acronyms and the first word capitalised.",
+        },
         "title_block_ids": {"type": "array", "items": {"type": "integer"}},
-        "standfirst_block_ids": {"type": "array", "items": {"type": "integer"}, "description": "A strapline/summary printed under the title, if any."},
+        "standfirst_block_ids": {
+            "type": "array",
+            "items": {"type": "integer"},
+            "description": "A strapline/summary printed under the title, if any.",
+        },
         "byline_block_ids": {"type": "array", "items": {"type": "integer"}},
         "date_block_ids": {"type": "array", "items": {"type": "integer"}},
-        "authors": {"type": "array", "items": {"type": "string"}, "description": "All authors, in the order printed. Normal capitalisation."},
-        "date": {"type": ["string", "null"], "description": "Publication date as printed in the document: YYYY-MM-DD, YYYY-MM or YYYY. Null if not printed."},
-        "venue": {"type": ["string", "null"], "description": "Newspaper, journal or series, as printed in the document. Null if not printed."},
-        "clutter_block_ids": {"type": "array", "items": {"type": "integer"},
-                              "description": "Blocks that are not part of the work: website navigation, ads, share buttons, newspaper section labels, 'also read' links, subscription prompts, journal boilerplate such as copyright lines and 'received/accepted' dates. Never a paragraph of the author's argument, a heading, a footnote, a caption or the references."},
-        "kind": {"type": "string", "enum": ["column", "journal_article", "working_paper", "book_review", "book_chapter", "note", "other"]},
+        "authors": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "All authors, in the order printed. Normal capitalisation.",
+        },
+        "date": {
+            "type": ["string", "null"],
+            "description": "Publication date as printed in the document: YYYY-MM-DD, YYYY-MM or YYYY. Null if not printed.",
+        },
+        "venue": {
+            "type": ["string", "null"],
+            "description": "Newspaper, journal or series, as printed in the document. Null if not printed.",
+        },
+        "clutter_block_ids": {
+            "type": "array",
+            "items": {"type": "integer"},
+            "description": "Blocks that are not part of the work: website navigation, ads, share buttons, newspaper section labels, 'also read' links, subscription prompts, journal boilerplate such as copyright lines and 'received/accepted' dates. Never a paragraph of the author's argument, a heading, a footnote, a caption or the references.",
+        },
+        "kind": {
+            "type": "string",
+            "enum": ["column", "journal_article", "working_paper", "book_review", "book_chapter", "note", "other"],
+        },
     },
-    "required": ["title_printed", "title_display", "title_block_ids", "standfirst_block_ids", "byline_block_ids",
-                 "date_block_ids", "authors", "date", "venue", "clutter_block_ids", "kind"],
+    "required": [
+        "title_printed",
+        "title_display",
+        "title_block_ids",
+        "standfirst_block_ids",
+        "byline_block_ids",
+        "date_block_ids",
+        "authors",
+        "date",
+        "venue",
+        "clutter_block_ids",
+        "kind",
+    ],
 }
 
 PROMPT = """You are cataloguing one publication by the economist Sashi Sivramkrishna for an archive.
@@ -425,7 +555,8 @@ WEB_CLUTTER = re.compile(
     r"https?://|www\.|\(/[a-z0-9\-/]+\)|^\s*\d+\s*/\s*\d+\s*$|read more|also read|subscribe|sign in|"
     r"advertisement|representative image|share (this|on)|follow us|download (the )?app|₹|\bbuy\b|"
     r"^\s*\d{1,2}/\d{1,2}/\d{2,4}\b|all rights reserved|copyright|©|disclaimer|views are personal",
-    re.I)
+    re.I,
+)
 
 
 def looks_like_clutter(block):
@@ -455,9 +586,14 @@ def describe(blocks, head=45, tail=12):
     def one(b):
         t = b.get("text") or " | ".join(b.get("items", [])) or ("[table]" if b.get("html") else "[figure]")
         return f"[{b['id']}] ({b['kind']}, p{b['page']}) {t[:260]}"
+
     if len(blocks) <= head + tail:
         return "\n".join(one(b) for b in blocks)
-    return "\n".join([one(b) for b in blocks[:head]] + [f"... {len(blocks) - head - tail} blocks omitted ..."] + [one(b) for b in blocks[-tail:]])
+    return "\n".join(
+        [one(b) for b in blocks[:head]]
+        + [f"... {len(blocks) - head - tail} blocks omitted ..."]
+        + [one(b) for b in blocks[-tail:]]
+    )
 
 
 def fix_author(name, text):
@@ -468,6 +604,7 @@ def fix_author(name, text):
     superscript) loses to the eight running heads that print "Jyotishi". Names with no match in the
     document come back prefixed with "?"."""
     import difflib
+
     parts = name.split()
     if not parts:
         return name
@@ -491,6 +628,7 @@ def case_only_change(a, b):
     Line breaks, ligatures (ﬁ), broken spaces ("Deﬁ cit") and punctuation added at a printed line
     break may differ; no word can."""
     import unicodedata
+
     squash = lambda s: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKC", s).lower())
     return squash(a) == squash(b)
 
@@ -525,7 +663,7 @@ def render_md(meta, blocks):
             out.append(cap + b["html"] + notes_md)
         elif b.get("src"):
             cap = f"<figcaption>{html.escape(b['caption'])}</figcaption>" if b.get("caption") else ""
-            out.append(f"<figure><img src=\"{b['src']}\" alt=\"{html.escape(b['alt'] or '')}\">{cap}</figure>")
+            out.append(f'<figure><img src="{b["src"]}" alt="{html.escape(b["alt"] or "")}">{cap}</figure>')
         elif b["kind"] in ("figure", "chart") or "text" not in b:
             continue  # figure with no publishable image
         elif b["kind"] == "caption":
@@ -536,8 +674,11 @@ def render_md(meta, blocks):
             out.append(b["text"])
     if notes:
         out.append("## Notes\n\n" + "\n\n".join(notes))
-    fm = json.dumps({k: meta[k] for k in ("title", "title_printed", "authors", "date", "venue", "kind", "standfirst", "source_url")},
-                    ensure_ascii=False, indent=1)
+    fm = json.dumps(
+        {k: meta[k] for k in ("title", "title_printed", "authors", "date", "venue", "kind", "standfirst", "source_url")},
+        ensure_ascii=False,
+        indent=1,
+    )
     return f"---\n{fm}\n---\n\n" + "\n\n".join(out) + "\n"
 
 
@@ -569,24 +710,35 @@ def clean(wid, provider, catalog):
         flags.append("display title rejected: it changed more than letter case")
         title = title_printed
 
-    body_ids = set(ids) - set(pick("title_block_ids")) - set(pick("standfirst_block_ids")) \
-        - set(pick("byline_block_ids")) - set(pick("date_block_ids"))
+    body_ids = (
+        set(ids)
+        - set(pick("title_block_ids"))
+        - set(pick("standfirst_block_ids"))
+        - set(pick("byline_block_ids"))
+        - set(pick("date_block_ids"))
+    )
     clutter = set(pick("clutter_block_ids")) & body_ids
     proposals = {"protected": [], "over_cap": [], "refused": []}
     protected = {b["id"] for b in blocks if b["kind"] == "footnote" or b.get("src")} | after_references(blocks)
     if clutter & protected:
         flags.append("model marked footnotes or references as clutter; kept them")
-        proposals["protected"] = [{"id": b["id"], "kind": b["kind"], "text": block_text(b)[:200]} for b in blocks if b["id"] in clutter & protected]
+        proposals["protected"] = [
+            {"id": b["id"], "kind": b["kind"], "text": block_text(b)[:200]} for b in blocks if b["id"] in clutter & protected
+        ]
         clutter -= protected
     refused = {b["id"] for b in blocks if b["id"] in clutter and not looks_like_clutter(b)}
     if refused:
-        proposals["refused"] = [{"id": b["id"], "kind": b["kind"], "text": block_text(b)[:200]} for b in blocks if b["id"] in refused]
+        proposals["refused"] = [
+            {"id": b["id"], "kind": b["kind"], "text": block_text(b)[:200]} for b in blocks if b["id"] in refused
+        ]
         clutter -= refused
     body_words = sum(len(words(block_text(b))) for b in blocks if b["id"] in body_ids)
     clutter_words = sum(len(words(block_text(b))) for b in blocks if b["id"] in clutter)
     if body_words and clutter_words > 0.3 * body_words:
         flags.append(f"clutter removal rejected: it would drop {clutter_words} of {body_words} words")
-        proposals["over_cap"] = [{"id": b["id"], "kind": b["kind"], "text": block_text(b)[:200]} for b in blocks if b["id"] in clutter]
+        proposals["over_cap"] = [
+            {"id": b["id"], "kind": b["kind"], "text": block_text(b)[:200]} for b in blocks if b["id"] in clutter
+        ]
         clutter = set()
     body = [b for b in blocks if b["id"] in body_ids - clutter]
     body, tidy_drops = tidy_structure(body, title_printed, ans.get("authors") or [])
@@ -599,8 +751,8 @@ def clean(wid, provider, catalog):
             flags.append("override markers not found; whole document kept")
         else:
             end = len(body) - 1 if end is None else end
-            outside = body[:start] + body[end + 1:]
-            body = body[start:end + 1]
+            outside = body[:start] + body[end + 1 :]
+            body = body[start : end + 1]
             outside_ids = {b["id"] for b in outside}
             clutter |= outside_ids  # recorded below as dropped
             flags.append(f"override applied: kept blocks {start}-{end}; {ov.get('note', '')}")
@@ -608,15 +760,22 @@ def clean(wid, provider, catalog):
     # Audit, region by region: every source region is published, used as metadata, folded into a
     # figure, or dropped with a reason; none is published twice; and a published text region keeps
     # every source word (hyphen repairs aside).
-    src_text = " ".join(" ".join(span_text(l["spans"]) for l in (r.get("text_block") or {}).get("lines", []))
-                        for p in dom["pages"] for r in p["regions"])
+    src_text = " ".join(
+        " ".join(span_text(l["spans"]) for l in (r.get("text_block") or {}).get("lines", []))
+        for p in dom["pages"]
+        for r in p["regions"]
+    )
     base_id = lambda region: region.split("#")[0]
     source = {r["id"]: r for p in dom["pages"] for r in p["regions"] if r.get("text_block") or r.get("table")}
     published = Counter(base_id(b["region"]) for b in body)
     split = {base_id(b["region"]) for b in body if "#" in b["region"]}
     accounted = set(published) | {base_id(b["region"]) for b in blocks if b not in body} | {d["region"] for d in dropped}
-    unaccounted = [rid for rid, r in source.items() if rid not in accounted and
-                   " ".join(s["text"] for l in (r.get("text_block") or {}).get("lines", []) for s in l["spans"]).strip()]
+    unaccounted = [
+        rid
+        for rid, r in source.items()
+        if rid not in accounted
+        and " ".join(s["text"] for l in (r.get("text_block") or {}).get("lines", []) for s in l["spans"]).strip()
+    ]
     twice = [rid for rid, c in published.items() if c > 1 and rid not in split]
     word_problems = []
     for rid in published:
@@ -624,16 +783,28 @@ def clean(wid, provider, catalog):
         if not r or r["region_type"] not in ("text", "section_header", "list", "footnote", "caption"):
             continue
         src_w = Counter(words(" ".join(span_text(l["spans"]) for l in r["text_block"]["lines"])))
-        out_w = Counter(words(" ".join([block_text(b) for b in blocks if base_id(b["region"]) == rid] +
-                                       [d["text"] for d in dropped if base_id(d["region"]) == rid])))
+        out_w = Counter(
+            words(
+                " ".join(
+                    [block_text(b) for b in blocks if base_id(b["region"]) == rid]
+                    + [d["text"] for d in dropped if base_id(d["region"]) == rid]
+                )
+            )
+        )
         gone, new = src_w - out_w, out_w - src_w
         new = [w for w in new if not any(w.startswith(m) or w.endswith(m) for m in gone if len(m) > 1)]
-        lost = [w for w in gone if not any(w.startswith(m) or w.endswith(m) or m.startswith(w) or m.endswith(w) for m in new + list(out_w))]
+        lost = [
+            w
+            for w in gone
+            if not any(w.startswith(m) or w.endswith(m) or m.startswith(w) or m.endswith(w) for m in new + list(out_w))
+        ]
         if new or lost:
             word_problems.append(rid)
     if unaccounted or twice or word_problems:
-        flags.append(f"audit: {len(unaccounted)} regions unaccounted {unaccounted[:5]}, {len(twice)} published twice {twice[:5]}, "
-                     f"{len(word_problems)} with changed words {word_problems[:5]}")
+        flags.append(
+            f"audit: {len(unaccounted)} regions unaccounted {unaccounted[:5]}, {len(twice)} published twice {twice[:5]}, "
+            f"{len(word_problems)} with changed words {word_problems[:5]}"
+        )
 
     authors = [fix_author(a, src_text) for a in (ans.get("authors") or ["Sashi Sivramkrishna"])]
     for a in authors:
@@ -642,14 +813,23 @@ def clean(wid, provider, catalog):
     authors = [a.lstrip("?") for a in authors]
 
     meta = {
-        "work_id": int(wid), "title": title, "title_printed": title_printed,
-        "authors": authors, "date": ans.get("date"),
-        "venue": ans.get("venue") or cat.get("venue"), "kind": ans.get("kind"),
+        "work_id": int(wid),
+        "title": title,
+        "title_printed": title_printed,
+        "authors": authors,
+        "date": ans.get("date"),
+        "venue": ans.get("venue") or cat.get("venue"),
+        "kind": ans.get("kind"),
         "standfirst": " ".join(block_text(b) for b in blocks if b["id"] in set(pick("standfirst_block_ids"))) or None,
-        "source_url": cat.get("url"), "academia": cat,
+        "source_url": cat.get("url"),
+        "academia": cat,
         "flags": flags + [f"indica review: {x.get('reason') or x}" for x in dom.get("review_items", [])],
-        "dropped": dropped + [{"page": b["page"], "region": b["region"], "kind": b["kind"], "text": block_text(b)[:300], "why": "clutter"}
-                              for b in blocks if b["id"] in clutter],
+        "dropped": dropped
+        + [
+            {"page": b["page"], "region": b["region"], "kind": b["kind"], "text": block_text(b)[:300], "why": "clutter"}
+            for b in blocks
+            if b["id"] in clutter
+        ],
         "rejected_clutter": proposals,
         "cost_usd": cost,
     }

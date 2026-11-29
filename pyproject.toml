@@ -16,7 +16,22 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["pytest==9.1.1"]
+dev = [
+    "pip-audit==2.10.1",
+    "pytest==9.1.1",
+    "ruff==0.17.6",
+]
 
 [tool.uv]
+# Only releases at least a week old (owner standard); applies to every resolve, not just the lockfile
+exclude-newer = "7 days"
 package = false
+
+[tool.ruff]
+line-length = 130
+extend-exclude = ["design/prototype", "design/v1"]
+
+[tool.ruff.lint]
+# Rules that catch real bugs: syntax errors, undefined or unused names, bugbear traps (closures over loop
+# variables), and subprocess calls whose failure would pass silently (owner standard: errors never swallowed).
+select = ["E9", "F", "B", "PLW1510"]

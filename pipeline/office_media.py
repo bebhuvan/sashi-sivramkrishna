@@ -5,6 +5,7 @@ are converted to SVG with LibreOffice (vector, so T-accounts and charts stay sha
 view box, which LibreOffice sets to a whole A4 page, is trimmed to the drawing's real bounds as
 measured in Chrome. LibreOffice is a snap here and cannot read /tmp, so work happens under data/.
 """
+
 import asyncio
 import re
 import shutil
@@ -34,8 +35,12 @@ def convert(docx):
                 tmp = WORK / wid
                 tmp.mkdir(parents=True, exist_ok=True)
                 (tmp / base).write_bytes(data)
-                subprocess.run(["libreoffice", "--headless", "--convert-to", "svg", "--outdir", str(tmp), str(tmp / base)],
-                               capture_output=True, timeout=180)
+                subprocess.run(
+                    ["libreoffice", "--headless", "--convert-to", "svg", "--outdir", str(tmp), str(tmp / base)],
+                    capture_output=True,
+                    timeout=180,
+                    check=False,
+                )  # a missing SVG is reported below
                 svg = tmp / (Path(base).stem + ".svg")
                 if svg.exists():
                     shutil.copy(svg, dest / svg.name)
@@ -48,6 +53,7 @@ async def trim(svgs):
     (LibreOffice adds a page-sized white background, so element geometry would give the whole page)."""
     import io
     from PIL import Image, ImageOps
+
     async with async_playwright() as p:
         b = await p.chromium.launch(channel="chrome")
         pg = await b.new_page(viewport={"width": 2100, "height": 2970})
@@ -59,7 +65,9 @@ async def trim(svgs):
                 continue
             vx, vy, vw, vh = map(float, m.groups())
             page = svg.with_suffix(".render.html")  # a file page may load the SVG; about:blank may not
-            page.write_text(f'<html><body style="margin:0;background:#fff"><img src="{svg.name}" style="width:2100px;height:2970px;display:block"></body></html>')
+            page.write_text(
+                f'<html><body style="margin:0;background:#fff"><img src="{svg.name}" style="width:2100px;height:2970px;display:block"></body></html>'
+            )
             await pg.goto(page.as_uri())
             await pg.wait_for_timeout(300)
             page.unlink()

@@ -88,13 +88,23 @@ def load():
         "research": [card(w) for w in research[:5]],
         "course": course,
         "films": [
-            {"key": f["key"], "title": f["title"], "kind": f["kind"], "year": f.get("year"),
-             "minutes": round((f.get("duration") or 0) / 60), "synopsis": _clean(f.get("synopsis"))}
+            {
+                "key": f["key"],
+                "title": f["title"],
+                "kind": f["kind"],
+                "year": f.get("year"),
+                "minutes": round((f.get("duration") or 0) / 60),
+                "synopsis": _clean(f.get("synopsis")),
+            }
             for f in films
         ],
         "subjects": sorted(subjects.items()),
-        "essay": {**card(essay), "standfirst": _clean(essay.get("standfirst")), "prose": prose,
-                  "minutes": max(1, round(int(essay.get("words") or 900) / 230))},
+        "essay": {
+            **card(essay),
+            "standfirst": _clean(essay.get("standfirst")),
+            "prose": prose,
+            "minutes": max(1, round(int(essay.get("words") or 900) / 230)),
+        },
     }
 
 
@@ -108,12 +118,24 @@ def hm(seconds):
 
 # The three research themes, as curated in site/build.py chapters().
 THEMES = [
-    ("Iron, forests and empire", "Traditional iron smelting on the Deccan, the charcoal it burned, and the colonial forest laws that ended it.",
-     {"Iron, steel and forests", "Environmental history", "Gold mining in Nilgiri-Wayanad"}, "forge"),
-    ("Buchanan’s Mysore and the Great Divergence", "Living standards, farming and gold mining in southern India around 1800.",
-     {"Francis Buchanan and Mysore", "The Great Divergence", "Agriculture and contract farming"}, "cart"),
-    ("Money, the rupee and crises", "How the rupee became modern money, and country crises read through who saves and who spends.",
-     {"The rupee and monetary history", "Country crises and sectoral balances", "Modern Money Theory"}, "oil-mill"),
+    (
+        "Iron, forests and empire",
+        "Traditional iron smelting on the Deccan, the charcoal it burned, and the colonial forest laws that ended it.",
+        {"Iron, steel and forests", "Environmental history", "Gold mining in Nilgiri-Wayanad"},
+        "forge",
+    ),
+    (
+        "Buchanan’s Mysore and the Great Divergence",
+        "Living standards, farming and gold mining in southern India around 1800.",
+        {"Francis Buchanan and Mysore", "The Great Divergence", "Agriculture and contract farming"},
+        "cart",
+    ),
+    (
+        "Money, the rupee and crises",
+        "How the rupee became modern money, and country crises read through who saves and who spends.",
+        {"The rupee and monetary history", "Country crises and sectoral balances", "Modern Money Theory"},
+        "oil-mill",
+    ),
 ]
 
 

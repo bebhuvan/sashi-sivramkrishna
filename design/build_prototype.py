@@ -1,4 +1,5 @@
 """Generate design/prototype/index.html from the real catalogues (prototype only)."""
+
 import collections
 import html
 import json
@@ -17,21 +18,27 @@ e = lambda s: html.escape(s or "", quote=True)
 columns = [w for w in works if re.search(NEWS, (w["venue"] or "") + " " + w["title"])]
 papers = [w for w in works if w not in columns and w["title"]]
 
+
 def plate(name, label, extra=""):
     w, h = Image.open(ROOT / f"design/prototype/img/{name}.png").size
     return f'<div class="plate{extra}" role="img" aria-label="{e(label)}" style="--src:url(img/{name}.png); aspect-ratio: {w} / {h}"></div>'
+
 
 # Writing, by year
 def nice(t):
     t = t.strip()
     return t[0].upper() + t[1:]
+
+
 by_year = collections.defaultdict(list)
 for w in columns:
     if w["year"]:
         by_year[w["year"]].append(w)
 writing = ""
 for y in sorted(by_year, reverse=True)[:2]:
-    rows = "".join(f'<li><a href="paper.html">{e(nice(w["title"]))}</a><i>{e(w["venue"].split(",")[0])}</i></li>' for w in by_year[y][:5])
+    rows = "".join(
+        f'<li><a href="paper.html">{e(nice(w["title"]))}</a><i>{e(w["venue"].split(",")[0])}</i></li>' for w in by_year[y][:5]
+    )
     writing += f'<div class="year"><h3>{y}</h3><ul class="entries">{rows}</ul></div>'
 
 # Lectures
@@ -40,41 +47,79 @@ for v in yt["videos"]:
     s = v.get("series") or {}
     if s.get("part"):
         p = parts.setdefault(s["part"], {"t": s["part_title"], "n": 0, "sec": 0, "first": (999, None)})
-        p["n"] += 1; p["sec"] += v["duration"] or 0
+        p["n"] += 1
+        p["sec"] += v["duration"] or 0
         p["first"] = min(p["first"], (s.get("lecture") or 999, v["id"]))
 maxsec = max(p["sec"] for p in parts.values())
 words = ["one", "two", "three", "four", "five", "six", "seven"]
+
+
 def hm(sec):
     h, m = divmod(round(sec / 60), 60)
     return f"{h}:{m:02d}" if h else f"0:{m:02d}"
+
+
 syl = "".join(
     f'<li><a href="https://www.youtube.com/watch?v={p["first"][1]}"><span class="n">{k}</span><span class="t">{e(p["t"])}</span>'
     f'<span class="c">{p["n"]} lecture{"s" if p["n"] > 1 else ""}</span><span class="h"><b style="width:{round(4.5 * p["sec"] / maxsec, 2)}rem"></b>{hm(p["sec"])}</span></a></li>'
-    for k, p in sorted(parts.items()))
-n_lec = sum(p["n"] for p in parts.values()); hours = round(sum(p["sec"] for p in parts.values()) / 3600)
+    for k, p in sorted(parts.items())
+)
+n_lec = sum(p["n"] for p in parts.values())
+hours = round(sum(p["sec"] for p in parts.values()) / 3600)
 
 # Index: subject terms counted over titles
 terms = {
-    "Ambedkar, B. R.": r"Ambedkar", "Argentina": r"Argentin", "austerity": r"austerity", "bank crises": r"bank crises|bank failures|fragile",
-    "banking": r"[Bb]ank", "Bengal famine of 1770": r"Bengal Famine", "Bitcoin": r"Bitcoin", "BRICS": r"BRIC",
-    "Buchanan, Francis": r"Buchanan", "budgets, Union": r"Budget", "central bank digital currency": r"CBDC|[Dd]igital [Cc]urrenc|Digital Rupee",
-    "China": r"China|Evergrande|yuan", "colonial forest law": r"[Ff]orest", "cryptocurrency": r"[Cc]rypto|Bitcoin",
-    "demonetisation": r"[Dd]emonetis|Rs 500|2000.rupee", "dollar, US": r"[Dd]ollar", "East India Company": r"East India Company",
-    "fiscal deficits": r"[Dd]eficit|fiscal", "gold": r"[Gg]old", "Great Divergence": r"Divergence", "inflation targeting": r"[Ii]nflation",
-    "iron smelting": r"[Ii]ron", "Japan": r"Japan", "Modern Money Theory": r"MMT|Modern Mone", "Mysore": r"Mysore",
-    "Nilgiri–Wayanad gold rush": r"Nilgiri|Wayanad|Pandalur", "Norway": r"Norway", "Pakistan": r"Pakistan", "poverty": r"[Pp]overty",
-    "Rajan, Raghuram": r"Rajan", "rupee": r"[Rr]upee", "sectoral financial balances": r"[Ss]ectoral", "shadow banking": r"[Ss]hadow [Bb]anking",
-    "Sri Lanka": r"Sri Lanka", "steel": r"[Ss]teel", "Turkey": r"Turk", "US Federal Reserve": r"\bFed\b", "wootz": r"wootz",
+    "Ambedkar, B. R.": r"Ambedkar",
+    "Argentina": r"Argentin",
+    "austerity": r"austerity",
+    "bank crises": r"bank crises|bank failures|fragile",
+    "banking": r"[Bb]ank",
+    "Bengal famine of 1770": r"Bengal Famine",
+    "Bitcoin": r"Bitcoin",
+    "BRICS": r"BRIC",
+    "Buchanan, Francis": r"Buchanan",
+    "budgets, Union": r"Budget",
+    "central bank digital currency": r"CBDC|[Dd]igital [Cc]urrenc|Digital Rupee",
+    "China": r"China|Evergrande|yuan",
+    "colonial forest law": r"[Ff]orest",
+    "cryptocurrency": r"[Cc]rypto|Bitcoin",
+    "demonetisation": r"[Dd]emonetis|Rs 500|2000.rupee",
+    "dollar, US": r"[Dd]ollar",
+    "East India Company": r"East India Company",
+    "fiscal deficits": r"[Dd]eficit|fiscal",
+    "gold": r"[Gg]old",
+    "Great Divergence": r"Divergence",
+    "inflation targeting": r"[Ii]nflation",
+    "iron smelting": r"[Ii]ron",
+    "Japan": r"Japan",
+    "Modern Money Theory": r"MMT|Modern Mone",
+    "Mysore": r"Mysore",
+    "Nilgiri–Wayanad gold rush": r"Nilgiri|Wayanad|Pandalur",
+    "Norway": r"Norway",
+    "Pakistan": r"Pakistan",
+    "poverty": r"[Pp]overty",
+    "Rajan, Raghuram": r"Rajan",
+    "rupee": r"[Rr]upee",
+    "sectoral financial balances": r"[Ss]ectoral",
+    "shadow banking": r"[Ss]hadow [Bb]anking",
+    "Sri Lanka": r"Sri Lanka",
+    "steel": r"[Ss]teel",
+    "Turkey": r"Turk",
+    "US Federal Reserve": r"\bFed\b",
+    "wootz": r"wootz",
 }
 counts = {k: sum(1 for w in works if re.search(p, w["title"] or "")) for k, p in terms.items()}
 groups = collections.OrderedDict()
 for k in sorted((k for k, c in counts.items() if c), key=str.lower):
     groups.setdefault(k[0].upper(), []).append(k)
 entries = "".join(
-    f'<li class="group"><span class="letter">{L}</span><ul>' + "".join(f'<li><a href="#">{e(k)}</a>, <span>{counts[k]}</span></li>' for k in ks) + "</ul></li>"
-    for L, ks in groups.items())
+    f'<li class="group"><span class="letter">{L}</span><ul>'
+    + "".join(f'<li><a href="#">{e(k)}</a>, <span>{counts[k]}</span></li>' for k in ks)
+    + "</ul></li>"
+    for L, ks in groups.items()
+)
 
-page = f'''<!doctype html>
+page = f"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -194,6 +239,6 @@ btn.addEventListener("click",()=>{{const n=dark()?"light":"dark";root.dataset.th
 </script>
 </body>
 </html>
-'''
+"""
 OUT.write_text(page)
 print(len(columns), "columns", len(papers), "papers", n_lec, "lectures", sum(1 for c in counts.values() if c), "index terms")

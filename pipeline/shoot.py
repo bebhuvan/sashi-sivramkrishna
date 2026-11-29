@@ -1,15 +1,21 @@
 import asyncio, functools, http.server, sys, threading
 from pathlib import Path
 from playwright.async_api import async_playwright
+
 ROOT = Path(__file__).resolve().parent.parent
+
+
 def serve():
     class Quiet(http.server.SimpleHTTPRequestHandler):
         def log_message(self, *a):
             pass
+
     handler = functools.partial(Quiet, directory=str(ROOT / "design/prototype"))
     srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     return f"http://127.0.0.1:{srv.server_port}"
+
+
 async def main(pages):
     base = serve()
     async with async_playwright() as p:
@@ -23,4 +29,6 @@ async def main(pages):
                     await pg.screenshot(path=str(ROOT / f"design/shots/{name}-{scheme}-{tag}.png"), full_page=True)
                     await pg.close()
         await b.close()
+
+
 asyncio.run(main(sys.argv[1:] or ["index", "paper"]))

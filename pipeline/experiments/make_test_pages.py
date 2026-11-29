@@ -7,6 +7,7 @@ Pages:
   D ew1963_p199     real 1963 Economic Weekly scan, 3 columns + notes (ref = adjudicated gold)
   E toi_column      Times of India 'Swaminomics' column crop, 5 columns (ref = adjudicated gold)
 """
+
 from pathlib import Path
 
 import numpy as np

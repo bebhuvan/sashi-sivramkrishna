@@ -7,6 +7,7 @@ the vision model (the text layer is missing or garbage there). Resumable; three 
     python pipeline/extract_academia.py            # everything not yet extracted
     python pipeline/extract_academia.py 48964538   # specific work ids
 """
+
 import json
 import os
 import subprocess
@@ -34,15 +35,35 @@ def run(row):
     out = OUT / wid
     if (out / f"{wid}.md").exists():
         return None
-    cmd = [INDICA, "parse", str(SRC / row["file"]), "--out", str(out), "--engine", "native", "--model", MODEL,
-           "--format", "json,md,manifest", "--source-url", f"https://www.academia.edu/{wid}"]
+    cmd = [
+        INDICA,
+        "parse",
+        str(SRC / row["file"]),
+        "--out",
+        str(out),
+        "--engine",
+        "native",
+        "--model",
+        MODEL,
+        "--format",
+        "json,md,manifest",
+        "--source-url",
+        f"https://www.academia.edu/{wid}",
+    ]
     if needs_forced_vlm(row):
         cmd.append("--force-vlm")
     t = time.time()
-    p = subprocess.run(cmd, capture_output=True, text=True, env={**os.environ, "PYTHONWARNINGS": "ignore"})
-    rec = {"work_id": int(wid), "ok": p.returncode == 0 and (out / f"{wid}.md").exists(), "seconds": round(time.time() - t, 1),
-           "forced_vlm": needs_forced_vlm(row), "kind": row["kind"], "pages": row["pages"],
-           "error": p.stderr[-600:] if p.returncode else None}
+    # check=False: the return code is recorded per work below, so one failed extraction does not stop the batch
+    p = subprocess.run(cmd, capture_output=True, text=True, env={**os.environ, "PYTHONWARNINGS": "ignore"}, check=False)
+    rec = {
+        "work_id": int(wid),
+        "ok": p.returncode == 0 and (out / f"{wid}.md").exists(),
+        "seconds": round(time.time() - t, 1),
+        "forced_vlm": needs_forced_vlm(row),
+        "kind": row["kind"],
+        "pages": row["pages"],
+        "error": p.stderr[-600:] if p.returncode else None,
+    }
     with LOG.open("a") as f:
         f.write(json.dumps(rec) + "\n")
     print(f"{'ok ' if rec['ok'] else 'ERR'} {wid} {row['kind']:<8} {row['pages']:>3}pp {rec['seconds']}s", flush=True)

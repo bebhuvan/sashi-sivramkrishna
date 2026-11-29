@@ -6,6 +6,7 @@ too. Each crop is classified by Gemini 3.1 Flash Lite; only the author's own mat
 diagrams, maps, images of tables) is published. Photos are held for a rights check, and logos,
 advertisements and stock images are dropped. Crops: site assets/figures/<work_id>/<region>.webp
 """
+
 import io
 import json
 import re
@@ -28,15 +29,20 @@ PUBLISH = {"chart", "diagram", "map", "table_image"}
 SCHEMA = {
     "type": "object",
     "properties": {
-        "kind": {"type": "string", "enum": ["chart", "diagram", "map", "table_image", "photo", "logo", "advertisement", "stock_image", "blank", "other"]},
+        "kind": {
+            "type": "string",
+            "enum": ["chart", "diagram", "map", "table_image", "photo", "logo", "advertisement", "stock_image", "blank", "other"],
+        },
         "description": {"type": "string", "description": "One plain sentence describing what the image shows, for alt text."},
     },
     "required": ["kind", "description"],
 }
-PROMPT = ("This image was cropped from a publication by the economist Sashi Sivramkrishna ({kind}, {venue}). "
-          "Classify it. 'chart' = data plot; 'diagram' = drawn schematic, T-account or flow; 'table_image' = a table "
-          "printed as an image; 'stock_image' = generic illustrative photo of the kind news sites add; 'photo' = a "
-          "specific photograph (people, places, objects); 'logo'; 'advertisement'; 'blank'. Caption printed near it: {caption}")
+PROMPT = (
+    "This image was cropped from a publication by the economist Sashi Sivramkrishna ({kind}, {venue}). "
+    "Classify it. 'chart' = data plot; 'diagram' = drawn schematic, T-account or flow; 'table_image' = a table "
+    "printed as an image; 'stock_image' = generic illustrative photo of the kind news sites add; 'photo' = a "
+    "specific photograph (people, places, objects); 'logo'; 'advertisement'; 'blank'. Caption printed near it: {caption}"
+)
 
 
 def regions(dom):
@@ -54,7 +60,7 @@ def regions(dom):
                 figs.append((r, t.get("caption")))
         caps = {}
         for c in (r for r in regs if r["region_type"] == "caption" and r.get("text_block")):
-            gap = lambda f: min(abs(c["bbox"]["y0"] - f["bbox"]["y1"]), abs(f["bbox"]["y0"] - c["bbox"]["y1"]))
+            gap = lambda f: min(abs(c["bbox"]["y0"] - f["bbox"]["y1"]), abs(f["bbox"]["y0"] - c["bbox"]["y1"]))  # noqa: B023 (used within this pass)
             if figs:
                 nearest = min((f for f, _ in figs), key=gap)
                 caps.setdefault(nearest["id"], text(c))
@@ -64,7 +70,9 @@ def regions(dom):
 
 def frac(region):
     b = region["bbox"]
-    return pymupdf.Rect(b["x0"] / b["page_width"], b["y0"] / b["page_height"], b["x1"] / b["page_width"], b["y1"] / b["page_height"])
+    return pymupdf.Rect(
+        b["x0"] / b["page_width"], b["y0"] / b["page_height"], b["x1"] / b["page_width"], b["y1"] / b["page_height"]
+    )
 
 
 def vector_charts(dom, doc):
@@ -133,14 +141,28 @@ def main():
 
     def classify(job):
         wid, page, rid, img, cap, meta = job
-        resp = provider.complete(VisionRequest(
-            prompt=PROMPT.format(kind=meta.get("kind"), venue=meta.get("venue"), caption=cap or "none"),
-            images=[ImageInput(image=img)], json_schema=SCHEMA, max_tokens=300))
+        resp = provider.complete(
+            VisionRequest(
+                prompt=PROMPT.format(kind=meta.get("kind"), venue=meta.get("venue"), caption=cap or "none"),
+                images=[ImageInput(image=img)],
+                json_schema=SCHEMA,
+                max_tokens=300,
+            )
+        )
         ans = resp.parsed or {"kind": "other", "description": ""}
-        out = {"work_id": int(wid), "page": page, "region": rid, "caption": cap, "kind": ans["kind"],
-               "vector_rect": meta.get("_vector_rect"),
-               "alt": ans["description"], "width": img.width, "height": img.height, "classified_by": resp.model_id,
-               "status": "publish" if ans["kind"] in PUBLISH else "check_rights" if ans["kind"] == "photo" else "drop"}
+        out = {
+            "work_id": int(wid),
+            "page": page,
+            "region": rid,
+            "caption": cap,
+            "kind": ans["kind"],
+            "vector_rect": meta.get("_vector_rect"),
+            "alt": ans["description"],
+            "width": img.width,
+            "height": img.height,
+            "classified_by": resp.model_id,
+            "status": "publish" if ans["kind"] in PUBLISH else "check_rights" if ans["kind"] == "photo" else "drop",
+        }
         if out["status"] != "drop":
             path = CROPS / wid / f"{rid}.webp"
             path.parent.mkdir(parents=True, exist_ok=True)
@@ -166,6 +188,7 @@ def main():
         figs = list(ex.map(classify_once, jobs))
     OUT.write_text(json.dumps(figs, indent=1, ensure_ascii=False))
     from collections import Counter
+
     print(len(figs), "figures;", Counter(f["kind"] for f in figs), Counter(f["status"] for f in figs))
 
 

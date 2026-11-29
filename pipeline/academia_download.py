@@ -8,6 +8,7 @@ request. Everything therefore happens inside one headed Chrome with a persistent
     python pipeline/academia_download.py            # downloads, resumable; asks for login if needed
     python pipeline/academia_download.py --limit 3  # quick test
 """
+
 import argparse
 import asyncio
 import json
@@ -72,11 +73,15 @@ async def wait_for_human_check(page, dest):
     if "confirm you are a human" not in text.lower():
         return False
     got = []
+
     def on_download(d):
         got.append(d)
+
     page.on("download", on_download)
     await page.bring_to_front()
-    print("Academia is asking to confirm you are human. Complete it in the Chrome window; waiting up to 15 minutes...", flush=True)
+    print(
+        "Academia is asking to confirm you are human. Complete it in the Chrome window; waiting up to 15 minutes...", flush=True
+    )
     try:
         for _ in range(180):
             await page.wait_for_timeout(5000)
@@ -115,8 +120,12 @@ async def main(limit):
     todo = [w for w in works if str(w["work_id"]) not in have][:limit]
     async with async_playwright() as p:
         ctx = await p.chromium.launch_persistent_context(
-            str(PROFILE_DIR), channel="chrome", headless=False, accept_downloads=True,
-            args=["--disable-blink-features=AutomationControlled", "--window-size=1100,850"])
+            str(PROFILE_DIR),
+            channel="chrome",
+            headless=False,
+            accept_downloads=True,
+            args=["--disable-blink-features=AutomationControlled", "--window-size=1100,850"],
+        )
         page = ctx.pages[0] if ctx.pages else await ctx.new_page()
         await ensure_login(page)
         print(f"{len(todo)} to download", flush=True)

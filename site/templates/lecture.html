@@ -1,10 +1,9 @@
 {% extends "base.html" %}
 {% set section = 'lectures' %}
-{% block title %}{{ l.title }} | Sashi Sivramkrishna{% endblock %}
+{% block title %}{{ l.page_title }}{% if l.page_title | length <= 48 %} | Sashi Sivramkrishna{% endif %}{% endblock %}
 {% block description %}{{ l.summary or l.title }}{% endblock %}
-{% block og_title %}{{ l.title }}{% endblock %}
+{% block og_title %}{{ l.page_title }}{% endblock %}
 {% block og_type %}video.other{% endblock %}
-{% block preload %}<link rel="preconnect" href="https://i.ytimg.com">{% endblock %}
 {% block head %}
 <link rel="alternate" type="text/markdown" href="index.md" title="Transcript as plain text">
 {% endblock %}
@@ -31,7 +30,10 @@
 
 <div class="r-video" data-pagefind-ignore>
   <div class="video">
-    <button type="button" data-id="{{ l.id }}"><img src="https://i.ytimg.com/vi/{{ l.id }}/hqdefault.jpg" width="480" height="360" alt="" fetchpriority="high"><span>Play the lecture</span></button>
+    <button type="button" data-id="{{ l.id }}" aria-label="Play {{ l.title }}">
+      <span class="poster" aria-hidden="true"><span class="k">{% if l.series and l.series.part %}Lecture {{ l.series.lecture }} · {{ l.series.part_title }}{% else %}Talk{% endif %}</span><span class="t">{{ l.title }}</span></span>
+      <span>Play the lecture · {{ (l.duration or 0) | mmss }}</span>
+    </button>
   </div>
   <p class="transcript-note meta">Transcript from YouTube’s automatic captions, lightly tidied. Select a time to play from that point.{% if l.title_by != 'youtube' %} The title and summary above were written from the transcript.{% endif %}</p>
 </div>

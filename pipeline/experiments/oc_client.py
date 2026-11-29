@@ -13,6 +13,7 @@ model has no reason to call tools.
 
 Then: OC = OpenCodeClient(); OC.ask("opencode/mimo-v2.6-flash-free", prompt, image_path)
 """
+
 from __future__ import annotations
 
 import base64

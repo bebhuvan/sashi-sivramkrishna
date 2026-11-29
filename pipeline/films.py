@@ -10,6 +10,7 @@ offers 480x360 letterboxed thumbnails for most of them.
 
 Writes data/films/meta/<id>.json (cached), data/films/stills/<key>.jpg and data/clean/films.json.
 """
+
 import json
 import re
 import subprocess
@@ -24,33 +25,72 @@ PY = sys.executable
 
 # Order is the order on the site: the newest film leads.
 FILMS = [
-    {"key": "pawgur", "title": "The Incidents at Pawgur, 1830", "kind": "Docufiction", "year": 2026,
-     "platform": "vimeo", "video": "1206955897", "video_label": "Trailer",
-     "site": "https://theincidentsatpawgur1830.in/",
-     "credit": "Script, screenplay and direction by Sashi Sivramkrishna, who also produced it. Cinematography and editing by Mithun TM.",
-     "press": [{"outlet": "The Hindu", "date": "19 September 2026",
-                "title": "Fact, fiction and flying objects: This new docufiction journeys across prehistory, colonial records and UFO encounters in Pavagada"}],
-     "screenings_text": "Selected for OFFNI Cinefest 2026; a screening at the Bangalore International Centre, Bengaluru, is to be announced.",
-     "source": "theincidentsatpawgur1830.in (credits, screenings, press); year from The Hindu, September 2026"},
-    {"key": "indigo-factory", "title": "The Indigo Factory", "kind": "Documentary", "year": None,
-     "platform": "youtube", "video": "NuY-zQCikGU", "source": "YouTube, fairblr channel"},
-    {"key": "curse-of-talakad", "title": "The Curse of Talakad", "kind": "Documentary", "year": None,
-     "platform": "youtube", "video": "CYbmnHXf07g", "source": "YouTube, fairblr channel"},
-    {"key": "a-looming-past", "title": "A Looming Past", "kind": "Documentary", "year": None,
-     "platform": "youtube", "video": "LBTVQmbQz_I", "source": "YouTube, fairblr channel"},
-    {"key": "yes-we-can", "title": "Yes We Can", "kind": "Documentary", "year": 2013,
-     "platform": "youtube", "video": "4YJOWahClok",
-     "credit": "Directed by Sashi Sivramkrishna. Produced for the Public Service Broadcasting Trust; producer and commissioning editor Rajiv Mehrotra.",
-     "source": "YouTube, PSBT India channel (year and credits from the description)"},
+    {
+        "key": "pawgur",
+        "title": "The Incidents at Pawgur, 1830",
+        "kind": "Docufiction",
+        "year": 2026,
+        "platform": "vimeo",
+        "video": "1206955897",
+        "video_label": "Trailer",
+        "site": "https://theincidentsatpawgur1830.in/",
+        "credit": "Script, screenplay and direction by Sashi Sivramkrishna, who also produced it. Cinematography and editing by Mithun TM.",
+        "press": [
+            {
+                "outlet": "The Hindu",
+                "date": "19 September 2026",
+                "title": "Fact, fiction and flying objects: This new docufiction journeys across prehistory, colonial records and UFO encounters in Pavagada",
+            }
+        ],
+        "screenings_text": "Selected for OFFNI Cinefest 2026; a screening at the Bangalore International Centre, Bengaluru, is to be announced.",
+        "source": "theincidentsatpawgur1830.in (credits, screenings, press); year from The Hindu, September 2026",
+    },
+    {
+        "key": "indigo-factory",
+        "title": "The Indigo Factory",
+        "kind": "Documentary",
+        "year": None,
+        "platform": "youtube",
+        "video": "NuY-zQCikGU",
+        "source": "YouTube, fairblr channel",
+    },
+    {
+        "key": "curse-of-talakad",
+        "title": "The Curse of Talakad",
+        "kind": "Documentary",
+        "year": None,
+        "platform": "youtube",
+        "video": "CYbmnHXf07g",
+        "source": "YouTube, fairblr channel",
+    },
+    {
+        "key": "a-looming-past",
+        "title": "A Looming Past",
+        "kind": "Documentary",
+        "year": None,
+        "platform": "youtube",
+        "video": "LBTVQmbQz_I",
+        "source": "YouTube, fairblr channel",
+    },
+    {
+        "key": "yes-we-can",
+        "title": "Yes We Can",
+        "kind": "Documentary",
+        "year": 2013,
+        "platform": "youtube",
+        "video": "4YJOWahClok",
+        "credit": "Directed by Sashi Sivramkrishna. Produced for the Public Service Broadcasting Trust; producer and commissioning editor Rajiv Mehrotra.",
+        "source": "YouTube, PSBT India channel (year and credits from the description)",
+    },
 ]
 
 # Seconds into each video for the still, chosen by eye from the candidate frames (2026-10-21).
 # Pawgur has no entry: Vimeo streams need a login, so its still is Vimeo's own poster frame.
 STILL_AT = {
-    "indigo-factory": 1594,    # foam on an indigo vat
+    "indigo-factory": 1594,  # foam on an indigo vat
     "curse-of-talakad": 2197,  # the Kaveri at Talakad
-    "a-looming-past": 2148,    # a weaver at the loom
-    "yes-we-can": 1470,        # an entrepreneur at his desk (one of few frames without burned-in subtitles)
+    "a-looming-past": 2148,  # a weaver at the loom
+    "yes-we-can": 1470,  # an entrepreneur at his desk (one of few frames without burned-in subtitles)
 }
 
 
@@ -63,32 +103,68 @@ def meta(film):
     if not path.exists():
         path.parent.mkdir(parents=True, exist_ok=True)
         if film["platform"] == "youtube":
-            d = json.loads(run(PY, "-m", "yt_dlp", "--skip-download", "--no-warnings", "-j",
-                               f"https://www.youtube.com/watch?v={film['video']}"))
-            keep = {k: d.get(k) for k in ("id", "title", "description", "duration", "upload_date", "channel",
-                                          "channel_url", "width", "height", "playable_in_embed")}
+            d = json.loads(
+                run(
+                    PY,
+                    "-m",
+                    "yt_dlp",
+                    "--skip-download",
+                    "--no-warnings",
+                    "-j",
+                    f"https://www.youtube.com/watch?v={film['video']}",
+                )
+            )
+            keep = {
+                k: d.get(k)
+                for k in (
+                    "id",
+                    "title",
+                    "description",
+                    "duration",
+                    "upload_date",
+                    "channel",
+                    "channel_url",
+                    "width",
+                    "height",
+                    "playable_in_embed",
+                )
+            }
         else:
             url = f"https://vimeo.com/api/oembed.json?url=https://vimeo.com/{film['video']}&width=1920"
             d = json.loads(urllib.request.urlopen(url, timeout=30).read())
-            keep = {"id": film["video"], "title": d["title"], "description": d.get("description"),
-                    "duration": d.get("duration"), "upload_date": (d.get("upload_date") or "")[:10].replace("-", ""),
-                    "channel": d.get("author_name"), "channel_url": d.get("author_url"), "thumbnail_url": d.get("thumbnail_url"),
-                    "width": d.get("width"), "height": d.get("height"), "playable_in_embed": True}
+            keep = {
+                "id": film["video"],
+                "title": d["title"],
+                "description": d.get("description"),
+                "duration": d.get("duration"),
+                "upload_date": (d.get("upload_date") or "")[:10].replace("-", ""),
+                "channel": d.get("author_name"),
+                "channel_url": d.get("author_url"),
+                "thumbnail_url": d.get("thumbnail_url"),
+                "width": d.get("width"),
+                "height": d.get("height"),
+                "playable_in_embed": True,
+            }
         path.write_text(json.dumps(keep, indent=1, ensure_ascii=False))
     return json.loads(path.read_text())
 
 
 def stream_url(film):
-    page = (f"https://www.youtube.com/watch?v={film['video']}" if film["platform"] == "youtube"
-            else f"https://vimeo.com/{film['video']}")
-    return run(PY, "-m", "yt_dlp", "-g", "--no-warnings", "-f",
-               "bv*[height<=1080][protocol=https]/bv*[height<=1080]/b", page).splitlines()[0]
+    page = (
+        f"https://www.youtube.com/watch?v={film['video']}"
+        if film["platform"] == "youtube"
+        else f"https://vimeo.com/{film['video']}"
+    )
+    return run(
+        PY, "-m", "yt_dlp", "-g", "--no-warnings", "-f", "bv*[height<=1080][protocol=https]/bv*[height<=1080]/b", page
+    ).splitlines()[0]
 
 
 def frame(url, at, dest):
     dest.parent.mkdir(parents=True, exist_ok=True)
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(at), "-i", url, "-frames:v", "1", "-q:v", "2", str(dest)],
-                   check=True)
+    subprocess.run(
+        ["ffmpeg", "-loglevel", "error", "-y", "-ss", str(at), "-i", url, "-frames:v", "1", "-q:v", "2", str(dest)], check=True
+    )
 
 
 def split_description(text):
@@ -121,12 +197,23 @@ def main():
             elif film["platform"] == "vimeo" and m.get("thumbnail_url"):
                 still.parent.mkdir(parents=True, exist_ok=True)
                 still.write_bytes(urllib.request.urlopen(m["thumbnail_url"], timeout=30).read())
-        watch = (f"https://www.youtube.com/watch?v={film['video']}" if film["platform"] == "youtube"
-                 else f"https://vimeo.com/{film['video']}")
-        out.append({**{k: v for k, v in film.items() if k != "screenings_text"},
-                    "synopsis": synopsis, "screenings": film.get("screenings_text") or screenings,
-                    "duration": m.get("duration"), "uploaded": m.get("upload_date"), "channel": m.get("channel"),
-                    "watch_url": watch, "still": str(still.relative_to(ROOT)) if still.exists() else None})
+        watch = (
+            f"https://www.youtube.com/watch?v={film['video']}"
+            if film["platform"] == "youtube"
+            else f"https://vimeo.com/{film['video']}"
+        )
+        out.append(
+            {
+                **{k: v for k, v in film.items() if k != "screenings_text"},
+                "synopsis": synopsis,
+                "screenings": film.get("screenings_text") or screenings,
+                "duration": m.get("duration"),
+                "uploaded": m.get("upload_date"),
+                "channel": m.get("channel"),
+                "watch_url": watch,
+                "still": str(still.relative_to(ROOT)) if still.exists() else None,
+            }
+        )
         print(f"{film['key']}: {m.get('duration')} s, still {'yes' if still.exists() else 'no'}")
     OUT.write_text(json.dumps(out, indent=1, ensure_ascii=False))
     print(f"wrote {OUT.relative_to(ROOT)}")

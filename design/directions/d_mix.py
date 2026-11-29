@@ -14,10 +14,12 @@ from page import shell
 FONTS = "family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600"
 
 ICON_SEARCH = '<svg viewBox="0 0 20 20" width="19" height="19" aria-hidden="true"><circle cx="8.75" cy="8.75" r="5.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>'
-ICON_THEME = ('<svg viewBox="0 0 20 20" width="19" height="19" aria-hidden="true">'
-              '<path class="moon" d="M15.5 12.6A6.5 6.5 0 0 1 7.4 4.5a6.5 6.5 0 1 0 8.1 8.1z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>'
-              '<g class="sun" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="10" cy="10" r="3.4"/>'
-              '<path d="M10 2.5v1.6M10 15.9v1.6M2.5 10h1.6M15.9 10h1.6M4.7 4.7l1.1 1.1M14.2 14.2l1.1 1.1M4.7 15.3l1.1-1.1M14.2 5.8l1.1-1.1"/></g></svg>')
+ICON_THEME = (
+    '<svg viewBox="0 0 20 20" width="19" height="19" aria-hidden="true">'
+    '<path class="moon" d="M15.5 12.6A6.5 6.5 0 0 1 7.4 4.5a6.5 6.5 0 1 0 8.1 8.1z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>'
+    '<g class="sun" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="10" cy="10" r="3.4"/>'
+    '<path d="M10 2.5v1.6M10 15.9v1.6M2.5 10h1.6M15.9 10h1.6M4.7 4.7l1.1 1.1M14.2 14.2l1.1 1.1M4.7 15.3l1.1-1.1M14.2 5.8l1.1-1.1"/></g></svg>'
+)
 
 ROMAN = ["I", "II", "III", "IV", "V"]
 SECTIONS = [("writing", "Writing"), ("lectures", "Lectures"), ("films", "Films"), ("research", "Research"), ("index", "Index")]
@@ -295,8 +297,11 @@ def home(d):
     total = sum(p["seconds"] for p in d["course"])
 
     toc_items = [
-        (f"{c['writing']} pieces"), (f"{c['lectures']} lectures"), (f"{c['films']} films"),
-        (f"{c['research']} papers"), (f"{c['subjects']} subjects"),
+        (f"{c['writing']} pieces"),
+        (f"{c['lectures']} lectures"),
+        (f"{c['films']} films"),
+        (f"{c['research']} papers"),
+        (f"{c['subjects']} subjects"),
     ]
     toc = "".join(
         f'<li><a href="#{sid}"><span class="n">{ROMAN[i]}</span><span class="t">{title}</span><span class="c">{toc_items[i]}</span></a></li>'
@@ -305,7 +310,10 @@ def home(d):
 
     # I. Writing
     lead, *follow = d["latest"]
-    follow_html = "".join(f'<a href="essay.html"><span class="meta">{t(w["venue"])}, {t(w["date_text"])}</span><h3>{t(w["title"])}</h3></a>' for w in follow)
+    follow_html = "".join(
+        f'<a href="essay.html"><span class="meta">{t(w["venue"])}, {t(w["date_text"])}</span><h3>{t(w["title"])}</h3></a>'
+        for w in follow
+    )
     shown = {w["title"] for w in d["latest"]}
     by_year = defaultdict(list)
     for w in d["archive"]:
@@ -357,9 +365,14 @@ def home(d):
 
     # V. Index
     subjects = sorted(d["subjects"], key=lambda x: re.sub(r"^The ", "", x[0]).lower())
-    index = '<div class="index">' + "".join(
-        f'<a href="#"><span class="name">{t(s)}</span><span class="dots" aria-hidden="true"></span><span class="c">{n}</span></a>' for s, n in subjects
-    ) + "</div>"
+    index = (
+        '<div class="index">'
+        + "".join(
+            f'<a href="#"><span class="name">{t(s)}</span><span class="dots" aria-hidden="true"></span><span class="c">{n}</span></a>'
+            for s, n in subjects
+        )
+        + "</div>"
+    )
 
     body = f"""
 {_mast()}
@@ -381,13 +394,18 @@ def home(d):
 {_section(4, "Every subject he has written on, with the number of pieces.", None, index)}
 </main>
 {FOOT}"""
-    return shell(title="Sashi Sivramkrishna · D", fonts=FONTS, css=CSS, body=body, current="d", page="index.html", extra_js=MAST_JS)
+    return shell(
+        title="Sashi Sivramkrishna · D", fonts=FONTS, css=CSS, body=body, current="d", page="index.html", extra_js=MAST_JS
+    )
 
 
 def essay(d):
     w = d["essay"]
     subjects = ", ".join(f'<a href="#">{t(s)}</a>' for s in w["subjects"])
-    nxt = "".join(f'<a href="#"><span class="t">{t(r["title"])}</span><span class="meta">{t(r["venue"])}, {t(r["date_text"])}</span></a>' for r in d["recent"][:3])
+    nxt = "".join(
+        f'<a href="#"><span class="t">{t(r["title"])}</span><span class="meta">{t(r["venue"])}, {t(r["date_text"])}</span></a>'
+        for r in d["recent"][:3]
+    )
     body = f"""
 <div class="progress" aria-hidden="true"></div>
 {_mast("writing")}
@@ -409,6 +427,9 @@ def essay(d):
 </div>
 </div></main>
 {FOOT}"""
-    js = MAST_JS + """<script>const pr=document.querySelector(".progress"),art=document.querySelector(".prose");
+    js = (
+        MAST_JS
+        + """<script>const pr=document.querySelector(".progress"),art=document.querySelector(".prose");
 addEventListener("scroll",()=>{const r=art.getBoundingClientRect(),k=Math.max(0,Math.min(1,-r.top/(r.height-innerHeight*.6)));pr.style.transform="scaleX("+k+")"},{passive:true})</script>"""
+    )
     return shell(title=f"{smart(w['title'])} · D", fonts=FONTS, css=CSS, body=body, current="d", page="essay.html", extra_js=js)

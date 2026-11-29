@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block title %}{{ title }} | Sashi Sivramkrishna{% endblock %}
+{% block title %}{{ title }}{% if title | length <= 48 %} | Sashi Sivramkrishna{% endif %}{% endblock %}
 {% block og_title %}{{ title }}, by Sashi Sivramkrishna{% endblock %}
 {% block description %}{{ description or lede }}{% endblock %}
 {% block main %}
@@ -16,7 +16,7 @@
   <div class="side">
     <nav class="side-nav" aria-label="Subjects">
       <h2>Subjects</h2>
-      <ul>{% for s, slug, k in subjects %}<li><a href="{{ subject_url[s] }}"{% if s == current %} aria-current="page"{% endif %}>{{ s }}<span>{{ k }}</span></a></li>{% endfor %}</ul>
+      <ul>{% for s, slug, k in subjects %}<li><a href="{{ subject_url[s] }}"{% if s == current %} aria-current="page"{% endif %}>{{ s | curl }}<span>{{ k }}</span></a></li>{% endfor %}</ul>
     </nav>
   </div>
   <div class="body">

@@ -9,6 +9,7 @@ is weaker but has no way to invent fluent text. The two readings are compared wo
              see either (candidates for misreadings like "buck" for "back")
 Text-layer pages are compared with the PDF's own text the same way.
 """
+
 import json
 import re
 import subprocess
@@ -40,7 +41,7 @@ def toks(text):
 def tesseract(page):
     with tempfile.NamedTemporaryFile(suffix=".png") as f:
         page.get_pixmap(dpi=300).save(f.name)
-        r = subprocess.run(["tesseract", f.name, "-", "--psm", "1"], capture_output=True, text=True)
+        r = subprocess.run(["tesseract", f.name, "-", "--psm", "1"], capture_output=True, text=True, check=True)
     return r.stdout
 
 
@@ -95,8 +96,17 @@ def check(wid):
             flags.append(f"low coverage {cov:.2f}")
         if ratio is not None and len(toks(ref)) >= 60 and (ratio < 0.7 or ratio > 1.35):
             flags.append(f"length ratio {ratio:.2f}")
-        rows.append({"page": idx + 1, "checked_against": source, "models": models, "coverage": cov and round(cov, 3),
-                     "ratio": ratio and round(ratio, 3), "odd_words": odd[:40], "flags": flags})
+        rows.append(
+            {
+                "page": idx + 1,
+                "checked_against": source,
+                "models": models,
+                "coverage": cov and round(cov, 3),
+                "ratio": ratio and round(ratio, 3),
+                "odd_words": odd[:40],
+                "flags": flags,
+            }
+        )
     return wid, rows
 
 

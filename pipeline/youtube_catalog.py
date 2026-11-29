@@ -2,6 +2,7 @@
 
 Per-video metadata is cached in data/youtube/meta/<id>.json so reruns are cheap; pass --refresh to refetch.
 """
+
 import argparse
 import json
 import re
@@ -12,10 +13,16 @@ from pathlib import Path
 import yt_dlp
 
 CHANNELS = [
-    {"key": "sashi", "url": "https://www.youtube.com/@sashisivramkrishna",
-     "role": "Sashi's own channel (MMT macroeconomics course and talks)"},
-    {"key": "fair", "url": "https://www.youtube.com/@fairblr",
-     "role": "Foundation to Aid Industrial Recovery (FAIR): documentaries directed/produced by Sashi"},
+    {
+        "key": "sashi",
+        "url": "https://www.youtube.com/@sashisivramkrishna",
+        "role": "Sashi's own channel (MMT macroeconomics course and talks)",
+    },
+    {
+        "key": "fair",
+        "url": "https://www.youtube.com/@fairblr",
+        "role": "Foundation to Aid Industrial Recovery (FAIR): documentaries directed/produced by Sashi",
+    },
 ]
 EXTERNAL = {
     "0oVSzMKM7Gc": "Lecture: Intro to Modern Money Theory, YSI South Asia (2023)",
@@ -60,7 +67,7 @@ def video_meta(vid, refresh):
             info = y.extract_info(f"https://www.youtube.com/watch?v={vid}", download=False)
         if info:
             break
-        time.sleep(30 * 2 ** attempt)
+        time.sleep(30 * 2**attempt)
     else:
         return None
     auto = info.get("automatic_captions") or {}
@@ -114,8 +121,14 @@ def main():
         pls = [e for e in tab(f"{ch['url']}/playlists") if e.get("id") and not e["id"].startswith(("FL", "LL"))]
         for p in pls:
             members = flat(f"https://www.youtube.com/playlist?list={p['id']}")
-            playlists.append({"id": p["id"], "title": p.get("title"), "channel": ch["key"],
-                              "video_ids": [e["id"] for e in members if e.get("id")]})
+            playlists.append(
+                {
+                    "id": p["id"],
+                    "title": p.get("title"),
+                    "channel": ch["key"],
+                    "video_ids": [e["id"] for e in members if e.get("id")],
+                }
+            )
             for e in members:
                 if e.get("id") and e["id"] not in ids:
                     ids.append(e["id"])
@@ -154,8 +167,13 @@ def main():
             t = titles[v["series"]["part"]]
             v["series"]["part_title"] = max(set(t), key=t.count)
 
-    out = {"generated": time.strftime("%Y-%m-%dT%H:%M:%S"), "channels": channels,
-           "playlists": playlists, "videos": videos, "external": external}
+    out = {
+        "generated": time.strftime("%Y-%m-%dT%H:%M:%S"),
+        "channels": channels,
+        "playlists": playlists,
+        "videos": videos,
+        "external": external,
+    }
     ROOT.mkdir(parents=True, exist_ok=True)
     (ROOT / "catalog.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
     print(f"{len(videos)} channel videos, {len(external)} external, {len(playlists)} playlists -> {ROOT / 'catalog.json'}")

@@ -160,7 +160,10 @@ footer a{color:var(--ink-2)}footer a:hover{color:var(--accent)}
 
 
 def _top(current=""):
-    nav = "".join(f'<a href="#"{" aria-current=page" if current == n else ""}>{n}</a>' for n in ("Writing", "Research", "Lectures", "Films", "Index"))
+    nav = "".join(
+        f'<a href="#"{" aria-current=page" if current == n else ""}>{n}</a>'
+        for n in ("Writing", "Research", "Lectures", "Films", "Index")
+    )
     return f'<header class="top"><a class="name" href="index.html">Sashi Sivramkrishna</a><nav aria-label="Sections">{nav}</nav><div class="tools"><a href="#">Search <span class="mono">/</span></a>{TOGGLE}</div></header>'
 
 
@@ -182,12 +185,16 @@ def home(d):
     for x in data:
         kinds[x["k"]] = kinds.get(x["k"], 0) + 1
     buttons = f'<button type="button" aria-pressed="true" data-k="">All<span>{len(data)}</span></button>' + "".join(
-        f'<button type="button" aria-pressed="false" data-k="{e(k)}">{e(k)}s<span>{n}</span></button>' for k, n in sorted(kinds.items(), key=lambda x: -x[1])
+        f'<button type="button" aria-pressed="false" data-k="{e(k)}">{e(k)}s<span>{n}</span></button>'
+        for k, n in sorted(kinds.items(), key=lambda x: -x[1])
     )
     total = sum(p["seconds"] for p in d["course"])
-    strip = "".join(f'<a href="#" style="--s:{p["seconds"]}" title="{e(p["title"])}"><span>{p["part"]}</span></a>' for p in d["course"])
+    strip = "".join(
+        f'<a href="#" style="--s:{p["seconds"]}" title="{e(p["title"])}"><span>{p["part"]}</span></a>' for p in d["course"]
+    )
     parts = "".join(
-        f'<li><span class="mono">{p["part"]:02d}</span><span class="t">{e(p["title"])}</span><span class="mono">{hm(p["seconds"])}</span></li>' for p in d["course"]
+        f'<li><span class="mono">{p["part"]:02d}</span><span class="t">{e(p["title"])}</span><span class="mono">{hm(p["seconds"])}</span></li>'
+        for p in d["course"]
     )
     films = "".join(
         f'<li><a href="#"><div class="im"><img src="../img/{f["key"]}.webp" alt="" loading="lazy"></div><h3>{e(f["title"])}</h3><span class="mono">{e(f["kind"])}{" · " + str(f["year"]) if f["year"] else ""} · {f["minutes"]} min</span></a></li>'
@@ -246,12 +253,17 @@ function draw(){{
 for(const b of document.querySelectorAll(".controls button"))b.addEventListener("click",()=>{{for(const o of document.querySelectorAll(".controls button"))o.setAttribute("aria-pressed",o===b);kind=b.dataset.k;draw()}});
 q.addEventListener("input",draw);more.addEventListener("click",()=>{{limit=1e9;draw()}});draw();
 </script>"""
-    return shell(title="Sashi Sivramkrishna · C Index", fonts=FONTS, css=CSS, body=body, current="c", page="index.html", extra_js=js)
+    return shell(
+        title="Sashi Sivramkrishna · C Index", fonts=FONTS, css=CSS, body=body, current="c", page="index.html", extra_js=js
+    )
 
 
 def essay(d):
     w = d["essay"]
-    nxt = "".join(f'<a class="row" href="#"><span class="mono">{r["year"]}</span><span class="t">{e(r["title"])}</span></a>' for r in d["recent"][:3])
+    nxt = "".join(
+        f'<a class="row" href="#"><span class="mono">{r["year"]}</span><span class="t">{e(r["title"])}</span></a>'
+        for r in d["recent"][:3]
+    )
     body = f"""
 <div class="page">{_top("Writing")}</div>
 <main class="page">

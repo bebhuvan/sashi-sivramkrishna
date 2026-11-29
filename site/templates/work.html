@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% set section = w.section %}
-{% block title %}{{ w.title }} | Sashi Sivramkrishna{% endblock %}
+{# Long titles drop the name: search results show the site name on their own #}
+{% block title %}{{ w.title }}{% if w.title | length <= 48 %} | Sashi Sivramkrishna{% endif %}{% endblock %}
 {% block og_title %}{{ w.title }}{% endblock %}
 {% block og_type %}article{% endblock %}
 {% block description %}{{ w.summary or w.standfirst or w.title }}{% endblock %}
@@ -59,7 +60,7 @@
 <footer class="end" data-pagefind-ignore>
   <dl>
     <dt>First published</dt><dd>{% if w.venue %}<i>{{ w.venue }}</i>{% else %}Unpublished note{% endif %}{% if w.date_text %}, {{ w.date_text }}{% endif %}.{% if w.original_url %} <a href="{{ w.original_url }}" rel="noopener">Read it where it first ran</a>.{% endif %}</dd>
-    {% if w.subjects %}<dt>Filed under</dt><dd>{% for s in w.subjects %}<a href="{{ subject_url[s] }}">{{ s }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>{% endif %}
+    {% if w.subjects %}<dt>Filed under</dt><dd>{% for s in w.subjects %}<a href="{{ subject_url[s] }}">{{ s | curl }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd>{% endif %}
     <dt>Cite as</dt><dd><span class="cite-text">{{ w.authors | join(', ') }}. “{{ w.title_printed | replace('\n', ' ') }}.” {% if w.venue %}<i>{{ w.venue }}</i>{% endif %}{% if w.date_text %}, {{ w.date_text }}{% endif %}.</span><button class="copy" type="button">Copy</button></dd>
     {% if w.academia_url %}<dt>Original file</dt><dd><a href="{{ w.academia_url }}" rel="noopener">On Academia.edu</a></dd>{% endif %}
     <dt>Plain text</dt><dd><a href="index.md">index.md</a></dd>

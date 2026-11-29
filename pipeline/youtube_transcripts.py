@@ -4,6 +4,7 @@ paragraphs to data/youtube/clean/<id>.json.
 Track preference: manual English, then native auto English (en-orig), then any manual, then any
 native auto track. Native `*-orig` tracks avoid the translation endpoint that YouTube rate-limits.
 """
+
 import argparse
 import json
 import re
@@ -40,9 +41,17 @@ def pick_track(caps):
 
 
 def download(vid, lang, kind, tries=6):
-    opts = {"quiet": True, "no_warnings": True, "noprogress": True, "skip_download": True, "subtitlesformat": "vtt",
-            "subtitleslangs": [lang], "writesubtitles": kind == "manual",
-            "writeautomaticsub": kind == "auto", "outtmpl": str(RAW / vid)}
+    opts = {
+        "quiet": True,
+        "no_warnings": True,
+        "noprogress": True,
+        "skip_download": True,
+        "subtitlesformat": "vtt",
+        "subtitleslangs": [lang],
+        "writesubtitles": kind == "manual",
+        "writeautomaticsub": kind == "auto",
+        "outtmpl": str(RAW / vid),
+    }
     if shutil.which("node"):
         opts["js_runtimes"] = {"node": {}}
     for attempt in range(tries):
@@ -58,7 +67,7 @@ def download(vid, lang, kind, tries=6):
             if "429" not in str(e) and "Too Many" not in str(e):
                 print(f"    error: {str(e)[:200]}")
                 return False
-            wait = 60 * 2 ** attempt
+            wait = 60 * 2**attempt
             print(f"    429, sleeping {wait}s")
             time.sleep(wait)
     return False
@@ -120,8 +129,7 @@ def paragraphs(ws, last_end):
 def clean(vid, lang, kind):
     ws, last_end = words((RAW / f"{vid}.vtt").read_text(encoding="utf-8"))
     segs = paragraphs(ws, last_end)
-    doc = {"id": vid, "track": lang, "kind": kind, "segments": segs,
-           "text": "\n\n".join(s["text"] for s in segs)}
+    doc = {"id": vid, "track": lang, "kind": kind, "segments": segs, "text": "\n\n".join(s["text"] for s in segs)}
     (CLEAN / f"{vid}.json").write_text(json.dumps(doc, indent=1, ensure_ascii=False))
     return doc
 
