@@ -6,5 +6,14 @@
     "directory": "./dist",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
-  }
+  },
+  // The site's only address since 2026-11-29. www is attached so it has a certificate; a zone redirect
+  // rule sends it to the bare domain (301) before it reaches the Worker.
+  "routes": [
+    { "pattern": "sashisivramkrishna.com", "custom_domain": true },
+    { "pattern": "www.sashisivramkrishna.com", "custom_domain": true }
+  ],
+  // The workers.dev preview is retired so there is one copy of the site
+  "workers_dev": false,
+  "preview_urls": false
 }
