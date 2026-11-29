@@ -251,7 +251,9 @@ Pages:
   the cleaned data with email addresses withheld. What stays out (`.gitignore`): the raw PDFs and Word
   files, YouTube metadata, the browser profile, model caches, `dist/`, screenshots. Commits use the
   GitHub noreply address.
-- Git since 2026-11-29.
+- Git since 2026-11-29. CI: `.github/workflows/verify.yml` runs `./verify.sh` on every push (actions
+  pinned to commits, gitleaks checked by checksum). Locally, `.git/hooks/pre-commit` runs
+  `gitleaks protect --staged` (hooks are not versioned; recreate it on a new clone: see README).
 - `./verify.sh` before calling anything done.
 - `data/.browser/` holds the logged-in Chrome profile; never commit it.
 - Never invent content about Sashi. Prototype placeholders are labelled on the page.

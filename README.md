@@ -23,6 +23,12 @@ The site is built from the cleaned data in `data/clean/` (email addresses printe
 withheld there). The original PDFs, Word files and video metadata stay on the maintainer's machine;
 rebuilding the cleaned data from them is a separate pipeline (`pipeline/`), described in `CLAUDE.md`.
 
+Before committing on a new clone, add the secret-scan hook:
+
+```bash
+printf '#!/bin/sh\nexec gitleaks protect --staged --redact --no-banner\n' > .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
+```
+
 ## Deploy
 
 The site is static files served by a Cloudflare Worker (`wrangler.jsonc`) at sashisivramkrishna.com
