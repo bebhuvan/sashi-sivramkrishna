@@ -1,10 +1,14 @@
-"""Self-hosted Newsreader for the site: subset, trimmed to the weights the CSS uses, woff2.
+"""Self-hosted Newsreader for the site: three small cuts of the variable font, subset, woff2.
 
     .venv/bin/python pipeline/fonts.py
 
 Source: Google Fonts' variable TTFs (google/fonts, ofl/newsreader; SIL Open Font License, copy in
-data/fonts/Newsreader-OFL.txt), kept in data/fonts/. Both axes stay variable: weight, trimmed to
-300-600, and optical size (6-72), so display headings and body text each get their own cut.
+data/fonts/Newsreader-OFL.txt), kept in data/fonts/. Shipping the whole variable font (both axes)
+cost 264 KB of preloaded fonts; three cuts pinned to what the CSS uses cost about 110 KB:
+- text: roman at the reading optical size (18), weights 400-500
+- italic: italic at optical size 18, weight 400 only (every italic on the site is 400)
+- display: roman at optical size 60 for headings and titles, weights 300-450
+The CSS names the display cut "Newsreader Display".
 
 Newsreader's default figures are old-style, which the text wants. Google's build has lining shapes
 (zero.lf ... nine.lf) but no lnum feature to reach them, so this script adds one; the CSS asks for
@@ -14,6 +18,7 @@ Each style is split in two: "core" (Latin-1, punctuation, rupee sign; preloaded)
 Extended, Greek, maths; fetched only by pages that use those characters, via unicode-range).
 Writes site/static/fonts/ and prints the unicode-range strings the CSS must carry.
 """
+
 import io
 from pathlib import Path
 
@@ -29,9 +34,12 @@ OUT = ROOT / "site" / "static" / "fonts"
 CORE = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+20B9,U+2122,U+2190-2193,U+2212,U+2215,U+FEFF,U+FFFD"
 EXT = "U+0100-0130,U+0132-0151,U+0154-024F,U+0370-03FF,U+1E00-1EFF,U+2070-209F,U+2100-2121,U+2123-218F,U+2194-21FF,U+2200-2211,U+2213-2214,U+2216-22FF"
 FEATURES = ["kern", "liga", "lnum", "pnum", "tnum", "case", "ccmp", "locl", "mark", "mkmk", "rvrn", "sups", "ordn"]
-WEIGHTS = (300, 600)  # the CSS uses 300 (display) to 600
 DIGITS = "zero one two three four five six seven eight nine".split()
-STYLES = (("Newsreader[opsz,wght].ttf", "roman"), ("Newsreader-Italic[opsz,wght].ttf", "italic"))
+CUTS = (  # (output name, source file, axis settings)
+    ("text", "Newsreader[opsz,wght].ttf", {"wght": (400, 500), "opsz": 18}),
+    ("italic", "Newsreader-Italic[opsz,wght].ttf", {"wght": 400, "opsz": 18}),
+    ("display", "Newsreader[opsz,wght].ttf", {"wght": (300, 450), "opsz": 60}),
+)
 
 
 def ranges(spec):
@@ -73,8 +81,8 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.glob("*.woff2"):
         old.unlink()
-    for name, style in STYLES:
-        font = instancer.instantiateVariableFont(TTFont(SRC / name), {"wght": WEIGHTS})
+    for style, name, axes in CUTS:
+        font = instancer.instantiateVariableFont(TTFont(SRC / name), axes)
         add_lnum(font)
         buf = io.BytesIO()
         font.save(buf)
