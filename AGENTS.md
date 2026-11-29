@@ -95,9 +95,11 @@ https://sashisivramkrishna.com since 2026-11-29 (a workers.dev preview ran from 
 (phase `http_request_dynamic_redirect`) sends www to the bare domain with a 301, and the zone's Always
 Use HTTPS is on. `SITE_NOINDEX=1` still builds a copy kept out of search engines (robots.txt disallows
 everything, every response carries `X-Robots-Tag: noindex`), for a test Worker.
-Cloudflare Web Analytics injects a beacon script for browsers on this zone (account-level automatic
-setup; the zone RUM setting is already off). The site's CSP blocks it, so no data is sent; switch it off
-in the dashboard (Web Analytics, this site) to clear the console message it causes.
+Cloudflare Web Analytics is on (Bhuvanesh's decision, 2026-11-29): the zone's RUM setting (`cf zones rum
+edit --value on`; changes take a minute or two) makes Cloudflare inject its cookieless beacon for
+browsers. The CSP allows the script from `static.cloudflareinsights.com`; it reports to the site's own
+`/cdn-cgi/rum` (covered by `'self'`), with `cloudflareinsights.com` also allowed. It is the only
+third-party script on the site.
 `pipeline/check_site.py` (needs a server on the built site; `--port N`, default 8770) opens every page at
 phone width and reports console errors, Content-Security-Policy violations, 404s, broken images,
 horizontal overflow, any element running into the page margin (overflow the page clips never shows as

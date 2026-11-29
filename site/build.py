@@ -1353,8 +1353,11 @@ HEADERS = """/static/*
 # The page's own policy rides in a <meta> tag, because the script hashes differ page by page (lecture
 # pages embed their video id). frame-ancestors cannot be set by a meta tag, so it is in HEADERS above.
 CSP = (
-    "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' {hashes}; style-src 'self' 'unsafe-inline'; "
-    "img-src 'self' data:; font-src 'self'; connect-src 'self'; "
+    # Cloudflare Web Analytics (cookieless; Bhuvanesh agreed 2026-11-29): Cloudflare injects its beacon
+    # script, which reports to cloudflareinsights.com
+    "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://static.cloudflareinsights.com {hashes}; "
+    "style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; "
+    "connect-src 'self' https://cloudflareinsights.com; "
     "frame-src https://www.youtube-nocookie.com https://player.vimeo.com; "
     "object-src 'none'; base-uri 'none'; form-action 'self'"
 )
